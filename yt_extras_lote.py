@@ -37,6 +37,14 @@ for vid in ids:
                 print("  AVISO sintético:", str(e)[:300]); fallos += 1
         else:
             print("  Casilla de contenido sintético: ya estaba")
+    if os.environ.get("PRIVADO") == "1":
+        st = it[0]["status"]
+        if st.get("privacyStatus") != "private":
+            st["privacyStatus"] = "private"; st.pop("publishAt", None)
+            r = yt.videos().update(part="status", body={"id": vid, "status": st}).execute()
+            print("  Puesto en PRIVADO:", r.get("status", {}).get("privacyStatus"))
+        else:
+            print("  Ya estaba en privado")
     if lista and not yt_extra.a_lista(yt, vid, lista):
         fallos += 1
 print("Fallos:", fallos)
