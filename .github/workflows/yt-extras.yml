@@ -19,6 +19,10 @@ on:
         description: '1 = marcar contenido sintético'
         required: false
         default: '1'
+      privado:
+        description: '1 = poner los vídeos en privado (no borra nada)'
+        required: false
+        default: '0'
 
 jobs:
   extras:
@@ -40,4 +44,5 @@ jobs:
           VIDEOS: ${{ github.event.inputs.videos }}
           LISTA: ${{ github.event.inputs.lista }}
           SINTETICO: ${{ github.event.inputs.sintetico }}
+          PRIVADO: ${{ github.event.inputs.privado }}
         run: python3 yt_extras_lote.py
