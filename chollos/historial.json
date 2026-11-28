@@ -512,6 +512,33 @@
      "antes": "124,90 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "00:52",
+   "video": "2_dvaGiT334",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Wella Professionals Invigo Color de 30,73 € hoy por 14,11 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0CB6VXK34",
+     "nombre": "Wella Professionals Invigo Color Brilliance mascarilla 500 ml",
+     "precio": "14,11 €",
+     "antes": "30,73 €"
+    },
+    {
+     "asin": "B076MTNJCR",
+     "nombre": "Bella Aurora Splendor 50 Crema Antiedad de Día SPF20 (50 ml)",
+     "precio": "17,40 €",
+     "antes": "36,90 €"
+    },
+    {
+     "asin": "B08R9NZ65K",
+     "nombre": "Axe Dark Temptation desodorante spray – pack 6 x 150 ml",
+     "precio": "10,44 €",
+     "antes": "18,60 €"
+    }
+   ]
   }
  ]
 }
