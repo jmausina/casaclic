@@ -4,7 +4,6 @@
  "categoria": "26",
  "id": "2026-11-29_ba-mascarilla-huevo-aceite-pelo",
  "canal": "Belleza Ancestral",
- "subir_desde": "2026-11-30",
  "inspirado_en": "https://youtube.com/shorts/Fd0XZ6aN3zI (huevo, café y aceite para el cabello, Doctoc Natural, outlier ×124). Idea propia, sin copiar.",
  "titulo": "Mascarilla casera de huevo y aceite de oliva para el pelo seco 🥚 #Shorts",
  "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUna mascarilla de toda la vida para el pelo seco: una yema de huevo y una cucharada de aceite de oliva. Si tienes alergia al huevo, no la uses.",
@@ -28,9 +27,8 @@
   {
    "texto": "Solo necesitas una yema de huevo, una cucharada de aceite de oliva y un cuenco.",
    "imagen": [
-    "olive oil pouring",
-    "olive oil drizzle",
-    "olive tree branch"
+    "olive tree branch",
+    "olives on tree"
    ],
    "rotulo": "Necesitas"
   },
@@ -45,8 +43,8 @@
   {
    "texto": "Bate la yema con el aceite, con un tenedor, hasta que quede una crema lisa.",
    "imagen": [
-    "whisking eggs",
-    "beaten eggs bowl"
+    "eggs in bowl",
+    "egg yolk bowl"
    ],
    "rotulo": "Paso 2"
   },
@@ -115,13 +113,13 @@
  "rotulo_cierre": "Sígueme en Belleza Ancestral",
  "cierre": "Más recetas en el enlace de la descripción. Sígueme para más.",
  "resultado": {
-  "video_id": null,
-  "segundos": 60.6,
+  "video_id": "RNeiARcJw5s",
+  "segundos": 60.5,
   "creditos": [
    "Egg yolk in kitchen bowl with butter.jpg — Marc-Lautenbacher (CC BY-SA 4.0)",
-   "Drizzle some olive oil, mop it up with the bread (4474431362).jpg — jeffreyw (CC BY 2.0)",
+   "Olive tree (Olea europaea) branch with immature olives, Praça João do Rio, Lisbon, Portugal julesvernex2.jpg — Jules Verne Times Two (CC BY-SA 4.0)",
    "Beating egg whites before yolk.jpg — Nillerdk (CC BY 3.0)",
-   "Eggs before whisking 01.jpg — Umasoyee (CC BY 4.0)",
+   "Bowl of Eggs (3553649678).jpg — thegarethwiscombe (CC BY 2.0)",
    "Young woman with long brown hair from behind.png — Alex Neman (CC BY-SA 4.0)",
    "Woman With Wet Hair Using Hairbrush (51548089114).jpg — Gee Hair (CC BY 2.0)",
    "Mason Pearson Hair Brush Nov 2013.jpg — WestportWiki (CC BY-SA 3.0)",
@@ -131,6 +129,6 @@
    "Olive harvest combs. Anthidona. Greece.jpg — Jebulon (CC0)",
    "A Basket of Brown Eggs at Gold Coast Prime Rib.jpg — Peachyeung316 (CC BY-SA 4.0)"
   ],
-  "fecha": "2026-11-29 15:26"
+  "fecha": "2026-11-29 15:29"
  }
 }
