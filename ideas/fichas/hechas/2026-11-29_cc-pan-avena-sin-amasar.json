@@ -20,8 +20,8 @@
   {
    "texto": "Pan casero sin amasar y sin esperar a que suba: solo avena, yogur y huevo.",
    "imagen": [
-    "oat bread loaf",
-    "oatmeal bread"
+    "oat bread",
+    "oat bread slices"
    ],
    "rotulo": "Pan de avena"
   },
@@ -36,31 +36,34 @@
   {
    "texto": "Y además, un sobre de levadura química y una pizca de sal.",
    "imagen": [
-    "baking powder",
-    "baking powder tin"
+    "measuring spoons",
+    "baking ingredients"
    ]
   },
   {
    "texto": "Tritura los copos de avena en la batidora hasta dejarlos casi como harina.",
    "imagen": [
+    "ground oats",
     "oat flour",
-    "oat flour bowl"
+    "rolled oats bowl"
    ],
    "rotulo": "Paso 1"
   },
   {
    "texto": "En un bol, bate los huevos con los dos yogures hasta que quede todo bien mezclado.",
    "imagen": [
-    "whisking eggs",
-    "beaten eggs bowl"
+    "eggs in bowl",
+    "cracked eggs bowl",
+    "beaten eggs"
    ],
    "rotulo": "Paso 2"
   },
   {
    "texto": "Añade la harina de avena, la levadura y la sal, y remueve con una cuchara.",
    "imagen": [
-    "mixing bowl batter",
-    "cake batter bowl"
+    "dough mixing bowl",
+    "mixing bowl spoon",
+    "wooden spoon bowl"
    ],
    "rotulo": "Paso 3"
   },
@@ -82,7 +85,8 @@
   {
    "texto": "Hornea unos cuarenta minutos a 180 grados, con el horno ya caliente.",
    "imagen": [
-    "bread baking oven",
+    "electric oven",
+    "oven baking tray",
     "kitchen oven door"
    ],
    "rotulo": "Paso 5"
@@ -112,8 +116,8 @@
   {
    "texto": "Bien envuelto, aguanta tres o cuatro días en la nevera.",
    "imagen": [
-    "bread cutting board",
-    "homemade bread loaf"
+    "homemade bread loaf",
+    "whole wheat bread loaf"
    ]
   }
  ],
@@ -121,20 +125,22 @@
  "cierre": "¿Con qué semillas lo harías tú? Guárdalo y sígueme para más recetas.",
  "resultado": {
   "video_id": null,
-  "segundos": 62.8,
+  "segundos": 63.2,
   "creditos": [
-   "Toasted oatmeal bread with butter and apple butter - Massachusetts.jpg — Daderot (CC0)",
+   "No knead oat Vegan bread.jpg — martinak15 from United States (CC BY 2.0)",
    "Rolled oats 2.jpg — Yonygg (CC BY-SA 4.0)",
-   "Royal Baking Powder etc.jpg — Joe Mabel (CC BY-SA 3.0)",
-   "Eggs before whisking 01.jpg — Umasoyee (CC BY 4.0)",
+   "4MeasuringSpoons.jpg — Jonathunder (GFDL 1.2)",
+   "Rolled oats in bowl 2.jpg — Bodhi Peace (CC BY-SA 4.0)",
+   "Bowl of Eggs (3553649678).jpg — thegarethwiscombe (CC BY 2.0)",
+   "Mixing ingredients with a wooden spoon in a blue bowl on a wooden table near jars of oats and other food items.jpg — Shixart1985 (CC BY 2.0)",
    "Sunflower with seeds 02.jpg — Kritzolina (CC BY-SA 4.0)",
    "Loaf pans.JPG — May be Предположительно Nleamy (Public domain)",
-   "Oven for baking bread at Jexhof, Bavaria 02.jpg — Kritzolina (CC BY-SA 4.0)",
+   "Panasonic ELECTRIC OVEN NB-H3800.jpg — Dinkun Chen (CC BY-SA 4.0)",
    "Wooden toothpicks.jpg — Gausanchennai (CC BY-SA 4.0)",
    "Vegan no-knead whole wheat bread loaf, sliced, September 2010.jpg — Veganbaking.net (CC BY-SA 2.0)",
    "Colorful Avocado Toast with Onion, Tomato, and Lemon on Sourdough Bread.jpg — Srujanabotcha (CC BY-SA 4.0)",
-   "Banana bread on cutting board, with kitchen jars.jpg — Sean (CC BY-SA 2.0)"
+   "Vegan no-knead whole wheat bread loaf, September 2010.jpg — Veganbaking.net (CC BY-SA 2.0)"
   ],
-  "fecha": "2026-11-29 15:15"
+  "fecha": "2026-11-29 15:23"
  }
 }
