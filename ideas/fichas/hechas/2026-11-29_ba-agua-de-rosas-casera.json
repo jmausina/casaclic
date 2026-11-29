@@ -43,16 +43,18 @@
   {
    "texto": "Lava los pétalos con cuidado, ponlos en un cazo y cúbrelos justo con agua.",
    "imagen": [
-    "saucepan stove",
-    "cooking pot stove"
+    "saucepan",
+    "stainless saucepan",
+    "cooking pot"
    ],
    "rotulo": "Paso 1"
   },
   {
    "texto": "Calienta a fuego muy suave y tapado, unos veinte minutos, hasta que pierdan el color.",
    "imagen": [
-    "pot lid steam",
-    "simmering pot"
+    "steaming pot",
+    "pot lid",
+    "boiling water pot"
    ],
    "rotulo": "Paso 2"
   },
@@ -89,8 +91,8 @@
   {
    "texto": "Al médico persa Avicena se le atribuye perfeccionar la destilación de las rosas, hace unos mil años.",
    "imagen": [
-    "Avicenna portrait",
-    "Avicenna statue"
+    "rose distillation",
+    "rose water distillation"
    ],
    "rotulo": "Un poco de historia"
   },
@@ -104,8 +106,8 @@
   {
    "texto": "Haz antes una prueba en el brazo. Si pica o se pone roja, no la uses en la cara.",
    "imagen": [
-    "hand holding rose petals",
-    "rose petals hands"
+    "rose petals",
+    "rose petals heart"
    ],
    "rotulo": "Consejo"
   }
@@ -114,20 +116,21 @@
  "cierre": "Más recetas en el enlace de la descripción. Sígueme para más.",
  "resultado": {
   "video_id": null,
-  "segundos": 63.4,
+  "segundos": 63.6,
   "creditos": [
    "Rose and water bottle.jpg — Brianmetcalf (CC BY-SA 4.0)",
    "Rose Pink Petals (2533117675).jpg — Sharon Mollerus (CC BY 2.0)",
    "Garden roses 3.jpg — পাপৰি বৰা (CC BY-SA 4.0)",
-   "A cooking pot placed on a earthen stove called Chulha, North India.jpg — Hk31122002 (CC BY-SA 4.0)",
-   "Simmering freshly squeezed palm oil in a pot over heat.jpg — Andikan Efiok Eduok (CC BY-SA 4.0)",
+   "Hahn 16cm Saucepan.jpg — Cooks &amp; Kitchens from Darlington, UK (CC BY 2.0)",
+   "STEAMING POT OVER FIRE.jpg — Paul Harrison (CC BY-SA 4.0)",
    "Glass jar with lid MET DP109360.jpg — Desconocido (CC0)",
    "Open refrigerator with food at night.jpg — W.carter (CC BY-SA 4.0)",
    "Cotton pads - Δίσκοι ντεμακιγιάζ.JPG — Evi Michailidou (CC BY-SA 3.0)",
    "Bouquet with Pink Roses and Blue Auriculas.jpg — Jean Louis Prévost (Public domain)",
-   "Portrait of Avicenna Wellcome M0000768.jpg — Desconocido (CC BY 4.0)",
-   "Blackwell E 1750 pl 82 Rosa damascena 4500px.jpg — Elisabeth Blackwell (Public domain)"
+   "19th c. Distillation of Rose Oil.jpg — Lyudmil Buyukliev (CC BY-SA 4.0)",
+   "Blackwell E 1750 pl 82 Rosa damascena 4500px.jpg — Elisabeth Blackwell (Public domain)",
+   "Rose Petals.jpeg — Lankiveil (CC BY-SA 3.0 au)"
   ],
-  "fecha": "2026-11-29 15:12"
+  "fecha": "2026-11-29 15:35"
  }
 }
