@@ -28,16 +28,17 @@
   {
    "texto": "Solo necesitas una yema de huevo, una cucharada de aceite de oliva y un cuenco.",
    "imagen": [
-    "olive oil bottle",
-    "olive oil glass"
+    "olive oil pouring",
+    "olive oil drizzle",
+    "olive tree branch"
    ],
    "rotulo": "Necesitas"
   },
   {
    "texto": "Separa la yema de la clara. La clara puedes guardarla para cocinar otro día.",
    "imagen": [
-    "egg yolk separated",
-    "egg yolk white"
+    "egg yolk white",
+    "egg yolk separated"
    ],
    "rotulo": "Paso 1"
   },
@@ -67,8 +68,8 @@
   {
    "texto": "Pasa un peine de púas anchas para repartirla bien por todo el pelo.",
    "imagen": [
-    "wide tooth comb",
-    "wooden hair comb"
+    "hair brush",
+    "hairbrush"
    ]
   },
   {
@@ -89,15 +90,16 @@
   {
    "texto": "Después, lava el pelo con tu champú de siempre para quitar bien el olor.",
    "imagen": [
-    "shampoo bottle",
-    "shampoo bottles"
+    "shampoo bottles",
+    "hair washing"
    ]
   },
   {
    "texto": "El huevo y el aceite de oliva son un cuidado casero de generaciones en el Mediterráneo.",
    "imagen": [
-    "olive grove",
-    "olive tree branch"
+    "olive harvest",
+    "olive picking",
+    "olives on tree"
    ],
    "rotulo": "Un poco de historia"
   },
@@ -114,20 +116,21 @@
  "cierre": "Más recetas en el enlace de la descripción. Sígueme para más.",
  "resultado": {
   "video_id": null,
-  "segundos": 60.4,
+  "segundos": 60.6,
   "creditos": [
    "Egg yolk in kitchen bowl with butter.jpg — Marc-Lautenbacher (CC BY-SA 4.0)",
-   "Olive oil bottle Bertolli Riserva Premium.jpg — Badagnani (talk) (CC BY 3.0)",
+   "Drizzle some olive oil, mop it up with the bread (4474431362).jpg — jeffreyw (CC BY 2.0)",
    "Beating egg whites before yolk.jpg — Nillerdk (CC BY 3.0)",
    "Eggs before whisking 01.jpg — Umasoyee (CC BY 4.0)",
    "Young woman with long brown hair from behind.png — Alex Neman (CC BY-SA 4.0)",
    "Woman With Wet Hair Using Hairbrush (51548089114).jpg — Gee Hair (CC BY 2.0)",
+   "Mason Pearson Hair Brush Nov 2013.jpg — WestportWiki (CC BY-SA 3.0)",
    "Shower Cap 12.jpg — Carina Daun (Public domain)",
    "Water tap in bathroom (01376).jpg — Desconocido (CC BY-SA 3.0)",
-   "Dove shampoo bottle in black background.jpg — Ranjima np (CC0)",
-   "Cows in green field - nullamunjie olive grove.jpg — This file is published under the following Creative Commons  (GFDL 1.2)",
+   "Vintage Shampoo Bottles in Japan.jpg — saname777 (CC BY 2.0)",
+   "Olive harvest combs. Anthidona. Greece.jpg — Jebulon (CC0)",
    "A Basket of Brown Eggs at Gold Coast Prime Rib.jpg — Peachyeung316 (CC BY-SA 4.0)"
   ],
-  "fecha": "2026-11-29 15:13"
+  "fecha": "2026-11-29 15:26"
  }
 }
