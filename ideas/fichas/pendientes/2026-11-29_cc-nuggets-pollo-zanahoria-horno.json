@@ -101,9 +101,7 @@
   {
    "texto": "Por fuera quedan doraditos y por dentro muy jugosos, sin necesidad de freírlos.",
    "imagen": [
-    "homemade chicken nuggets",
-    "chicken nuggets fries",
-    "chicken nuggets plate"
+    "File:Chicken nuggets on a plate.jpg"
    ]
   },
   {
@@ -124,5 +122,8 @@
   }
  ],
  "rotulo_cierre": "Sígueme en CasaClic",
- "cierre": "¿Los acompañarías con ensalada o con tomate? Guárdalo y sígueme para más recetas."
+ "cierre": "¿Los acompañarías con ensalada o con tomate? Guárdalo y sígueme para más recetas.",
+ "evitar": [
+  "File:Honey glazed chicken nuggets with French fries and salsa.jpg"
+ ]
 }
