@@ -23,931 +23,2194 @@
  "secciones": [
   {
    "rotulo": "Plantas para la piel",
-   "imagen": [
-    "aloe vera plant",
-    "chamomile flowers field"
-   ],
    "frases": [
-    "Mucho antes de las cremas de tienda, la gente cuidaba la piel con lo que tenía cerca: plantas y flores.",
-    "Cada cultura encontró las suyas, según el clima y la tierra donde vivía.",
-    "Hoy damos la vuelta al mundo con seis de ellas: aloe, rosa, caléndula, té verde, cúrcuma y manzanilla.",
-    "Es un viaje de historia y tradiciones, no un consejo médico."
+    {
+     "texto": "Mucho antes de las cremas de tienda, la gente cuidaba la piel con lo que tenía cerca: plantas y flores.",
+     "imagen": [
+      "herbs and flowers",
+      "medicinal plants",
+      "wild flowers meadow"
+     ]
+    },
+    {
+     "texto": "Cada cultura encontró las suyas, según el clima y la tierra donde vivía.",
+     "imagen": [
+      "herb garden",
+      "botanical garden plants",
+      "terraced fields"
+     ]
+    },
+    {
+     "texto": "Hoy damos la vuelta al mundo con seis de ellas: aloe, rosa, caléndula, té verde, cúrcuma y manzanilla.",
+     "imagen": [
+      "Aloe vera plant",
+      "Rosa damascena",
+      "Calendula officinalis"
+     ]
+    },
+    {
+     "texto": "Es un viaje de historia y tradiciones, no un consejo médico.",
+     "imagen": [
+      "old herbal book",
+      "herbarium specimen",
+      "antique herbal"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Antes de empezar",
-   "imagen": [
-    "herb garden",
-    "medicinal herb garden"
-   ],
    "frases": [
-    "Una cosa importante antes de salir de viaje.",
-    "Que una planta sea natural no quiere decir que le siente bien a todo el mundo.",
-    "Cualquier ingrediente nuevo se prueba antes en una zona pequeña del brazo.",
-    "Y si tienes un problema de piel, lo primero es preguntar a un profesional."
+    {
+     "texto": "Una cosa importante antes de salir de viaje.",
+     "imagen": [
+      "antique world map",
+      "old world map",
+      "vintage suitcase"
+     ]
+    },
+    {
+     "texto": "Que una planta sea natural no quiere decir que le siente bien a todo el mundo.",
+     "imagen": [
+      "medicinal herbs",
+      "wild plants",
+      "herbal plants"
+     ]
+    },
+    {
+     "texto": "Cualquier ingrediente nuevo se prueba antes en una zona pequeña del brazo.",
+     "imagen": [
+      "applying cream arm",
+      "hand cream",
+      "applying lotion"
+     ]
+    },
+    {
+     "texto": "Y si tienes un problema de piel, lo primero es preguntar a un profesional.",
+     "imagen": [
+      "pharmacy interior",
+      "pharmacist",
+      "pharmacy counter"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Egipto y Arabia: el aloe",
-   "imagen": [
-    "aloe vera leaves",
-    "aloe vera plant"
-   ],
    "frases": [
-    "Empezamos en las tierras secas del norte de África y de la península arábiga.",
-    "Allí crece el aloe vera, una planta de hojas gruesas, verdes y llenas de un gel transparente.",
-    "Se cree que su origen está en la península arábiga, y desde allí se extendió por las tierras cálidas."
+    {
+     "texto": "Empezamos en las tierras secas del norte de África y de la península arábiga.",
+     "imagen": [
+      "Sahara desert",
+      "Arabian desert",
+      "desert dunes"
+     ]
+    },
+    {
+     "texto": "Allí crece el aloe vera, una planta de hojas gruesas, verdes y llenas de un gel transparente.",
+     "imagen": [
+      "Aloe vera leaves",
+      "Aloe vera plant",
+      "Aloe vera"
+     ]
+    },
+    {
+     "texto": "Se cree que su origen está en la península arábiga, y desde allí se extendió por las tierras cálidas.",
+     "imagen": [
+      "Aloe vera flowers",
+      "Aloe vera flower",
+      "Aloe barbadensis"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un papiro de hace 3.500 años",
-   "imagen": [
-    "Ebers papyrus",
-    "Egyptian papyrus"
-   ],
    "frases": [
-    "En el antiguo Egipto ya lo conocían.",
-    "El aloe aparece en el papiro Ebers, un texto médico escrito hacia el año 1550 antes de Cristo.",
-    "Siglos después, el médico griego Dioscórides también lo describió en su gran libro sobre plantas.",
-    "Es una de las plantas de belleza con más historia escrita."
+    {
+     "texto": "En el antiguo Egipto ya lo conocían.",
+     "imagen": [
+      "Egyptian temple",
+      "Karnak temple",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "El aloe aparece en el papiro Ebers, un texto médico escrito hacia el año 1550 antes de Cristo.",
+     "imagen": [
+      "Ebers papyrus",
+      "Egyptian papyrus scroll",
+      "Egyptian papyrus"
+     ]
+    },
+    {
+     "texto": "Siglos después, el médico griego Dioscórides también lo describió en su gran libro sobre plantas.",
+     "imagen": [
+      "Dioscorides materia medica",
+      "Vienna Dioscurides",
+      "Dioscorides"
+     ]
+    },
+    {
+     "texto": "Es una de las plantas de belleza con más historia escrita.",
+     "imagen": [
+      "Aloe vera Köhler",
+      "Aloe botanical illustration",
+      "Aloe vera drawing"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La planta de la ventana",
-   "imagen": [
-    "potted aloe vera",
-    "aloe vera pot"
-   ],
    "frases": [
-    "Hoy el aloe vive en muchas ventanas y terrazas de España.",
-    "Mucha gente corta un trozo de hoja y usa su gel para refrescar la piel después de un día de sol.",
-    "Ese gel es fresco, ligero y casi no huele."
+    {
+     "texto": "Hoy el aloe vive en muchas ventanas y terrazas de España.",
+     "imagen": [
+      "potted aloe vera",
+      "Aloe vera pot",
+      "aloe windowsill"
+     ]
+    },
+    {
+     "texto": "Mucha gente corta un trozo de hoja y usa su gel para refrescar la piel después de un día de sol.",
+     "imagen": [
+      "cut aloe vera leaf",
+      "aloe vera leaf",
+      "Aloe vera gel"
+     ]
+    },
+    {
+     "texto": "Ese gel es fresco, ligero y casi no huele.",
+     "imagen": [
+      "Aloe vera gel",
+      "aloe gel",
+      "Aloe vera pulp"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cómo se saca el gel",
-   "imagen": [
-    "aloe vera gel",
-    "cut aloe vera leaf"
-   ],
    "frases": [
-    "Se corta una hoja de las de abajo, que son las más viejas, y se deja escurrir un rato de pie.",
-    "Así sale un líquido amarillo que puede irritar la piel, y conviene quitarlo.",
-    "Después se pela la hoja con cuidado y se saca el gel transparente con una cuchara.",
-    "Se guarda en la nevera y se usa en pocos días."
+    {
+     "texto": "Se corta una hoja de las de abajo, que son las más viejas, y se deja escurrir un rato de pie.",
+     "imagen": [
+      "Aloe vera leaf cut",
+      "harvested aloe leaves",
+      "aloe vera leaves"
+     ]
+    },
+    {
+     "texto": "Así sale un líquido amarillo que puede irritar la piel, y conviene quitarlo.",
+     "imagen": [
+      "aloe latex",
+      "Aloe vera sap",
+      "aloe yellow sap"
+     ]
+    },
+    {
+     "texto": "Después se pela la hoja con cuidado y se saca el gel transparente con una cuchara.",
+     "imagen": [
+      "peeled aloe vera",
+      "Aloe vera gel",
+      "aloe vera fillet"
+     ]
+    },
+    {
+     "texto": "Se guarda en la nevera y se usa en pocos días.",
+     "imagen": [
+      "aloe gel jar",
+      "glass jar lid",
+      "refrigerator interior"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El aloe en Canarias",
+   "frases": [
+    {
+     "texto": "El aloe también llegó a España, y hoy se cultiva mucho en las islas Canarias.",
+     "imagen": [
+      "Aloe vera Lanzarote",
+      "Aloe vera plantation",
+      "Aloe Fuerteventura"
+     ]
+    },
+    {
+     "texto": "Allí el clima es suave todo el año, perfecto para esta planta del desierto.",
+     "imagen": [
+      "Lanzarote landscape",
+      "Fuerteventura landscape",
+      "Gran Canaria landscape"
+     ]
+    },
+    {
+     "texto": "En muchos patios canarios hay una maceta de aloe a mano.",
+     "imagen": [
+      "Canarian balcony",
+      "Orotava courtyard",
+      "potted aloe vera"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Persia: la rosa",
-   "imagen": [
-    "Rosa damascena",
-    "damask rose flower"
-   ],
    "frases": [
-    "Viajamos ahora hacia el este, a la antigua Persia, el actual Irán.",
-    "Allí la rosa no era solo una flor bonita: era parte de la vida diaria.",
-    "La rosa damascena, de color rosa y olor intenso, es la reina de esta historia."
+    {
+     "texto": "Viajamos ahora hacia el este, a la antigua Persia, el actual Irán.",
+     "imagen": [
+      "Persepolis",
+      "Isfahan mosque",
+      "Iran mountains landscape"
+     ]
+    },
+    {
+     "texto": "Allí la rosa no era solo una flor bonita: era parte de la vida diaria.",
+     "imagen": [
+      "Persian garden",
+      "Eram Garden Shiraz",
+      "Persian rose garden"
+     ]
+    },
+    {
+     "texto": "La rosa damascena, de color rosa y olor intenso, es la reina de esta historia.",
+     "imagen": [
+      "Rosa damascena",
+      "damask rose",
+      "Rosa damascena flower"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El agua de rosas",
-   "imagen": [
-    "rose water bottle",
-    "rose water glass"
-   ],
    "frases": [
-    "Con sus pétalos se prepara el agua de rosas, que se usa en la cocina, en perfumes y para la piel.",
-    "Al médico persa Avicena se le atribuye perfeccionar la destilación de las rosas, hace unos mil años.",
-    "Gracias a ese método, el agua de rosas viajó por todo el mundo islámico y llegó a Europa."
+    {
+     "texto": "Con sus pétalos se prepara el agua de rosas, que se usa en la cocina, en perfumes y para la piel.",
+     "imagen": [
+      "Rose water",
+      "rose petals",
+      "Rose water bottle"
+     ]
+    },
+    {
+     "texto": "Al médico persa Avicena se le atribuye perfeccionar la destilación de las rosas, hace unos mil años.",
+     "imagen": [
+      "rose water distillation",
+      "alembic",
+      "Avicenna"
+     ]
+    },
+    {
+     "texto": "Gracias a ese método, el agua de rosas viajó por todo el mundo islámico y llegó a Europa.",
+     "imagen": [
+      "rosewater sprinkler",
+      "rose water sprinkler",
+      "Islamic glass flask"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una fiesta de rosas",
-   "imagen": [
-    "rose harvest",
-    "rose petals harvest"
-   ],
    "frases": [
-    "En la ciudad iraní de Kashan y en sus pueblos cercanos, cada primavera se recogen las rosas a mano.",
-    "Las familias destilan los pétalos en grandes calderos, como hacían sus abuelos.",
-    "Esta fiesta se llama Golabgiri, que quiere decir algo así como sacar el agua de rosas."
+    {
+     "texto": "En la ciudad iraní de Kashan y en sus pueblos cercanos, cada primavera se recogen las rosas a mano.",
+     "imagen": [
+      "Kashan rose",
+      "rose picking",
+      "Kashan"
+     ]
+    },
+    {
+     "texto": "Las familias destilan los pétalos en grandes calderos, como hacían sus abuelos.",
+     "imagen": [
+      "rose water distillation",
+      "Qamsar rose water",
+      "copper distillation"
+     ]
+    },
+    {
+     "texto": "Esta fiesta se llama Golabgiri, que quiere decir algo así como sacar el agua de rosas.",
+     "imagen": [
+      "Golabgiri",
+      "Qamsar",
+      "Golabgiri ceremony"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La rosa en Al Ándalus",
+   "frases": [
+    {
+     "texto": "Con los árabes, el agua de rosas llegó también a Al Ándalus.",
+     "imagen": [
+      "Alhambra Granada",
+      "Medina Azahara",
+      "Cordoba Mosque"
+     ]
+    },
+    {
+     "texto": "Los jardines de la Alhambra y del Generalife, en Granada, recuerdan aquella pasión por las flores y el agua.",
+     "imagen": [
+      "Generalife gardens",
+      "Alhambra gardens",
+      "Generalife"
+     ]
+    },
+    {
+     "texto": "En esos jardines, el olor de las rosas formaba parte del paseo.",
+     "imagen": [
+      "Alhambra roses",
+      "Generalife roses",
+      "rose garden path"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cómo se usa el agua de rosas",
-   "imagen": [
-    "cotton pads",
-    "rose petals bowl"
-   ],
    "frases": [
-    "En casa, el agua de rosas se usa sobre todo como tónico.",
-    "Se moja un algodón y se pasa por la cara limpia, por la mañana o por la noche.",
-    "Deja una sensación fresca y un olor suave.",
-    "Si la preparas tú, usa rosas sin pesticidas y guárdala en la nevera."
+    {
+     "texto": "En casa, el agua de rosas se usa sobre todo como tónico.",
+     "imagen": [
+      "Rose water bottle",
+      "rose water",
+      "rose petals bowl"
+     ]
+    },
+    {
+     "texto": "Se moja un algodón y se pasa por la cara limpia, por la mañana o por la noche.",
+     "imagen": [
+      "cotton pads",
+      "cotton pad",
+      "cotton wool"
+     ]
+    },
+    {
+     "texto": "Deja una sensación fresca y un olor suave.",
+     "imagen": [
+      "rose petals",
+      "pink rose petals",
+      "rose petals water"
+     ]
+    },
+    {
+     "texto": "Si la preparas tú, usa rosas sin pesticidas y guárdala en la nevera.",
+     "imagen": [
+      "rose garden",
+      "garden roses",
+      "pink rose bush"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Europa: la caléndula",
-   "imagen": [
-    "calendula officinalis",
-    "calendula flowers"
-   ],
    "frases": [
-    "Seguimos hacia el oeste, a los huertos y jardines de Europa.",
-    "Aquí nos espera la caléndula, una flor pequeña de color naranja intenso.",
-    "En España también se la llama maravilla, y crece casi sola en muchos jardines."
+    {
+     "texto": "Seguimos hacia el oeste, a los huertos y jardines de Europa.",
+     "imagen": [
+      "cottage garden",
+      "kitchen garden",
+      "vegetable garden"
+     ]
+    },
+    {
+     "texto": "Aquí nos espera la caléndula, una flor pequeña de color naranja intenso.",
+     "imagen": [
+      "Calendula officinalis",
+      "Calendula flower",
+      "orange calendula"
+     ]
+    },
+    {
+     "texto": "En España también se la llama maravilla, y crece casi sola en muchos jardines.",
+     "imagen": [
+      "Calendula flowers",
+      "Calendula garden",
+      "pot marigold"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un nombre con calendario",
+   "frases": [
+    {
+     "texto": "Su nombre viene del latín calendae, el primer día de cada mes.",
+     "imagen": [
+      "Roman calendar",
+      "Fasti Antiates",
+      "Roman calendar inscription"
+     ]
+    },
+    {
+     "texto": "Se le puso así porque florece casi todo el año, mes tras mes.",
+     "imagen": [
+      "Calendula officinalis flower",
+      "calendula blossom",
+      "Calendula bloom"
+     ]
+    },
+    {
+     "texto": "Y tiene una costumbre curiosa: sus flores se cierran al caer la tarde y se abren con el sol.",
+     "imagen": [
+      "calendula bud",
+      "Calendula closed",
+      "Calendula flower sun"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los huertos de los monasterios",
-   "imagen": [
-    "monastery garden",
-    "cloister garden"
-   ],
    "frases": [
-    "Durante la Edad Media, los monjes cultivaban plantas útiles en los huertos de los monasterios.",
-    "La caléndula era una de ellas, junto a la salvia, el romero y la lavanda.",
-    "Con sus flores se preparaban aceites y pomadas sencillas para la piel."
+    {
+     "texto": "Durante la Edad Media, los monjes cultivaban plantas útiles en los huertos de los monasterios.",
+     "imagen": [
+      "monastery garden",
+      "cloister garden",
+      "medieval herb garden"
+     ]
+    },
+    {
+     "texto": "La caléndula era una de ellas, junto a la salvia, el romero y la lavanda.",
+     "imagen": [
+      "Salvia officinalis",
+      "Rosmarinus officinalis",
+      "lavender field"
+     ]
+    },
+    {
+     "texto": "Con sus flores se preparaban aceites y pomadas sencillas para la piel.",
+     "imagen": [
+      "calendula ointment",
+      "herbal salve",
+      "ointment jar"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El aceite de caléndula",
-   "imagen": [
-    "calendula oil",
-    "dried calendula flowers"
-   ],
    "frases": [
-    "La forma más casera de usarla es el aceite de caléndula, también llamado macerado.",
-    "Se llenan dos tercios de un bote con flores secas y se cubren de aceite de oliva o de girasol.",
-    "El bote se deja tapado varias semanas, lejos del sol directo.",
-    "Después se cuela, y queda un aceite dorado para dar masaje en manos, codos o pies."
+    {
+     "texto": "La forma más casera de usarla es el aceite de caléndula, también llamado macerado.",
+     "imagen": [
+      "calendula oil",
+      "calendula infused oil",
+      "Calendula officinalis oil"
+     ]
+    },
+    {
+     "texto": "Se llenan dos tercios de un bote con flores secas y se cubren de aceite de oliva o de girasol.",
+     "imagen": [
+      "dried calendula flowers",
+      "olive oil bottle",
+      "dried calendula"
+     ]
+    },
+    {
+     "texto": "El bote se deja tapado varias semanas, lejos del sol directo.",
+     "imagen": [
+      "herbal oil jar",
+      "glass jar oil",
+      "mason jar"
+     ]
+    },
+    {
+     "texto": "Después se cuela, y queda un aceite dorado para dar masaje en manos, codos o pies.",
+     "imagen": [
+      "hand massage",
+      "massage oil",
+      "olive oil"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un consejo con la caléndula",
-   "imagen": [
-    "dried flowers jar",
-    "glass jar dried herbs"
-   ],
    "frases": [
-    "Las flores tienen que estar bien secas, porque el agua de las flores frescas puede estropear el aceite.",
-    "La caléndula es de la familia de las margaritas.",
-    "Quien tenga alergia a estas plantas debe tener cuidado y probar antes."
+    {
+     "texto": "Las flores tienen que estar bien secas, porque el agua de las flores frescas puede estropear el aceite.",
+     "imagen": [
+      "drying flowers",
+      "dried calendula",
+      "drying herbs"
+     ]
+    },
+    {
+     "texto": "La caléndula es de la familia de las margaritas.",
+     "imagen": [
+      "daisy flowers",
+      "Bellis perennis",
+      "Asteraceae flowers"
+     ]
+    },
+    {
+     "texto": "Quien tenga alergia a estas plantas debe tener cuidado y probar antes.",
+     "imagen": [
+      "applying hand cream",
+      "hand cream",
+      "applying lotion"
+     ]
+    }
    ]
   },
   {
    "rotulo": "China y Japón: el té verde",
-   "imagen": [
-    "tea plantation",
-    "green tea leaves"
-   ],
    "frases": [
-    "Cruzamos ahora todo el continente, hasta Asia oriental.",
-    "En China se bebe té desde hace miles de años, y en Japón desde hace más de mil.",
-    "La planta es la misma para casi todos los tés: la Camellia sinensis."
+    {
+     "texto": "Cruzamos ahora todo el continente, hasta Asia oriental.",
+     "imagen": [
+      "Huangshan mountains",
+      "Guilin landscape",
+      "Mount Fuji"
+     ]
+    },
+    {
+     "texto": "En China se bebe té desde hace miles de años, y en Japón desde hace más de mil.",
+     "imagen": [
+      "tea plantation",
+      "Chinese tea",
+      "Longjing tea"
+     ]
+    },
+    {
+     "texto": "La planta es la misma para casi todos los tés: la Camellia sinensis.",
+     "imagen": [
+      "Camellia sinensis",
+      "Camellia sinensis flower",
+      "green tea leaves"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La ceremonia del té",
-   "imagen": [
-    "Japanese tea ceremony",
-    "matcha tea bowl"
-   ],
    "frases": [
-    "En Japón, el té verde se convirtió en un ritual: la ceremonia del té.",
-    "Se prepara con calma, se sirve con respeto y se bebe despacio.",
-    "El matcha, un té verde molido muy fino, es el protagonista de esa ceremonia."
+    {
+     "texto": "En Japón, el té verde se convirtió en un ritual: la ceremonia del té.",
+     "imagen": [
+      "Japanese tea ceremony",
+      "tea ceremony",
+      "chanoyu"
+     ]
+    },
+    {
+     "texto": "Se prepara con calma, se sirve con respeto y se bebe despacio.",
+     "imagen": [
+      "matcha whisk",
+      "chasen",
+      "tea ceremony utensils"
+     ]
+    },
+    {
+     "texto": "El matcha, un té verde molido muy fino, es el protagonista de esa ceremonia.",
+     "imagen": [
+      "Matcha tea bowl",
+      "matcha powder",
+      "Matcha"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El té y la piel",
-   "imagen": [
-    "green tea bags",
-    "green tea cup"
-   ],
    "frases": [
-    "Hoy muchas cremas y tónicos llevan extracto de té verde.",
-    "En casa, hay quien pone bolsitas de té verde ya frías sobre los párpados cerrados, para descansar un rato.",
-    "Es un gesto sencillo y relajante, y el té tiene que estar frío, nunca caliente.",
-    "Eso sí, lo más tradicional del té sigue siendo tomarlo con calma."
+    {
+     "texto": "Hoy muchas cremas y tónicos llevan extracto de té verde.",
+     "imagen": [
+      "face cream jar",
+      "cosmetic cream",
+      "green tea leaves"
+     ]
+    },
+    {
+     "texto": "En casa, hay quien pone bolsitas de té verde ya frías sobre los párpados cerrados, para descansar un rato.",
+     "imagen": [
+      "green tea bags",
+      "tea bags",
+      "used tea bags"
+     ]
+    },
+    {
+     "texto": "Es un gesto sencillo y relajante, y el té tiene que estar frío, nunca caliente.",
+     "imagen": [
+      "iced green tea",
+      "cold tea",
+      "iced tea glass"
+     ]
+    },
+    {
+     "texto": "Eso sí, lo más tradicional del té sigue siendo tomarlo con calma.",
+     "imagen": [
+      "green tea cup",
+      "Japanese teacup",
+      "green tea"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La India: la cúrcuma",
-   "imagen": [
-    "turmeric root",
-    "turmeric powder"
-   ],
    "frases": [
-    "Nuestro viaje sigue hacia el sur de Asia, hasta la India.",
-    "Allí la cúrcuma es mucho más que una especia de cocina.",
-    "Es una raíz de color naranja que, una vez molida, da un polvo amarillo intenso."
+    {
+     "texto": "Nuestro viaje sigue hacia el sur de Asia, hasta la India.",
+     "imagen": [
+      "Kerala backwaters",
+      "Indian village",
+      "Varanasi ghats"
+     ]
+    },
+    {
+     "texto": "Allí la cúrcuma es mucho más que una especia de cocina.",
+     "imagen": [
+      "turmeric plant",
+      "Curcuma longa",
+      "turmeric field"
+     ]
+    },
+    {
+     "texto": "Es una raíz de color naranja que, una vez molida, da un polvo amarillo intenso.",
+     "imagen": [
+      "Turmeric root",
+      "turmeric powder",
+      "Turmeric rhizome"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La ceremonia del haldi",
-   "imagen": [
-    "haldi ceremony",
-    "turmeric paste bowl"
-   ],
    "frases": [
-    "En muchas bodas de la India se celebra el haldi, uno o dos días antes del enlace.",
-    "La familia y los amigos untan a los novios con una pasta de cúrcuma, entre risas y canciones.",
-    "Para ellos es un símbolo de alegría, de buena suerte y de belleza."
+    {
+     "texto": "En muchas bodas de la India se celebra el haldi, uno o dos días antes del enlace.",
+     "imagen": [
+      "Indian wedding",
+      "Hindu wedding",
+      "Haldi ceremony"
+     ]
+    },
+    {
+     "texto": "La familia y los amigos untan a los novios con una pasta de cúrcuma, entre risas y canciones.",
+     "imagen": [
+      "Haldi ceremony",
+      "haldi function",
+      "turmeric paste"
+     ]
+    },
+    {
+     "texto": "Para ellos es un símbolo de alegría, de buena suerte y de belleza.",
+     "imagen": [
+      "marigold garland",
+      "Indian wedding decoration",
+      "Indian wedding flowers"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La pasta de cúrcuma",
-   "imagen": [
-    "chickpea flour",
-    "turmeric powder bowl"
-   ],
    "frases": [
-    "La receta casera más conocida mezcla una pizca de cúrcuma con harina de garbanzo y un poco de yogur o leche.",
-    "Se aplica una capa fina, se deja unos minutos y se retira con agua.",
-    "En la India hay muchísimas versiones, y cada familia tiene la suya."
+    {
+     "texto": "La receta casera más conocida mezcla una pizca de cúrcuma con harina de garbanzo y un poco de yogur o leche.",
+     "imagen": [
+      "chickpea flour",
+      "gram flour",
+      "besan"
+     ]
+    },
+    {
+     "texto": "Se aplica una capa fina, se deja unos minutos y se retira con agua.",
+     "imagen": [
+      "turmeric face pack",
+      "facial mask",
+      "woman washing face"
+     ]
+    },
+    {
+     "texto": "En la India hay muchísimas versiones, y cada familia tiene la suya.",
+     "imagen": [
+      "Indian spices",
+      "spice box",
+      "masala dabba"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Ojo con el color",
-   "imagen": [
-    "yellow turmeric",
-    "turmeric spice market"
-   ],
    "frases": [
-    "La cúrcuma tiñe mucho: la piel clara puede quedar amarillenta durante unas horas.",
-    "También mancha la ropa, las toallas y las uñas.",
-    "Por eso se usa siempre en poca cantidad, y mejor por la noche."
+    {
+     "texto": "La cúrcuma tiñe mucho: la piel clara puede quedar amarillenta durante unas horas.",
+     "imagen": [
+      "turmeric powder",
+      "yellow turmeric",
+      "turmeric stained hands"
+     ]
+    },
+    {
+     "texto": "También mancha la ropa, las toallas y las uñas.",
+     "imagen": [
+      "turmeric dyed fabric",
+      "folded towels",
+      "white towels"
+     ]
+    },
+    {
+     "texto": "Por eso se usa siempre en poca cantidad, y mejor por la noche.",
+     "imagen": [
+      "turmeric spoon",
+      "teaspoon turmeric",
+      "turmeric powder spoon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La cúrcuma en la cocina",
+   "frases": [
+    {
+     "texto": "En la India, la cúrcuma está también en casi todas las cocinas.",
+     "imagen": [
+      "Indian kitchen",
+      "spice market India",
+      "Indian spices"
+     ]
+    },
+    {
+     "texto": "Es la que da el color amarillo a muchos curris y a algunos arroces.",
+     "imagen": [
+      "vegetable curry",
+      "turmeric rice",
+      "yellow rice"
+     ]
+    },
+    {
+     "texto": "Por eso, para muchas familias, la belleza y la comida comparten la misma despensa.",
+     "imagen": [
+      "spice jars",
+      "spice rack",
+      "spice shelf"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El Mediterráneo: la manzanilla",
-   "imagen": [
-    "chamomile flowers",
-    "Matricaria chamomilla"
-   ],
    "frases": [
-    "Volvemos a casa, al Mediterráneo, para la última planta del viaje.",
-    "La manzanilla es una flor pequeña, blanca y amarilla, que crece en campos y en cunetas.",
-    "Su nombre viene de manzana, por su olor dulce, que recuerda a esa fruta."
+    {
+     "texto": "Volvemos a casa, al Mediterráneo, para la última planta del viaje.",
+     "imagen": [
+      "Mediterranean coast",
+      "Mediterranean Sea",
+      "Costa Blanca"
+     ]
+    },
+    {
+     "texto": "La manzanilla es una flor pequeña, blanca y amarilla, que crece en campos y en cunetas.",
+     "imagen": [
+      "Chamomile flowers",
+      "Matricaria chamomilla",
+      "chamomile flower"
+     ]
+    },
+    {
+     "texto": "Su nombre viene de manzana, por su olor dulce, que recuerda a esa fruta.",
+     "imagen": [
+      "red apples",
+      "apple tree",
+      "apples basket"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una planta de abuelas",
-   "imagen": [
-    "chamomile tea cup",
-    "chamomile tea"
-   ],
    "frases": [
-    "En España, la manzanilla es la infusión de toda la vida.",
-    "Muchas abuelas la usaban también fuera de la taza, para lavarse la cara o aclarar el pelo rubio.",
-    "Era barata, estaba en todas las casas y olía bien."
+    {
+     "texto": "En España, la manzanilla es la infusión de toda la vida.",
+     "imagen": [
+      "Chamomile tea",
+      "chamomile tea cup",
+      "herbal tea cup"
+     ]
+    },
+    {
+     "texto": "Muchas abuelas la usaban también fuera de la taza, para lavarse la cara o aclarar el pelo rubio.",
+     "imagen": [
+      "woman washing face",
+      "washing face",
+      "blonde hair"
+     ]
+    },
+    {
+     "texto": "Era barata, estaba en todas las casas y olía bien.",
+     "imagen": [
+      "dried chamomile",
+      "chamomile bundle",
+      "chamomile flowers dried"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La manzanilla de Mahón",
+   "frases": [
+    {
+     "texto": "En Menorca hay otra manzanilla muy querida, la manzanilla de Mahón.",
+     "imagen": [
+      "Menorca landscape",
+      "Mahon port",
+      "Menorca coast"
+     ]
+    },
+    {
+     "texto": "En realidad es una planta distinta, de flores amarillas en forma de botón.",
+     "imagen": [
+      "Santolina chamaecyparissus",
+      "Santolina",
+      "Santolina flowers"
+     ]
+    },
+    {
+     "texto": "En la isla se recoge en verano y se toma en infusión desde hace generaciones.",
+     "imagen": [
+      "Santolina magonica",
+      "herbal infusion",
+      "Menorca countryside"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cómo se usa la manzanilla",
-   "imagen": [
-    "dried chamomile",
-    "chamomile infusion"
-   ],
    "frases": [
-    "Se prepara una infusión normal y se deja enfriar del todo.",
-    "Después se moja un algodón o una toallita y se pasa por la cara limpia.",
-    "Es un gesto suave, perfecto para terminar el día.",
-    "La manzanilla también es de la familia de las margaritas: si tienes alergia, mejor no usarla."
+    {
+     "texto": "Se prepara una infusión normal y se deja enfriar del todo.",
+     "imagen": [
+      "chamomile infusion",
+      "chamomile tea",
+      "herbal infusion"
+     ]
+    },
+    {
+     "texto": "Después se moja un algodón o una toallita y se pasa por la cara limpia.",
+     "imagen": [
+      "cotton pads",
+      "cotton wool",
+      "cotton pad"
+     ]
+    },
+    {
+     "texto": "Es un gesto suave, perfecto para terminar el día.",
+     "imagen": [
+      "Mediterranean sunset",
+      "sunset sea",
+      "evening candle"
+     ]
+    },
+    {
+     "texto": "La manzanilla también es de la familia de las margaritas: si tienes alergia, mejor no usarla.",
+     "imagen": [
+      "Matricaria chamomilla",
+      "chamomile flowers",
+      "daisy flowers"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lo que tienen en común",
-   "imagen": [
-    "dried herbs bundle",
-    "medicinal herbs dried"
-   ],
    "frases": [
-    "Si miramos atrás, estas seis plantas tienen algo en común.",
-    "Todas eran fáciles de conseguir en su tierra, y se usaban con sencillez.",
-    "Nadie esperaba milagros: eran pequeños cuidados de cada día."
+    {
+     "texto": "Si miramos atrás, estas seis plantas tienen algo en común.",
+     "imagen": [
+      "dried herbs",
+      "herbs bundle",
+      "dried herbs bundle"
+     ]
+    },
+    {
+     "texto": "Todas eran fáciles de conseguir en su tierra, y se usaban con sencillez.",
+     "imagen": [
+      "herb market",
+      "market stall herbs",
+      "farmers market herbs"
+     ]
+    },
+    {
+     "texto": "Nadie esperaba milagros: eran pequeños cuidados de cada día.",
+     "imagen": [
+      "herbal tea cup",
+      "wooden bowl herbs",
+      "herbal tea"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Tradición y prudencia",
-   "imagen": [
-    "herbs mortar pestle",
-    "mortar and pestle herbs"
-   ],
    "frases": [
-    "Las tradiciones nos enseñan mucho, pero hoy sabemos más sobre la piel.",
-    "Por eso, la mejor forma de disfrutar estas recetas es con prudencia.",
-    "Usa ingredientes limpios, prepara poca cantidad y guárdala en frío.",
-    "Y haz siempre la prueba del brazo antes de usar algo nuevo en la cara."
+    {
+     "texto": "Las tradiciones nos enseñan mucho, pero hoy sabemos más sobre la piel.",
+     "imagen": [
+      "old herbal book",
+      "herbal manuscript",
+      "herbarium specimen"
+     ]
+    },
+    {
+     "texto": "Por eso, la mejor forma de disfrutar estas recetas es con prudencia.",
+     "imagen": [
+      "mortar and pestle herbs",
+      "mortar pestle",
+      "herbs mortar"
+     ]
+    },
+    {
+     "texto": "Usa ingredientes limpios, prepara poca cantidad y guárdala en frío.",
+     "imagen": [
+      "small glass jars",
+      "glass jar",
+      "jars herbs"
+     ]
+    },
+    {
+     "texto": "Y haz siempre la prueba del brazo antes de usar algo nuevo en la cara.",
+     "imagen": [
+      "applying cream arm",
+      "hand cream",
+      "applying lotion"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Resumen del viaje",
-   "imagen": [
-    "flower market stall",
-    "herb market stall"
-   ],
    "frases": [
-    "Hemos pasado por Egipto y Arabia con el aloe, por Persia con la rosa y por Europa con la caléndula.",
-    "Hemos tomado té verde en Japón, hemos ido a una boda en la India y hemos vuelto a casa con la manzanilla.",
-    "Seis culturas distintas y una misma idea: cuidarse con calma."
+    {
+     "texto": "Hemos pasado por Egipto y Arabia con el aloe, por Persia con la rosa y por Europa con la caléndula.",
+     "imagen": [
+      "Aloe vera plant",
+      "Rosa damascena",
+      "Calendula flowers"
+     ]
+    },
+    {
+     "texto": "Hemos tomado té verde en Japón, hemos ido a una boda en la India y hemos vuelto a casa con la manzanilla.",
+     "imagen": [
+      "Japanese tea ceremony",
+      "Haldi ceremony",
+      "Chamomile flowers"
+     ]
+    },
+    {
+     "texto": "Seis culturas distintas y una misma idea: cuidarse con calma.",
+     "imagen": [
+      "flower market stall",
+      "herbs and flowers",
+      "herbal tea"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El recetario",
-   "imagen": [
-    "recipe book open",
-    "handwritten recipe book"
-   ],
    "frases": [
-    "Si te gustan estas tradiciones, en el Recetario de Belleza Ancestral tienes cuarenta recetas de ocho culturas.",
-    "El enlace está en la descripción del vídeo.",
-    "Y cuéntame en los comentarios qué planta se usaba en tu casa."
+    {
+     "texto": "Si te gustan estas tradiciones, en el Recetario de Belleza Ancestral tienes cuarenta recetas de ocho culturas.",
+     "imagen": [
+      "recipe book open",
+      "handwritten recipe book",
+      "old recipe book"
+     ]
+    },
+    {
+     "texto": "El enlace está en la descripción del vídeo.",
+     "imagen": [
+      "open notebook",
+      "notebook pen",
+      "writing notebook"
+     ]
+    },
+    {
+     "texto": "Y cuéntame en los comentarios qué planta se usaba en tu casa.",
+     "imagen": [
+      "potted herbs",
+      "herbs windowsill",
+      "kitchen herbs pots"
+     ]
+    }
    ]
   }
  ],
  "rotulo_cierre": "Sígueme en Belleza Ancestral",
  "cierre": "Gracias por acompañarme. Tienes más recetas en el enlace de la descripción. Suscríbete para el próximo viaje.",
+ "estilo": "documental",
+ "gancho": [
+  {
+   "texto": "En el antiguo Egipto, el aloe ya aparecía en un papiro de hace 3.500 años.",
+   "imagen": [
+    "Ebers papyrus",
+    "Aloe vera plant",
+    "Egyptian papyrus scroll"
+   ]
+  },
+  {
+   "texto": "En Irán, cada primavera, las familias destilan pétalos de rosa como sus abuelos.",
+   "imagen": [
+    "rose water distillation",
+    "Rosa damascena",
+    "Golabgiri"
+   ]
+  },
+  {
+   "texto": "En la India, la familia unta a los novios con cúrcuma antes de la boda.",
+   "imagen": [
+    "Haldi ceremony",
+    "Indian wedding",
+    "turmeric paste"
+   ]
+  },
+  {
+   "texto": "Y en casa, la manzanilla de la abuela. Quédate conmigo: empezamos el viaje.",
+   "imagen": [
+    "Chamomile tea",
+    "chamomile tea cup",
+    "Chamomile flowers"
+   ]
+  }
+ ],
  "escenas": [
   {
-   "texto": "Mucho antes de las cremas de tienda, la gente cuidaba la piel con lo que tenía cerca: plantas y flores.",
-   "rotulo": "Plantas para la piel",
+   "texto": "En el antiguo Egipto, el aloe ya aparecía en un papiro de hace 3.500 años.",
    "imagen": [
-    "aloe vera plant",
-    "chamomile flowers field"
-   ]
+    "Ebers papyrus",
+    "Aloe vera plant",
+    "Egyptian papyrus scroll"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En Irán, cada primavera, las familias destilan pétalos de rosa como sus abuelos.",
+   "imagen": [
+    "rose water distillation",
+    "Rosa damascena",
+    "Golabgiri"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En la India, la familia unta a los novios con cúrcuma antes de la boda.",
+   "imagen": [
+    "Haldi ceremony",
+    "Indian wedding",
+    "turmeric paste"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y en casa, la manzanilla de la abuela. Quédate conmigo: empezamos el viaje.",
+   "imagen": [
+    "Chamomile tea",
+    "chamomile tea cup",
+    "Chamomile flowers"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Mucho antes de las cremas de tienda, la gente cuidaba la piel con lo que tenía cerca: plantas y flores.",
+   "imagen": [
+    "herbs and flowers",
+    "medicinal plants",
+    "wild flowers meadow"
+   ],
+   "rotulo": "Plantas para la piel"
   },
   {
    "texto": "Cada cultura encontró las suyas, según el clima y la tierra donde vivía.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "herb garden",
+    "botanical garden plants",
+    "terraced fields"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Hoy damos la vuelta al mundo con seis de ellas: aloe, rosa, caléndula, té verde, cúrcuma y manzanilla.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Aloe vera plant",
+    "Rosa damascena",
+    "Calendula officinalis"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Es un viaje de historia y tradiciones, no un consejo médico.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "old herbal book",
+    "herbarium specimen",
+    "antique herbal"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Una cosa importante antes de salir de viaje.",
-   "rotulo": "Antes de empezar",
    "imagen": [
-    "herb garden",
-    "medicinal herb garden"
-   ]
+    "antique world map",
+    "old world map",
+    "vintage suitcase"
+   ],
+   "rotulo": "Antes de empezar"
   },
   {
    "texto": "Que una planta sea natural no quiere decir que le siente bien a todo el mundo.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "medicinal herbs",
+    "wild plants",
+    "herbal plants"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Cualquier ingrediente nuevo se prueba antes en una zona pequeña del brazo.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "applying cream arm",
+    "hand cream",
+    "applying lotion"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Y si tienes un problema de piel, lo primero es preguntar a un profesional.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "pharmacy interior",
+    "pharmacist",
+    "pharmacy counter"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Empezamos en las tierras secas del norte de África y de la península arábiga.",
-   "rotulo": "Egipto y Arabia: el aloe",
    "imagen": [
-    "aloe vera leaves",
-    "aloe vera plant"
-   ]
+    "Sahara desert",
+    "Arabian desert",
+    "desert dunes"
+   ],
+   "rotulo": "Egipto y Arabia: el aloe"
   },
   {
    "texto": "Allí crece el aloe vera, una planta de hojas gruesas, verdes y llenas de un gel transparente.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Aloe vera leaves",
+    "Aloe vera plant",
+    "Aloe vera"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Se cree que su origen está en la península arábiga, y desde allí se extendió por las tierras cálidas.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Aloe vera flowers",
+    "Aloe vera flower",
+    "Aloe barbadensis"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En el antiguo Egipto ya lo conocían.",
-   "rotulo": "Un papiro de hace 3.500 años",
    "imagen": [
-    "Ebers papyrus",
-    "Egyptian papyrus"
-   ]
+    "Egyptian temple",
+    "Karnak temple",
+    "Giza pyramids"
+   ],
+   "rotulo": "Un papiro de hace 3.500 años"
   },
   {
    "texto": "El aloe aparece en el papiro Ebers, un texto médico escrito hacia el año 1550 antes de Cristo.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Ebers papyrus",
+    "Egyptian papyrus scroll",
+    "Egyptian papyrus"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Siglos después, el médico griego Dioscórides también lo describió en su gran libro sobre plantas.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Dioscorides materia medica",
+    "Vienna Dioscurides",
+    "Dioscorides"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Es una de las plantas de belleza con más historia escrita.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Aloe vera Köhler",
+    "Aloe botanical illustration",
+    "Aloe vera drawing"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Hoy el aloe vive en muchas ventanas y terrazas de España.",
-   "rotulo": "La planta de la ventana",
    "imagen": [
     "potted aloe vera",
-    "aloe vera pot"
-   ]
+    "Aloe vera pot",
+    "aloe windowsill"
+   ],
+   "rotulo": "La planta de la ventana"
   },
   {
    "texto": "Mucha gente corta un trozo de hoja y usa su gel para refrescar la piel después de un día de sol.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "cut aloe vera leaf",
+    "aloe vera leaf",
+    "Aloe vera gel"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Ese gel es fresco, ligero y casi no huele.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Aloe vera gel",
+    "aloe gel",
+    "Aloe vera pulp"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Se corta una hoja de las de abajo, que son las más viejas, y se deja escurrir un rato de pie.",
-   "rotulo": "Cómo se saca el gel",
    "imagen": [
-    "aloe vera gel",
-    "cut aloe vera leaf"
-   ]
+    "Aloe vera leaf cut",
+    "harvested aloe leaves",
+    "aloe vera leaves"
+   ],
+   "rotulo": "Cómo se saca el gel"
   },
   {
    "texto": "Así sale un líquido amarillo que puede irritar la piel, y conviene quitarlo.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "aloe latex",
+    "Aloe vera sap",
+    "aloe yellow sap"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Después se pela la hoja con cuidado y se saca el gel transparente con una cuchara.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "peeled aloe vera",
+    "Aloe vera gel",
+    "aloe vera fillet"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Se guarda en la nevera y se usa en pocos días.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "aloe gel jar",
+    "glass jar lid",
+    "refrigerator interior"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El aloe también llegó a España, y hoy se cultiva mucho en las islas Canarias.",
+   "imagen": [
+    "Aloe vera Lanzarote",
+    "Aloe vera plantation",
+    "Aloe Fuerteventura"
+   ],
+   "rotulo": "El aloe en Canarias"
+  },
+  {
+   "texto": "Allí el clima es suave todo el año, perfecto para esta planta del desierto.",
+   "imagen": [
+    "Lanzarote landscape",
+    "Fuerteventura landscape",
+    "Gran Canaria landscape"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En muchos patios canarios hay una maceta de aloe a mano.",
+   "imagen": [
+    "Canarian balcony",
+    "Orotava courtyard",
+    "potted aloe vera"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Viajamos ahora hacia el este, a la antigua Persia, el actual Irán.",
-   "rotulo": "Persia: la rosa",
    "imagen": [
-    "Rosa damascena",
-    "damask rose flower"
-   ]
+    "Persepolis",
+    "Isfahan mosque",
+    "Iran mountains landscape"
+   ],
+   "rotulo": "Persia: la rosa"
   },
   {
    "texto": "Allí la rosa no era solo una flor bonita: era parte de la vida diaria.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Persian garden",
+    "Eram Garden Shiraz",
+    "Persian rose garden"
+   ],
+   "rotulo": null
   },
   {
    "texto": "La rosa damascena, de color rosa y olor intenso, es la reina de esta historia.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Rosa damascena",
+    "damask rose",
+    "Rosa damascena flower"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Con sus pétalos se prepara el agua de rosas, que se usa en la cocina, en perfumes y para la piel.",
-   "rotulo": "El agua de rosas",
    "imagen": [
-    "rose water bottle",
-    "rose water glass"
-   ]
+    "Rose water",
+    "rose petals",
+    "Rose water bottle"
+   ],
+   "rotulo": "El agua de rosas"
   },
   {
    "texto": "Al médico persa Avicena se le atribuye perfeccionar la destilación de las rosas, hace unos mil años.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "rose water distillation",
+    "alembic",
+    "Avicenna"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Gracias a ese método, el agua de rosas viajó por todo el mundo islámico y llegó a Europa.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "rosewater sprinkler",
+    "rose water sprinkler",
+    "Islamic glass flask"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En la ciudad iraní de Kashan y en sus pueblos cercanos, cada primavera se recogen las rosas a mano.",
-   "rotulo": "Una fiesta de rosas",
    "imagen": [
-    "rose harvest",
-    "rose petals harvest"
-   ]
+    "Kashan rose",
+    "rose picking",
+    "Kashan"
+   ],
+   "rotulo": "Una fiesta de rosas"
   },
   {
    "texto": "Las familias destilan los pétalos en grandes calderos, como hacían sus abuelos.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "rose water distillation",
+    "Qamsar rose water",
+    "copper distillation"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Esta fiesta se llama Golabgiri, que quiere decir algo así como sacar el agua de rosas.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Golabgiri",
+    "Qamsar",
+    "Golabgiri ceremony"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con los árabes, el agua de rosas llegó también a Al Ándalus.",
+   "imagen": [
+    "Alhambra Granada",
+    "Medina Azahara",
+    "Cordoba Mosque"
+   ],
+   "rotulo": "La rosa en Al Ándalus"
+  },
+  {
+   "texto": "Los jardines de la Alhambra y del Generalife, en Granada, recuerdan aquella pasión por las flores y el agua.",
+   "imagen": [
+    "Generalife gardens",
+    "Alhambra gardens",
+    "Generalife"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En esos jardines, el olor de las rosas formaba parte del paseo.",
+   "imagen": [
+    "Alhambra roses",
+    "Generalife roses",
+    "rose garden path"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En casa, el agua de rosas se usa sobre todo como tónico.",
-   "rotulo": "Cómo se usa el agua de rosas",
    "imagen": [
-    "cotton pads",
+    "Rose water bottle",
+    "rose water",
     "rose petals bowl"
-   ]
+   ],
+   "rotulo": "Cómo se usa el agua de rosas"
   },
   {
    "texto": "Se moja un algodón y se pasa por la cara limpia, por la mañana o por la noche.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "cotton pads",
+    "cotton pad",
+    "cotton wool"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Deja una sensación fresca y un olor suave.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "rose petals",
+    "pink rose petals",
+    "rose petals water"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Si la preparas tú, usa rosas sin pesticidas y guárdala en la nevera.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "rose garden",
+    "garden roses",
+    "pink rose bush"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Seguimos hacia el oeste, a los huertos y jardines de Europa.",
-   "rotulo": "Europa: la caléndula",
    "imagen": [
-    "calendula officinalis",
-    "calendula flowers"
-   ]
+    "cottage garden",
+    "kitchen garden",
+    "vegetable garden"
+   ],
+   "rotulo": "Europa: la caléndula"
   },
   {
    "texto": "Aquí nos espera la caléndula, una flor pequeña de color naranja intenso.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Calendula officinalis",
+    "Calendula flower",
+    "orange calendula"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En España también se la llama maravilla, y crece casi sola en muchos jardines.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Calendula flowers",
+    "Calendula garden",
+    "pot marigold"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Su nombre viene del latín calendae, el primer día de cada mes.",
+   "imagen": [
+    "Roman calendar",
+    "Fasti Antiates",
+    "Roman calendar inscription"
+   ],
+   "rotulo": "Un nombre con calendario"
+  },
+  {
+   "texto": "Se le puso así porque florece casi todo el año, mes tras mes.",
+   "imagen": [
+    "Calendula officinalis flower",
+    "calendula blossom",
+    "Calendula bloom"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y tiene una costumbre curiosa: sus flores se cierran al caer la tarde y se abren con el sol.",
+   "imagen": [
+    "calendula bud",
+    "Calendula closed",
+    "Calendula flower sun"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Durante la Edad Media, los monjes cultivaban plantas útiles en los huertos de los monasterios.",
-   "rotulo": "Los huertos de los monasterios",
    "imagen": [
     "monastery garden",
-    "cloister garden"
-   ]
+    "cloister garden",
+    "medieval herb garden"
+   ],
+   "rotulo": "Los huertos de los monasterios"
   },
   {
    "texto": "La caléndula era una de ellas, junto a la salvia, el romero y la lavanda.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Salvia officinalis",
+    "Rosmarinus officinalis",
+    "lavender field"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Con sus flores se preparaban aceites y pomadas sencillas para la piel.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "calendula ointment",
+    "herbal salve",
+    "ointment jar"
+   ],
+   "rotulo": null
   },
   {
    "texto": "La forma más casera de usarla es el aceite de caléndula, también llamado macerado.",
-   "rotulo": "El aceite de caléndula",
    "imagen": [
     "calendula oil",
-    "dried calendula flowers"
-   ]
+    "calendula infused oil",
+    "Calendula officinalis oil"
+   ],
+   "rotulo": "El aceite de caléndula"
   },
   {
    "texto": "Se llenan dos tercios de un bote con flores secas y se cubren de aceite de oliva o de girasol.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "dried calendula flowers",
+    "olive oil bottle",
+    "dried calendula"
+   ],
+   "rotulo": null
   },
   {
    "texto": "El bote se deja tapado varias semanas, lejos del sol directo.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "herbal oil jar",
+    "glass jar oil",
+    "mason jar"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Después se cuela, y queda un aceite dorado para dar masaje en manos, codos o pies.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "hand massage",
+    "massage oil",
+    "olive oil"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Las flores tienen que estar bien secas, porque el agua de las flores frescas puede estropear el aceite.",
-   "rotulo": "Un consejo con la caléndula",
    "imagen": [
-    "dried flowers jar",
-    "glass jar dried herbs"
-   ]
+    "drying flowers",
+    "dried calendula",
+    "drying herbs"
+   ],
+   "rotulo": "Un consejo con la caléndula"
   },
   {
    "texto": "La caléndula es de la familia de las margaritas.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "daisy flowers",
+    "Bellis perennis",
+    "Asteraceae flowers"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Quien tenga alergia a estas plantas debe tener cuidado y probar antes.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "applying hand cream",
+    "hand cream",
+    "applying lotion"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Cruzamos ahora todo el continente, hasta Asia oriental.",
-   "rotulo": "China y Japón: el té verde",
    "imagen": [
-    "tea plantation",
-    "green tea leaves"
-   ]
+    "Huangshan mountains",
+    "Guilin landscape",
+    "Mount Fuji"
+   ],
+   "rotulo": "China y Japón: el té verde"
   },
   {
    "texto": "En China se bebe té desde hace miles de años, y en Japón desde hace más de mil.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "tea plantation",
+    "Chinese tea",
+    "Longjing tea"
+   ],
+   "rotulo": null
   },
   {
    "texto": "La planta es la misma para casi todos los tés: la Camellia sinensis.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Camellia sinensis",
+    "Camellia sinensis flower",
+    "green tea leaves"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En Japón, el té verde se convirtió en un ritual: la ceremonia del té.",
-   "rotulo": "La ceremonia del té",
    "imagen": [
     "Japanese tea ceremony",
-    "matcha tea bowl"
-   ]
+    "tea ceremony",
+    "chanoyu"
+   ],
+   "rotulo": "La ceremonia del té"
   },
   {
    "texto": "Se prepara con calma, se sirve con respeto y se bebe despacio.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "matcha whisk",
+    "chasen",
+    "tea ceremony utensils"
+   ],
+   "rotulo": null
   },
   {
    "texto": "El matcha, un té verde molido muy fino, es el protagonista de esa ceremonia.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Matcha tea bowl",
+    "matcha powder",
+    "Matcha"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Hoy muchas cremas y tónicos llevan extracto de té verde.",
-   "rotulo": "El té y la piel",
    "imagen": [
-    "green tea bags",
-    "green tea cup"
-   ]
+    "face cream jar",
+    "cosmetic cream",
+    "green tea leaves"
+   ],
+   "rotulo": "El té y la piel"
   },
   {
    "texto": "En casa, hay quien pone bolsitas de té verde ya frías sobre los párpados cerrados, para descansar un rato.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "green tea bags",
+    "tea bags",
+    "used tea bags"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Es un gesto sencillo y relajante, y el té tiene que estar frío, nunca caliente.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "iced green tea",
+    "cold tea",
+    "iced tea glass"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Eso sí, lo más tradicional del té sigue siendo tomarlo con calma.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "green tea cup",
+    "Japanese teacup",
+    "green tea"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Nuestro viaje sigue hacia el sur de Asia, hasta la India.",
-   "rotulo": "La India: la cúrcuma",
    "imagen": [
-    "turmeric root",
-    "turmeric powder"
-   ]
+    "Kerala backwaters",
+    "Indian village",
+    "Varanasi ghats"
+   ],
+   "rotulo": "La India: la cúrcuma"
   },
   {
    "texto": "Allí la cúrcuma es mucho más que una especia de cocina.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "turmeric plant",
+    "Curcuma longa",
+    "turmeric field"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Es una raíz de color naranja que, una vez molida, da un polvo amarillo intenso.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Turmeric root",
+    "turmeric powder",
+    "Turmeric rhizome"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En muchas bodas de la India se celebra el haldi, uno o dos días antes del enlace.",
-   "rotulo": "La ceremonia del haldi",
    "imagen": [
-    "haldi ceremony",
-    "turmeric paste bowl"
-   ]
+    "Indian wedding",
+    "Hindu wedding",
+    "Haldi ceremony"
+   ],
+   "rotulo": "La ceremonia del haldi"
   },
   {
    "texto": "La familia y los amigos untan a los novios con una pasta de cúrcuma, entre risas y canciones.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Haldi ceremony",
+    "haldi function",
+    "turmeric paste"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Para ellos es un símbolo de alegría, de buena suerte y de belleza.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "marigold garland",
+    "Indian wedding decoration",
+    "Indian wedding flowers"
+   ],
+   "rotulo": null
   },
   {
    "texto": "La receta casera más conocida mezcla una pizca de cúrcuma con harina de garbanzo y un poco de yogur o leche.",
-   "rotulo": "La pasta de cúrcuma",
    "imagen": [
     "chickpea flour",
-    "turmeric powder bowl"
-   ]
+    "gram flour",
+    "besan"
+   ],
+   "rotulo": "La pasta de cúrcuma"
   },
   {
    "texto": "Se aplica una capa fina, se deja unos minutos y se retira con agua.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "turmeric face pack",
+    "facial mask",
+    "woman washing face"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En la India hay muchísimas versiones, y cada familia tiene la suya.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Indian spices",
+    "spice box",
+    "masala dabba"
+   ],
+   "rotulo": null
   },
   {
    "texto": "La cúrcuma tiñe mucho: la piel clara puede quedar amarillenta durante unas horas.",
-   "rotulo": "Ojo con el color",
    "imagen": [
+    "turmeric powder",
     "yellow turmeric",
-    "turmeric spice market"
-   ]
+    "turmeric stained hands"
+   ],
+   "rotulo": "Ojo con el color"
   },
   {
    "texto": "También mancha la ropa, las toallas y las uñas.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "turmeric dyed fabric",
+    "folded towels",
+    "white towels"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Por eso se usa siempre en poca cantidad, y mejor por la noche.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "turmeric spoon",
+    "teaspoon turmeric",
+    "turmeric powder spoon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En la India, la cúrcuma está también en casi todas las cocinas.",
+   "imagen": [
+    "Indian kitchen",
+    "spice market India",
+    "Indian spices"
+   ],
+   "rotulo": "La cúrcuma en la cocina"
+  },
+  {
+   "texto": "Es la que da el color amarillo a muchos curris y a algunos arroces.",
+   "imagen": [
+    "vegetable curry",
+    "turmeric rice",
+    "yellow rice"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso, para muchas familias, la belleza y la comida comparten la misma despensa.",
+   "imagen": [
+    "spice jars",
+    "spice rack",
+    "spice shelf"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Volvemos a casa, al Mediterráneo, para la última planta del viaje.",
-   "rotulo": "El Mediterráneo: la manzanilla",
    "imagen": [
-    "chamomile flowers",
-    "Matricaria chamomilla"
-   ]
+    "Mediterranean coast",
+    "Mediterranean Sea",
+    "Costa Blanca"
+   ],
+   "rotulo": "El Mediterráneo: la manzanilla"
   },
   {
    "texto": "La manzanilla es una flor pequeña, blanca y amarilla, que crece en campos y en cunetas.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Chamomile flowers",
+    "Matricaria chamomilla",
+    "chamomile flower"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Su nombre viene de manzana, por su olor dulce, que recuerda a esa fruta.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "red apples",
+    "apple tree",
+    "apples basket"
+   ],
+   "rotulo": null
   },
   {
    "texto": "En España, la manzanilla es la infusión de toda la vida.",
-   "rotulo": "Una planta de abuelas",
    "imagen": [
+    "Chamomile tea",
     "chamomile tea cup",
-    "chamomile tea"
-   ]
+    "herbal tea cup"
+   ],
+   "rotulo": "Una planta de abuelas"
   },
   {
    "texto": "Muchas abuelas la usaban también fuera de la taza, para lavarse la cara o aclarar el pelo rubio.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "woman washing face",
+    "washing face",
+    "blonde hair"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Era barata, estaba en todas las casas y olía bien.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "dried chamomile",
+    "chamomile bundle",
+    "chamomile flowers dried"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En Menorca hay otra manzanilla muy querida, la manzanilla de Mahón.",
+   "imagen": [
+    "Menorca landscape",
+    "Mahon port",
+    "Menorca coast"
+   ],
+   "rotulo": "La manzanilla de Mahón"
+  },
+  {
+   "texto": "En realidad es una planta distinta, de flores amarillas en forma de botón.",
+   "imagen": [
+    "Santolina chamaecyparissus",
+    "Santolina",
+    "Santolina flowers"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En la isla se recoge en verano y se toma en infusión desde hace generaciones.",
+   "imagen": [
+    "Santolina magonica",
+    "herbal infusion",
+    "Menorca countryside"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Se prepara una infusión normal y se deja enfriar del todo.",
-   "rotulo": "Cómo se usa la manzanilla",
    "imagen": [
-    "dried chamomile",
-    "chamomile infusion"
-   ]
+    "chamomile infusion",
+    "chamomile tea",
+    "herbal infusion"
+   ],
+   "rotulo": "Cómo se usa la manzanilla"
   },
   {
    "texto": "Después se moja un algodón o una toallita y se pasa por la cara limpia.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "cotton pads",
+    "cotton wool",
+    "cotton pad"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Es un gesto suave, perfecto para terminar el día.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Mediterranean sunset",
+    "sunset sea",
+    "evening candle"
+   ],
+   "rotulo": null
   },
   {
    "texto": "La manzanilla también es de la familia de las margaritas: si tienes alergia, mejor no usarla.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Matricaria chamomilla",
+    "chamomile flowers",
+    "daisy flowers"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Si miramos atrás, estas seis plantas tienen algo en común.",
-   "rotulo": "Lo que tienen en común",
    "imagen": [
-    "dried herbs bundle",
-    "medicinal herbs dried"
-   ]
+    "dried herbs",
+    "herbs bundle",
+    "dried herbs bundle"
+   ],
+   "rotulo": "Lo que tienen en común"
   },
   {
    "texto": "Todas eran fáciles de conseguir en su tierra, y se usaban con sencillez.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "herb market",
+    "market stall herbs",
+    "farmers market herbs"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Nadie esperaba milagros: eran pequeños cuidados de cada día.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "herbal tea cup",
+    "wooden bowl herbs",
+    "herbal tea"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Las tradiciones nos enseñan mucho, pero hoy sabemos más sobre la piel.",
-   "rotulo": "Tradición y prudencia",
    "imagen": [
-    "herbs mortar pestle",
-    "mortar and pestle herbs"
-   ]
+    "old herbal book",
+    "herbal manuscript",
+    "herbarium specimen"
+   ],
+   "rotulo": "Tradición y prudencia"
   },
   {
    "texto": "Por eso, la mejor forma de disfrutar estas recetas es con prudencia.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "mortar and pestle herbs",
+    "mortar pestle",
+    "herbs mortar"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Usa ingredientes limpios, prepara poca cantidad y guárdala en frío.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "small glass jars",
+    "glass jar",
+    "jars herbs"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Y haz siempre la prueba del brazo antes de usar algo nuevo en la cara.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "applying cream arm",
+    "hand cream",
+    "applying lotion"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Hemos pasado por Egipto y Arabia con el aloe, por Persia con la rosa y por Europa con la caléndula.",
-   "rotulo": "Resumen del viaje",
    "imagen": [
-    "flower market stall",
-    "herb market stall"
-   ]
+    "Aloe vera plant",
+    "Rosa damascena",
+    "Calendula flowers"
+   ],
+   "rotulo": "Resumen del viaje"
   },
   {
    "texto": "Hemos tomado té verde en Japón, hemos ido a una boda en la India y hemos vuelto a casa con la manzanilla.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "Japanese tea ceremony",
+    "Haldi ceremony",
+    "Chamomile flowers"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Seis culturas distintas y una misma idea: cuidarse con calma.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "flower market stall",
+    "herbs and flowers",
+    "herbal tea"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Si te gustan estas tradiciones, en el Recetario de Belleza Ancestral tienes cuarenta recetas de ocho culturas.",
-   "rotulo": "El recetario",
    "imagen": [
     "recipe book open",
-    "handwritten recipe book"
-   ]
+    "handwritten recipe book",
+    "old recipe book"
+   ],
+   "rotulo": "El recetario"
   },
   {
    "texto": "El enlace está en la descripción del vídeo.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "open notebook",
+    "notebook pen",
+    "writing notebook"
+   ],
+   "rotulo": null
   },
   {
    "texto": "Y cuéntame en los comentarios qué planta se usaba en tu casa.",
-   "rotulo": null,
-   "imagen": null
+   "imagen": [
+    "potted herbs",
+    "herbs windowsill",
+    "kitchen herbs pots"
+   ],
+   "rotulo": null
   }
  ],
  "resultado": {
   "video_id": null,
-  "segundos": 430.5,
+  "segundos": 517.7,
   "creditos": [
-   "A potted aloe vera plant.jpg — Lionsleeps23 (CC BY-SA 4.0)",
-   "Olive tree in a herb garden in Polis, Cyprus.jpg — Michal Klajban (CC BY-SA 4.0)",
-   "Aloe vera, stemless rosette of thick, toothed, succulent leaves (SaatPilot).jpg — Steffen Bauer (www.saatpilot.de) (CC BY 4.0)",
    "Ebers Papyrus; uterus cancer Wellcome M0012631.jpg — Desconocido (CC BY 4.0)",
-   "Potted Aloe vera plant.jpg — User:Arjun01 (Public domain)",
-   "Aloe vera gel (20241107).jpg — Fumikas Sagisavas (CC0)",
-   "Blackwell E 1750 pl 82 Rosa damascena 4500px.jpg — Elisabeth Blackwell (Public domain)",
-   "Rose and water bottle.jpg — Brianmetcalf (CC BY-SA 4.0)",
-   "Henry Siddons Mowbray - Rose Harvest (1887).jpg — Henry Siddons Mowbray (Public domain)",
-   "Cotton pads - Δίσκοι ντεμακιγιάζ.JPG — Evi Michailidou (CC BY-SA 3.0)",
-   "Zaaddoos van een goudsbloem (Calendula officinalis) 11-09-2020 (d.j.b.).jpg — Dominicus Johannes Bergsma (CC BY-SA 4.0)",
-   "Former monastery garden of the Einhard Basilica in Steinbach-Michelstadt 03.jpg — Nemracc (CC BY-SA 4.0)",
-   "Apples on a plate and dried flowers in a jar by Christopher Willard.png — Christopher Willard (CC BY-SA 4.0)",
-   "Tea plantation Sri.jpg — Curved.kiwix (CC BY-SA 4.0)",
-   "Japanese garden at Schönbrunn Palace in Vienna, Austria - teahouse Heterotopia tea ceremony-water PNr°1026.jpg — D-Kuru (CC BY-SA 4.0)",
-   "Canister with bags of green tea.jpg — Editor at Large (CC BY-SA 2.5)",
-   "Organic Turmeric Rhizome (Root).jpg — MattPicks (CC BY-SA 4.0)",
-   "Tent as decoration at a Haldi ceremony in South India 02.jpg — Kritzolina (CC BY-SA 4.0)",
-   "Sev deep-fried chickpea flour noodles made by pressing batter through a sieve Jodhpur India 24Aug2006.jpg — Everhard van Eimeren (CC BY-SA 4.0)",
-   "Renuka Yellamma temple outer wall having turned peach yellow due to excessive turmeric powder thrown in it for years.. dated 12 January 2026.jpg — Mallikarjunasj (CC BY-SA 4.0)",
-   "Tubular chamomile flowers.jpg — Twilightroom25 (CC BY 4.0)",
+   "Rosa x damascena 0zz.jpg — Photo by David J. Stang (CC BY-SA 4.0)",
+   "Haldi ceremony 7.jpg — Yakshitha (CC BY-SA 4.0)",
    "Yuja chamomile tea.jpg — Coffeevore (CC BY-SA 4.0)",
-   "Flower Stall, Brigg Market - geograph.org.uk - 1725889.jpg — David Wright (CC BY-SA 2.0)"
+   "Oakfield Herbs and Flowers.jpg — WelshDave (CC BY-SA 4.0)",
+   "Herb garden at Clos Lucé, July 28, 2026.jpg — Abzeronow (CC BY 4.0)",
+   "Aloe Vera plant in Harmattan.jpg — ChimaBee (CC BY-SA 4.0)",
+   "Zosterocarpus abyssicola herbarium specimen NMNH-00170861.jpg — William R. Taylor (CC0)",
+   "Antique World Map of Continents and Oceans 1700.png — Engraver: Michael Burghers, author: English mathematician an (Public domain)",
+   "Medicinal herbs garden hospital.JPG — User:Mattes (Public domain)",
+   "Woman applying cream on her arm in a bathroom.jpg — Shixart1985 (CC BY 2.0)",
+   "Pharmacy, interior, cash register, scale, interior of a pharmacy Fortepan 57178.jpg — FOTO:Fortepan — ID 57178: Adományozó/Donor: Karabélyos Péter (CC BY-SA 3.0)",
+   "Siwa Oasis, Sahara Desert, Libyan Desert, Egypt.jpg — Vyacheslav Argenberg (CC BY 4.0)",
+   "Starr-110209-0709-Aloe vera-leaves-Resort Management Group Nursery Kihei-Maui (24981097991).jpg — Forest and Kim Starr (CC BY 3.0 us)",
+   "Aloe vera yellow flowers.jpg — LEE 003 (CC BY 4.0)",
+   "Egyptian Temple in Luxor, Egypt.jpg — BenTeo84 (CC BY-SA 4.0)",
+   "Ebers; The Berlin Papyrus, 18th Dynasty Wellcome M0008456.jpg — Desconocido (CC BY 4.0)",
+   "Dioscorides De Materia Medica Byzantium 15th century.jpg — PHGCOM (Public domain)",
+   "Potted Aloe vera plant.jpg — User:Arjun01 (Public domain)",
+   "Cut Aloe Vera Leaf.jpg — Rae Allen (CC BY 2.0)",
+   "Aloe vera gel (20241107).jpg — Fumikas Sagisavas (CC0)",
+   "Aloe vera, stemless rosette of thick, toothed, succulent leaves (SaatPilot).jpg — Steffen Bauer (www.saatpilot.de) (CC BY 4.0)",
+   "Aloe vera leaf showing the gel (1).JPG — Ellywa (CC BY-SA 4.0)",
+   "Glass jar with lid MET DP109360.jpg — Desconocido (CC0)",
+   "Lanzarote-Manriques Casa Museo del Campesino-20-Aloe vera-2015-gje.jpg — Gerd Eichmann (CC BY 4.0)",
+   "Lanzarote Landscape (33620199613).jpg — kuhnmi (CC BY 2.0)",
+   "Withered potted Aloe vera, Parque Terra Nostra, Furnas, São Miguel Island, Azores, Portugal (PPL3-Altered).jpg — Jules Verne Times Two (CC BY-SA 4.0)",
+   "Persepolis Panorama 360 Virtual Reality Tachar castle.jpg — Mshayati (CC BY-SA 4.0)",
+   "Tehran Persian Garden 3438710.jpg — Maryam Kamyab (CC BY 4.0)",
+   "Rosa x damascena 3zz.jpg — Photo by David J. Stang (CC BY-SA 4.0)",
+   "مراسم گلابگیری در قمصر کاشان Golabgiri (\"making Rosewater\") - Ghamsar- Kashan- Iran 21.jpg — Mostafameraji (CC BY-SA 4.0)",
+   "Alembics owned by Joseph Black, National Museum of Scotland.jpg — Stephencdickson (CC BY-SA 4.0)",
+   "Istanbul Çinili Köşk Küthaya ware Rosewater sprinkler first half 18th century in 2018 04 562.jpg — Dosseman (CC BY-SA 4.0)",
+   "The beginning of the harvest of roses in Kashan 9 (Mehr, 2026).jpg — Seyed Saeed Reza Razavi (CC BY 4.0)",
+   "Man operates large copper pot. Traditional rakija distillation in eastern Serbia.jpg — Shixart1985 (CC BY 2.0)",
+   "مراسم گلابگیری در قمصر کاشان Golabgiri (\"making Rosewater\") - Ghamsar- Kashan- Iran 04.jpg — Mostafameraji (CC BY-SA 4.0)",
+   "Patio de los Arrayanes detail Alhambra Granada Spain.jpg — Jebulon (CC0)",
+   "Green and white leaves Generalife gardens, Granada, Spain.jpg — Jebulon (CC0)",
+   "Roses - Alhambra - Granada.jpg — Wenjie, Zhang (CC BY 2.0)",
+   "Rose and water bottle.jpg — Brianmetcalf (CC BY-SA 4.0)",
+   "Cotton pads - Δίσκοι ντεμακιγιάζ.JPG — Evi Michailidou (CC BY-SA 3.0)",
+   "Rose petals afloat.jpg — Flickr: Marc Smith (CC BY-SA 2.0)",
+   "Rose Garden Old Dhaka.jpg — Bazaan (CC BY-SA 3.0)",
+   "Cottage garden border at Boreham, Essex, England.jpg — Acabashi (CC BY-SA 4.0)",
+   "Ringelblume (Calendula officinalis) Blüte focus stack-20220619-RM-165610.jpg — Ermell (CC BY-SA 4.0)",
+   "2025-01-04 - Calendula flowers in Atok, Benguet.jpg — EyeTrick (CC BY 4.0)",
+   "General Roman Calendar 1960.jpg — Maksim Fomich (CC0)",
+   "Calendula officinalis flowerbud 22122014 (1).jpg — Joydeep (CC BY-SA 3.0)",
+   "Calendula Bud With Raindrops (929153061).jpg — Audrey from Central Pennsylvania, USA (CC BY 2.0)",
+   "Former monastery garden of the Einhard Basilica in Steinbach-Michelstadt 03.jpg — Nemracc (CC BY-SA 4.0)",
+   "20260614 Salvia officinalis 02.jpg — Flocci Nivis (CC BY 4.0)",
+   "Ointment jar, limestone - Museo Egizio, Turin S 16591 p02.jpg — Desconocido (CC0)",
+   "Archangelos Αρχάγγελος Rhodes Ρόδος 2019-11-27 17 a bottle of fresh olive oil and an amphora.jpg — Manfred Werner (Tsui) (CC BY-SA 4.0)",
+   "Butterfly Brand Kerosene Oil Dripper Glass Jar (1).jpg — Desconocido (CC BY-SA 4.0)",
+   "Massage-hand-2.jpg — Lubyanka (CC BY-SA 3.0)",
+   "Drying flowers.jpg — Amini Aisyah (CC BY-SA 3.0)",
+   "Daisy Daisy Flowers, The Village, Flixton, Urmston.jpg — Anthony Shaw (Public domain)",
+   "Woman applying cream to hand.jpg — Moose Photos (https://www.pexels.com/@moose-photos-170195/) (CC0)",
+   "Huangshan Mountains - panoramio.jpg — Raki_Man (CC BY 3.0)",
+   "Tea plantation workers.jpg — Challiyan at Malayalam Wikipedia (CC BY-SA 3.0)",
+   "Camellia sinensis MHNT.BOT.2016.12.24.jpg — Roger Culos (CC BY-SA 3.0)",
+   "Japanese garden at Schönbrunn Palace in Vienna, Austria - teahouse Heterotopia tea ceremony-full PNr°1025.jpg — D-Kuru (CC BY-SA 4.0)",
+   "Chasen-top oblique-fs PNr°0500.jpg — D-Kuru (CC BY-SA 4.0)",
+   "Matcha tea in bowl.jpg — Pinnaclematcha (CC BY-SA 4.0)",
+   "Face Effigy Jar, view 1, 300 BC - 300 AD, Colima or Jalisco, Mexico, earthenware with red and cream slips - Gardiner Museum, Toronto - DSC01293.JPG — Daderot (CC0)",
+   "Canister with bags of green tea.jpg — Editor at Large (CC BY-SA 2.5)",
+   "A Scone and Iced Green Tea.jpg — Tree Lightbulb (CC0)",
+   "Green Tea in Turkish Cup and Saucer 04.jpg — Nizil Shah (CC BY-SA 4.0)",
+   "Kerala backwaters, Canal, Palm trees, India.jpg — Vyacheslav Argenberg (CC BY 4.0)",
+   "Turmeric plant image.jpg — KIRUTHIKA OFF (CC BY-SA 4.0)",
+   "Turmeric Root and Turmeric Powder.jpg — formulatehealth (CC BY 2.0)",
+   "Indian wedding.jpg — Yann Forget (CC BY-SA 4.0)",
+   "Pithi ( Haldi Ceremony ).jpg — Sarvika22 (CC BY-SA 4.0)",
+   "Marigold Flowers as garland in India.jpg — SnapMeUp (CC BY 4.0)",
+   "Sev deep-fried chickpea flour noodles made by pressing batter through a sieve Jodhpur India 24Aug2006.jpg — Everhard van Eimeren (CC BY-SA 4.0)",
+   "Anonymous-studio-figure-photography-facial-mask-38275.jpg — pixabay.com (CC0)",
+   "Indian Spices.jpg — Joe mon bkk (CC BY-SA 4.0)",
+   "Chlorofeel Spices Turmeric Powder Packet.jpg — Businesses247 (CC BY-SA 4.0)",
+   "Qin Bronze Folded Towels (9896561753).jpg — Gary Todd from Xinzheng, China (CC0)",
+   "Turmeric Powder on a Spoon - Black Background.jpg — formulatehealth (CC BY 2.0)",
+   "Thosai - Vel South Indian Kitchen + Bar.jpg — Andy Li (CC0)",
+   "Mixed vegetable curry 1.jpg — Dolon Prova (CC BY-SA 4.0)",
+   "Spice jars at My Sister's Closet.jpg — Mx. Granger (CC0)",
+   "Atlantis seen over the Mediterranean Sea, near the Algerian coast.jpeg — NASA (Public domain)",
+   "Tubular chamomile flowers.jpg — Twilightroom25 (CC BY 4.0)",
+   "Australian Red delicious apples at the store.jpg — Maksym Kozlenko (CC BY-SA 4.0)",
+   "Glass of chamomile tea.jpg — Greg (CC BY-SA 2.0)",
+   "Nude woman washing face (rbm-QP301M8-1887-413).jpg — Muybridge, Eadweard, 1830-1904 (Public domain)",
+   "Admiralty Chart No 148 Minorca Port Mahon, Published 1897.jpg — United Kingdom Hydrographic Office (Public domain)",
+   "Santolina chamaecyparissus MG 5715 01.jpg — Assianir (CC BY-SA 4.0)",
+   "Krasnoyarsk Stolby, Herbal tea, Herbal infusion, Taiga forest tea, Russia.jpg — Vyacheslav Argenberg (CC BY 4.0)",
+   "Loose chamomile tea.jpg — Ehedaya (talk)Ehedaya (Public domain)",
+   "-Cotton Pickers with Knee Pads, Lehi, Arkansas- MET DP109609.jpg — Russell Lee (Public domain)",
+   "A sunset on the Mediterranean sea, Pigeon Rocks, Beirut, Lebanon.jpg — Vyacheslav Argenberg (CC BY 4.0)",
+   "Camomille sauvage (Matricaria chamomilla), coquelicots (Papaver rhoeas) au bord d'un champ d'orge (Hordeum vulgare).jpg — JackyM59 (CC BY-SA 4.0)",
+   "Local herbs and dried snail shells.jpg — Bukky658 (CC BY-SA 4.0)",
+   "DSCF0980 A bustling outdoor market stall where a young vendor bags fresh produce while shoppers browse colorful herbs spices and vegetables under green canopies.jpg — PattayaPatrol (CC BY-SA 4.0)",
+   "Hands hold a wooden bowl with dried herbs in a home kitchen setting.jpg — Shixart1985 (CC BY 2.0)",
+   "List of emollients from a herbal manuscript Wellcome L0041421.jpg — Desconocido (CC BY 4.0)",
+   "Mortar pestle grinding.jpg — Microrao (CC BY-SA 4.0)",
+   "Mt. Vernon, MO - glass jars with small fasteners (7306604624).jpg — LWYang from USA (CC BY 2.0)",
+   "Hand of mint chocolate ice cream in eaton hk.jpg — Peachyeung316 (CC BY-SA 4.0)",
+   "Aloe Vera Plant 7.jpg — Shadhir0000 (CC BY-SA 4.0)",
+   "Japanese tea ceremony 20100502 Japan Matsuri 07.jpg — Georges Seguin (Okki) (CC BY-SA 3.0)",
+   "Flower stall, Cattle Market, Liskeard, Cornwall - September 2026 (1).jpg — Mutney (CC BY 4.0)",
+   "Smiley's cook book and universal household guide; a comprehensive collection of recipes and useful information, pertaining to every department of housekeeping (1895) (14781161764).jpg — Internet Archive Book Images (No restrictions)",
+   "Blank Pages In An Open Notebook (4812269151).jpg — Pink Sherbet Photography from USA (CC BY 2.0)",
+   "Potted culinary herbs.jpg — Роман Рябенко (CC0)"
   ],
-  "fecha": "2026-11-29 15:39"
+  "fecha": "2026-11-29 18:29"
  }
 }
