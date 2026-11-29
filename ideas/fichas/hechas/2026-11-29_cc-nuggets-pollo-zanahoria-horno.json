@@ -28,7 +28,7 @@
   {
    "texto": "Necesitas 400 gramos de pechuga de pollo, una zanahoria y un huevo.",
    "imagen": [
-    "chicken breast meat",
+    "raw chicken breast",
     "chicken fillets",
     "raw chicken"
    ],
@@ -44,7 +44,7 @@
   {
    "texto": "Pica la pechuga muy fina en la picadora, o pídela ya picada en la carnicería.",
    "imagen": [
-    "ground chicken",
+    "meat grinder",
     "minced meat",
     "ground meat"
    ],
@@ -101,8 +101,9 @@
   {
    "texto": "Por fuera quedan doraditos y por dentro muy jugosos, sin necesidad de freírlos.",
    "imagen": [
-    "chicken nuggets",
-    "breaded nuggets"
+    "homemade chicken nuggets",
+    "chicken nuggets fries",
+    "chicken nuggets plate"
    ]
   },
   {
@@ -126,22 +127,22 @@
  "cierre": "¿Los acompañarías con ensalada o con tomate? Guárdalo y sígueme para más recetas.",
  "resultado": {
   "video_id": null,
-  "segundos": 64.6,
+  "segundos": 63.8,
   "creditos": [
    "Chicken nuggets on a plate.jpg — Jiafei Slay Queen (CC0)",
-   "2020-03-02 21 15 39 A breaded white meat chicken breast patty with rib meat and home-style gravy included as part of a Hungry-Man Country Fried Chicken TV dinner in the Dulles section of Sterling, Loudoun County, Virginia.jpg — Famartin (CC BY-SA 4.0)",
+   "Bruntal. Chicken fillets with fries and popcorn.jpg — MOs810 (CC BY 4.0)",
    "Bread Crumbs in Bowl.jpg — Alabama Extension (CC0)",
-   "Nimono of winter melon and ground chicken 2014.jpg — Kentin (CC BY-SA 4.0)",
+   "Metal meat grinders.jpg — Dmitry Makeev (CC BY-SA 4.0)",
    "Grated carrot 2.jpg — Tiia Monto (CC BY-SA 4.0)",
    "Bowl of Eggs (3553649678).jpg — thegarethwiscombe (CC BY 2.0)",
    "Breaded Chicken at the Buffet 101 (2025-05-14).jpg — Wide Awake! (CC BY 4.0)",
    "Newone - baking paper.jpg — Newone (CC BY-SA 4.0)",
    "Hands open oven door to take out baked food from inside in a modern kitchen.jpg — Shixart1985 (CC BY 2.0)",
    "Chicken nuggets & sauce from a restaurant in Bangladesh.jpg — Sm faysal (CC BY-SA 4.0)",
-   "Impossible chicken nuggets 2.jpg — Mx. Granger (CC0)",
+   "Honey glazed chicken nuggets with French fries and salsa.jpg — Anitah Pezz (CC BY-SA 4.0)",
    "Fresh Green Salad (13328172145).jpg — Prayitno / Thank you for (12 millions +) view from Los Angel (CC BY 2.0)",
    "Freezer door open on refrigerator in home kitchen in New Orleans, March 2025.jpg — Infrogmation of New Orleans (CC BY-SA 2.0)"
   ],
-  "fecha": "2026-11-29 15:40"
+  "fecha": "2026-11-29 18:38"
  }
 }
