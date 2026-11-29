@@ -72,6 +72,17 @@ def buscar_imagen(consultas, usadas):
     """Busca en Wikimedia Commons. Solo acepta fotos cuyo título contenga las palabras clave (evita fotos sin relación).
     `consultas` puede ser un texto o una lista de alternativas (en inglés suele haber más fotos)."""
     for q in ([consultas] if isinstance(consultas, str) else consultas):
+        if q.startswith('File:'):  # foto concreta elegida a mano en la revisión (se puede repetir)
+            p = dict(action='query', format='json', titles=q, prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=1280)
+            d = json.loads(get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(p), False)); time.sleep(1.5)
+            for pg in d.get('query', {}).get('pages', {}).values():
+                ii = (pg.get('imageinfo') or [{}])[0]
+                if ii.get('thumburl'):
+                    em = ii.get('extmetadata', {}); lic = em.get('LicenseShortName', {}).get('value', '')
+                    autor = re.sub(r'<[^>]+>', '', em.get('Artist', {}).get('value', 'Desconocido')).strip()[:60]
+                    log('Imagen:', q[:60], '→', pg['title'])
+                    return get(ii['thumburl']), f"{pg['title'].replace('File:', '')} — {autor} ({lic})"
+            log('Sin imagen clara para:', q[:60]); continue
         claves = [w for w in re.findall(r'[a-záéíóúñ]+', q.lower()) if len(w) >= 3 and w not in VACIAS]
         necesita = len(claves)  # todas las palabras clave tienen que salir en el título de la foto
         p = dict(action='query', format='json', generator='search', gsrsearch='filetype:bitmap ' + q, gsrnamespace=6, gsrlimit=30,
