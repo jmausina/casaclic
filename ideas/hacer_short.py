@@ -63,6 +63,9 @@ VACIAS = {'with', 'from', 'para', 'como', 'the', 'and', 'photo', 'image', 'del',
 EXCLUIR = ['museum', 'museo', 'musée', 'ancient', 'antique', 'artifact', 'artefact', 'excavat', 'archaeolog', 'relief', 'statue',
            'sarcophag', 'cycladic', 'bronze age', 'map', 'diagram', 'logo', 'factory', 'warehouse', 'market', 'store', 'shop',
            'protest', 'politic', 'stamp', 'coin', 'painting', 'manuscript', 'inscription', 'tomb', 'grave', 'cemetery']
+# Documentales (Ciencia y Porqués): ahí los museos, mapas, monedas o manuscritos sí pueden ser justo lo que se cuenta.
+EXCLUIR_DOC = ['logo', 'stamp', 'protest', 'politic', 'banner', 'icon', 'flag of', 'coat of arms']
+DOC = {'activo': False}  # se enciende con "estilo": "documental" en la ficha
 
 
 def buscar_imagen(consultas, usadas):
@@ -85,13 +88,15 @@ def buscar_imagen(consultas, usadas):
             if not lic or 'fair use' in lic.lower():
                 continue
             t = pg['title'].lower().replace('_', ' ')
-            if any(x in t and x not in q.lower() for x in EXCLUIR):
+            if any(x in t and x not in q.lower() for x in (EXCLUIR_DOC if DOC['activo'] else EXCLUIR)):
                 continue
             puntos = sum(c in t for c in claves)
             if puntos >= necesita:
-                candidatas.append((-puntos, pg.get('index', 99), pg, ii, em, lic))
+                # En los documentales se prefieren fotos apaisadas y grandes (llenan la pantalla 16:9).
+                apaisada = 0 if (ii.get('width', 0) >= ii.get('height', 1) * 1.2 and ii.get('width', 0) >= 1000) else 1
+                candidatas.append((-puntos, apaisada if DOC['activo'] else 0, pg.get('index', 99), pg, ii, em, lic))
         if candidatas:
-            _, _, pg, ii, em, lic = sorted(candidatas, key=lambda x: (x[0], x[1]))[0]
+            _, _, _, pg, ii, em, lic = sorted(candidatas, key=lambda x: (x[0], x[1], x[2]))[0]
             autor = re.sub(r'<[^>]+>', '', em.get('Artist', {}).get('value', 'Desconocido')).strip()[:60]
             usadas.add(pg['title'])
             log('Imagen:', q, '→', pg['title'])
@@ -142,6 +147,84 @@ def fotograma(img_bytes, rotulo, subtitulo, canal, ruta, color):
             w = d.textlength(l, font=F); d.rounded_rectangle([(W - w) / 2 - 14, y - 4, (W + w) / 2 + 14, y + F.size + 10], 10, fill=(0, 0, 0, 170))
             d.text(((W - w) / 2, y), l, font=F, fill=color[1]); y += F.size + 16
     base.save(ruta)
+
+
+def fondo_doc(img_bytes, ruta, color):
+    """Documental: la foto llena toda la pantalla (recorte centrado), al doble de tamaño para que el movimiento sea suave."""
+    from io import BytesIO
+    W2, H2 = W * 2, H * 2
+    if img_bytes:
+        im = Image.open(BytesIO(img_bytes)).convert('RGB')
+        r = max(W2 / im.width, H2 / im.height); im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
+        x, y = (im.width - W2) // 2, (im.height - H2) // 2; im = im.crop((x, y, x + W2, y + H2))
+    else:
+        im = Image.new('RGB', (W2, H2), color[0])
+    im.save(ruta)
+
+
+def capa_doc(rotulo, subtitulo, canal, ruta, color):
+    """Documental: textos en una capa transparente que no se mueve con la foto. Subtítulo pequeño abajo y rótulo de capítulo."""
+    capa = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(capa, 'RGBA')
+    d.text((24, 18), canal, font=fuente(22), fill=(255, 255, 255, 200), stroke_width=2, stroke_fill=(0, 0, 0, 160))
+    if rotulo:
+        F = fuente(34); y = 470
+        for l in partir(d, rotulo.upper(), F, W - 160)[:2]:
+            w = d.textlength(l, font=F)
+            d.rectangle([40, y - 8, 40 + w + 36, y + F.size + 12], fill=color[0] + (230,))
+            d.rectangle([40, y - 8, 48, y + F.size + 12], fill=color[1] + (255,))
+            d.text((66, y), l, font=F, fill='white'); y += F.size + 22
+    if subtitulo:
+        F = fuente(28); lineas = partir(d, subtitulo, F, W - 160)[:3]
+        y = H - 28 - (F.size + 12) * len(lineas)
+        for l in lineas:
+            w = d.textlength(l, font=F); d.rounded_rectangle([(W - w) / 2 - 12, y - 4, (W + w) / 2 + 12, y + F.size + 8], 8, fill=(0, 0, 0, 150))
+            d.text(((W - w) / 2, y), l, font=F, fill=(255, 255, 255)); y += F.size + 12
+    capa.save(ruta)
+
+
+MOVIMIENTOS = [  # (zoom, x, y) para zoompan; "P" = avance del plano de 0 a 1
+    ("1+0.10*P", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # acercar
+    ("1.10-0.10*P", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),       # alejar
+    ("1.12", "(iw-iw/zoom)*P", "ih/2-(ih/zoom/2)"),                # deslizar a la derecha
+    ("1.12", "(iw-iw/zoom)*(1-P)", "ih/2-(ih/zoom/2)"),            # deslizar a la izquierda
+    ("1.12", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*(1-P)"),            # subir
+]
+
+
+def plano_doc(i, fondo, capa, wav, dur, mp4, previo):
+    """Un plano de documental: foto con movimiento suave, textos fijos encima y fundido con el plano anterior."""
+    fr = max(2, int(dur * 30)); z, x, y = MOVIMIENTOS[i % len(MOVIMIENTOS)]
+    P = f"(on/{fr})"
+    mov = f"zoompan=z='{z.replace('P', P)}':x='{x.replace('P', P)}':y='{y.replace('P', P)}':d={fr}:s={W}x{H}:fps=30"
+    ent = ['-loop', '1', '-i', fondo, '-loop', '1', '-i', capa, '-i', wav]
+    fil = f"[0:v]{mov},setsar=1[m];[1:v]format=rgba[c];[m][c]overlay=0:0:shortest=1,format=yuv420p,trim=duration={dur:.2f},setpts=PTS-STARTPTS[v0]"
+    if previo:
+        ent += ['-loop', '1', '-t', '0.5', '-i', previo]
+        fil += f";[3:v]scale={W}:{H},setsar=1,fps=30,format=yuv420p,trim=duration=0.5,setpts=PTS-STARTPTS[p];[p][v0]xfade=transition=fade:duration=0.5:offset=0[v]"
+    else:
+        fil += ";[v0]fade=t=in:st=0:d=0.6[v]"
+    fil += f";[2:a]apad=pad_dur=0.35,aresample=44100[a]"
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *ent, '-filter_complex', fil, '-map', '[v]', '-map', '[a]', '-t', f'{dur:.2f}',
+                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-r', '30', '-c:a', 'aac', '-b:a', '128k', '-ac', '1', mp4], check=True)
+    ult = mp4[:-4] + '_ult.png'
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-sseof', '-0.1', '-i', mp4, '-frames:v', '1', '-update', '1', ult], check=True)
+    return ult
+
+
+def hoja_fotos(fotos, ruta_base):
+    """Hoja de revisión: todas las fotos del vídeo numeradas (60 por página), para revisarlas antes de subir."""
+    from io import BytesIO
+    tw, th, cols, filas = 320, 180, 8, 6
+    por = cols * filas; rutas = []
+    for pag in range(0, len(fotos), por):
+        hoja = Image.new('RGB', (tw * cols, (th + 34) * filas), (30, 30, 30)); d = ImageDraw.Draw(hoja)
+        for k, (n, img, q) in enumerate(fotos[pag:pag + por]):
+            cx, cy = (k % cols) * tw, (k // cols) * (th + 34)
+            if img:
+                im = Image.open(BytesIO(img)).convert('RGB'); im.thumbnail((tw - 6, th - 6)); hoja.paste(im, (cx + 3, cy + 3))
+            d.text((cx + 6, cy + th - 2), f'{n}: {q}'[:38], font=fuente(16), fill=(255, 230, 120))
+        r = f'{ruta_base}_fotos_{pag // por + 1}.jpg'; hoja.save(r, quality=80); rutas.append(r)
+    return rutas
 
 
 # ---------- Música propia (sintetizada, sin derechos) ----------
@@ -208,11 +291,18 @@ def fabricar(ficha):
     os.makedirs(TMP, exist_ok=True)
     largo = ficha.get('formato') == 'largo'
     W, H = (1280, 720) if largo else (720, 1280)
-    if 'secciones' in ficha:  # vídeo largo: una foto por sección, una frase por plano
+    doc = largo and ficha.get('estilo') == 'documental'; DOC['activo'] = doc
+    if doc:  # documental: una foto por frase (cada frase trae su búsqueda) y un gancho al principio
+        ficha['escenas'] = [dict(texto=g['texto'], imagen=g.get('imagen'), rotulo=None) for g in ficha.get('gancho', [])]
+        for sec in ficha['secciones']:
+            for j, fr in enumerate(sec['frases']):
+                fr = fr if isinstance(fr, dict) else dict(texto=fr, imagen=sec.get('imagen') if j == 0 else None)
+                ficha['escenas'].append(dict(texto=fr['texto'], imagen=fr.get('imagen'), rotulo=sec.get('rotulo') if j == 0 else None))
+    elif 'secciones' in ficha:  # vídeo largo: una foto por sección, una frase por plano
         ficha['escenas'] = [dict(texto=fr, rotulo=sec.get('rotulo') if j == 0 else None, imagen=sec.get('imagen') if j == 0 else None)
                             for sec in ficha['secciones'] for j, fr in enumerate(sec['frases'])]
     canal = ficha['canal']; color = COLORES.get(canal, ((40, 40, 40), (255, 220, 120)))
-    voz = preparar_voz(); usadas = set(); creditos = []; partes = []
+    voz = preparar_voz(); usadas = set(ficha.get('evitar', [])); creditos = []; partes = []; fotos = []; previo = None
     escenas = ficha['escenas'] + [dict(texto=ficha['cierre'], rotulo=ficha.get('rotulo_cierre', 'Suscríbete'), imagen=None)]
     ultima_img = None
     for i, e in enumerate(escenas):
@@ -223,6 +313,12 @@ def fabricar(ficha):
             if cred: creditos.append(cred)
             if img: ultima_img = img
             if img and not PRIMERA_IMG: PRIMERA_IMG.append(img)
+            if doc: fotos.append((i, img, (cred or 'SIN FOTO: ' + e['imagen'][0]).split(' — ')[0]))
+        if doc:
+            fondo, capa, mp4 = f'{TMP}/b{i}.png', f'{TMP}/c{i}.png', f'{TMP}/p{i}.mp4'
+            fondo_doc(img or ultima_img, fondo, color); capa_doc(e.get('rotulo'), e['texto'], canal, capa, color)
+            previo = plano_doc(i, fondo, capa, wav, dur, mp4, previo)
+            partes.append((mp4, dur)); continue
         png = f'{TMP}/f{i}.png'; fotograma(img or ultima_img, e.get('rotulo'), e['texto'], canal, png, color)
         mp4 = f'{TMP}/p{i}.mp4'; fr = int(dur * 30)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-loop', '1', '-i', png, '-i', wav, '-filter_complex',
@@ -238,6 +334,10 @@ def fabricar(ficha):
                     f'[1:a]volume={0.08 if largo else 0.13}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]',
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', final], check=True)
     log(f'Vídeo: {final} · {total:.1f} s · {os.path.getsize(final)//1024} KB')
+    if doc:
+        for r in hoja_fotos(fotos, final[:-4]): log('Hoja de fotos:', r)
+        sin = [f for f in fotos if not f[1]]
+        log(f'Fotos: {len(fotos) - len(sin)} encontradas, {len(sin)} sin foto (repiten la anterior): ' + ', '.join(str(f[0]) for f in sin))
     return final, total, creditos
 
 

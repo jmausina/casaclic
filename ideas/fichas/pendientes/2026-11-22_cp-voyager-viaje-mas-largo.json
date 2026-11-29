@@ -2,6 +2,7 @@
  "id": "2026-11-22_cp-voyager-viaje-mas-largo",
  "canal": "Ciencia y Porqués",
  "formato": "largo",
+ "estilo": "documental",
  "subir_desde": "2026-12-03",
  "privacidad": "public",
  "hora_publicacion": "19:00",
@@ -22,1026 +23,2855 @@
   "astronomía",
   "documental en español"
  ],
+ "gancho": [
+  {
+   "texto": "Casi medio siglo después de despegar, dos sondas de los años setenta siguen enviando datos a la Tierra.",
+   "imagen": [
+    "Voyager spacecraft space",
+    "Voyager artist concept",
+    "Voyager probe"
+   ]
+  },
+  {
+   "texto": "Vieron volcanes en Io, una tormenta gigante en Júpiter y géiseres en Tritón.",
+   "imagen": [
+    "Io plume Voyager",
+    "Great Red Spot Voyager",
+    "Triton Voyager"
+   ]
+  },
+  {
+   "texto": "Llevan a bordo un disco de oro, con nuestra música, nuestras voces y nuestras imágenes.",
+   "imagen": [
+    "Voyager Golden Record",
+    "Golden Record cover",
+    "Golden Record"
+   ]
+  },
+  {
+   "texto": "Y desde muy lejos nos dieron una foto de la Tierra: el punto azul pálido.",
+   "imagen": [
+    "Pale Blue Dot",
+    "Pale Blue Dot revisited",
+    "Pale Blue Dot Voyager"
+   ]
+  },
+  {
+   "texto": "Hoy viajan más allá de la burbuja del Sol. ¿Cómo llegaron tan lejos? Vamos a verlo.",
+   "imagen": [
+    "heliosphere Voyager",
+    "heliosphere diagram",
+    "Voyager heliopause"
+   ]
+  }
+ ],
  "secciones": [
   {
    "rotulo": "Las Voyager",
-   "imagen": [
-    "voyager spacecraft",
-    "voyager probe"
-   ],
    "frases": [
-    "Ahora mismo, mientras ves este vídeo, dos máquinas construidas en los años setenta siguen viajando por el espacio.",
-    "Son las sondas Voyager 1 y Voyager 2, y son los objetos fabricados por el ser humano que más lejos han llegado.",
-    "Salieron de la Tierra en 1977, y casi medio siglo después todavía envían datos.",
-    "Hoy vamos a contar su viaje, de principio a fin."
+    {
+     "texto": "Ahora mismo, mientras ves este vídeo, dos máquinas construidas en los años setenta siguen viajando por el espacio.",
+     "imagen": [
+      "Voyager spacecraft",
+      "Voyager probe space",
+      "Voyager artist concept"
+     ]
+    },
+    {
+     "texto": "Son las sondas Voyager 1 y Voyager 2, y son los objetos fabricados por el ser humano que más lejos han llegado.",
+     "imagen": [
+      "Voyager 1 Voyager 2",
+      "Voyager spacecraft model",
+      "Voyager probe"
+     ]
+    },
+    {
+     "texto": "Salieron de la Tierra en 1977, y casi medio siglo después todavía envían datos.",
+     "imagen": [
+      "Voyager 2 launch",
+      "Titan IIIE Voyager",
+      "Voyager launch 1977"
+     ]
+    },
+    {
+     "texto": "Hoy vamos a contar su viaje, de principio a fin.",
+     "imagen": [
+      "Voyager trajectory",
+      "Voyager path solar system",
+      "Voyager spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lo que veremos",
-   "imagen": [
-    "voyager spacecraft",
-    "jupiter"
-   ],
    "frases": [
-    "Veremos por qué se lanzaron justo en esos años, y no en otros.",
-    "Pasaremos por Júpiter, Saturno, Urano y Neptuno, y por lo que descubrieron allí.",
-    "Hablaremos del disco de oro que llevan a bordo y de una famosa foto de la Tierra.",
-    "Y terminaremos en el lugar donde están hoy, más allá de la burbuja del Sol."
+    {
+     "texto": "Veremos por qué se lanzaron justo en esos años, y no en otros.",
+     "imagen": [
+      "Planetary alignment 1977",
+      "Grand Tour trajectory",
+      "Voyager trajectory"
+     ]
+    },
+    {
+     "texto": "Pasaremos por Júpiter, Saturno, Urano y Neptuno, y por lo que descubrieron allí.",
+     "imagen": [
+      "Jupiter Saturn Uranus Neptune",
+      "Voyager planets montage",
+      "outer planets montage"
+     ]
+    },
+    {
+     "texto": "Hablaremos del disco de oro que llevan a bordo y de una famosa foto de la Tierra.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Pale Blue Dot",
+      "Golden Record cover"
+     ]
+    },
+    {
+     "texto": "Y terminaremos en el lugar donde están hoy, más allá de la burbuja del Sol.",
+     "imagen": [
+      "heliosphere diagram",
+      "heliosphere Voyager",
+      "heliopause Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Dos gemelas",
-   "imagen": [
-    "voyager spacecraft",
-    "voyager model"
-   ],
    "frases": [
-    "Las dos sondas son prácticamente iguales, como dos gemelas.",
-    "Se construyeron en el Laboratorio de Propulsión a Chorro, en California.",
-    "La diferencia está en el camino que siguió cada una por el sistema solar."
+    {
+     "texto": "Las dos sondas son prácticamente iguales, como dos gemelas.",
+     "imagen": [
+      "Voyager spacecraft model",
+      "Voyager spacecraft",
+      "Voyager test model"
+     ]
+    },
+    {
+     "texto": "Se construyeron en el Laboratorio de Propulsión a Chorro, en California.",
+     "imagen": [
+      "Jet Propulsion Laboratory",
+      "JPL Pasadena",
+      "JPL clean room"
+     ]
+    },
+    {
+     "texto": "La diferencia está en el camino que siguió cada una por el sistema solar.",
+     "imagen": [
+      "Voyager trajectory",
+      "Voyager path solar system",
+      "Voyager trajectories diagram"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una oportunidad rara",
-   "imagen": [
-    "solar system",
-    "planets solar system"
-   ],
    "frases": [
-    "En los años sesenta, un estudiante de doctorado que trabajaba en verano en el Laboratorio de Propulsión a Chorro de la NASA, Gary Flandro, hizo unos cálculos curiosos.",
-    "Descubrió que a finales de los setenta los planetas exteriores iban a quedar colocados en una posición muy especial.",
-    "Júpiter, Saturno, Urano y Neptuno estarían alineados de forma que una sola nave podría visitarlos uno tras otro.",
-    "Esa colocación solo se repite, más o menos, cada ciento setenta y cinco años."
+    {
+     "texto": "En los años sesenta, un estudiante de doctorado que trabajaba en verano en el Laboratorio de Propulsión a Chorro de la NASA, Gary Flandro, hizo unos cálculos curiosos.",
+     "imagen": [
+      "Grand Tour trajectory",
+      "Voyager trajectory",
+      "outer planets orbits"
+     ]
+    },
+    {
+     "texto": "Descubrió que a finales de los setenta los planetas exteriores iban a quedar colocados en una posición muy especial.",
+     "imagen": [
+      "outer planets orbits",
+      "planetary alignment",
+      "outer solar system diagram"
+     ]
+    },
+    {
+     "texto": "Júpiter, Saturno, Urano y Neptuno estarían alineados de forma que una sola nave podría visitarlos uno tras otro.",
+     "imagen": [
+      "Jupiter Saturn Uranus Neptune",
+      "outer planets montage",
+      "Voyager planets montage"
+     ]
+    },
+    {
+     "texto": "Esa colocación solo se repite, más o menos, cada ciento setenta y cinco años.",
+     "imagen": [
+      "outer solar system diagram",
+      "planetary alignment",
+      "outer planets orbits"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El truco de la gravedad",
-   "imagen": [
-    "jupiter",
-    "gravity assist"
-   ],
    "frases": [
-    "La clave era una técnica llamada asistencia gravitatoria.",
-    "Cuando una nave pasa cerca de un planeta, la gravedad de ese planeta la desvía y puede darle un impulso.",
-    "Es como si la nave tomara prestada un poco de la energía del planeta en su movimiento alrededor del Sol.",
-    "Con ese impulso, el viaje a los planetas lejanos se acortaba muchos años."
+    {
+     "texto": "La clave era una técnica llamada asistencia gravitatoria.",
+     "imagen": [
+      "gravity assist diagram",
+      "gravity assist",
+      "slingshot gravity assist"
+     ]
+    },
+    {
+     "texto": "Cuando una nave pasa cerca de un planeta, la gravedad de ese planeta la desvía y puede darle un impulso.",
+     "imagen": [
+      "Voyager Jupiter trajectory",
+      "gravity assist animation",
+      "gravity assist diagram"
+     ]
+    },
+    {
+     "texto": "Es como si la nave tomara prestada un poco de la energía del planeta en su movimiento alrededor del Sol.",
+     "imagen": [
+      "gravity assist",
+      "Jupiter orbit Sun",
+      "slingshot gravity assist"
+     ]
+    },
+    {
+     "texto": "Con ese impulso, el viaje a los planetas lejanos se acortaba muchos años.",
+     "imagen": [
+      "Voyager trajectory",
+      "Voyager 2 trajectory",
+      "Grand Tour trajectory"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Sin ese impulso",
-   "imagen": [
-    "neptune",
-    "solar system"
-   ],
    "frases": [
-    "Sin la ayuda de los planetas, llegar a Neptuno habría llevado unos treinta años.",
-    "Con ella, la Voyager 2 lo consiguió en doce.",
-    "Era una oportunidad que no volvería a darse en mucho tiempo."
+    {
+     "texto": "Sin la ayuda de los planetas, llegar a Neptuno habría llevado unos treinta años.",
+     "imagen": [
+      "Neptune Voyager",
+      "Neptune full disk",
+      "Neptune Voyager 2"
+     ]
+    },
+    {
+     "texto": "Con ella, la Voyager 2 lo consiguió en doce.",
+     "imagen": [
+      "Voyager 2 trajectory",
+      "Voyager 2 Neptune",
+      "Voyager 2 spacecraft"
+     ]
+    },
+    {
+     "texto": "Era una oportunidad que no volvería a darse en mucho tiempo.",
+     "imagen": [
+      "Grand Tour trajectory",
+      "planetary alignment",
+      "outer planets orbits"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un plan más pequeño",
-   "imagen": [
-    "jet propulsion laboratory",
-    "jpl pasadena"
-   ],
    "frases": [
-    "Al principio se soñó con un gran recorrido por todos los planetas exteriores, con varias naves.",
-    "Pero era muy caro, y el proyecto se recortó.",
-    "Al final se aprobaron dos sondas más modestas, pensadas sobre todo para Júpiter y Saturno.",
-    "Aun así, los ingenieros dejaron abierta la puerta para que una de ellas pudiera seguir más lejos."
+    {
+     "texto": "Al principio se soñó con un gran recorrido por todos los planetas exteriores, con varias naves.",
+     "imagen": [
+      "Grand Tour spacecraft",
+      "outer planets montage",
+      "Grand Tour trajectory"
+     ]
+    },
+    {
+     "texto": "Pero era muy caro, y el proyecto se recortó.",
+     "imagen": [
+      "Jet Propulsion Laboratory",
+      "JPL Pasadena",
+      "Voyager spacecraft model"
+     ]
+    },
+    {
+     "texto": "Al final se aprobaron dos sondas más modestas, pensadas sobre todo para Júpiter y Saturno.",
+     "imagen": [
+      "Jupiter Voyager",
+      "Saturn Voyager",
+      "Mariner Jupiter Saturn"
+     ]
+    },
+    {
+     "texto": "Aun así, los ingenieros dejaron abierta la puerta para que una de ellas pudiera seguir más lejos.",
+     "imagen": [
+      "Voyager 2 trajectory",
+      "Voyager trajectory",
+      "Voyager spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cómo es una Voyager",
-   "imagen": [
-    "voyager spacecraft",
-    "voyager model"
-   ],
    "frases": [
-    "Cada sonda pesaba unos ochocientos kilos al despegar, más o menos como un coche pequeño.",
-    "Lo que más llama la atención es su gran antena blanca, de unos tres metros y medio de diámetro.",
-    "De su cuerpo salen varios brazos largos con instrumentos, cámaras y sensores.",
-    "Todo pensado para funcionar solo, muy lejos, durante muchos años."
+    {
+     "texto": "Cada sonda pesaba unos ochocientos kilos al despegar, más o menos como un coche pequeño.",
+     "imagen": [
+      "Voyager spacecraft",
+      "Voyager spacecraft model",
+      "Voyager test model"
+     ]
+    },
+    {
+     "texto": "Lo que más llama la atención es su gran antena blanca, de unos tres metros y medio de diámetro.",
+     "imagen": [
+      "Voyager high gain antenna",
+      "Voyager antenna",
+      "Voyager spacecraft model"
+     ]
+    },
+    {
+     "texto": "De su cuerpo salen varios brazos largos con instrumentos, cámaras y sensores.",
+     "imagen": [
+      "Voyager magnetometer boom",
+      "Voyager spacecraft diagram",
+      "Voyager instruments"
+     ]
+    },
+    {
+     "texto": "Todo pensado para funcionar solo, muy lejos, durante muchos años.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Voyager artist concept",
+      "Voyager probe"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los instrumentos",
-   "imagen": [
-    "voyager spacecraft",
-    "scientific instruments"
-   ],
    "frases": [
-    "Cada nave lleva unos diez instrumentos científicos.",
-    "Hay cámaras, sensores de partículas, detectores de campos magnéticos y receptores de ondas de radio.",
-    "Algunos sirven para ver los planetas y otros para notar lo que no se ve."
+    {
+     "texto": "Cada nave lleva unos diez instrumentos científicos.",
+     "imagen": [
+      "Voyager spacecraft diagram",
+      "Voyager instruments",
+      "Voyager scan platform"
+     ]
+    },
+    {
+     "texto": "Hay cámaras, sensores de partículas, detectores de campos magnéticos y receptores de ondas de radio.",
+     "imagen": [
+      "Voyager scan platform",
+      "Voyager magnetometer",
+      "Voyager instruments diagram"
+     ]
+    },
+    {
+     "texto": "Algunos sirven para ver los planetas y otros para notar lo que no se ve.",
+     "imagen": [
+      "Voyager narrow angle camera",
+      "Voyager scan platform",
+      "Voyager spacecraft diagram"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Energía sin Sol",
-   "imagen": [
-    "radioisotope thermoelectric generator",
-    "rtg"
-   ],
    "frases": [
-    "Lejos del Sol, los paneles solares no sirven: la luz es demasiado débil.",
-    "Por eso las Voyager llevan generadores que funcionan con el calor de un material radiactivo, el plutonio doscientos treinta y ocho.",
-    "Ese calor se convierte en electricidad sin piezas que se muevan.",
-    "Al principio daban unos cuatrocientos setenta vatios, y cada año pierden unos pocos."
+    {
+     "texto": "Lejos del Sol, los paneles solares no sirven: la luz es demasiado débil.",
+     "imagen": [
+      "solar panel spacecraft",
+      "Voyager distant Sun",
+      "Sun from Voyager"
+     ]
+    },
+    {
+     "texto": "Por eso las Voyager llevan generadores que funcionan con el calor de un material radiactivo, el plutonio doscientos treinta y ocho.",
+     "imagen": [
+      "Voyager RTG",
+      "radioisotope thermoelectric generator",
+      "MHW RTG"
+     ]
+    },
+    {
+     "texto": "Ese calor se convierte en electricidad sin piezas que se muevan.",
+     "imagen": [
+      "plutonium pellet",
+      "radioisotope thermoelectric generator",
+      "RTG diagram"
+     ]
+    },
+    {
+     "texto": "Al principio daban unos cuatrocientos setenta vatios, y cada año pierden unos pocos.",
+     "imagen": [
+      "Voyager RTG",
+      "radioisotope thermoelectric generator",
+      "MHW RTG"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Ordenadores de otra época",
-   "imagen": [
-    "computer memory",
-    "magnetic core memory"
-   ],
    "frases": [
-    "Los ordenadores de las Voyager tienen muchísima menos memoria que cualquier móvil actual.",
-    "Se suele decir que, entre todos, rondan los setenta kilobytes.",
-    "Durante años guardaban los datos en una grabadora de cinta, antes de enviarlos a la Tierra.",
-    "Y aun así, con esos medios, han hecho algunos de los descubrimientos más importantes de la historia de la astronomía."
+    {
+     "texto": "Los ordenadores de las Voyager tienen muchísima menos memoria que cualquier móvil actual.",
+     "imagen": [
+      "magnetic core memory",
+      "Voyager computer",
+      "core memory"
+     ]
+    },
+    {
+     "texto": "Se suele decir que, entre todos, rondan los setenta kilobytes.",
+     "imagen": [
+      "core memory",
+      "Voyager computer",
+      "magnetic core memory"
+     ]
+    },
+    {
+     "texto": "Durante años guardaban los datos en una grabadora de cinta, antes de enviarlos a la Tierra.",
+     "imagen": [
+      "Voyager tape recorder",
+      "digital tape recorder",
+      "magnetic tape reel"
+     ]
+    },
+    {
+     "texto": "Y aun así, con esos medios, han hecho algunos de los descubrimientos más importantes de la historia de la astronomía.",
+     "imagen": [
+      "Jupiter Voyager 1",
+      "Pele volcano Voyager",
+      "Saturn rings Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Programar desde lejos",
-   "imagen": [
-    "computer code",
-    "punched card"
-   ],
    "frases": [
-    "Una gran ventaja es que los programas de las sondas se pueden cambiar desde la Tierra.",
-    "Los ingenieros envían instrucciones nuevas por radio.",
-    "Gracias a eso, las Voyager han aprendido trucos que nadie había previsto en 1977."
+    {
+     "texto": "Una gran ventaja es que los programas de las sondas se pueden cambiar desde la Tierra.",
+     "imagen": [
+      "Voyager mission control",
+      "Deep Space Network antenna",
+      "JPL mission control"
+     ]
+    },
+    {
+     "texto": "Los ingenieros envían instrucciones nuevas por radio.",
+     "imagen": [
+      "Deep Space Network",
+      "Goldstone antenna",
+      "Deep Space Network antenna"
+     ]
+    },
+    {
+     "texto": "Gracias a eso, las Voyager han aprendido trucos que nadie había previsto en 1977.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Voyager spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El despegue",
-   "imagen": [
-    "titan iiie",
-    "titan iii centaur"
-   ],
    "frases": [
-    "Curiosamente, la primera en despegar fue la Voyager 2, el veinte de agosto de 1977.",
-    "La Voyager 1 salió unos días después, el cinco de septiembre, desde Cabo Cañaveral, en Florida.",
-    "Se llama Voyager 1 porque iba por un camino más rápido y llegaría antes a Júpiter.",
-    "Las dos viajaron en cohetes Titan con una etapa superior Centaur."
+    {
+     "texto": "Curiosamente, la primera en despegar fue la Voyager 2, el veinte de agosto de 1977.",
+     "imagen": [
+      "Voyager 2 launch",
+      "Titan IIIE Voyager 2",
+      "Titan IIIE launch"
+     ]
+    },
+    {
+     "texto": "La Voyager 1 salió unos días después, el cinco de septiembre, desde Cabo Cañaveral, en Florida.",
+     "imagen": [
+      "Voyager 1 launch",
+      "Titan IIIE Voyager 1",
+      "Cape Canaveral launch 1977"
+     ]
+    },
+    {
+     "texto": "Se llama Voyager 1 porque iba por un camino más rápido y llegaría antes a Júpiter.",
+     "imagen": [
+      "Voyager 1 trajectory",
+      "Voyager trajectory",
+      "Voyager 1 Jupiter"
+     ]
+    },
+    {
+     "texto": "Las dos viajaron en cohetes Titan con una etapa superior Centaur.",
+     "imagen": [
+      "Titan IIIE Centaur",
+      "Titan IIIE",
+      "Centaur upper stage"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Primeros sustos",
-   "imagen": [
-    "voyager 2",
-    "voyager launch"
-   ],
    "frases": [
-    "Los primeros meses no fueron tranquilos.",
-    "La Voyager 2 tuvo problemas con uno de sus receptores de radio, que falló en 1978.",
-    "Desde entonces se comunica con un receptor de reserva, que además tiene sus propias manías.",
-    "Los ingenieros aprendieron a convivir con esos fallos, algo que harían muchas veces en las décadas siguientes."
+    {
+     "texto": "Los primeros meses no fueron tranquilos.",
+     "imagen": [
+      "Voyager 2 spacecraft",
+      "Voyager 2 launch",
+      "Voyager spacecraft model"
+     ]
+    },
+    {
+     "texto": "La Voyager 2 tuvo problemas con uno de sus receptores de radio, que falló en 1978.",
+     "imagen": [
+      "Voyager radio receiver",
+      "Voyager high gain antenna",
+      "Voyager 2 spacecraft"
+     ]
+    },
+    {
+     "texto": "Desde entonces se comunica con un receptor de reserva, que además tiene sus propias manías.",
+     "imagen": [
+      "Voyager high gain antenna",
+      "Voyager 2 spacecraft",
+      "Voyager antenna"
+     ]
+    },
+    {
+     "texto": "Los ingenieros aprendieron a convivir con esos fallos, algo que harían muchas veces en las décadas siguientes.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Jet Propulsion Laboratory"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Hacia Júpiter",
-   "imagen": [
-    "jupiter",
-    "jupiter planet"
-   ],
    "frases": [
-    "El viaje hasta Júpiter duró menos de dos años.",
-    "La Voyager 1 pasó por su punto más cercano en marzo de 1979, y la Voyager 2 en julio de ese mismo año.",
-    "Júpiter es el planeta más grande del sistema solar: dentro cabrían más de mil Tierras.",
-    "Y lo que las sondas vieron allí cambió lo que sabíamos de él."
+    {
+     "texto": "El viaje hasta Júpiter duró menos de dos años.",
+     "imagen": [
+      "Jupiter Voyager 1",
+      "Voyager 1 approaching Jupiter",
+      "Jupiter approach Voyager"
+     ]
+    },
+    {
+     "texto": "La Voyager 1 pasó por su punto más cercano en marzo de 1979, y la Voyager 2 en julio de ese mismo año.",
+     "imagen": [
+      "Jupiter Voyager 2",
+      "Voyager 1 Jupiter",
+      "Voyager 2 Jupiter"
+     ]
+    },
+    {
+     "texto": "Júpiter es el planeta más grande del sistema solar: dentro cabrían más de mil Tierras.",
+     "imagen": [
+      "Jupiter Earth size comparison",
+      "Jupiter Earth comparison",
+      "Jupiter full disk"
+     ]
+    },
+    {
+     "texto": "Y lo que las sondas vieron allí cambió lo que sabíamos de él.",
+     "imagen": [
+      "Jupiter Voyager",
+      "Jupiter clouds Voyager",
+      "Jupiter Voyager 1"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Fotos en color",
-   "imagen": [
-    "jupiter",
-    "jupiter clouds"
-   ],
    "frases": [
-    "Las cámaras de las Voyager hacían fotos en blanco y negro con distintos filtros de color.",
-    "Al juntar esas fotos en la Tierra se obtenían las imágenes en color.",
-    "Así nacieron algunas de las fotos de Júpiter más famosas de la historia."
+    {
+     "texto": "Las cámaras de las Voyager hacían fotos en blanco y negro con distintos filtros de color.",
+     "imagen": [
+      "Voyager narrow angle camera",
+      "Voyager camera filters",
+      "Voyager scan platform"
+     ]
+    },
+    {
+     "texto": "Al juntar esas fotos en la Tierra se obtenían las imágenes en color.",
+     "imagen": [
+      "Jupiter color composite",
+      "Jupiter Voyager color",
+      "Jupiter Voyager 1"
+     ]
+    },
+    {
+     "texto": "Así nacieron algunas de las fotos de Júpiter más famosas de la historia.",
+     "imagen": [
+      "Jupiter Voyager 1",
+      "Jupiter Voyager 2",
+      "Jupiter full disk Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La Gran Mancha Roja",
-   "imagen": [
-    "great red spot",
-    "jupiter great red spot"
-   ],
    "frases": [
-    "Las cámaras grabaron de cerca la Gran Mancha Roja, una tormenta gigantesca más grande que la Tierra.",
-    "Al juntar muchas fotos seguidas, se pudo ver cómo giraba y cómo se movían las nubes a su alrededor.",
-    "También se vieron bandas de nubes, remolinos y corrientes que se cruzaban.",
-    "La atmósfera de Júpiter resultó ser mucho más movida y compleja de lo que se pensaba."
+    {
+     "texto": "Las cámaras grabaron de cerca la Gran Mancha Roja, una tormenta gigantesca más grande que la Tierra.",
+     "imagen": [
+      "Great Red Spot Voyager",
+      "Jupiter Great Red Spot",
+      "Great Red Spot"
+     ]
+    },
+    {
+     "texto": "Al juntar muchas fotos seguidas, se pudo ver cómo giraba y cómo se movían las nubes a su alrededor.",
+     "imagen": [
+      "Great Red Spot animation",
+      "Jupiter rotation Voyager",
+      "Great Red Spot Voyager"
+     ]
+    },
+    {
+     "texto": "También se vieron bandas de nubes, remolinos y corrientes que se cruzaban.",
+     "imagen": [
+      "Jupiter clouds Voyager",
+      "Jupiter belts",
+      "Jupiter atmosphere Voyager"
+     ]
+    },
+    {
+     "texto": "La atmósfera de Júpiter resultó ser mucho más movida y compleja de lo que se pensaba.",
+     "imagen": [
+      "Jupiter atmosphere Voyager",
+      "Jupiter turbulence",
+      "Jupiter clouds Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un anillo en Júpiter",
-   "imagen": [
-    "jupiter rings",
-    "jupiter ring"
-   ],
    "frases": [
-    "Hasta entonces se creía que solo Saturno tenía anillos.",
-    "Pero la Voyager 1 descubrió que Júpiter también tiene un anillo, muy fino y oscuro.",
-    "Es tan tenue que desde la Tierra no se había podido ver.",
-    "Hoy sabemos que los cuatro planetas gigantes tienen anillos, aunque los de Saturno son los más espectaculares."
+    {
+     "texto": "Hasta entonces se creía que solo Saturno tenía anillos.",
+     "imagen": [
+      "Saturn rings Voyager",
+      "Saturn Voyager",
+      "Saturn rings"
+     ]
+    },
+    {
+     "texto": "Pero la Voyager 1 descubrió que Júpiter también tiene un anillo, muy fino y oscuro.",
+     "imagen": [
+      "Jupiter ring Voyager",
+      "Jupiter rings",
+      "Jupiter ring system"
+     ]
+    },
+    {
+     "texto": "Es tan tenue que desde la Tierra no se había podido ver.",
+     "imagen": [
+      "Jupiter ring system",
+      "Jupiter rings diagram",
+      "Jupiter ring Voyager"
+     ]
+    },
+    {
+     "texto": "Hoy sabemos que los cuatro planetas gigantes tienen anillos, aunque los de Saturno son los más espectaculares.",
+     "imagen": [
+      "Saturn rings Voyager",
+      "Saturn Voyager 2",
+      "Saturn rings"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Io, la luna volcánica",
-   "imagen": [
-    "io moon",
-    "io jupiter"
-   ],
    "frases": [
-    "La gran sorpresa de Júpiter fue una de sus lunas, Io.",
-    "Al estudiar una foto, la ingeniera Linda Morabito vio una especie de nube saliendo del borde de la luna.",
-    "Era el penacho de un volcán en plena erupción.",
-    "Por primera vez se veían volcanes activos en un mundo distinto de la Tierra."
+    {
+     "texto": "La gran sorpresa de Júpiter fue una de sus lunas, Io.",
+     "imagen": [
+      "Pele volcano Voyager",
+      "Loki Patera",
+      "Io surface Voyager"
+     ]
+    },
+    {
+     "texto": "Al estudiar una foto, la ingeniera Linda Morabito vio una especie de nube saliendo del borde de la luna.",
+     "imagen": [
+      "Io limb plume",
+      "volcanic plume Io",
+      "Io plume Voyager"
+     ]
+    },
+    {
+     "texto": "Era el penacho de un volcán en plena erupción.",
+     "imagen": [
+      "Io plume Voyager",
+      "Io volcanic plume",
+      "Pele plume"
+     ]
+    },
+    {
+     "texto": "Por primera vez se veían volcanes activos en un mundo distinto de la Tierra.",
+     "imagen": [
+      "Io volcanic plume",
+      "Pele volcano",
+      "Loki Patera"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Por qué Io tiene volcanes",
-   "imagen": [
-    "io volcano",
-    "io moon"
-   ],
    "frases": [
-    "Io es más o menos del tamaño de nuestra Luna, así que debería estar fría y apagada.",
-    "Pero la enorme gravedad de Júpiter, y la de otras lunas vecinas, la estiran y la aprietan sin parar.",
-    "Ese estiramiento calienta su interior, como cuando doblas un alambre una y otra vez y se calienta.",
-    "Hoy se considera el lugar con más actividad volcánica de todo el sistema solar."
+    {
+     "texto": "Io es más o menos del tamaño de nuestra Luna, así que debería estar fría y apagada.",
+     "imagen": [
+      "Galilean satellites comparison",
+      "Galilean moons comparison",
+      "Galilean moons"
+     ]
+    },
+    {
+     "texto": "Pero la enorme gravedad de Júpiter, y la de otras lunas vecinas, la estiran y la aprietan sin parar.",
+     "imagen": [
+      "Jupiter Europa Voyager",
+      "Galilean moons",
+      "Galilean satellites"
+     ]
+    },
+    {
+     "texto": "Ese estiramiento calienta su interior, como cuando doblas un alambre una y otra vez y se calienta.",
+     "imagen": [
+      "tidal heating diagram",
+      "Io tidal heating",
+      "Io plume Voyager"
+     ]
+    },
+    {
+     "texto": "Hoy se considera el lugar con más actividad volcánica de todo el sistema solar.",
+     "imagen": [
+      "Tvashtar volcano",
+      "Loki Patera",
+      "Pele volcano"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Europa, la luna de hielo",
-   "imagen": [
-    "europa moon",
-    "europa jupiter"
-   ],
    "frases": [
-    "Otra luna, Europa, apareció cubierta de hielo y cruzada por largas grietas.",
-    "Su superficie era muy lisa, con muy pocos cráteres, señal de que es joven y cambia con el tiempo.",
-    "Más tarde, otras misiones apoyaron la idea de que bajo ese hielo hay un océano de agua líquida.",
-    "Por eso Europa es hoy uno de los lugares más interesantes para buscar condiciones parecidas a las de la vida."
+    {
+     "texto": "Otra luna, Europa, apareció cubierta de hielo y cruzada por largas grietas.",
+     "imagen": [
+      "Europa Voyager",
+      "Europa Voyager 2",
+      "Europa moon Jupiter"
+     ]
+    },
+    {
+     "texto": "Su superficie era muy lisa, con muy pocos cráteres, señal de que es joven y cambia con el tiempo.",
+     "imagen": [
+      "Europa surface Voyager",
+      "Europa cracks",
+      "Europa lineae"
+     ]
+    },
+    {
+     "texto": "Más tarde, otras misiones apoyaron la idea de que bajo ese hielo hay un océano de agua líquida.",
+     "imagen": [
+      "Europa ocean diagram",
+      "Europa interior",
+      "Europa Galileo"
+     ]
+    },
+    {
+     "texto": "Por eso Europa es hoy uno de los lugares más interesantes para buscar condiciones parecidas a las de la vida.",
+     "imagen": [
+      "Europa Galileo",
+      "Europa moon",
+      "Europa surface"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Ganímedes y Calisto",
-   "imagen": [
-    "ganymede moon",
-    "callisto moon"
-   ],
    "frases": [
-    "Las sondas también fotografiaron las otras dos grandes lunas de Júpiter, Ganímedes y Calisto.",
-    "Ganímedes es la luna más grande del sistema solar, mayor incluso que Mercurio.",
-    "Calisto, en cambio, está llena de cráteres, como una superficie muy antigua."
+    {
+     "texto": "Las sondas también fotografiaron las otras dos grandes lunas de Júpiter, Ganímedes y Calisto.",
+     "imagen": [
+      "Ganymede Voyager",
+      "Callisto Voyager",
+      "Galilean moons"
+     ]
+    },
+    {
+     "texto": "Ganímedes es la luna más grande del sistema solar, mayor incluso que Mercurio.",
+     "imagen": [
+      "Ganymede Mercury comparison",
+      "Ganymede moon",
+      "Ganymede Voyager"
+     ]
+    },
+    {
+     "texto": "Calisto, en cambio, está llena de cráteres, como una superficie muy antigua.",
+     "imagen": [
+      "Callisto Voyager",
+      "Callisto craters",
+      "Callisto moon"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Rumbo a Saturno",
-   "imagen": [
-    "saturn",
-    "saturn planet"
-   ],
    "frases": [
-    "Con el impulso de Júpiter, las dos naves siguieron hacia Saturno.",
-    "La Voyager 1 llegó en noviembre de 1980, y la Voyager 2 en agosto de 1981.",
-    "Saturno es el planeta de los anillos, y las sondas los vieron como nunca antes.",
-    "Lo que parecían unos pocos anillos anchos resultó ser algo mucho más complicado."
+    {
+     "texto": "Con el impulso de Júpiter, las dos naves siguieron hacia Saturno.",
+     "imagen": [
+      "Saturn Voyager",
+      "Voyager 1 Saturn",
+      "Saturn approach Voyager"
+     ]
+    },
+    {
+     "texto": "La Voyager 1 llegó en noviembre de 1980, y la Voyager 2 en agosto de 1981.",
+     "imagen": [
+      "Saturn Voyager 1",
+      "Saturn Voyager 2",
+      "Voyager 2 Saturn"
+     ]
+    },
+    {
+     "texto": "Saturno es el planeta de los anillos, y las sondas los vieron como nunca antes.",
+     "imagen": [
+      "Saturn rings Voyager",
+      "Saturn Voyager 2",
+      "Saturn rings"
+     ]
+    },
+    {
+     "texto": "Lo que parecían unos pocos anillos anchos resultó ser algo mucho más complicado.",
+     "imagen": [
+      "Saturn ring structure",
+      "Saturn rings detail",
+      "Saturn rings Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los anillos de Saturno",
-   "imagen": [
-    "saturn rings",
-    "rings of saturn"
-   ],
    "frases": [
-    "De cerca, los anillos estaban formados por cientos y cientos de anillos más finos, como los surcos de un disco.",
-    "Están hechos de trozos de hielo y roca, desde granos de polvo hasta bloques del tamaño de una casa.",
-    "En algunas zonas aparecieron unas manchas oscuras con forma de radios de rueda, que nadie esperaba.",
-    "Y uno de los anillos exteriores, el anillo F, parecía trenzado."
+    {
+     "texto": "De cerca, los anillos estaban formados por cientos y cientos de anillos más finos, como los surcos de un disco.",
+     "imagen": [
+      "Saturn rings Voyager",
+      "Saturn ring structure",
+      "Saturn rings detail"
+     ]
+    },
+    {
+     "texto": "Están hechos de trozos de hielo y roca, desde granos de polvo hasta bloques del tamaño de una casa.",
+     "imagen": [
+      "Saturn ring particles",
+      "Saturn rings closeup",
+      "Saturn rings Voyager"
+     ]
+    },
+    {
+     "texto": "En algunas zonas aparecieron unas manchas oscuras con forma de radios de rueda, que nadie esperaba.",
+     "imagen": [
+      "Saturn ring spokes",
+      "spokes Saturn rings",
+      "Saturn spokes Voyager"
+     ]
+    },
+    {
+     "texto": "Y uno de los anillos exteriores, el anillo F, parecía trenzado.",
+     "imagen": [
+      "Saturn F ring Voyager",
+      "braided F ring",
+      "F ring Saturn"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un planeta ligero",
-   "imagen": [
-    "saturn",
-    "saturn planet"
-   ],
    "frases": [
-    "Saturno es enorme, pero está hecho sobre todo de hidrógeno y helio.",
-    "Su densidad media es tan baja que es menor que la del agua.",
-    "Las Voyager estudiaron también sus nubes, sus vientos y su campo magnético."
+    {
+     "texto": "Saturno es enorme, pero está hecho sobre todo de hidrógeno y helio.",
+     "imagen": [
+      "Saturn Voyager 2",
+      "Saturn Voyager",
+      "Saturn planet"
+     ]
+    },
+    {
+     "texto": "Su densidad media es tan baja que es menor que la del agua.",
+     "imagen": [
+      "Saturn interior diagram",
+      "Saturn interior",
+      "Saturn Voyager"
+     ]
+    },
+    {
+     "texto": "Las Voyager estudiaron también sus nubes, sus vientos y su campo magnético.",
+     "imagen": [
+      "Saturn clouds Voyager",
+      "Saturn atmosphere Voyager",
+      "Saturn Voyager 1"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las lunas pastoras",
-   "imagen": [
-    "prometheus moon",
-    "pandora moon"
-   ],
    "frases": [
-    "Ese anillo trenzado tenía una explicación.",
-    "A cada lado del anillo F orbitan dos lunas pequeñas, Prometeo y Pandora.",
-    "Con su gravedad, mantienen las partículas del anillo en su sitio, como perros pastores con un rebaño.",
-    "Por eso se las llama lunas pastoras."
+    {
+     "texto": "Ese anillo trenzado tenía una explicación.",
+     "imagen": [
+      "Saturn F ring Voyager",
+      "F ring Saturn",
+      "braided F ring"
+     ]
+    },
+    {
+     "texto": "A cada lado del anillo F orbitan dos lunas pequeñas, Prometeo y Pandora.",
+     "imagen": [
+      "Prometheus Pandora F ring",
+      "Prometheus Saturn moon",
+      "Pandora Saturn moon"
+     ]
+    },
+    {
+     "texto": "Con su gravedad, mantienen las partículas del anillo en su sitio, como perros pastores con un rebaño.",
+     "imagen": [
+      "Prometheus F ring",
+      "Pandora F ring",
+      "Saturn F ring shepherd"
+     ]
+    },
+    {
+     "texto": "Por eso se las llama lunas pastoras.",
+     "imagen": [
+      "shepherd moons Saturn",
+      "Prometheus Pandora",
+      "Pandora Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Encélado",
-   "imagen": [
-    "enceladus moon",
-    "enceladus"
-   ],
    "frases": [
-    "Otra luna de Saturno, Encélado, apareció muy blanca y brillante.",
-    "Su superficie reflejaba casi toda la luz, como nieve recién caída.",
-    "Años después, la sonda Cassini descubrió que expulsa chorros de agua desde su polo sur."
+    {
+     "texto": "Otra luna de Saturno, Encélado, apareció muy blanca y brillante.",
+     "imagen": [
+      "Enceladus Voyager",
+      "Enceladus Voyager 2",
+      "Enceladus moon"
+     ]
+    },
+    {
+     "texto": "Su superficie reflejaba casi toda la luz, como nieve recién caída.",
+     "imagen": [
+      "Enceladus surface",
+      "Enceladus Voyager",
+      "Enceladus moon"
+     ]
+    },
+    {
+     "texto": "Años después, la sonda Cassini descubrió que expulsa chorros de agua desde su polo sur.",
+     "imagen": [
+      "Enceladus plumes Cassini",
+      "Enceladus plumes",
+      "Enceladus geysers"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Titán, una decisión difícil",
-   "imagen": [
-    "titan moon",
-    "titan saturn"
-   ],
    "frases": [
-    "Saturno tiene una luna enorme, Titán, más grande que el planeta Mercurio.",
-    "Los científicos querían verla de cerca a toda costa, porque se sabía que tenía atmósfera.",
-    "Pero para acercarse a Titán, la Voyager 1 tenía que pasar por debajo de Saturno.",
-    "Esa maniobra la lanzaría fuera del plano de los planetas, y ya no podría visitar ninguno más."
+    {
+     "texto": "Saturno tiene una luna enorme, Titán, más grande que el planeta Mercurio.",
+     "imagen": [
+      "Titan Voyager",
+      "Titan Saturn moon",
+      "Titan Mercury comparison"
+     ]
+    },
+    {
+     "texto": "Los científicos querían verla de cerca a toda costa, porque se sabía que tenía atmósfera.",
+     "imagen": [
+      "Titan atmosphere Voyager",
+      "Titan Voyager 1",
+      "Titan haze"
+     ]
+    },
+    {
+     "texto": "Pero para acercarse a Titán, la Voyager 1 tenía que pasar por debajo de Saturno.",
+     "imagen": [
+      "Voyager 1 Saturn trajectory",
+      "Voyager 1 Titan flyby",
+      "Voyager trajectory"
+     ]
+    },
+    {
+     "texto": "Esa maniobra la lanzaría fuera del plano de los planetas, y ya no podría visitar ninguno más.",
+     "imagen": [
+      "Voyager 1 trajectory",
+      "Voyager trajectories",
+      "Voyager path solar system"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lo que se vio en Titán",
-   "imagen": [
-    "titan atmosphere",
-    "titan haze"
-   ],
    "frases": [
-    "La Voyager 1 se acercó a Titán en noviembre de 1980.",
-    "Descubrió que su atmósfera es muy densa y está formada sobre todo por nitrógeno, como la nuestra.",
-    "Pero una neblina anaranjada impedía ver la superficie.",
-    "Habría que esperar hasta 2005, con la sonda Huygens, para ver por fin el suelo de Titán."
+    {
+     "texto": "La Voyager 1 se acercó a Titán en noviembre de 1980.",
+     "imagen": [
+      "Titan Voyager 1",
+      "Titan Voyager",
+      "Titan moon"
+     ]
+    },
+    {
+     "texto": "Descubrió que su atmósfera es muy densa y está formada sobre todo por nitrógeno, como la nuestra.",
+     "imagen": [
+      "Titan atmosphere",
+      "Titan atmosphere Voyager",
+      "Titan haze layers"
+     ]
+    },
+    {
+     "texto": "Pero una neblina anaranjada impedía ver la superficie.",
+     "imagen": [
+      "Titan haze",
+      "Titan orange haze",
+      "Titan Voyager"
+     ]
+    },
+    {
+     "texto": "Habría que esperar hasta 2005, con la sonda Huygens, para ver por fin el suelo de Titán.",
+     "imagen": [
+      "Huygens Titan surface",
+      "Huygens landing site",
+      "Huygens probe"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un mundo con química",
-   "imagen": [
-    "titan moon",
-    "titan haze"
-   ],
    "frases": [
-    "En esa neblina de Titán hay metano y otras sustancias con carbono.",
-    "Por eso a muchos científicos les recordó a cómo pudo ser la Tierra muy primitiva.",
-    "Hoy se sabe que Titán tiene lagos y mares, pero no de agua, sino de metano y etano."
+    {
+     "texto": "En esa neblina de Titán hay metano y otras sustancias con carbono.",
+     "imagen": [
+      "Titan haze layers",
+      "Titan haze",
+      "Titan atmosphere"
+     ]
+    },
+    {
+     "texto": "Por eso a muchos científicos les recordó a cómo pudo ser la Tierra muy primitiva.",
+     "imagen": [
+      "Titan atmosphere",
+      "Titan Cassini",
+      "Titan haze"
+     ]
+    },
+    {
+     "texto": "Hoy se sabe que Titán tiene lagos y mares, pero no de agua, sino de metano y etano.",
+     "imagen": [
+      "Titan lakes",
+      "Titan seas",
+      "Titan Kraken Mare"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La Voyager 1 se despide",
-   "imagen": [
-    "voyager 1",
-    "voyager spacecraft"
-   ],
    "frases": [
-    "Después de Titán, la Voyager 1 salió disparada hacia arriba, lejos del plano de los planetas.",
-    "Su misión planetaria había terminado.",
-    "Desde entonces viaja hacia las afueras del sistema solar, a unos diecisiete kilómetros por segundo.",
-    "Es decir, más de sesenta mil kilómetros por hora."
+    {
+     "texto": "Después de Titán, la Voyager 1 salió disparada hacia arriba, lejos del plano de los planetas.",
+     "imagen": [
+      "Voyager 1 trajectory",
+      "Voyager trajectories",
+      "Voyager path solar system"
+     ]
+    },
+    {
+     "texto": "Su misión planetaria había terminado.",
+     "imagen": [
+      "Voyager 1 spacecraft",
+      "Voyager 1 artist",
+      "Voyager spacecraft"
+     ]
+    },
+    {
+     "texto": "Desde entonces viaja hacia las afueras del sistema solar, a unos diecisiete kilómetros por segundo.",
+     "imagen": [
+      "Voyager 1 trajectory",
+      "Voyager 1 position",
+      "Voyager spacecraft space"
+     ]
+    },
+    {
+     "texto": "Es decir, más de sesenta mil kilómetros por hora.",
+     "imagen": [
+      "Voyager 1 spacecraft",
+      "Voyager spacecraft space",
+      "Voyager artist concept"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La Voyager 2 sigue",
-   "imagen": [
-    "voyager 2",
-    "uranus"
-   ],
    "frases": [
-    "La Voyager 2, en cambio, no tuvo que pasar por Titán.",
-    "Gracias a la alineación de los planetas, pudo usar Saturno para lanzarse hacia Urano.",
-    "La NASA aprobó continuar la misión, y los ingenieros prepararon la nave para un viaje mucho más largo.",
-    "Nadie había llegado nunca tan lejos."
+    {
+     "texto": "La Voyager 2, en cambio, no tuvo que pasar por Titán.",
+     "imagen": [
+      "Voyager 2 trajectory",
+      "Voyager 2 spacecraft",
+      "Voyager 2 Saturn"
+     ]
+    },
+    {
+     "texto": "Gracias a la alineación de los planetas, pudo usar Saturno para lanzarse hacia Urano.",
+     "imagen": [
+      "Grand Tour trajectory",
+      "Voyager trajectories",
+      "Voyager 2 trajectory"
+     ]
+    },
+    {
+     "texto": "La NASA aprobó continuar la misión, y los ingenieros prepararon la nave para un viaje mucho más largo.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Voyager 2 spacecraft"
+     ]
+    },
+    {
+     "texto": "Nadie había llegado nunca tan lejos.",
+     "imagen": [
+      "Voyager 2 Uranus",
+      "Uranus Voyager 2",
+      "Voyager 2 spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Hacia Urano",
-   "imagen": [
-    "uranus",
-    "uranus planet"
-   ],
    "frases": [
-    "La Voyager 2 llegó a Urano en enero de 1986, casi nueve años después de despegar.",
-    "Sigue siendo la única nave que ha visitado este planeta.",
-    "A esa distancia, la luz del Sol es muy débil, y las fotos necesitaban mucho tiempo de exposición.",
-    "Los ingenieros tuvieron que cambiar a distancia los programas de la sonda para que las imágenes no salieran movidas."
+    {
+     "texto": "La Voyager 2 llegó a Urano en enero de 1986, casi nueve años después de despegar.",
+     "imagen": [
+      "Uranus Voyager 2",
+      "Uranus Voyager",
+      "Uranus 1986"
+     ]
+    },
+    {
+     "texto": "Sigue siendo la única nave que ha visitado este planeta.",
+     "imagen": [
+      "Uranus Voyager",
+      "Uranus true color",
+      "Uranus planet"
+     ]
+    },
+    {
+     "texto": "A esa distancia, la luz del Sol es muy débil, y las fotos necesitaban mucho tiempo de exposición.",
+     "imagen": [
+      "Uranus crescent Voyager",
+      "Uranus crescent",
+      "Uranus Voyager 2"
+     ]
+    },
+    {
+     "texto": "Los ingenieros tuvieron que cambiar a distancia los programas de la sonda para que las imágenes no salieran movidas.",
+     "imagen": [
+      "Voyager mission control",
+      "JPL mission control",
+      "Miranda Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un planeta tranquilo",
-   "imagen": [
-    "uranus",
-    "uranus planet"
-   ],
    "frases": [
-    "En las fotos, Urano parecía una bola azul verdosa, casi sin detalles.",
-    "Su color se debe al metano de su atmósfera, que absorbe la luz roja.",
-    "Pero los instrumentos encontraron mucho más de lo que mostraban las cámaras."
+    {
+     "texto": "En las fotos, Urano parecía una bola azul verdosa, casi sin detalles.",
+     "imagen": [
+      "Uranus Voyager",
+      "Uranus true color",
+      "Uranus Voyager 2"
+     ]
+    },
+    {
+     "texto": "Su color se debe al metano de su atmósfera, que absorbe la luz roja.",
+     "imagen": [
+      "Uranus atmosphere",
+      "Uranus Voyager 2",
+      "Uranus true color"
+     ]
+    },
+    {
+     "texto": "Pero los instrumentos encontraron mucho más de lo que mostraban las cámaras.",
+     "imagen": [
+      "Uranus magnetosphere",
+      "Uranus magnetic field",
+      "Uranus Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un planeta tumbado",
-   "imagen": [
-    "uranus",
-    "uranus rings"
-   ],
    "frases": [
-    "Urano tiene algo único: gira tumbado de lado.",
-    "Su eje está tan inclinado que, durante parte de su órbita, uno de sus polos apunta casi directamente al Sol.",
-    "Se cree que un gran choque en el pasado lejano pudo inclinarlo así, aunque no se sabe con certeza.",
-    "La Voyager 2 estudió su campo magnético, que también resultó estar muy torcido."
+    {
+     "texto": "Urano tiene algo único: gira tumbado de lado.",
+     "imagen": [
+      "Uranus axial tilt",
+      "Uranus tilt",
+      "Uranus rings Voyager"
+     ]
+    },
+    {
+     "texto": "Su eje está tan inclinado que, durante parte de su órbita, uno de sus polos apunta casi directamente al Sol.",
+     "imagen": [
+      "Uranus seasons",
+      "Uranus orbit diagram",
+      "Uranus axial tilt"
+     ]
+    },
+    {
+     "texto": "Se cree que un gran choque en el pasado lejano pudo inclinarlo así, aunque no se sabe con certeza.",
+     "imagen": [
+      "Uranus axial tilt",
+      "Uranus tilt",
+      "Uranus rings"
+     ]
+    },
+    {
+     "texto": "La Voyager 2 estudió su campo magnético, que también resultó estar muy torcido.",
+     "imagen": [
+      "Uranus magnetosphere",
+      "Uranus magnetic field",
+      "Uranus magnetic"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las lunas de Urano",
-   "imagen": [
-    "miranda moon",
-    "miranda uranus"
-   ],
    "frases": [
-    "La sonda descubrió varias lunas nuevas alrededor de Urano.",
-    "Y fotografió de cerca una de las más extrañas del sistema solar: Miranda.",
-    "Su superficie parece un rompecabezas, con zonas muy distintas pegadas unas a otras.",
-    "Tiene acantilados enormes, entre los más altos que se conocen."
+    {
+     "texto": "La sonda descubrió varias lunas nuevas alrededor de Urano.",
+     "imagen": [
+      "Uranus moons",
+      "Puck Voyager",
+      "Uranus moons Voyager"
+     ]
+    },
+    {
+     "texto": "Y fotografió de cerca una de las más extrañas del sistema solar: Miranda.",
+     "imagen": [
+      "Miranda Voyager",
+      "Miranda Voyager 2",
+      "Miranda moon"
+     ]
+    },
+    {
+     "texto": "Su superficie parece un rompecabezas, con zonas muy distintas pegadas unas a otras.",
+     "imagen": [
+      "Miranda surface",
+      "Miranda Voyager",
+      "Miranda coronae"
+     ]
+    },
+    {
+     "texto": "Tiene acantilados enormes, entre los más altos que se conocen.",
+     "imagen": [
+      "Verona Rupes",
+      "Miranda cliff",
+      "Miranda Verona"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los anillos de Urano",
-   "imagen": [
-    "uranus rings",
-    "uranus"
-   ],
    "frases": [
-    "Los anillos de Urano ya se habían descubierto desde la Tierra en 1977.",
-    "La Voyager 2 los fotografió de cerca y encontró alguno más.",
-    "Son estrechos y oscuros, muy distintos de los de Saturno."
+    {
+     "texto": "Los anillos de Urano ya se habían descubierto desde la Tierra en 1977.",
+     "imagen": [
+      "Uranus rings",
+      "Uranus rings Voyager",
+      "Uranus ring system"
+     ]
+    },
+    {
+     "texto": "La Voyager 2 los fotografió de cerca y encontró alguno más.",
+     "imagen": [
+      "Uranus rings Voyager",
+      "Uranus ring system",
+      "Uranus rings"
+     ]
+    },
+    {
+     "texto": "Son estrechos y oscuros, muy distintos de los de Saturno.",
+     "imagen": [
+      "Uranus ring system",
+      "Epsilon ring Uranus",
+      "Uranus rings Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Hacia Neptuno",
-   "imagen": [
-    "neptune",
-    "neptune planet"
-   ],
    "frases": [
-    "Después de Urano, todavía quedaba un último planeta: Neptuno.",
-    "La Voyager 2 llegó en agosto de 1989, doce años después de salir de la Tierra.",
-    "También es la única nave que lo ha visitado.",
-    "Las fotos mostraron un planeta de un azul intenso, con nubes blancas muy altas."
+    {
+     "texto": "Después de Urano, todavía quedaba un último planeta: Neptuno.",
+     "imagen": [
+      "Neptune Voyager",
+      "Neptune Voyager 2",
+      "Neptune full disk"
+     ]
+    },
+    {
+     "texto": "La Voyager 2 llegó en agosto de 1989, doce años después de salir de la Tierra.",
+     "imagen": [
+      "Voyager 2 Neptune",
+      "Neptune Voyager 2",
+      "Neptune approach Voyager"
+     ]
+    },
+    {
+     "texto": "También es la única nave que lo ha visitado.",
+     "imagen": [
+      "Neptune Voyager",
+      "Neptune full disk",
+      "Neptune 1989"
+     ]
+    },
+    {
+     "texto": "Las fotos mostraron un planeta de un azul intenso, con nubes blancas muy altas.",
+     "imagen": [
+      "Neptune clouds Voyager",
+      "Neptune clouds",
+      "Neptune Voyager 2"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un planeta descubierto con cálculos",
-   "imagen": [
-    "neptune",
-    "urbain le verrier"
-   ],
    "frases": [
-    "Neptuno es el único planeta que se encontró primero con matemáticas.",
-    "En el siglo diecinueve se calculó dónde debía estar, por cómo tiraba de Urano.",
-    "Y en 1846 se observó por fin, muy cerca del lugar previsto."
+    {
+     "texto": "Neptuno es el único planeta que se encontró primero con matemáticas.",
+     "imagen": [
+      "Neptune Voyager",
+      "Neptune full disk",
+      "Neptune discovery"
+     ]
+    },
+    {
+     "texto": "En el siglo diecinueve se calculó dónde debía estar, por cómo tiraba de Urano.",
+     "imagen": [
+      "Uranus Neptune orbits",
+      "Uranus Voyager",
+      "Neptune discovery"
+     ]
+    },
+    {
+     "texto": "Y en 1846 se observó por fin, muy cerca del lugar previsto.",
+     "imagen": [
+      "Neptune discovery",
+      "Neptune 1846",
+      "Berlin Observatory"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Vientos de récord",
-   "imagen": [
-    "neptune great dark spot",
-    "neptune clouds"
-   ],
    "frases": [
-    "En Neptuno se vio una gran mancha oscura, una tormenta del tamaño de la Tierra.",
-    "Y se midieron los vientos más rápidos del sistema solar, de más de dos mil kilómetros por hora.",
-    "Es sorprendente, porque Neptuno está tan lejos que recibe muy poca energía del Sol.",
-    "Todavía se estudia de dónde saca la fuerza para esos vientos."
+    {
+     "texto": "En Neptuno se vio una gran mancha oscura, una tormenta del tamaño de la Tierra.",
+     "imagen": [
+      "Great Dark Spot",
+      "Neptune Great Dark Spot",
+      "Neptune dark spot"
+     ]
+    },
+    {
+     "texto": "Y se midieron los vientos más rápidos del sistema solar, de más de dos mil kilómetros por hora.",
+     "imagen": [
+      "Neptune clouds Voyager",
+      "Neptune clouds",
+      "Neptune Scooter"
+     ]
+    },
+    {
+     "texto": "Es sorprendente, porque Neptuno está tan lejos que recibe muy poca energía del Sol.",
+     "imagen": [
+      "Neptune Voyager",
+      "Neptune Voyager 2",
+      "Neptune full disk"
+     ]
+    },
+    {
+     "texto": "Todavía se estudia de dónde saca la fuerza para esos vientos.",
+     "imagen": [
+      "Neptune atmosphere",
+      "Neptune clouds Voyager",
+      "Great Dark Spot"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Tritón y sus géiseres",
-   "imagen": [
-    "triton moon",
-    "triton neptune"
-   ],
    "frases": [
-    "La última gran visita fue a Tritón, la mayor luna de Neptuno.",
-    "Es uno de los lugares más fríos que se han medido en el sistema solar, a unos doscientos treinta y cinco grados bajo cero.",
-    "Aun así, la sonda vio unas columnas oscuras que salían de su superficie, como géiseres.",
-    "Tritón además gira alrededor de Neptuno en sentido contrario, lo que hace pensar que pudo ser capturado."
+    {
+     "texto": "La última gran visita fue a Tritón, la mayor luna de Neptuno.",
+     "imagen": [
+      "Triton Voyager",
+      "Triton Voyager 2",
+      "Triton moon"
+     ]
+    },
+    {
+     "texto": "Es uno de los lugares más fríos que se han medido en el sistema solar, a unos doscientos treinta y cinco grados bajo cero.",
+     "imagen": [
+      "Triton surface",
+      "Triton Voyager",
+      "Triton south pole"
+     ]
+    },
+    {
+     "texto": "Aun así, la sonda vio unas columnas oscuras que salían de su superficie, como géiseres.",
+     "imagen": [
+      "Triton geysers",
+      "Triton plumes",
+      "Triton south polar"
+     ]
+    },
+    {
+     "texto": "Tritón además gira alrededor de Neptuno en sentido contrario, lo que hace pensar que pudo ser capturado.",
+     "imagen": [
+      "Triton orbit",
+      "Triton Neptune",
+      "Neptune Triton Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Fin del gran recorrido",
-   "imagen": [
-    "neptune",
-    "voyager 2"
-   ],
    "frases": [
-    "Con Neptuno terminó el gran viaje por los planetas.",
-    "En doce años, las dos Voyager habían visitado cuatro planetas gigantes y decenas de lunas.",
-    "Habían descubierto anillos, volcanes, lunas nuevas y tormentas gigantes.",
-    "Pero su historia no había terminado: empezaba una segunda misión."
+    {
+     "texto": "Con Neptuno terminó el gran viaje por los planetas.",
+     "imagen": [
+      "Neptune crescent",
+      "Neptune Triton crescent",
+      "Neptune Voyager 2"
+     ]
+    },
+    {
+     "texto": "En doce años, las dos Voyager habían visitado cuatro planetas gigantes y decenas de lunas.",
+     "imagen": [
+      "Voyager planets montage",
+      "outer planets montage",
+      "Jupiter Saturn Uranus Neptune"
+     ]
+    },
+    {
+     "texto": "Habían descubierto anillos, volcanes, lunas nuevas y tormentas gigantes.",
+     "imagen": [
+      "Io plume Voyager",
+      "Great Red Spot Voyager",
+      "Saturn rings Voyager"
+     ]
+    },
+    {
+     "texto": "Pero su historia no había terminado: empezaba una segunda misión.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Voyager artist concept",
+      "Voyager spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un vistazo atrás",
-   "imagen": [
-    "solar system",
-    "planets"
-   ],
    "frases": [
-    "Para hacernos una idea, la Voyager 2 tardó doce años en llegar a Neptuno.",
-    "En ese tiempo recorrió miles de millones de kilómetros sin ningún tipo de reparación.",
-    "Todo funcionó a distancia, con órdenes enviadas desde la Tierra."
+    {
+     "texto": "Para hacernos una idea, la Voyager 2 tardó doce años en llegar a Neptuno.",
+     "imagen": [
+      "Voyager 2 trajectory",
+      "Voyager 2 Neptune",
+      "Voyager trajectory"
+     ]
+    },
+    {
+     "texto": "En ese tiempo recorrió miles de millones de kilómetros sin ningún tipo de reparación.",
+     "imagen": [
+      "Voyager 2 spacecraft",
+      "Voyager spacecraft",
+      "Voyager artist concept"
+     ]
+    },
+    {
+     "texto": "Todo funcionó a distancia, con órdenes enviadas desde la Tierra.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Deep Space Network antenna"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El disco de oro",
-   "imagen": [
-    "voyager golden record",
-    "golden record"
-   ],
    "frases": [
-    "Antes de seguir, hay que hablar de algo muy especial que llevan las dos sondas.",
-    "Cada una tiene, sujeto a su costado, un disco de cobre bañado en oro.",
-    "Es un mensaje por si algún día alguien, en algún lugar, encuentra la nave.",
-    "La idea fue de un grupo dirigido por el astrónomo Carl Sagan."
+    {
+     "texto": "Antes de seguir, hay que hablar de algo muy especial que llevan las dos sondas.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Golden Record",
+      "Voyager spacecraft model"
+     ]
+    },
+    {
+     "texto": "Cada una tiene, sujeto a su costado, un disco de cobre bañado en oro.",
+     "imagen": [
+      "Golden Record mounted",
+      "Golden Record Voyager spacecraft",
+      "Voyager Golden Record"
+     ]
+    },
+    {
+     "texto": "Es un mensaje por si algún día alguien, en algún lugar, encuentra la nave.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Golden Record cover",
+      "Golden Record"
+     ]
+    },
+    {
+     "texto": "La idea fue de un grupo dirigido por el astrónomo Carl Sagan.",
+     "imagen": [
+      "Golden Record",
+      "Golden Record cover",
+      "Voyager Golden Record"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Qué hay en el disco",
-   "imagen": [
-    "voyager golden record",
-    "golden record cover"
-   ],
    "frases": [
-    "El disco guarda más de cien imágenes codificadas sobre la Tierra y la vida en ella.",
-    "También tiene saludos en cincuenta y cinco idiomas, sonidos de la naturaleza y unos noventa minutos de música.",
-    "Hay música de muchas culturas: desde Bach y Beethoven hasta canciones populares de distintos países y un rock and roll de Chuck Berry.",
-    "Hay también sonidos de la vida diaria, como pasos, risas, el viento o el latido de un corazón."
+    {
+     "texto": "El disco guarda más de cien imágenes codificadas sobre la Tierra y la vida en ella.",
+     "imagen": [
+      "Golden Record images",
+      "Voyager Golden Record",
+      "Golden Record"
+     ]
+    },
+    {
+     "texto": "También tiene saludos en cincuenta y cinco idiomas, sonidos de la naturaleza y unos noventa minutos de música.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Golden Record",
+      "Golden Record cover"
+     ]
+    },
+    {
+     "texto": "Hay música de muchas culturas: desde Bach y Beethoven hasta canciones populares de distintos países y un rock and roll de Chuck Berry.",
+     "imagen": [
+      "Golden Record",
+      "Golden Record cover",
+      "Voyager Golden Record"
+     ]
+    },
+    {
+     "texto": "Hay también sonidos de la vida diaria, como pasos, risas, el viento o el latido de un corazón.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Golden Record",
+      "Golden Record images"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las instrucciones",
-   "imagen": [
-    "voyager golden record cover",
-    "pulsar map"
-   ],
    "frases": [
-    "La tapa del disco lleva grabadas unas instrucciones con dibujos.",
-    "Explican cómo poner el disco y a qué velocidad.",
-    "Incluyen un mapa que sitúa al Sol respecto a unas estrellas especiales, los púlsares.",
-    "Es casi imposible que alguien lo encuentre, pero el disco dice mucho de quiénes somos y de cómo queremos que nos vean."
+    {
+     "texto": "La tapa del disco lleva grabadas unas instrucciones con dibujos.",
+     "imagen": [
+      "Golden Record cover",
+      "Voyager Golden Record cover",
+      "Golden Record"
+     ]
+    },
+    {
+     "texto": "Explican cómo poner el disco y a qué velocidad.",
+     "imagen": [
+      "Voyager Golden Record cover",
+      "Golden Record diagram",
+      "Golden Record cover"
+     ]
+    },
+    {
+     "texto": "Incluyen un mapa que sitúa al Sol respecto a unas estrellas especiales, los púlsares.",
+     "imagen": [
+      "pulsar map",
+      "pulsar map Golden Record",
+      "Pioneer plaque pulsar"
+     ]
+    },
+    {
+     "texto": "Es casi imposible que alguien lo encuentre, pero el disco dice mucho de quiénes somos y de cómo queremos que nos vean.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Golden Record",
+      "Golden Record cover"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un mensaje para el futuro",
-   "imagen": [
-    "voyager golden record",
-    "golden record"
-   ],
    "frases": [
-    "El disco también incluye un mensaje escrito del entonces presidente de Estados Unidos, Jimmy Carter.",
-    "Y saludos del secretario general de las Naciones Unidas de aquella época.",
-    "Es, a la vez, un mensaje para otras civilizaciones y una cápsula del tiempo para nosotros mismos."
+    {
+     "texto": "El disco también incluye un mensaje escrito del entonces presidente de Estados Unidos, Jimmy Carter.",
+     "imagen": [
+      "Golden Record",
+      "Golden Record cover",
+      "Voyager Golden Record"
+     ]
+    },
+    {
+     "texto": "Y saludos del secretario general de las Naciones Unidas de aquella época.",
+     "imagen": [
+      "United Nations headquarters",
+      "Voyager Golden Record",
+      "Golden Record"
+     ]
+    },
+    {
+     "texto": "Es, a la vez, un mensaje para otras civilizaciones y una cápsula del tiempo para nosotros mismos.",
+     "imagen": [
+      "Golden Record",
+      "Voyager Golden Record",
+      "Golden Record cover"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un punto azul pálido",
-   "imagen": [
-    "pale blue dot",
-    "earth from space"
-   ],
    "frases": [
-    "En febrero de 1990, la Voyager 1 estaba a unos seis mil millones de kilómetros de casa.",
-    "Carl Sagan propuso girar sus cámaras una última vez para fotografiar los planetas desde allí.",
-    "En una de esas fotos, la Tierra aparece como un puntito diminuto, más pequeño que un píxel, dentro de un rayo de luz.",
-    "Esa imagen se conoce como el punto azul pálido."
+    {
+     "texto": "En febrero de 1990, la Voyager 1 estaba a unos seis mil millones de kilómetros de casa.",
+     "imagen": [
+      "Voyager 1 spacecraft",
+      "Voyager 1 trajectory",
+      "Voyager spacecraft space"
+     ]
+    },
+    {
+     "texto": "Carl Sagan propuso girar sus cámaras una última vez para fotografiar los planetas desde allí.",
+     "imagen": [
+      "Family Portrait Voyager",
+      "Voyager narrow angle camera",
+      "Voyager scan platform"
+     ]
+    },
+    {
+     "texto": "En una de esas fotos, la Tierra aparece como un puntito diminuto, más pequeño que un píxel, dentro de un rayo de luz.",
+     "imagen": [
+      "Pale Blue Dot",
+      "Pale Blue Dot Voyager",
+      "Pale Blue Dot Earth"
+     ]
+    },
+    {
+     "texto": "Esa imagen se conoce como el punto azul pálido.",
+     "imagen": [
+      "Pale Blue Dot revisited",
+      "Pale Blue Dot Voyager",
+      "Pale Blue Dot"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lo que nos enseña la foto",
-   "imagen": [
-    "pale blue dot",
-    "carl sagan"
-   ],
    "frases": [
-    "Sagan escribió después que todo lo que conocemos, todas las personas que han vivido, están en ese puntito.",
-    "La foto no tenía un gran valor científico, pero sí un enorme valor humano.",
-    "Nos recuerda lo pequeños que somos y lo frágil que es nuestro planeta.",
-    "Poco después, las cámaras de la Voyager 1 se apagaron para siempre, para ahorrar energía."
+    {
+     "texto": "Sagan escribió después que todo lo que conocemos, todas las personas que han vivido, están en ese puntito.",
+     "imagen": [
+      "Pale Blue Dot",
+      "Pale Blue Dot revisited",
+      "Pale Blue Dot Earth"
+     ]
+    },
+    {
+     "texto": "La foto no tenía un gran valor científico, pero sí un enorme valor humano.",
+     "imagen": [
+      "Pale Blue Dot Voyager",
+      "Pale Blue Dot",
+      "Pale Blue Dot revisited"
+     ]
+    },
+    {
+     "texto": "Nos recuerda lo pequeños que somos y lo frágil que es nuestro planeta.",
+     "imagen": [
+      "Earth from space",
+      "Blue Marble",
+      "Pale Blue Dot"
+     ]
+    },
+    {
+     "texto": "Poco después, las cámaras de la Voyager 1 se apagaron para siempre, para ahorrar energía.",
+     "imagen": [
+      "Voyager narrow angle camera",
+      "Voyager scan platform",
+      "Voyager 1 spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El retrato de familia",
-   "imagen": [
-    "solar system",
-    "planets"
-   ],
    "frases": [
-    "Aquella foto de la Tierra fue parte de un retrato de familia del sistema solar.",
-    "La Voyager 1 tomó decenas de imágenes de varios planetas desde fuera.",
-    "Fue la primera vez que vimos nuestro vecindario desde tan lejos."
+    {
+     "texto": "Aquella foto de la Tierra fue parte de un retrato de familia del sistema solar.",
+     "imagen": [
+      "Family Portrait Voyager",
+      "Solar System Family Portrait",
+      "Voyager family portrait"
+     ]
+    },
+    {
+     "texto": "La Voyager 1 tomó decenas de imágenes de varios planetas desde fuera.",
+     "imagen": [
+      "Voyager family portrait",
+      "Solar System Family Portrait",
+      "Family Portrait Voyager"
+     ]
+    },
+    {
+     "texto": "Fue la primera vez que vimos nuestro vecindario desde tan lejos.",
+     "imagen": [
+      "Solar System Family Portrait",
+      "Family Portrait Voyager",
+      "Voyager family portrait"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La segunda misión",
-   "imagen": [
-    "heliosphere",
-    "solar wind"
-   ],
    "frases": [
-    "Desde 1990, la misión cambió de nombre y de objetivo: pasó a ser la Misión Interestelar Voyager.",
-    "El nuevo reto era llegar al borde de la región que domina el Sol.",
-    "Porque el Sol no solo da luz: también lanza sin parar un chorro de partículas, el viento solar.",
-    "Ese viento forma alrededor de los planetas una especie de burbuja gigante."
+    {
+     "texto": "Desde 1990, la misión cambió de nombre y de objetivo: pasó a ser la Misión Interestelar Voyager.",
+     "imagen": [
+      "Voyager Interstellar Mission",
+      "heliosphere Voyager",
+      "Voyager trajectory"
+     ]
+    },
+    {
+     "texto": "El nuevo reto era llegar al borde de la región que domina el Sol.",
+     "imagen": [
+      "heliosphere diagram",
+      "heliopause diagram",
+      "heliosphere Voyager"
+     ]
+    },
+    {
+     "texto": "Porque el Sol no solo da luz: también lanza sin parar un chorro de partículas, el viento solar.",
+     "imagen": [
+      "solar wind",
+      "solar wind diagram",
+      "Sun corona"
+     ]
+    },
+    {
+     "texto": "Ese viento forma alrededor de los planetas una especie de burbuja gigante.",
+     "imagen": [
+      "heliosphere Sun",
+      "heliosphere diagram",
+      "heliosphere bubble"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La burbuja del Sol",
-   "imagen": [
-    "heliosphere",
-    "heliopause"
-   ],
    "frases": [
-    "Esa burbuja se llama heliosfera.",
-    "Dentro de ella manda el viento solar; fuera, empieza el espacio entre las estrellas, el medio interestelar.",
-    "Nadie sabía exactamente dónde estaba el borde de la burbuja.",
-    "Las Voyager iban a ser las primeras en averiguarlo."
+    {
+     "texto": "Esa burbuja se llama heliosfera.",
+     "imagen": [
+      "heliosphere diagram",
+      "heliosphere bubble",
+      "heliosphere Sun"
+     ]
+    },
+    {
+     "texto": "Dentro de ella manda el viento solar; fuera, empieza el espacio entre las estrellas, el medio interestelar.",
+     "imagen": [
+      "interstellar medium",
+      "heliopause diagram",
+      "heliosphere diagram"
+     ]
+    },
+    {
+     "texto": "Nadie sabía exactamente dónde estaba el borde de la burbuja.",
+     "imagen": [
+      "heliopause Voyager",
+      "heliopause diagram",
+      "heliosphere boundary"
+     ]
+    },
+    {
+     "texto": "Las Voyager iban a ser las primeras en averiguarlo.",
+     "imagen": [
+      "Voyager heliosphere",
+      "Voyager heliopause",
+      "heliosphere Voyager"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una burbuja en movimiento",
-   "imagen": [
-    "heliosphere",
-    "solar wind"
-   ],
    "frases": [
-    "La heliosfera no es fija: crece y se encoge según la actividad del Sol.",
-    "El Sol tiene ciclos de unos once años, con épocas más activas y otras más tranquilas.",
-    "Eso hacía todavía más difícil saber cuándo llegarían las sondas al borde."
+    {
+     "texto": "La heliosfera no es fija: crece y se encoge según la actividad del Sol.",
+     "imagen": [
+      "heliosphere Sun",
+      "heliosphere diagram",
+      "heliosphere solar cycle"
+     ]
+    },
+    {
+     "texto": "El Sol tiene ciclos de unos once años, con épocas más activas y otras más tranquilas.",
+     "imagen": [
+      "solar cycle",
+      "sunspot cycle",
+      "solar cycle Sun"
+     ]
+    },
+    {
+     "texto": "Eso hacía todavía más difícil saber cuándo llegarían las sondas al borde.",
+     "imagen": [
+      "heliosphere Voyager",
+      "heliosphere diagram",
+      "Voyager heliopause"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El choque de terminación",
-   "imagen": [
-    "termination shock",
-    "solar wind"
-   ],
    "frases": [
-    "Antes del borde, hay una zona donde el viento solar frena de golpe, al chocar con lo que hay fuera.",
-    "Se llama choque de terminación.",
-    "La Voyager 1 lo cruzó en diciembre de 2004, y la Voyager 2 en 2007.",
-    "Más allá, el viento solar se volvía más lento, más denso y más caliente."
+    {
+     "texto": "Antes del borde, hay una zona donde el viento solar frena de golpe, al chocar con lo que hay fuera.",
+     "imagen": [
+      "termination shock",
+      "termination shock diagram",
+      "heliosphere diagram"
+     ]
+    },
+    {
+     "texto": "Se llama choque de terminación.",
+     "imagen": [
+      "heliosphere termination shock",
+      "termination shock diagram",
+      "termination shock"
+     ]
+    },
+    {
+     "texto": "La Voyager 1 lo cruzó en diciembre de 2004, y la Voyager 2 en 2007.",
+     "imagen": [
+      "Voyager termination shock",
+      "termination shock",
+      "heliosphere Voyager"
+     ]
+    },
+    {
+     "texto": "Más allá, el viento solar se volvía más lento, más denso y más caliente.",
+     "imagen": [
+      "heliosheath Voyager",
+      "heliosheath diagram",
+      "heliosphere diagram"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Más allá del Sol",
-   "imagen": [
-    "heliopause",
-    "interstellar space"
-   ],
    "frases": [
-    "El veinticinco de agosto de 2012, la Voyager 1 cruzó por fin el borde de la burbuja, la heliopausa.",
-    "Estaba a unos ciento veintiún veces la distancia entre la Tierra y el Sol.",
-    "Se convirtió así en el primer objeto humano en llegar al espacio interestelar.",
-    "Al principio hubo dudas, y los científicos tardaron meses en confirmarlo."
+    {
+     "texto": "El veinticinco de agosto de 2012, la Voyager 1 cruzó por fin el borde de la burbuja, la heliopausa.",
+     "imagen": [
+      "heliopause Voyager",
+      "Voyager 1 heliopause",
+      "Voyager interstellar"
+     ]
+    },
+    {
+     "texto": "Estaba a unos ciento veintiún veces la distancia entre la Tierra y el Sol.",
+     "imagen": [
+      "Voyager 1 position",
+      "Voyager 1 trajectory",
+      "Voyager 1 heliopause"
+     ]
+    },
+    {
+     "texto": "Se convirtió así en el primer objeto humano en llegar al espacio interestelar.",
+     "imagen": [
+      "Voyager 1 interstellar",
+      "Voyager interstellar space",
+      "Voyager 1 heliopause"
+     ]
+    },
+    {
+     "texto": "Al principio hubo dudas, y los científicos tardaron meses en confirmarlo.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Voyager 1 spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cómo lo supieron",
-   "imagen": [
-    "interstellar space",
-    "voyager 1"
-   ],
    "frases": [
-    "La Voyager 1 tenía estropeado el instrumento que mide directamente el viento solar.",
-    "Así que los científicos usaron una pista indirecta: el sonido del plasma que la rodeaba.",
-    "Una erupción del Sol hizo vibrar ese gas, y la sonda captó la vibración con otro instrumento.",
-    "Por el tono de esa vibración se supo que el gas era mucho más denso: era el de fuera de la burbuja."
+    {
+     "texto": "La Voyager 1 tenía estropeado el instrumento que mide directamente el viento solar.",
+     "imagen": [
+      "Voyager plasma instrument",
+      "Voyager spacecraft diagram",
+      "Voyager 1 spacecraft"
+     ]
+    },
+    {
+     "texto": "Así que los científicos usaron una pista indirecta: el sonido del plasma que la rodeaba.",
+     "imagen": [
+      "interstellar plasma",
+      "Voyager plasma waves",
+      "plasma wave"
+     ]
+    },
+    {
+     "texto": "Una erupción del Sol hizo vibrar ese gas, y la sonda captó la vibración con otro instrumento.",
+     "imagen": [
+      "solar flare",
+      "coronal mass ejection",
+      "Sun eruption"
+     ]
+    },
+    {
+     "texto": "Por el tono de esa vibración se supo que el gas era mucho más denso: era el de fuera de la burbuja.",
+     "imagen": [
+      "Voyager plasma waves",
+      "interstellar plasma",
+      "Voyager plasma"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La Voyager 2 también",
-   "imagen": [
-    "voyager 2",
-    "interstellar space"
-   ],
    "frases": [
-    "La Voyager 2 cruzó la heliopausa en noviembre de 2018.",
-    "Lo hizo por otro lado de la burbuja, y a una distancia parecida.",
-    "Esta vez, su instrumento de plasma sí funcionaba, y midió el cambio directamente.",
-    "Por primera vez teníamos dos medidas desde dos puntos distintos del borde del sistema solar."
+    {
+     "texto": "La Voyager 2 cruzó la heliopausa en noviembre de 2018.",
+     "imagen": [
+      "Voyager 2 heliopause",
+      "Voyager 2 interstellar",
+      "Voyager 2 spacecraft"
+     ]
+    },
+    {
+     "texto": "Lo hizo por otro lado de la burbuja, y a una distancia parecida.",
+     "imagen": [
+      "Voyager heliopause",
+      "heliosphere Voyager",
+      "Voyager trajectories"
+     ]
+    },
+    {
+     "texto": "Esta vez, su instrumento de plasma sí funcionaba, y midió el cambio directamente.",
+     "imagen": [
+      "Voyager plasma instrument",
+      "Voyager 2 spacecraft",
+      "Voyager plasma"
+     ]
+    },
+    {
+     "texto": "Por primera vez teníamos dos medidas desde dos puntos distintos del borde del sistema solar.",
+     "imagen": [
+      "Voyager heliopause",
+      "heliosphere Voyager",
+      "Voyager interstellar"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Hablar a tanta distancia",
-   "imagen": [
-    "deep space network",
-    "deep space antenna"
-   ],
    "frases": [
-    "¿Cómo se habla con una nave tan lejana?",
-    "Con la Red de Espacio Profundo de la NASA, unas antenas gigantes repartidas en tres lugares del planeta.",
-    "Están en California, en Australia, cerca de Canberra, y en España.",
-    "Así, mientras la Tierra gira, siempre hay alguna antena mirando hacia las sondas."
+    {
+     "texto": "¿Cómo se habla con una nave tan lejana?",
+     "imagen": [
+      "Deep Space Network antenna",
+      "Deep Space Network",
+      "Goldstone antenna"
+     ]
+    },
+    {
+     "texto": "Con la Red de Espacio Profundo de la NASA, unas antenas gigantes repartidas en tres lugares del planeta.",
+     "imagen": [
+      "Deep Space Network",
+      "Deep Space Network antenna",
+      "Deep Space Network locations"
+     ]
+    },
+    {
+     "texto": "Están en California, en Australia, cerca de Canberra, y en España.",
+     "imagen": [
+      "Deep Space Network locations",
+      "Goldstone antenna",
+      "Canberra Deep Space"
+     ]
+    },
+    {
+     "texto": "Así, mientras la Tierra gira, siempre hay alguna antena mirando hacia las sondas.",
+     "imagen": [
+      "Deep Space Network",
+      "Deep Space Network antenna",
+      "Goldstone antenna"
+     ]
+    }
    ]
   },
   {
    "rotulo": "España y las Voyager",
-   "imagen": [
-    "madrid deep space communications complex",
-    "robledo de chavela"
-   ],
    "frases": [
-    "La estación española está en Robledo de Chavela, cerca de Madrid.",
-    "Desde allí se han seguido muchas misiones históricas, incluidas las Voyager.",
-    "Sus antenas más grandes miden unos setenta metros de diámetro.",
-    "Es uno de los pocos lugares de la Tierra capaces de escuchar señales tan débiles."
+    {
+     "texto": "La estación española está en Robledo de Chavela, cerca de Madrid.",
+     "imagen": [
+      "Madrid Deep Space Communications Complex",
+      "Robledo de Chavela",
+      "Madrid Deep Space"
+     ]
+    },
+    {
+     "texto": "Desde allí se han seguido muchas misiones históricas, incluidas las Voyager.",
+     "imagen": [
+      "Madrid Deep Space",
+      "Robledo de Chavela antenna",
+      "Robledo de Chavela"
+     ]
+    },
+    {
+     "texto": "Sus antenas más grandes miden unos setenta metros de diámetro.",
+     "imagen": [
+      "Robledo de Chavela antenna",
+      "Madrid Deep Space antenna",
+      "DSS-63 antenna"
+     ]
+    },
+    {
+     "texto": "Es uno de los pocos lugares de la Tierra capaces de escuchar señales tan débiles.",
+     "imagen": [
+      "Madrid Deep Space Communications Complex",
+      "Robledo de Chavela",
+      "Madrid Deep Space"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cuando el plan sale bien",
-   "imagen": [
-    "parabolic antenna",
-    "deep space network"
-   ],
    "frases": [
-    "Durante el paso por los planetas, las antenas de los tres países trabajaron sin descanso.",
-    "Cada foto tardaba horas en llegar completa.",
-    "Y cada imagen nueva se recibía en el laboratorio con una enorme expectación."
+    {
+     "texto": "Durante el paso por los planetas, las antenas de los tres países trabajaron sin descanso.",
+     "imagen": [
+      "Deep Space Network antenna",
+      "Goldstone antenna",
+      "Canberra Deep Space"
+     ]
+    },
+    {
+     "texto": "Cada foto tardaba horas en llegar completa.",
+     "imagen": [
+      "Voyager Jupiter image",
+      "Jupiter Voyager 1",
+      "Voyager image Saturn"
+     ]
+    },
+    {
+     "texto": "Y cada imagen nueva se recibía en el laboratorio con una enorme expectación.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Jet Propulsion Laboratory"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Solo desde Australia",
-   "imagen": [
-    "canberra deep space communication complex",
-    "tidbinbilla"
-   ],
    "frases": [
-    "Hay un detalle curioso con la Voyager 2.",
-    "Al pasar por Neptuno, salió desviada hacia el sur, por debajo del plano de los planetas.",
-    "Desde el hemisferio norte no se la puede ver bien.",
-    "Por eso, hoy solo la antena de Australia puede enviarle órdenes."
+    {
+     "texto": "Hay un detalle curioso con la Voyager 2.",
+     "imagen": [
+      "Voyager 2 spacecraft",
+      "Voyager 2 trajectory",
+      "Voyager 2 probe"
+     ]
+    },
+    {
+     "texto": "Al pasar por Neptuno, salió desviada hacia el sur, por debajo del plano de los planetas.",
+     "imagen": [
+      "Voyager 2 trajectory",
+      "Voyager trajectories",
+      "Neptune Voyager 2"
+     ]
+    },
+    {
+     "texto": "Desde el hemisferio norte no se la puede ver bien.",
+     "imagen": [
+      "southern hemisphere sky",
+      "Voyager 2 trajectory",
+      "Voyager trajectories"
+     ]
+    },
+    {
+     "texto": "Por eso, hoy solo la antena de Australia puede enviarle órdenes.",
+     "imagen": [
+      "Canberra Deep Space Communication Complex",
+      "Canberra Deep Space",
+      "Tidbinbilla antenna"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una señal finísima",
-   "imagen": [
-    "radio telescope",
-    "parabolic antenna"
-   ],
    "frases": [
-    "El transmisor de cada Voyager tiene una potencia de unos veintitrés vatios, como una bombilla pequeña.",
-    "Cuando su señal llega a la Tierra, después de recorrer miles de millones de kilómetros, es increíblemente débil.",
-    "Por eso hacen falta antenas gigantes y receptores muy sensibles.",
-    "Y los datos llegan muy despacio, mucho más despacio que cualquier conexión de casa."
+    {
+     "texto": "El transmisor de cada Voyager tiene una potencia de unos veintitrés vatios, como una bombilla pequeña.",
+     "imagen": [
+      "Voyager spacecraft",
+      "Voyager high gain antenna",
+      "Voyager transmitter"
+     ]
+    },
+    {
+     "texto": "Cuando su señal llega a la Tierra, después de recorrer miles de millones de kilómetros, es increíblemente débil.",
+     "imagen": [
+      "Deep Space Network antenna",
+      "Voyager spacecraft space",
+      "Canberra Deep Space"
+     ]
+    },
+    {
+     "texto": "Por eso hacen falta antenas gigantes y receptores muy sensibles.",
+     "imagen": [
+      "Goldstone antenna",
+      "Madrid Deep Space antenna",
+      "Deep Space Network antenna"
+     ]
+    },
+    {
+     "texto": "Y los datos llegan muy despacio, mucho más despacio que cualquier conexión de casa.",
+     "imagen": [
+      "Deep Space Network",
+      "Goldstone antenna",
+      "Canberra Deep Space"
+     ]
+    }
    ]
   },
   {
    "rotulo": "A casi un día luz",
-   "imagen": [
-    "voyager 1",
-    "milky way"
-   ],
    "frases": [
-    "Hoy, a finales de 2026, la Voyager 1 está a más de veinticinco mil millones de kilómetros de nosotros.",
-    "La luz, que es lo más rápido que existe, tarda casi un día entero en llegar desde allí.",
-    "Si los ingenieros envían una orden, tienen que esperar casi dos días para saber si ha funcionado.",
-    "La Voyager 2 está algo más cerca, a unos veintiún mil millones de kilómetros."
+    {
+     "texto": "Hoy, a finales de 2026, la Voyager 1 está a más de veinticinco mil millones de kilómetros de nosotros.",
+     "imagen": [
+      "Voyager 1 position",
+      "Voyager 1 trajectory",
+      "Voyager 1 spacecraft"
+     ]
+    },
+    {
+     "texto": "La luz, que es lo más rápido que existe, tarda casi un día entero en llegar desde allí.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Voyager 1 artist",
+      "Voyager 1 position"
+     ]
+    },
+    {
+     "texto": "Si los ingenieros envían una orden, tienen que esperar casi dos días para saber si ha funcionado.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Deep Space Network antenna"
+     ]
+    },
+    {
+     "texto": "La Voyager 2 está algo más cerca, a unos veintiún mil millones de kilómetros.",
+     "imagen": [
+      "Voyager 2 position",
+      "Voyager 2 trajectory",
+      "Voyager 2 spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El paso de Pioneer",
-   "imagen": [
-    "pioneer 10",
-    "pioneer spacecraft"
-   ],
    "frases": [
-    "Antes de las Voyager, otras dos sondas, las Pioneer 10 y 11, ya habían viajado hacia los planetas exteriores.",
-    "Pero la Voyager 1 iba más rápido, y en febrero de 1998 adelantó a la Pioneer 10.",
-    "Desde entonces es el objeto humano más lejano.",
-    "Las Pioneer dejaron de comunicarse hace años, mientras que las Voyager siguen hablando."
+    {
+     "texto": "Antes de las Voyager, otras dos sondas, las Pioneer 10 y 11, ya habían viajado hacia los planetas exteriores.",
+     "imagen": [
+      "Pioneer 10 spacecraft",
+      "Pioneer 11 spacecraft",
+      "Voyager spacecraft space"
+     ]
+    },
+    {
+     "texto": "Pero la Voyager 1 iba más rápido, y en febrero de 1998 adelantó a la Pioneer 10.",
+     "imagen": [
+      "Pioneer 10 Voyager trajectories",
+      "Pioneer Voyager trajectories",
+      "Voyager 1 trajectory"
+     ]
+    },
+    {
+     "texto": "Desde entonces es el objeto humano más lejano.",
+     "imagen": [
+      "Voyager 1 spacecraft",
+      "Voyager 1 position",
+      "Voyager spacecraft space"
+     ]
+    },
+    {
+     "texto": "Las Pioneer dejaron de comunicarse hace años, mientras que las Voyager siguen hablando.",
+     "imagen": [
+      "Pioneer 10 spacecraft",
+      "Pioneer 11 spacecraft",
+      "Voyager spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Vivir con averías",
-   "imagen": [
-    "voyager spacecraft",
-    "engineers"
-   ],
    "frases": [
-    "Una máquina de casi cincuenta años tiene achaques, y las Voyager no son una excepción.",
-    "A lo largo de los años han tenido fallos de memoria, de propulsores y de instrumentos.",
-    "Cada vez, un pequeño equipo de ingenieros ha buscado soluciones con planos y manuales de los años setenta.",
-    "Algunos de esos manuales los escribieron personas que ya se han jubilado."
+    {
+     "texto": "Una máquina de casi cincuenta años tiene achaques, y las Voyager no son una excepción.",
+     "imagen": [
+      "Voyager spacecraft model",
+      "Voyager spacecraft",
+      "Voyager test model"
+     ]
+    },
+    {
+     "texto": "A lo largo de los años han tenido fallos de memoria, de propulsores y de instrumentos.",
+     "imagen": [
+      "Voyager spacecraft diagram",
+      "Voyager thrusters",
+      "Voyager instruments"
+     ]
+    },
+    {
+     "texto": "Cada vez, un pequeño equipo de ingenieros ha buscado soluciones con planos y manuales de los años setenta.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Voyager spacecraft diagram"
+     ]
+    },
+    {
+     "texto": "Algunos de esos manuales los escribieron personas que ya se han jubilado.",
+     "imagen": [
+      "Voyager spacecraft diagram",
+      "Jet Propulsion Laboratory",
+      "JPL mission control"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El susto de 2023",
-   "imagen": [
-    "voyager 2",
-    "antenna"
-   ],
    "frases": [
-    "En julio de 2023, una orden equivocada hizo que la antena de la Voyager 2 dejara de apuntar a la Tierra.",
-    "Fue un desvío de solo dos grados, pero suficiente para perder el contacto.",
-    "Los ingenieros enviaron una orden con mucha potencia desde Australia, como quien grita para que le oigan.",
-    "La sonda la recibió, volvió a apuntar a casa y todo se arregló."
+    {
+     "texto": "En julio de 2023, una orden equivocada hizo que la antena de la Voyager 2 dejara de apuntar a la Tierra.",
+     "imagen": [
+      "Voyager 2 spacecraft",
+      "Voyager high gain antenna",
+      "Voyager 2 probe"
+     ]
+    },
+    {
+     "texto": "Fue un desvío de solo dos grados, pero suficiente para perder el contacto.",
+     "imagen": [
+      "Voyager high gain antenna",
+      "Voyager 2 spacecraft",
+      "Voyager antenna"
+     ]
+    },
+    {
+     "texto": "Los ingenieros enviaron una orden con mucha potencia desde Australia, como quien grita para que le oigan.",
+     "imagen": [
+      "Canberra Deep Space Communication Complex",
+      "Canberra Deep Space",
+      "Tidbinbilla antenna"
+     ]
+    },
+    {
+     "texto": "La sonda la recibió, volvió a apuntar a casa y todo se arregló.",
+     "imagen": [
+      "Voyager 2 spacecraft",
+      "Voyager high gain antenna",
+      "Voyager spacecraft space"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los propulsores",
-   "imagen": [
-    "rocket thruster",
-    "spacecraft thruster"
-   ],
    "frases": [
-    "Las Voyager tienen pequeños propulsores para orientarse y mantener la antena mirando a la Tierra.",
-    "Con los años, los tubos del combustible se van atascando poco a poco.",
-    "Los ingenieros han tenido que ir cambiando de propulsores para que las sondas sigan bien orientadas."
+    {
+     "texto": "Las Voyager tienen pequeños propulsores para orientarse y mantener la antena mirando a la Tierra.",
+     "imagen": [
+      "Voyager thrusters",
+      "Voyager spacecraft diagram",
+      "hydrazine thruster"
+     ]
+    },
+    {
+     "texto": "Con los años, los tubos del combustible se van atascando poco a poco.",
+     "imagen": [
+      "hydrazine thruster",
+      "Voyager thrusters",
+      "hydrazine fuel"
+     ]
+    },
+    {
+     "texto": "Los ingenieros han tenido que ir cambiando de propulsores para que las sondas sigan bien orientadas.",
+     "imagen": [
+      "Voyager spacecraft diagram",
+      "Voyager thrusters",
+      "hydrazine thruster"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los mensajes sin sentido",
-   "imagen": [
-    "voyager 1",
-    "computer chip"
-   ],
    "frases": [
-    "En noviembre de 2023, la Voyager 1 empezó a enviar datos que no tenían sentido.",
-    "Tras meses de investigación, el equipo descubrió que un chip de memoria de uno de sus ordenadores había fallado.",
-    "No se podía cambiar la pieza, así que reorganizaron el programa para que evitara la parte rota.",
-    "En 2024 la sonda volvió a enviar datos científicos útiles."
+    {
+     "texto": "En noviembre de 2023, la Voyager 1 empezó a enviar datos que no tenían sentido.",
+     "imagen": [
+      "Voyager 1 spacecraft",
+      "Voyager 1 artist",
+      "Voyager spacecraft"
+     ]
+    },
+    {
+     "texto": "Tras meses de investigación, el equipo descubrió que un chip de memoria de uno de sus ordenadores había fallado.",
+     "imagen": [
+      "Voyager computer",
+      "Voyager flight data system",
+      "magnetic core memory"
+     ]
+    },
+    {
+     "texto": "No se podía cambiar la pieza, así que reorganizaron el programa para que evitara la parte rota.",
+     "imagen": [
+      "Voyager flight data system",
+      "Voyager computer",
+      "Voyager 1 spacecraft"
+     ]
+    },
+    {
+     "texto": "En 2024 la sonda volvió a enviar datos científicos útiles.",
+     "imagen": [
+      "Voyager 1 spacecraft",
+      "Voyager spacecraft space",
+      "Voyager 1 position"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Ahorrar energía",
-   "imagen": [
-    "radioisotope thermoelectric generator",
-    "plutonium"
-   ],
    "frases": [
-    "Cada año los generadores dan un poco menos de electricidad.",
-    "Para que las sondas sigan vivas, los ingenieros van apagando calefactores e instrumentos, uno a uno.",
-    "En los últimos años se han apagado varios instrumentos científicos en las dos naves.",
-    "Es como ir apagando las luces de una casa para que la última bombilla dure más."
+    {
+     "texto": "Cada año los generadores dan un poco menos de electricidad.",
+     "imagen": [
+      "Voyager RTG",
+      "radioisotope thermoelectric generator",
+      "MHW RTG"
+     ]
+    },
+    {
+     "texto": "Para que las sondas sigan vivas, los ingenieros van apagando calefactores e instrumentos, uno a uno.",
+     "imagen": [
+      "Voyager spacecraft diagram",
+      "Voyager instruments",
+      "Voyager RTG"
+     ]
+    },
+    {
+     "texto": "En los últimos años se han apagado varios instrumentos científicos en las dos naves.",
+     "imagen": [
+      "Voyager instruments",
+      "Voyager spacecraft diagram",
+      "Voyager scan platform"
+     ]
+    },
+    {
+     "texto": "Es como ir apagando las luces de una casa para que la última bombilla dure más.",
+     "imagen": [
+      "Voyager RTG",
+      "plutonium pellet",
+      "radioisotope thermoelectric generator"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El frío del espacio",
-   "imagen": [
-    "voyager spacecraft",
-    "outer space"
-   ],
    "frases": [
-    "Apagar calefactores tiene un riesgo: el frío.",
-    "Algunas piezas, como los tubos del combustible de los propulsores, podrían congelarse.",
-    "El equipo tiene que calcular con mucho cuidado qué se puede apagar sin dañar nada.",
-    "Cada decisión se piensa durante semanas."
+    {
+     "texto": "Apagar calefactores tiene un riesgo: el frío.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Voyager artist concept",
+      "Voyager spacecraft"
+     ]
+    },
+    {
+     "texto": "Algunas piezas, como los tubos del combustible de los propulsores, podrían congelarse.",
+     "imagen": [
+      "Voyager thrusters",
+      "hydrazine thruster",
+      "Voyager spacecraft diagram"
+     ]
+    },
+    {
+     "texto": "El equipo tiene que calcular con mucho cuidado qué se puede apagar sin dañar nada.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Voyager spacecraft diagram"
+     ]
+    },
+    {
+     "texto": "Cada decisión se piensa durante semanas.",
+     "imagen": [
+      "Jet Propulsion Laboratory",
+      "JPL mission control",
+      "Voyager mission control"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Ed Stone",
-   "imagen": [
-    "edward stone",
-    "voyager scientist"
-   ],
    "frases": [
-    "Durante cincuenta años, el científico principal de la misión fue Edward Stone.",
-    "Empezó en 1972, antes del lanzamiento, y se retiró de ese puesto en 2022.",
-    "Fue la cara visible de las Voyager en cada descubrimiento.",
-    "Murió en 2024, y muchos le recuerdan como el hombre que nos enseñó los planetas exteriores."
+    {
+     "texto": "Durante cincuenta años, el científico principal de la misión fue Edward Stone.",
+     "imagen": [
+      "Voyager spacecraft model",
+      "Voyager mission control",
+      "Jet Propulsion Laboratory"
+     ]
+    },
+    {
+     "texto": "Empezó en 1972, antes del lanzamiento, y se retiró de ese puesto en 2022.",
+     "imagen": [
+      "Voyager test model",
+      "Voyager 2 launch",
+      "Voyager spacecraft model"
+     ]
+    },
+    {
+     "texto": "Fue la cara visible de las Voyager en cada descubrimiento.",
+     "imagen": [
+      "Jupiter Voyager 1",
+      "Saturn Voyager 2",
+      "Neptune Voyager"
+     ]
+    },
+    {
+     "texto": "Murió en 2024, y muchos le recuerdan como el hombre que nos enseñó los planetas exteriores.",
+     "imagen": [
+      "outer planets montage",
+      "Voyager planets montage",
+      "Jupiter Saturn Uranus Neptune"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Qué se mide hoy",
-   "imagen": [
-    "cosmic rays",
-    "magnetic field"
-   ],
    "frases": [
-    "Ahora que están fuera de la burbuja del Sol, las sondas miden cosas que nadie había medido allí.",
-    "Por ejemplo, los rayos cósmicos, partículas muy rápidas que llegan de otras partes de la galaxia.",
-    "También estudian el campo magnético y el gas del espacio entre las estrellas.",
-    "Son datos únicos, porque no hay ninguna otra nave en esa zona."
+    {
+     "texto": "Ahora que están fuera de la burbuja del Sol, las sondas miden cosas que nadie había medido allí.",
+     "imagen": [
+      "Voyager interstellar",
+      "Voyager heliopause",
+      "heliosphere Voyager"
+     ]
+    },
+    {
+     "texto": "Por ejemplo, los rayos cósmicos, partículas muy rápidas que llegan de otras partes de la galaxia.",
+     "imagen": [
+      "cosmic rays",
+      "cosmic ray",
+      "galactic cosmic rays"
+     ]
+    },
+    {
+     "texto": "También estudian el campo magnético y el gas del espacio entre las estrellas.",
+     "imagen": [
+      "interstellar magnetic field",
+      "interstellar medium",
+      "heliosphere magnetic field"
+     ]
+    },
+    {
+     "texto": "Son datos únicos, porque no hay ninguna otra nave en esa zona.",
+     "imagen": [
+      "Voyager interstellar space",
+      "Voyager 1 interstellar",
+      "Voyager spacecraft space"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lo que hemos aprendido",
-   "imagen": [
-    "interstellar space",
-    "heliosphere"
-   ],
    "frases": [
-    "Gracias a las Voyager sabemos que la burbuja del Sol tiene un borde bien marcado.",
-    "Y que el espacio entre las estrellas no está vacío: hay gas, polvo y campos magnéticos.",
-    "Son pistas para entender cómo protege el Sol a los planetas de las partículas que vienen de fuera."
+    {
+     "texto": "Gracias a las Voyager sabemos que la burbuja del Sol tiene un borde bien marcado.",
+     "imagen": [
+      "heliopause Voyager",
+      "heliosphere diagram",
+      "heliosphere boundary"
+     ]
+    },
+    {
+     "texto": "Y que el espacio entre las estrellas no está vacío: hay gas, polvo y campos magnéticos.",
+     "imagen": [
+      "interstellar medium",
+      "interstellar dust",
+      "interstellar cloud"
+     ]
+    },
+    {
+     "texto": "Son pistas para entender cómo protege el Sol a los planetas de las partículas que vienen de fuera.",
+     "imagen": [
+      "heliosphere Sun",
+      "heliosphere diagram",
+      "heliosphere bubble"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cuánto les queda",
-   "imagen": [
-    "voyager spacecraft",
-    "night sky"
-   ],
    "frases": [
-    "Los ingenieros calculan que las Voyager podrán seguir funcionando, con muy pocos instrumentos, unos pocos años más.",
-    "Algún día, en la próxima década, ya no habrá energía suficiente para enviar señales.",
-    "Ese día, las sondas se quedarán en silencio.",
-    "Pero no se detendrán: seguirán viajando."
+    {
+     "texto": "Los ingenieros calculan que las Voyager podrán seguir funcionando, con muy pocos instrumentos, unos pocos años más.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Voyager artist concept",
+      "Voyager spacecraft"
+     ]
+    },
+    {
+     "texto": "Algún día, en la próxima década, ya no habrá energía suficiente para enviar señales.",
+     "imagen": [
+      "Voyager RTG",
+      "radioisotope thermoelectric generator",
+      "Voyager spacecraft"
+     ]
+    },
+    {
+     "texto": "Ese día, las sondas se quedarán en silencio.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Voyager artist concept",
+      "Voyager probe"
+     ]
+    },
+    {
+     "texto": "Pero no se detendrán: seguirán viajando.",
+     "imagen": [
+      "Voyager trajectory",
+      "Voyager trajectories",
+      "Voyager spacecraft space"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La nube de Oort",
-   "imagen": [
-    "oort cloud",
-    "comet"
-   ],
    "frases": [
-    "Más allá de los planetas, muy lejos, se cree que existe una enorme nube de cometas helados: la nube de Oort.",
-    "Nadie la ha visto directamente, pero explicaría de dónde vienen algunos cometas.",
-    "Las Voyager tardarán unos trescientos años en llegar a su borde interior.",
-    "Y decenas de miles de años en atravesarla."
+    {
+     "texto": "Más allá de los planetas, muy lejos, se cree que existe una enorme nube de cometas helados: la nube de Oort.",
+     "imagen": [
+      "Oort cloud",
+      "Oort cloud diagram",
+      "Kuiper belt Oort cloud"
+     ]
+    },
+    {
+     "texto": "Nadie la ha visto directamente, pero explicaría de dónde vienen algunos cometas.",
+     "imagen": [
+      "comet Hale Bopp",
+      "Oort cloud",
+      "comet nucleus"
+     ]
+    },
+    {
+     "texto": "Las Voyager tardarán unos trescientos años en llegar a su borde interior.",
+     "imagen": [
+      "Oort cloud",
+      "Oort cloud diagram",
+      "Voyager Oort cloud"
+     ]
+    },
+    {
+     "texto": "Y decenas de miles de años en atravesarla.",
+     "imagen": [
+      "Oort cloud diagram",
+      "Oort cloud",
+      "Kuiper belt Oort cloud"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Otras estrellas",
-   "imagen": [
-    "star field",
-    "stars"
-   ],
    "frases": [
-    "Dentro de unos cuarenta mil años, la Voyager 1 pasará relativamente cerca de una estrella pequeña de la constelación de la Jirafa.",
-    "Aun así, pasará a más de un año luz y medio de ella: una distancia enorme.",
-    "La Voyager 2 pasará a una distancia parecida de otra estrella, llamada Ross 248.",
-    "Ninguna de las dos se acercará de verdad a ningún sol."
+    {
+     "texto": "Dentro de unos cuarenta mil años, la Voyager 1 pasará relativamente cerca de una estrella pequeña de la constelación de la Jirafa.",
+     "imagen": [
+      "Camelopardalis constellation",
+      "Gliese 445",
+      "Camelopardalis stars"
+     ]
+    },
+    {
+     "texto": "Aun así, pasará a más de un año luz y medio de ella: una distancia enorme.",
+     "imagen": [
+      "star field",
+      "Camelopardalis constellation",
+      "Gliese 445"
+     ]
+    },
+    {
+     "texto": "La Voyager 2 pasará a una distancia parecida de otra estrella, llamada Ross 248.",
+     "imagen": [
+      "Ross 248",
+      "Andromeda constellation",
+      "star field"
+     ]
+    },
+    {
+     "texto": "Ninguna de las dos se acercará de verdad a ningún sol.",
+     "imagen": [
+      "star field",
+      "night sky stars",
+      "Milky Way stars"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Mensajeras para siempre",
-   "imagen": [
-    "milky way",
-    "galaxy"
-   ],
    "frases": [
-    "Las Voyager seguirán dando vueltas alrededor del centro de nuestra galaxia, la Vía Láctea, durante muchísimo tiempo.",
-    "Probablemente durarán más que muchas de las cosas que hemos construido aquí en la Tierra.",
-    "Y con ellas viajará el disco de oro, con nuestra música, nuestras voces y nuestras imágenes.",
-    "Una carta lanzada al mar más grande que existe."
+    {
+     "texto": "Las Voyager seguirán dando vueltas alrededor del centro de nuestra galaxia, la Vía Láctea, durante muchísimo tiempo.",
+     "imagen": [
+      "Milky Way galaxy",
+      "Milky Way",
+      "Milky Way center"
+     ]
+    },
+    {
+     "texto": "Probablemente durarán más que muchas de las cosas que hemos construido aquí en la Tierra.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Voyager artist concept",
+      "Voyager probe"
+     ]
+    },
+    {
+     "texto": "Y con ellas viajará el disco de oro, con nuestra música, nuestras voces y nuestras imágenes.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Golden Record",
+      "Golden Record cover"
+     ]
+    },
+    {
+     "texto": "Una carta lanzada al mar más grande que existe.",
+     "imagen": [
+      "Voyager spacecraft space",
+      "Milky Way",
+      "Voyager artist concept"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Por qué importan",
-   "imagen": [
-    "voyager spacecraft",
-    "pale blue dot"
-   ],
    "frases": [
-    "Las Voyager nos enseñaron que los planetas y las lunas son mundos muy distintos entre sí, llenos de sorpresas.",
-    "Nos mostraron volcanes donde esperábamos rocas frías y océanos escondidos bajo el hielo.",
-    "Y nos dieron una foto de la Tierra que todavía nos hace pensar.",
-    "Todo eso, con unos ordenadores más simples que una calculadora moderna."
+    {
+     "texto": "Las Voyager nos enseñaron que los planetas y las lunas son mundos muy distintos entre sí, llenos de sorpresas.",
+     "imagen": [
+      "outer planets montage",
+      "Voyager planets montage",
+      "Jupiter Saturn Uranus Neptune"
+     ]
+    },
+    {
+     "texto": "Nos mostraron volcanes donde esperábamos rocas frías y océanos escondidos bajo el hielo.",
+     "imagen": [
+      "Io volcano Voyager",
+      "Europa Voyager",
+      "Io plume Voyager"
+     ]
+    },
+    {
+     "texto": "Y nos dieron una foto de la Tierra que todavía nos hace pensar.",
+     "imagen": [
+      "Pale Blue Dot",
+      "Pale Blue Dot revisited",
+      "Pale Blue Dot Voyager"
+     ]
+    },
+    {
+     "texto": "Todo eso, con unos ordenadores más simples que una calculadora moderna.",
+     "imagen": [
+      "magnetic core memory",
+      "Voyager computer",
+      "pocket calculator"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La gran lección",
-   "imagen": [
-    "engineers",
-    "control room"
-   ],
    "frases": [
-    "Hay otra lección, más humana.",
-    "Detrás de las sondas ha habido generaciones de ingenieros y científicos que han cuidado de ellas.",
-    "Algunos empezaron a trabajar en la misión de jóvenes y se jubilaron con ella todavía en marcha.",
-    "Es un ejemplo de paciencia, ingenio y trabajo en equipo."
+    {
+     "texto": "Hay otra lección, más humana.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Jet Propulsion Laboratory"
+     ]
+    },
+    {
+     "texto": "Detrás de las sondas ha habido generaciones de ingenieros y científicos que han cuidado de ellas.",
+     "imagen": [
+      "Voyager mission control",
+      "JPL mission control",
+      "Voyager spacecraft model"
+     ]
+    },
+    {
+     "texto": "Algunos empezaron a trabajar en la misión de jóvenes y se jubilaron con ella todavía en marcha.",
+     "imagen": [
+      "Voyager spacecraft model",
+      "Voyager test model",
+      "Jet Propulsion Laboratory"
+     ]
+    },
+    {
+     "texto": "Es un ejemplo de paciencia, ingenio y trabajo en equipo.",
+     "imagen": [
+      "JPL mission control",
+      "Voyager mission control",
+      "Voyager spacecraft"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Para terminar",
-   "imagen": [
-    "voyager spacecraft",
-    "stars"
-   ],
    "frases": [
-    "En 1977, dos pequeñas naves salieron de la Tierra para visitar dos planetas.",
-    "Visitaron cuatro, cruzaron el borde del sistema solar y siguen enviando noticias casi cincuenta años después.",
-    "La próxima vez que mires al cielo de noche, piensa que, en algún lugar ahí arriba, siguen viajando.",
-    "Y que llevan con ellas un pequeño saludo de todos nosotros."
+    {
+     "texto": "En 1977, dos pequeñas naves salieron de la Tierra para visitar dos planetas.",
+     "imagen": [
+      "Voyager 1 launch",
+      "Voyager 2 launch",
+      "Titan IIIE launch"
+     ]
+    },
+    {
+     "texto": "Visitaron cuatro, cruzaron el borde del sistema solar y siguen enviando noticias casi cincuenta años después.",
+     "imagen": [
+      "Voyager trajectories",
+      "Voyager heliopause",
+      "Voyager interstellar"
+     ]
+    },
+    {
+     "texto": "La próxima vez que mires al cielo de noche, piensa que, en algún lugar ahí arriba, siguen viajando.",
+     "imagen": [
+      "Milky Way night sky",
+      "night sky stars",
+      "Milky Way"
+     ]
+    },
+    {
+     "texto": "Y que llevan con ellas un pequeño saludo de todos nosotros.",
+     "imagen": [
+      "Voyager Golden Record",
+      "Golden Record",
+      "Voyager spacecraft space"
+     ]
+    }
    ]
   }
  ],

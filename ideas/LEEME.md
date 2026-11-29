@@ -36,7 +36,12 @@
 - Canal UCkRqpRmYjLu9bPtxaKTqHBg (@cienciayporques), cuenta de Google «Jose Miguel Ausina Juan». Secreto `YT_CIENCIA_REFRESH_TOKEN`.
 - Ideas: búsqueda «Educación y ciencia (inglés)» de config.json: vídeos en inglés, ≥300.000 visitas en 12 meses, 20–40 min.
 - **Regla de oro:** del vídeo en inglés solo se coge el TEMA. El guion se escribe desde cero en español, con estructura propia y datos comprobados. Nunca traducir su guion, ni usar sus imágenes, audio o título traducido literalmente.
-- 1 vídeo largo a la semana, **20–30 min** (unas 2.900–4.300 palabras, 80–110 secciones de 3–4 frases), `"formato": "largo"`, `"canal": "Ciencia y Porqués"`, `"categoria": "27"` (Educación), público a las 19:00, `"subir_desde"`: el martes siguiente.
+- **2 vídeos largos a la semana (desde el 29/11, decisión de Jose Miguel): martes y jueves**, **20–30 min** cada uno (unas 2.900–4.300 palabras, 80–110 secciones de 3–4 frases), `"formato": "largo"`, `"canal": "Ciencia y Porqués"`, `"categoria": "27"` (Educación), público a las 19:00, `"subir_desde"`: el martes y el jueves de la semana siguiente.
+- **Estilo documental (obligatorio desde el 29/11):** `"estilo": "documental"`. Jose Miguel quiere que parezca un documental bien narrado: **una foto por frase**, a pantalla completa, con movimiento suave y fundidos; subtítulo pequeño abajo y rótulo de capítulo.
+  - Cada frase es un objeto: `{"texto": "…", "imagen": ["q1", "q2", "q3"]}`. Las búsquedas muestran **exactamente lo que dice esa frase** (el objeto, el lugar o el hecho), en inglés, 2–4 palabras concretas, pensadas como títulos reales de Wikimedia Commons (el robot exige que todas las palabras de 3+ letras salgan en el título). Frases seguidas → fotos distintas. Nada de retratos de personas reales ni marcas.
+  - `"gancho"`: 4–5 frases al principio (25–30 s) con lo más llamativo del vídeo y una pregunta para que la gente se quede. Solo datos que ya están en el guion.
+  - `"evitar"`: lista de títulos de Wikimedia (`"File:…"`) que no se deben usar (fotos que no pegan, vistas en la revisión).
+  - **Revisión antes de subir:** prueba en seco (`dry_run=1`, `forzar=1`, `solo=<nombre>`). El artefacto trae la «hoja de fotos» (`*_fotos_N.jpg`, todas las fotos numeradas). Las que no pegan se cambian (búsqueda nueva o `evitar`) y se repite. Solo entonces se deja la ficha con su fecha.
 - Descripción: resumen propio + «Imágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.» Sin enlaces de venta por ahora.
 - Nada de temas de salud con consejos médicos ni de inversión con recomendaciones.
 

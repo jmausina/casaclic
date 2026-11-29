@@ -22,1021 +22,2816 @@
   "documental de historia",
   "documental en español"
  ],
+ "estilo": "documental",
+ "gancho": [
+  {
+   "texto": "En Etiopía apareció Lucy, que caminaba erguida hace más de tres millones de años.",
+   "imagen": [
+    "Lucy skeleton cast",
+    "Lucy skeleton",
+    "Australopithecus afarensis skeleton"
+   ]
+  },
+  {
+   "texto": "Allí hay iglesias que no se construyeron hacia arriba, sino hacia abajo, dentro de la roca.",
+   "imagen": [
+    "Bete Giyorgis",
+    "Bete Giyorgis Lalibela",
+    "Lalibela rock-hewn churches"
+   ]
+  },
+  {
+   "texto": "Hay un desierto de sal y azufre, con charcas amarillas, verdes y naranjas.",
+   "imagen": [
+    "Dallol hydrothermal",
+    "Dallol sulfur",
+    "Dallol Ethiopia"
+   ]
+  },
+  {
+   "texto": "Allí nació el café, y el año tiene trece meses.",
+   "imagen": [
+    "Ethiopian coffee ceremony",
+    "Coffea arabica",
+    "jebena"
+   ]
+  },
+  {
+   "texto": "¿Por qué la llaman la cuna de la humanidad? Vamos a descubrirlo.",
+   "imagen": [
+    "Simien Mountains",
+    "Ethiopian highlands",
+    "Simien Mountains landscape"
+   ]
+  }
+ ],
  "secciones": [
   {
    "rotulo": "Etiopía",
-   "imagen": [
-    "Ethiopian highlands",
-    "Simien Mountains"
-   ],
    "frases": [
-    "En el cuerno de África hay un país de montañas altísimas, desiertos de fuego y ciudades talladas en la roca.",
-    "Allí se encontraron algunos de los fósiles humanos más antiguos que conocemos.",
-    "Allí nació el café, se escribe con un alfabeto propio y el año tiene trece meses.",
-    "Hoy viajamos a Etiopía, una de las historias más largas y sorprendentes del mundo."
+    {
+     "texto": "En el cuerno de África hay un país de montañas altísimas, desiertos de fuego y ciudades talladas en la roca.",
+     "imagen": [
+      "Simien Mountains",
+      "Danakil Depression",
+      "Lalibela church"
+     ]
+    },
+    {
+     "texto": "Allí se encontraron algunos de los fósiles humanos más antiguos que conocemos.",
+     "imagen": [
+      "Lucy skeleton cast",
+      "Australopithecus afarensis skeleton",
+      "Lucy Australopithecus"
+     ]
+    },
+    {
+     "texto": "Allí nació el café, se escribe con un alfabeto propio y el año tiene trece meses.",
+     "imagen": [
+      "Ethiopian coffee ceremony",
+      "Coffea arabica",
+      "jebena coffee"
+     ]
+    },
+    {
+     "texto": "Hoy viajamos a Etiopía, una de las historias más largas y sorprendentes del mundo.",
+     "imagen": [
+      "Ethiopian highlands",
+      "Simien Mountains landscape",
+      "Ethiopia landscape"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un viaje en el tiempo",
-   "imagen": [
-    "Ethiopian landscape",
-    "Ethiopian highlands village"
-   ],
    "frases": [
-    "Vamos a recorrerla desde el principio, hace más de tres millones de años.",
-    "Pasaremos por reinos que comerciaban con Roma y la India.",
-    "Visitaremos iglesias excavadas hacia abajo en la piedra y castillos de cuento.",
-    "Y acabaremos con una taza de café, como manda la tradición."
+    {
+     "texto": "Vamos a recorrerla desde el principio, hace más de tres millones de años.",
+     "imagen": [
+      "Afar Triangle",
+      "Awash River",
+      "Afar desert"
+     ]
+    },
+    {
+     "texto": "Pasaremos por reinos que comerciaban con Roma y la India.",
+     "imagen": [
+      "Aksum stelae",
+      "Aksumite coin",
+      "Obelisk of Axum"
+     ]
+    },
+    {
+     "texto": "Visitaremos iglesias excavadas hacia abajo en la piedra y castillos de cuento.",
+     "imagen": [
+      "Bete Giyorgis Lalibela",
+      "Fasil Ghebbi Gondar",
+      "Lalibela church"
+     ]
+    },
+    {
+     "texto": "Y acabaremos con una taza de café, como manda la tradición.",
+     "imagen": [
+      "Ethiopian coffee ceremony",
+      "jebena",
+      "Ethiopian coffee"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Dónde está Etiopía",
-   "imagen": [
-    "Horn of Africa",
-    "Ethiopia satellite"
-   ],
    "frases": [
-    "Etiopía está en el este de África, en la zona que llamamos el cuerno de África.",
-    "No tiene mar: sus vecinos son Eritrea, Yibuti, Somalia, Kenia, Sudán y Sudán del Sur.",
-    "Es más de dos veces más grande que España.",
-    "Y con más de cien millones de habitantes, es el segundo país más poblado de África, después de Nigeria."
+    {
+     "texto": "Etiopía está en el este de África, en la zona que llamamos el cuerno de África.",
+     "imagen": [
+      "Horn of Africa satellite",
+      "Horn of Africa",
+      "Ethiopia satellite image"
+     ]
+    },
+    {
+     "texto": "No tiene mar: sus vecinos son Eritrea, Yibuti, Somalia, Kenia, Sudán y Sudán del Sur.",
+     "imagen": [
+      "Ethiopia satellite image",
+      "Ethiopia topography",
+      "Ethiopian highlands"
+     ]
+    },
+    {
+     "texto": "Es más de dos veces más grande que España.",
+     "imagen": [
+      "Ethiopian highlands panorama",
+      "Ethiopia landscape",
+      "Ethiopian highlands"
+     ]
+    },
+    {
+     "texto": "Y con más de cien millones de habitantes, es el segundo país más poblado de África, después de Nigeria.",
+     "imagen": [
+      "Addis Ababa",
+      "Merkato Addis Ababa",
+      "Addis Ababa street"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El techo de África",
-   "imagen": [
-    "Simien Mountains",
-    "Simien Mountains National Park"
-   ],
    "frases": [
-    "Gran parte del país es una meseta muy alta, que los geógrafos llaman el macizo etíope.",
-    "Sus montañas más altas, en el parque de Simien, pasan de los cuatro mil quinientos metros.",
-    "Por eso a Etiopía la llaman a veces el techo de África.",
-    "En lo alto viven animales que no existen en ningún otro sitio, como el babuino gelada."
+    {
+     "texto": "Gran parte del país es una meseta muy alta, que los geógrafos llaman el macizo etíope.",
+     "imagen": [
+      "Ethiopian Highlands",
+      "Ethiopian plateau",
+      "Simien Mountains"
+     ]
+    },
+    {
+     "texto": "Sus montañas más altas, en el parque de Simien, pasan de los cuatro mil quinientos metros.",
+     "imagen": [
+      "Ras Dashen",
+      "Simien Mountains National Park",
+      "Simien Mountains"
+     ]
+    },
+    {
+     "texto": "Por eso a Etiopía la llaman a veces el techo de África.",
+     "imagen": [
+      "Simien Mountains escarpment",
+      "Simien Mountains view",
+      "Simien Mountains"
+     ]
+    },
+    {
+     "texto": "En lo alto viven animales que no existen en ningún otro sitio, como el babuino gelada.",
+     "imagen": [
+      "Gelada Simien",
+      "Gelada baboon",
+      "Theropithecus gelada"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El babuino gelada",
-   "imagen": [
-    "gelada baboon",
-    "Theropithecus gelada"
-   ],
    "frases": [
-    "El gelada es un mono que vive en grupos grandes, en praderas a más de tres mil metros.",
-    "Tiene en el pecho una mancha de piel roja sin pelo, que le ha dado el apodo de corazón sangrante.",
-    "Pasa casi todo el día comiendo hierba, algo muy raro entre los monos."
+    {
+     "texto": "El gelada es un mono que vive en grupos grandes, en praderas a más de tres mil metros.",
+     "imagen": [
+      "Gelada group",
+      "Gelada troop",
+      "Theropithecus gelada"
+     ]
+    },
+    {
+     "texto": "Tiene en el pecho una mancha de piel roja sin pelo, que le ha dado el apodo de corazón sangrante.",
+     "imagen": [
+      "Gelada male chest",
+      "Gelada male",
+      "Theropithecus gelada male"
+     ]
+    },
+    {
+     "texto": "Pasa casi todo el día comiendo hierba, algo muy raro entre los monos.",
+     "imagen": [
+      "Gelada grazing",
+      "Gelada feeding",
+      "Gelada eating"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El lobo etíope",
-   "imagen": [
-    "Ethiopian wolf",
-    "Canis simensis"
-   ],
    "frases": [
-    "En esas mismas alturas vive el lobo etíope, de pelo rojizo y patas largas.",
-    "Es uno de los carnívoros más amenazados de África: solo quedan unos pocos cientos.",
-    "Caza sobre todo pequeños roedores en las praderas de alta montaña."
+    {
+     "texto": "En esas mismas alturas vive el lobo etíope, de pelo rojizo y patas largas.",
+     "imagen": [
+      "Ethiopian wolf",
+      "Canis simensis",
+      "Ethiopian wolf Bale"
+     ]
+    },
+    {
+     "texto": "Es uno de los carnívoros más amenazados de África: solo quedan unos pocos cientos.",
+     "imagen": [
+      "Canis simensis",
+      "Ethiopian wolf",
+      "Ethiopian wolf Sanetti"
+     ]
+    },
+    {
+     "texto": "Caza sobre todo pequeños roedores en las praderas de alta montaña.",
+     "imagen": [
+      "Ethiopian wolf hunting",
+      "Giant mole rat",
+      "Ethiopian wolf Sanetti"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El desierto de Danakil",
-   "imagen": [
-    "Danakil Depression",
-    "Dallol Ethiopia"
-   ],
    "frases": [
-    "En el otro extremo está la depresión de Danakil, en el noreste del país.",
-    "Partes de este desierto están más de cien metros por debajo del nivel del mar.",
-    "Es uno de los lugares más calurosos de la Tierra.",
-    "Allí está Dallol, un paisaje de sal, azufre y charcas de colores amarillo, verde y naranja."
+    {
+     "texto": "En el otro extremo está la depresión de Danakil, en el noreste del país.",
+     "imagen": [
+      "Danakil Depression",
+      "Danakil desert",
+      "Afar Danakil"
+     ]
+    },
+    {
+     "texto": "Partes de este desierto están más de cien metros por debajo del nivel del mar.",
+     "imagen": [
+      "Lake Assale",
+      "Lake Karum",
+      "Danakil salt flats"
+     ]
+    },
+    {
+     "texto": "Es uno de los lugares más calurosos de la Tierra.",
+     "imagen": [
+      "Dallol desert",
+      "Danakil landscape",
+      "Afar desert"
+     ]
+    },
+    {
+     "texto": "Allí está Dallol, un paisaje de sal, azufre y charcas de colores amarillo, verde y naranja.",
+     "imagen": [
+      "Dallol hydrothermal",
+      "Dallol sulfur",
+      "Dallol Ethiopia"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un volcán con lago de lava",
-   "imagen": [
-    "Erta Ale",
-    "Erta Ale lava lake"
-   ],
    "frases": [
-    "Muy cerca está el Erta Ale, un volcán que a menudo tiene un lago de lava hirviendo en su cráter.",
-    "Los lagos de lava duraderos son muy raros en el mundo.",
-    "En la misma región, las caravanas de camellos todavía transportan bloques de sal, como hace siglos."
+    {
+     "texto": "Muy cerca está el Erta Ale, un volcán que a menudo tiene un lago de lava hirviendo en su cráter.",
+     "imagen": [
+      "Erta Ale lava lake",
+      "Erta Ale",
+      "Erta Ale crater"
+     ]
+    },
+    {
+     "texto": "Los lagos de lava duraderos son muy raros en el mundo.",
+     "imagen": [
+      "lava lake",
+      "Erta Ale lava",
+      "Nyiragongo lava lake"
+     ]
+    },
+    {
+     "texto": "En la misma región, las caravanas de camellos todavía transportan bloques de sal, como hace siglos.",
+     "imagen": [
+      "Afar salt caravan",
+      "camel caravan salt",
+      "Danakil camel caravan"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El Nilo Azul",
-   "imagen": [
-    "Blue Nile Falls",
-    "Lake Tana"
-   ],
    "frases": [
-    "En el norte de la meseta está el lago Tana, el más grande de Etiopía.",
-    "De ese lago sale el Nilo Azul, que se une al Nilo Blanco en Sudán.",
-    "Gran parte del agua que llega a Egipto viene de las lluvias de las montañas etíopes.",
-    "Cerca del lago, el río salta en unas cataratas que los etíopes llaman el agua que humea."
+    {
+     "texto": "En el norte de la meseta está el lago Tana, el más grande de Etiopía.",
+     "imagen": [
+      "Lake Tana",
+      "Lake Tana Bahir Dar",
+      "Lake Tana shore"
+     ]
+    },
+    {
+     "texto": "De ese lago sale el Nilo Azul, que se une al Nilo Blanco en Sudán.",
+     "imagen": [
+      "Blue Nile Bahir Dar",
+      "White Blue Nile confluence",
+      "Blue Nile river"
+     ]
+    },
+    {
+     "texto": "Gran parte del agua que llega a Egipto viene de las lluvias de las montañas etíopes.",
+     "imagen": [
+      "Blue Nile Gorge",
+      "Ethiopian highlands clouds",
+      "Nile Aswan"
+     ]
+    },
+    {
+     "texto": "Cerca del lago, el río salta en unas cataratas que los etíopes llaman el agua que humea.",
+     "imagen": [
+      "Blue Nile Falls",
+      "Tis Issat",
+      "Blue Nile waterfall"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las montañas de Bale",
-   "imagen": [
-    "Bale Mountains",
-    "Sanetti Plateau"
-   ],
    "frases": [
-    "Al sur de la capital se levantan las montañas de Bale.",
-    "Allí está la mayor zona de alta montaña afroalpina de todo el continente.",
-    "Desde 2023 son Patrimonio de la Humanidad."
+    {
+     "texto": "Al sur de la capital se levantan las montañas de Bale.",
+     "imagen": [
+      "Bale Mountains",
+      "Bale Mountains Ethiopia",
+      "Bale Mountains landscape"
+     ]
+    },
+    {
+     "texto": "Allí está la mayor zona de alta montaña afroalpina de todo el continente.",
+     "imagen": [
+      "Sanetti Plateau",
+      "giant lobelia Bale",
+      "Afroalpine Bale"
+     ]
+    },
+    {
+     "texto": "Desde 2023 son Patrimonio de la Humanidad.",
+     "imagen": [
+      "Bale Mountains National Park",
+      "Harenna Forest",
+      "Bale Mountains"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La cuna de la humanidad",
-   "imagen": [
-    "Afar Triangle",
-    "Awash River"
-   ],
    "frases": [
-    "Pero la fama mundial de Etiopía empieza bajo tierra, entre rocas y fósiles.",
-    "En la región de Afar, a lo largo del río Awash, el suelo guarda millones de años de historia.",
-    "Los ríos, los volcanes y los terremotos han dejado al descubierto capas de tierra muy antiguas.",
-    "Para los científicos que estudian nuestro origen, es como un libro abierto."
+    {
+     "texto": "Pero la fama mundial de Etiopía empieza bajo tierra, entre rocas y fósiles.",
+     "imagen": [
+      "fossil hominin skull",
+      "hominid fossil",
+      "Afar Triangle"
+     ]
+    },
+    {
+     "texto": "En la región de Afar, a lo largo del río Awash, el suelo guarda millones de años de historia.",
+     "imagen": [
+      "Awash River",
+      "Middle Awash",
+      "Awash River Afar"
+     ]
+    },
+    {
+     "texto": "Los ríos, los volcanes y los terremotos han dejado al descubierto capas de tierra muy antiguas.",
+     "imagen": [
+      "Afar Triangle satellite",
+      "Afar rift",
+      "Afar Triangle"
+     ]
+    },
+    {
+     "texto": "Para los científicos que estudian nuestro origen, es como un libro abierto.",
+     "imagen": [
+      "sedimentary rock layers",
+      "rock strata",
+      "Afar landscape"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un domingo de 1974",
-   "imagen": [
-    "Hadar Ethiopia",
-    "Afar Region landscape"
-   ],
    "frases": [
-    "El 24 de noviembre de 1974, un equipo internacional buscaba fósiles en un lugar llamado Hadar.",
-    "El paleoantropólogo Donald Johanson y su alumno Tom Gray vieron un trozo de hueso de brazo en una ladera.",
-    "Siguieron buscando y aparecieron más y más huesos del mismo individuo.",
-    "Habían encontrado uno de los esqueletos de antepasados humanos más completos jamás hallados."
+    {
+     "texto": "El 24 de noviembre de 1974, un equipo internacional buscaba fósiles en un lugar llamado Hadar.",
+     "imagen": [
+      "Hadar Ethiopia",
+      "Hadar Afar",
+      "Afar Region"
+     ]
+    },
+    {
+     "texto": "El paleoantropólogo Donald Johanson y su alumno Tom Gray vieron un trozo de hueso de brazo en una ladera.",
+     "imagen": [
+      "Lucy humerus",
+      "AL 288-1",
+      "hominin arm bone"
+     ]
+    },
+    {
+     "texto": "Siguieron buscando y aparecieron más y más huesos del mismo individuo.",
+     "imagen": [
+      "Lucy bones",
+      "Lucy skeleton",
+      "Australopithecus afarensis bones"
+     ]
+    },
+    {
+     "texto": "Habían encontrado uno de los esqueletos de antepasados humanos más completos jamás hallados.",
+     "imagen": [
+      "Lucy skeleton",
+      "AL 288-1 Lucy",
+      "Australopithecus afarensis skeleton"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lucy",
-   "imagen": [
-    "Lucy skeleton",
-    "Australopithecus afarensis skeleton"
-   ],
    "frases": [
-    "Esa noche, en el campamento, sonaba una canción de los Beatles: Lucy in the Sky with Diamonds.",
-    "Por eso al esqueleto lo llamaron Lucy.",
-    "En Etiopía la llaman Dinkinesh, que en amhárico quiere decir eres maravillosa.",
-    "Vivió hace unos tres millones doscientos mil años."
+    {
+     "texto": "Esa noche, en el campamento, sonaba una canción de los Beatles: Lucy in the Sky with Diamonds.",
+     "imagen": [
+      "Afar campsite",
+      "desert camp night",
+      "starry night desert"
+     ]
+    },
+    {
+     "texto": "Por eso al esqueleto lo llamaron Lucy.",
+     "imagen": [
+      "Lucy skeleton cast",
+      "Lucy Australopithecus",
+      "Lucy skeleton"
+     ]
+    },
+    {
+     "texto": "En Etiopía la llaman Dinkinesh, que en amhárico quiere decir eres maravillosa.",
+     "imagen": [
+      "Dinkinesh",
+      "Lucy National Museum Ethiopia",
+      "Lucy reconstruction"
+     ]
+    },
+    {
+     "texto": "Vivió hace unos tres millones doscientos mil años.",
+     "imagen": [
+      "Australopithecus afarensis reconstruction",
+      "Lucy reconstruction",
+      "Australopithecus afarensis"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cómo era Lucy",
-   "imagen": [
-    "Australopithecus afarensis reconstruction",
-    "Australopithecus afarensis"
-   ],
    "frases": [
-    "Lucy era pequeña: medía poco más de un metro.",
-    "Pertenecía a una especie llamada Australopithecus afarensis, por la región de Afar.",
-    "Su cerebro era parecido en tamaño al de un chimpancé.",
-    "Pero sus caderas y sus piernas muestran algo muy importante: caminaba erguida, sobre dos pies."
+    {
+     "texto": "Lucy era pequeña: medía poco más de un metro.",
+     "imagen": [
+      "Lucy reconstruction",
+      "Australopithecus afarensis model",
+      "Lucy hominin"
+     ]
+    },
+    {
+     "texto": "Pertenecía a una especie llamada Australopithecus afarensis, por la región de Afar.",
+     "imagen": [
+      "Australopithecus afarensis",
+      "Australopithecus afarensis skull",
+      "afarensis skull"
+     ]
+    },
+    {
+     "texto": "Su cerebro era parecido en tamaño al de un chimpancé.",
+     "imagen": [
+      "chimpanzee skull",
+      "Australopithecus skull",
+      "afarensis braincase"
+     ]
+    },
+    {
+     "texto": "Pero sus caderas y sus piernas muestran algo muy importante: caminaba erguida, sobre dos pies.",
+     "imagen": [
+      "Lucy pelvis",
+      "Australopithecus pelvis",
+      "afarensis femur"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Por qué Lucy es importante",
-   "imagen": [
-    "Lucy replica museum",
-    "National Museum of Ethiopia"
-   ],
    "frases": [
-    "Antes de Lucy, muchos pensaban que primero creció el cerebro y luego llegó el caminar erguido.",
-    "Lucy demostró que fue al revés: nuestros antepasados caminaban erguidos mucho antes de tener un cerebro grande.",
-    "Sus huesos se guardan en el Museo Nacional de Etiopía, en Addis Abeba."
+    {
+     "texto": "Antes de Lucy, muchos pensaban que primero creció el cerebro y luego llegó el caminar erguido.",
+     "imagen": [
+      "hominin skulls",
+      "human evolution skulls",
+      "hominid skulls"
+     ]
+    },
+    {
+     "texto": "Lucy demostró que fue al revés: nuestros antepasados caminaban erguidos mucho antes de tener un cerebro grande.",
+     "imagen": [
+      "Laetoli footprints",
+      "Laetoli footprint cast",
+      "bipedal hominin"
+     ]
+    },
+    {
+     "texto": "Sus huesos se guardan en el Museo Nacional de Etiopía, en Addis Abeba.",
+     "imagen": [
+      "National Museum of Ethiopia",
+      "National Museum Addis Ababa",
+      "Lucy National Museum"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Más antepasados",
-   "imagen": [
-    "Ardipithecus ramidus",
-    "Middle Awash"
-   ],
    "frases": [
-    "Lucy no está sola.",
-    "En la misma región del Awash apareció Ardi, de una especie todavía más antigua, de hace unos cuatro millones cuatrocientos mil años.",
-    "Y en Dikika, muy cerca de Hadar, se encontró una niña pequeña de hace unos tres millones trescientos mil años.",
-    "Los científicos la llamaron Selam, que significa paz."
+    {
+     "texto": "Lucy no está sola.",
+     "imagen": [
+      "Australopithecus afarensis skeleton",
+      "hominin fossils",
+      "Lucy skeleton"
+     ]
+    },
+    {
+     "texto": "En la misma región del Awash apareció Ardi, de una especie todavía más antigua, de hace unos cuatro millones cuatrocientos mil años.",
+     "imagen": [
+      "Ardipithecus ramidus",
+      "Ardi skeleton",
+      "Ardipithecus"
+     ]
+    },
+    {
+     "texto": "Y en Dikika, muy cerca de Hadar, se encontró una niña pequeña de hace unos tres millones trescientos mil años.",
+     "imagen": [
+      "Selam Australopithecus",
+      "Dikika child",
+      "Dikika baby"
+     ]
+    },
+    {
+     "texto": "Los científicos la llamaron Selam, que significa paz.",
+     "imagen": [
+      "Selam skull",
+      "Dikika child skull",
+      "Australopithecus afarensis child"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las primeras herramientas",
-   "imagen": [
-    "Oldowan stone tools",
-    "Oldowan chopper"
-   ],
    "frases": [
-    "En Gona, también en Afar, se hallaron herramientas de piedra de unos dos millones seiscientos mil años.",
-    "Son de las más antiguas que se conocen.",
-    "Son piedras golpeadas para sacarles un filo, que servían para cortar carne o romper huesos.",
-    "Con ellas empieza la larga historia de la tecnología humana."
+    {
+     "texto": "En Gona, también en Afar, se hallaron herramientas de piedra de unos dos millones seiscientos mil años.",
+     "imagen": [
+      "Oldowan stone tools",
+      "Oldowan tools",
+      "Gona stone tools"
+     ]
+    },
+    {
+     "texto": "Son de las más antiguas que se conocen.",
+     "imagen": [
+      "Oldowan chopper",
+      "Oldowan tool",
+      "pebble tool"
+     ]
+    },
+    {
+     "texto": "Son piedras golpeadas para sacarles un filo, que servían para cortar carne o romper huesos.",
+     "imagen": [
+      "Oldowan flake",
+      "stone flake",
+      "chopper tool"
+     ]
+    },
+    {
+     "texto": "Con ellas empieza la larga historia de la tecnología humana.",
+     "imagen": [
+      "stone tools",
+      "Acheulean handaxe",
+      "hand axe"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los primeros de nuestra especie",
-   "imagen": [
-    "Omo River",
-    "Omo Kibish"
-   ],
    "frases": [
-    "Y en el sur del país, junto al río Omo, se encontraron restos de nuestra propia especie, Homo sapiens.",
-    "Un estudio de 2022 calculó que tienen, como mínimo, unos doscientos treinta mil años.",
-    "Están entre los restos de Homo sapiens más antiguos que conocemos.",
-    "Por todo esto, a Etiopía se la llama la cuna de la humanidad."
+    {
+     "texto": "Y en el sur del país, junto al río Omo, se encontraron restos de nuestra propia especie, Homo sapiens.",
+     "imagen": [
+      "Omo River",
+      "Omo River Ethiopia",
+      "Omo Kibish"
+     ]
+    },
+    {
+     "texto": "Un estudio de 2022 calculó que tienen, como mínimo, unos doscientos treinta mil años.",
+     "imagen": [
+      "Omo skull",
+      "Omo Kibish",
+      "Kibish Formation"
+     ]
+    },
+    {
+     "texto": "Están entre los restos de Homo sapiens más antiguos que conocemos.",
+     "imagen": [
+      "Homo sapiens skull",
+      "Omo Kibish skull",
+      "early Homo sapiens"
+     ]
+    },
+    {
+     "texto": "Por todo esto, a Etiopía se la llama la cuna de la humanidad.",
+     "imagen": [
+      "Lucy skeleton cast",
+      "Ethiopian highlands panorama",
+      "Simien Mountains"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El valle del Omo",
-   "imagen": [
-    "Omo Valley",
-    "Omo River valley"
-   ],
    "frases": [
-    "El valle bajo del río Omo es Patrimonio de la Humanidad desde 1980.",
-    "Además de fósiles, allí viven hoy muchos pueblos distintos, cada uno con sus lenguas y costumbres.",
-    "Es una de las zonas con más variedad cultural de África."
+    {
+     "texto": "El valle bajo del río Omo es Patrimonio de la Humanidad desde 1980.",
+     "imagen": [
+      "Lower Omo Valley",
+      "Omo Valley",
+      "Omo River valley"
+     ]
+    },
+    {
+     "texto": "Además de fósiles, allí viven hoy muchos pueblos distintos, cada uno con sus lenguas y costumbres.",
+     "imagen": [
+      "Omo Valley village",
+      "Hamer market",
+      "Turmi market"
+     ]
+    },
+    {
+     "texto": "Es una de las zonas con más variedad cultural de África.",
+     "imagen": [
+      "Omo Valley market",
+      "Jinka market",
+      "Key Afer market"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Del fósil a la historia",
-   "imagen": [
-    "Ethiopian rock art",
-    "Ethiopia cave painting"
-   ],
    "frases": [
-    "Ahora damos un salto enorme en el tiempo, hasta la historia escrita.",
-    "Los antiguos egipcios hablaban de una tierra llamada Punt, de donde traían incienso, oro y animales exóticos.",
-    "Los historiadores todavía discuten dónde estaba exactamente.",
-    "Muchos creen que estaba en algún lugar de la costa del mar Rojo, cerca de la actual Etiopía o Eritrea."
+    {
+     "texto": "Ahora damos un salto enorme en el tiempo, hasta la historia escrita.",
+     "imagen": [
+      "Ethiopian rock art",
+      "rock art Ethiopia",
+      "cave paintings Ethiopia"
+     ]
+    },
+    {
+     "texto": "Los antiguos egipcios hablaban de una tierra llamada Punt, de donde traían incienso, oro y animales exóticos.",
+     "imagen": [
+      "Land of Punt",
+      "frankincense resin",
+      "Boswellia tree"
+     ]
+    },
+    {
+     "texto": "Los historiadores todavía discuten dónde estaba exactamente.",
+     "imagen": [
+      "Punt Hatshepsut",
+      "Punt relief",
+      "Land of Punt"
+     ]
+    },
+    {
+     "texto": "Muchos creen que estaba en algún lugar de la costa del mar Rojo, cerca de la actual Etiopía o Eritrea.",
+     "imagen": [
+      "Red Sea coast Eritrea",
+      "Red Sea coast",
+      "Eritrea coast"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La expedición de Hatshepsut",
-   "imagen": [
-    "Hatshepsut temple",
-    "Deir el-Bahari"
-   ],
    "frases": [
-    "La reina egipcia Hatshepsut mandó una gran expedición a Punt hace unos tres mil quinientos años.",
-    "En su templo de Deir el-Bahari, cerca de Luxor, esa expedición está tallada en la piedra.",
-    "Se ven barcos cargados de árboles de incienso, casas sobre pilotes y animales de África."
+    {
+     "texto": "La reina egipcia Hatshepsut mandó una gran expedición a Punt hace unos tres mil quinientos años.",
+     "imagen": [
+      "Hatshepsut temple",
+      "Mortuary Temple of Hatshepsut",
+      "Deir el-Bahari"
+     ]
+    },
+    {
+     "texto": "En su templo de Deir el-Bahari, cerca de Luxor, esa expedición está tallada en la piedra.",
+     "imagen": [
+      "Deir el-Bahari",
+      "Hatshepsut temple Luxor",
+      "Punt expedition Hatshepsut"
+     ]
+    },
+    {
+     "texto": "Se ven barcos cargados de árboles de incienso, casas sobre pilotes y animales de África.",
+     "imagen": [
+      "Punt relief",
+      "Hatshepsut Punt relief",
+      "Punt expedition ships"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El templo de Yeha",
-   "imagen": [
-    "Yeha temple",
-    "Yeha Ethiopia"
-   ],
    "frases": [
-    "En el norte de Etiopía, en Yeha, se conserva un templo de piedra de hace unos dos mil setecientos años.",
-    "Es uno de los edificios en pie más antiguos del país.",
-    "Lo levantó un reino antiguo del que todavía sabemos poco.",
-    "Tenía mucha relación con los pueblos del sur de Arabia, al otro lado del mar Rojo."
+    {
+     "texto": "En el norte de Etiopía, en Yeha, se conserva un templo de piedra de hace unos dos mil setecientos años.",
+     "imagen": [
+      "Yeha temple",
+      "Great Temple of Yeha",
+      "Yeha Ethiopia"
+     ]
+    },
+    {
+     "texto": "Es uno de los edificios en pie más antiguos del país.",
+     "imagen": [
+      "Yeha Tigray",
+      "Temple of Yeha",
+      "Yeha"
+     ]
+    },
+    {
+     "texto": "Lo levantó un reino antiguo del que todavía sabemos poco.",
+     "imagen": [
+      "Yeha temple wall",
+      "Yeha stone",
+      "Yeha Ethiopia"
+     ]
+    },
+    {
+     "texto": "Tenía mucha relación con los pueblos del sur de Arabia, al otro lado del mar Rojo.",
+     "imagen": [
+      "Sabaean temple",
+      "Marib temple",
+      "Sabaean inscription"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El reino de Aksum",
-   "imagen": [
-    "Aksum",
-    "Axum Ethiopia"
-   ],
    "frases": [
-    "Unos siglos después nació el gran reino de la historia etíope: Aksum.",
-    "Su capital, también llamada Aksum, estaba en el norte, en la actual región de Tigray.",
-    "Floreció aproximadamente entre el siglo primero y el siglo séptimo después de Cristo.",
-    "En su mejor época dominaba tierras a ambos lados del mar Rojo."
+    {
+     "texto": "Unos siglos después nació el gran reino de la historia etíope: Aksum.",
+     "imagen": [
+      "Aksum Ethiopia",
+      "Axum",
+      "Aksum stelae park"
+     ]
+    },
+    {
+     "texto": "Su capital, también llamada Aksum, estaba en el norte, en la actual región de Tigray.",
+     "imagen": [
+      "Axum town",
+      "Aksum Tigray",
+      "Axum Tigray"
+     ]
+    },
+    {
+     "texto": "Floreció aproximadamente entre el siglo primero y el siglo séptimo después de Cristo.",
+     "imagen": [
+      "Aksum ruins",
+      "Aksumite ruins",
+      "Axum ruins"
+     ]
+    },
+    {
+     "texto": "En su mejor época dominaba tierras a ambos lados del mar Rojo.",
+     "imagen": [
+      "Red Sea",
+      "Red Sea Eritrea",
+      "Red Sea coast"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un reino de comerciantes",
-   "imagen": [
-    "Adulis",
-    "Red Sea coast"
-   ],
    "frases": [
-    "Su puerto principal era Adulis, en la costa de la actual Eritrea.",
-    "Desde allí salían marfil, oro, incienso y pieles hacia Egipto, Roma, Arabia y la India.",
-    "Y llegaban telas, vino, aceite de oliva y objetos de metal.",
-    "Aksum era una de las grandes encrucijadas comerciales del mundo antiguo."
+    {
+     "texto": "Su puerto principal era Adulis, en la costa de la actual Eritrea.",
+     "imagen": [
+      "Adulis",
+      "Adulis Eritrea",
+      "Adulis ruins"
+     ]
+    },
+    {
+     "texto": "Desde allí salían marfil, oro, incienso y pieles hacia Egipto, Roma, Arabia y la India.",
+     "imagen": [
+      "elephant ivory tusks",
+      "frankincense resin",
+      "Aksumite gold coin"
+     ]
+    },
+    {
+     "texto": "Y llegaban telas, vino, aceite de oliva y objetos de metal.",
+     "imagen": [
+      "Roman amphora",
+      "olive oil amphora",
+      "wine amphora"
+     ]
+    },
+    {
+     "texto": "Aksum era una de las grandes encrucijadas comerciales del mundo antiguo.",
+     "imagen": [
+      "Red Sea dhow",
+      "dhow sailing",
+      "Aksum stelae park"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Uno de los cuatro grandes",
-   "imagen": [
-    "Aksumite coin",
-    "Aksum coins"
-   ],
    "frases": [
-    "Un sabio persa del siglo tercero, Mani, escribió que había cuatro grandes reinos en el mundo.",
-    "Eran Roma, Persia, China y Aksum.",
-    "Aksum acuñaba sus propias monedas de oro, plata y bronce, algo que muy pocos reinos de su tiempo hacían.",
-    "En ellas aparecían sus reyes, con su nombre escrito en griego o en su propia lengua."
+    {
+     "texto": "Un sabio persa del siglo tercero, Mani, escribió que había cuatro grandes reinos en el mundo.",
+     "imagen": [
+      "Taq Kasra",
+      "Ctesiphon arch",
+      "Manichaean manuscript"
+     ]
+    },
+    {
+     "texto": "Eran Roma, Persia, China y Aksum.",
+     "imagen": [
+      "Colosseum Rome",
+      "Persepolis",
+      "Great Wall China"
+     ]
+    },
+    {
+     "texto": "Aksum acuñaba sus propias monedas de oro, plata y bronce, algo que muy pocos reinos de su tiempo hacían.",
+     "imagen": [
+      "Aksumite coin",
+      "Aksum gold coin",
+      "Aksumite coins"
+     ]
+    },
+    {
+     "texto": "En ellas aparecían sus reyes, con su nombre escrito en griego o en su propia lengua.",
+     "imagen": [
+      "Aksumite coin king",
+      "Endubis coin",
+      "Ezana coin"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las estelas de Aksum",
-   "imagen": [
-    "Aksum stelae",
-    "Axum obelisk"
-   ],
    "frases": [
-    "Lo más famoso de Aksum son sus estelas: enormes agujas de piedra talladas en un solo bloque.",
-    "Tienen dibujadas puertas y ventanas falsas, como si fueran edificios de muchos pisos.",
-    "Marcaban las tumbas de los reyes y de las familias más poderosas.",
-    "La mayor medía unos treinta y tres metros, pero se cayó y se partió, quizá al intentar levantarla."
+    {
+     "texto": "Lo más famoso de Aksum son sus estelas: enormes agujas de piedra talladas en un solo bloque.",
+     "imagen": [
+      "Aksum stelae",
+      "Axum stelae",
+      "Aksum stele"
+     ]
+    },
+    {
+     "texto": "Tienen dibujadas puertas y ventanas falsas, como si fueran edificios de muchos pisos.",
+     "imagen": [
+      "Aksum stele false door",
+      "Axum stele carving",
+      "King Ezana's Stele"
+     ]
+    },
+    {
+     "texto": "Marcaban las tumbas de los reyes y de las familias más poderosas.",
+     "imagen": [
+      "Northern Stelae Park",
+      "Aksum stelae field",
+      "Axum stelae park"
+     ]
+    },
+    {
+     "texto": "La mayor medía unos treinta y tres metros, pero se cayó y se partió, quizá al intentar levantarla.",
+     "imagen": [
+      "Great Stele Aksum",
+      "fallen stele Axum",
+      "Great Stele"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La estela que viajó a Roma",
-   "imagen": [
-    "Obelisk of Axum",
-    "Axum obelisk Rome"
-   ],
    "frases": [
-    "Otra estela, de unos veinticuatro metros, tiene una historia muy especial.",
-    "En 1937, durante la ocupación italiana, fue cortada en trozos y llevada a Roma.",
-    "Allí estuvo casi setenta años, en una plaza de la ciudad.",
-    "Italia la devolvió en 2005, y en 2008 volvió a levantarse en Aksum."
+    {
+     "texto": "Otra estela, de unos veinticuatro metros, tiene una historia muy especial.",
+     "imagen": [
+      "Rome Stele Axum",
+      "Axum stele",
+      "Aksum stelae"
+     ]
+    },
+    {
+     "texto": "En 1937, durante la ocupación italiana, fue cortada en trozos y llevada a Roma.",
+     "imagen": [
+      "Obelisk of Axum Rome",
+      "Axum obelisk Rome",
+      "Aksum obelisk Rome"
+     ]
+    },
+    {
+     "texto": "Allí estuvo casi setenta años, en una plaza de la ciudad.",
+     "imagen": [
+      "Piazza di Porta Capena",
+      "Axum obelisk Piazza",
+      "Circo Massimo obelisk"
+     ]
+    },
+    {
+     "texto": "Italia la devolvió en 2005, y en 2008 volvió a levantarse en Aksum.",
+     "imagen": [
+      "Obelisk of Axum",
+      "Aksum stele",
+      "Axum stelae"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una escritura propia",
-   "imagen": [
-    "Geez script",
-    "Geez manuscript"
-   ],
    "frases": [
-    "Los aksumitas escribían en una lengua llamada ge'ez.",
-    "Su escritura fue cambiando hasta convertirse en un sistema propio, en el que cada signo es una sílaba.",
-    "Esa escritura sigue viva: con ella se escriben hoy el amhárico y otras lenguas de Etiopía y Eritrea.",
-    "Es uno de los pocos alfabetos de África que nacieron allí y se usan todavía."
+    {
+     "texto": "Los aksumitas escribían en una lengua llamada ge'ez.",
+     "imagen": [
+      "Geez manuscript",
+      "Ge'ez manuscript",
+      "Geez script"
+     ]
+    },
+    {
+     "texto": "Su escritura fue cambiando hasta convertirse en un sistema propio, en el que cada signo es una sílaba.",
+     "imagen": [
+      "Geez script",
+      "Ethiopic script",
+      "Geez alphabet"
+     ]
+    },
+    {
+     "texto": "Esa escritura sigue viva: con ella se escriben hoy el amhárico y otras lenguas de Etiopía y Eritrea.",
+     "imagen": [
+      "Amharic script",
+      "Amharic sign",
+      "Amharic text"
+     ]
+    },
+    {
+     "texto": "Es uno de los pocos alfabetos de África que nacieron allí y se usan todavía.",
+     "imagen": [
+      "Ethiopic alphabet",
+      "Geez fidel",
+      "Amharic alphabet"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El rey Ezana",
-   "imagen": [
-    "Ezana Stone",
-    "Ezana inscription"
-   ],
    "frases": [
-    "Hacia el año 330, el rey Ezana de Aksum se convirtió al cristianismo.",
-    "Según la tradición, lo convenció Frumencio, un joven de Tiro, en el actual Líbano, que había llegado allí tras un naufragio.",
-    "En las monedas de Ezana se ve el cambio: los antiguos símbolos de la luna dejan paso a la cruz.",
-    "Así, Aksum fue uno de los primeros reinos del mundo en adoptar el cristianismo."
+    {
+     "texto": "Hacia el año 330, el rey Ezana de Aksum se convirtió al cristianismo.",
+     "imagen": [
+      "Ezana Stone",
+      "Ezana inscription",
+      "King Ezana"
+     ]
+    },
+    {
+     "texto": "Según la tradición, lo convenció Frumencio, un joven de Tiro, en el actual Líbano, que había llegado allí tras un naufragio.",
+     "imagen": [
+      "Tyre Lebanon",
+      "Tyre port",
+      "Tyre coast"
+     ]
+    },
+    {
+     "texto": "En las monedas de Ezana se ve el cambio: los antiguos símbolos de la luna dejan paso a la cruz.",
+     "imagen": [
+      "Ezana coin",
+      "Aksumite coin cross",
+      "Aksum coin cross"
+     ]
+    },
+    {
+     "texto": "Así, Aksum fue uno de los primeros reinos del mundo en adoptar el cristianismo.",
+     "imagen": [
+      "Maryam Tsion Aksum",
+      "Aksum church",
+      "Old church Axum"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La Iglesia de Etiopía",
-   "imagen": [
-    "Ethiopian Orthodox church",
-    "Ethiopian Orthodox priest"
-   ],
    "frases": [
-    "Desde entonces, la Iglesia ortodoxa etíope ha sido una parte central de la vida del país.",
-    "Tiene sus propios ritos, su propia música y su lengua de oración, el ge'ez.",
-    "Sus sacerdotes llevan cruces de mano y paraguas de colores en las fiestas."
+    {
+     "texto": "Desde entonces, la Iglesia ortodoxa etíope ha sido una parte central de la vida del país.",
+     "imagen": [
+      "Ethiopian Orthodox church",
+      "Ethiopian Orthodox Tewahedo church",
+      "Ethiopian church"
+     ]
+    },
+    {
+     "texto": "Tiene sus propios ritos, su propia música y su lengua de oración, el ge'ez.",
+     "imagen": [
+      "Ethiopian Orthodox liturgy",
+      "Ethiopian Orthodox mass",
+      "Ethiopian church service"
+     ]
+    },
+    {
+     "texto": "Sus sacerdotes llevan cruces de mano y paraguas de colores en las fiestas.",
+     "imagen": [
+      "Ethiopian priest umbrella",
+      "Ethiopian priests umbrellas",
+      "Ethiopian hand cross"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La reina de Saba",
-   "imagen": [
-    "Queen of Sheba painting",
-    "Kebra Nagast"
-   ],
    "frases": [
-    "En Etiopía se cuenta una leyenda muy antigua, recogida en un libro del siglo catorce, el Kebra Nagast.",
-    "Dice que la reina de Saba viajó a Jerusalén para conocer al sabio rey Salomón.",
-    "De ese encuentro nació un hijo, Menelik, que según la leyenda fue el primer rey de Etiopía.",
-    "Durante siglos, los emperadores etíopes dijeron descender de él."
+    {
+     "texto": "En Etiopía se cuenta una leyenda muy antigua, recogida en un libro del siglo catorce, el Kebra Nagast.",
+     "imagen": [
+      "Kebra Nagast",
+      "Kebra Nagast manuscript",
+      "Ethiopian manuscript"
+     ]
+    },
+    {
+     "texto": "Dice que la reina de Saba viajó a Jerusalén para conocer al sabio rey Salomón.",
+     "imagen": [
+      "Queen of Sheba Solomon",
+      "Queen of Sheba painting",
+      "Solomon Sheba Ethiopian"
+     ]
+    },
+    {
+     "texto": "De ese encuentro nació un hijo, Menelik, que según la leyenda fue el primer rey de Etiopía.",
+     "imagen": [
+      "Queen of Sheba Ethiopian painting",
+      "Menelik Sheba painting",
+      "Sheba Solomon Ethiopian painting"
+     ]
+    },
+    {
+     "texto": "Durante siglos, los emperadores etíopes dijeron descender de él.",
+     "imagen": [
+      "Ethiopian imperial crown",
+      "Ethiopian crown",
+      "Solomonic dynasty"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El Arca de la Alianza",
-   "imagen": [
-    "Church of Our Lady Mary of Zion",
-    "Chapel of the Tablet"
-   ],
    "frases": [
-    "La leyenda añade que Menelik trajo a Etiopía el Arca de la Alianza.",
-    "La Iglesia etíope afirma que el Arca se guarda en una capilla de Aksum.",
-    "Solo un monje, su guardián, puede verla, y nunca sale de allí.",
-    "Nadie más la ha visto, así que para los historiadores sigue siendo una tradición, no un hecho comprobado."
+    {
+     "texto": "La leyenda añade que Menelik trajo a Etiopía el Arca de la Alianza.",
+     "imagen": [
+      "Ark of the Covenant",
+      "Ark Covenant",
+      "tabot"
+     ]
+    },
+    {
+     "texto": "La Iglesia etíope afirma que el Arca se guarda en una capilla de Aksum.",
+     "imagen": [
+      "Chapel of the Tablet",
+      "Chapel of the Tablet Aksum",
+      "Mary of Zion Aksum"
+     ]
+    },
+    {
+     "texto": "Solo un monje, su guardián, puede verla, y nunca sale de allí.",
+     "imagen": [
+      "Chapel of the Tablet Axum",
+      "Mary of Zion Axum",
+      "Aksum chapel"
+     ]
+    },
+    {
+     "texto": "Nadie más la ha visto, así que para los historiadores sigue siendo una tradición, no un hecho comprobado.",
+     "imagen": [
+      "Our Lady Mary of Zion",
+      "Mary of Zion Aksum",
+      "Maryam Tsion"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los primeros refugiados del islam",
-   "imagen": [
-    "Negash mosque",
-    "Al Nejashi mosque"
-   ],
    "frases": [
-    "Etiopía también tiene un lugar muy especial en la historia del islam.",
-    "Hacia el año 615, un grupo de los primeros seguidores del profeta Mahoma huyó de La Meca porque los perseguían.",
-    "Cruzaron el mar Rojo y pidieron ayuda al rey de Aksum, que era cristiano.",
-    "El rey los acogió y los protegió, y esa historia se sigue contando con gratitud en el mundo musulmán."
+    {
+     "texto": "Etiopía también tiene un lugar muy especial en la historia del islam.",
+     "imagen": [
+      "Negash mosque",
+      "Al Nejashi mosque",
+      "Negash Ethiopia"
+     ]
+    },
+    {
+     "texto": "Hacia el año 615, un grupo de los primeros seguidores del profeta Mahoma huyó de La Meca porque los perseguían.",
+     "imagen": [
+      "Kaaba Mecca",
+      "Masjid al-Haram",
+      "Mecca view"
+     ]
+    },
+    {
+     "texto": "Cruzaron el mar Rojo y pidieron ayuda al rey de Aksum, que era cristiano.",
+     "imagen": [
+      "Red Sea dhow",
+      "Red Sea coast Eritrea",
+      "Red Sea"
+     ]
+    },
+    {
+     "texto": "El rey los acogió y los protegió, y esa historia se sigue contando con gratitud en el mundo musulmán.",
+     "imagen": [
+      "Al Nejashi mosque",
+      "Negash mosque Tigray",
+      "Negash"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Harar, la ciudad amurallada",
-   "imagen": [
-    "Harar Jugol",
-    "Harar Ethiopia"
-   ],
    "frases": [
-    "En el este del país está Harar, una ciudad musulmana rodeada por una muralla.",
-    "Dentro hay callejuelas estrechas, casas pintadas de colores y decenas de mezquitas.",
-    "Su casco antiguo es Patrimonio de la Humanidad desde 2006.",
-    "Y tiene una costumbre única: por la noche, unos vecinos dan de comer a hienas salvajes a las puertas de la ciudad."
+    {
+     "texto": "En el este del país está Harar, una ciudad musulmana rodeada por una muralla.",
+     "imagen": [
+      "Harar Jugol",
+      "Harar city wall",
+      "Harar gate"
+     ]
+    },
+    {
+     "texto": "Dentro hay callejuelas estrechas, casas pintadas de colores y decenas de mezquitas.",
+     "imagen": [
+      "Harar street",
+      "Harar alley",
+      "Harar old town"
+     ]
+    },
+    {
+     "texto": "Su casco antiguo es Patrimonio de la Humanidad desde 2006.",
+     "imagen": [
+      "Harar Jugol",
+      "Harar old town",
+      "Harar Ethiopia"
+     ]
+    },
+    {
+     "texto": "Y tiene una costumbre única: por la noche, unos vecinos dan de comer a hienas salvajes a las puertas de la ciudad.",
+     "imagen": [
+      "Harar hyena",
+      "Hyena man Harar",
+      "Harar hyenas"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El final de Aksum",
-   "imagen": [
-    "Aksum ruins",
-    "Dungur palace"
-   ],
    "frases": [
-    "Con el paso de los siglos, el comercio del mar Rojo cambió de manos y Aksum fue perdiendo fuerza.",
-    "Hacia el siglo octavo, su gran época había terminado.",
-    "El centro del poder se fue moviendo hacia el sur, a las montañas del interior.",
-    "Y allí, unos siglos más tarde, nacería una de las maravillas de África."
+    {
+     "texto": "Con el paso de los siglos, el comercio del mar Rojo cambió de manos y Aksum fue perdiendo fuerza.",
+     "imagen": [
+      "Aksum ruins",
+      "Dungur palace",
+      "Aksum palace ruins"
+     ]
+    },
+    {
+     "texto": "Hacia el siglo octavo, su gran época había terminado.",
+     "imagen": [
+      "Dungur palace",
+      "Dungur Aksum",
+      "Aksumite ruins"
+     ]
+    },
+    {
+     "texto": "El centro del poder se fue moviendo hacia el sur, a las montañas del interior.",
+     "imagen": [
+      "Lasta mountains",
+      "Ethiopian highlands",
+      "Amhara highlands"
+     ]
+    },
+    {
+     "texto": "Y allí, unos siglos más tarde, nacería una de las maravillas de África.",
+     "imagen": [
+      "Lalibela landscape",
+      "Lasta Lalibela",
+      "Lalibela town"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lalibela",
-   "imagen": [
-    "Lalibela church",
-    "Lalibela Ethiopia"
-   ],
    "frases": [
-    "A finales del siglo doce y principios del trece reinaba en Etiopía el rey Lalibela.",
-    "La tradición dice que quiso construir una nueva Jerusalén en su tierra.",
-    "El resultado son once iglesias que no se construyeron hacia arriba, sino hacia abajo.",
-    "Se tallaron directamente en la roca volcánica, quitando piedra hasta dejar el edificio dentro."
+    {
+     "texto": "A finales del siglo doce y principios del trece reinaba en Etiopía el rey Lalibela.",
+     "imagen": [
+      "Lalibela church",
+      "Lalibela",
+      "Lalibela Ethiopia"
+     ]
+    },
+    {
+     "texto": "La tradición dice que quiso construir una nueva Jerusalén en su tierra.",
+     "imagen": [
+      "Bete Golgotha Lalibela",
+      "Bete Medhane Alem",
+      "Lalibela church"
+     ]
+    },
+    {
+     "texto": "El resultado son once iglesias que no se construyeron hacia arriba, sino hacia abajo.",
+     "imagen": [
+      "Lalibela rock-hewn churches",
+      "Lalibela rock church",
+      "Lalibela churches"
+     ]
+    },
+    {
+     "texto": "Se tallaron directamente en la roca volcánica, quitando piedra hasta dejar el edificio dentro.",
+     "imagen": [
+      "Lalibela rock-hewn",
+      "Bete Amanuel",
+      "Lalibela carved rock"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Iglesias talladas en la roca",
-   "imagen": [
-    "Bete Giyorgis",
-    "Church of Saint George Lalibela"
-   ],
    "frases": [
-    "La más famosa es la iglesia de San Jorge, en amhárico Bete Giyorgis.",
-    "Desde arriba, tiene forma de cruz perfecta.",
-    "Su tejado está a ras de suelo, y la iglesia baja unos doce metros dentro de la roca.",
-    "Está hecha de un solo bloque de piedra: puertas, ventanas y columnas salieron de la misma montaña."
+    {
+     "texto": "La más famosa es la iglesia de San Jorge, en amhárico Bete Giyorgis.",
+     "imagen": [
+      "Bete Giyorgis",
+      "Church of Saint George Lalibela",
+      "Bete Giyorgis Lalibela"
+     ]
+    },
+    {
+     "texto": "Desde arriba, tiene forma de cruz perfecta.",
+     "imagen": [
+      "Bete Giyorgis above",
+      "Bete Giyorgis cross",
+      "Bete Giyorgis aerial"
+     ]
+    },
+    {
+     "texto": "Su tejado está a ras de suelo, y la iglesia baja unos doce metros dentro de la roca.",
+     "imagen": [
+      "Bete Giyorgis trench",
+      "Bete Giyorgis Lalibela",
+      "Saint George Lalibela"
+     ]
+    },
+    {
+     "texto": "Está hecha de un solo bloque de piedra: puertas, ventanas y columnas salieron de la misma montaña.",
+     "imagen": [
+      "Bete Giyorgis door",
+      "Bete Giyorgis window",
+      "Bete Giyorgis interior"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Cómo se hicieron",
-   "imagen": [
-    "Lalibela rock-hewn churches",
-    "Lalibela trench"
-   ],
    "frases": [
-    "Primero se excavaba una gran zanja alrededor de un bloque de roca.",
-    "Después se vaciaba el bloque por dentro, para hacer las salas, los arcos y las ventanas.",
-    "No había margen de error: lo que se quitaba ya no se podía volver a poner.",
-    "Todavía hoy los expertos discuten cuántos años y cuántas personas hicieron falta."
+    {
+     "texto": "Primero se excavaba una gran zanja alrededor de un bloque de roca.",
+     "imagen": [
+      "Lalibela trench",
+      "Lalibela trenches",
+      "Bete Giyorgis trench"
+     ]
+    },
+    {
+     "texto": "Después se vaciaba el bloque por dentro, para hacer las salas, los arcos y las ventanas.",
+     "imagen": [
+      "Lalibela church interior",
+      "Bete Medhane Alem interior",
+      "Lalibela interior"
+     ]
+    },
+    {
+     "texto": "No había margen de error: lo que se quitaba ya no se podía volver a poner.",
+     "imagen": [
+      "Bete Amanuel",
+      "Bete Abba Libanos",
+      "Lalibela rock-hewn"
+     ]
+    },
+    {
+     "texto": "Todavía hoy los expertos discuten cuántos años y cuántas personas hicieron falta.",
+     "imagen": [
+      "Lalibela tunnel",
+      "Lalibela passage",
+      "Lalibela churches"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un lugar vivo",
-   "imagen": [
-    "Lalibela pilgrims",
-    "Lalibela priest"
-   ],
    "frases": [
-    "Lalibela no es un museo: sus iglesias se siguen usando cada día.",
-    "En la Navidad etíope, que se celebra el 7 de enero, llegan miles de peregrinos vestidos de blanco.",
-    "Las iglesias son Patrimonio de la Humanidad desde 1978, de los primeros lugares de la lista."
+    {
+     "texto": "Lalibela no es un museo: sus iglesias se siguen usando cada día.",
+     "imagen": [
+      "Lalibela priest",
+      "Lalibela worshippers",
+      "Lalibela church service"
+     ]
+    },
+    {
+     "texto": "En la Navidad etíope, que se celebra el 7 de enero, llegan miles de peregrinos vestidos de blanco.",
+     "imagen": [
+      "Lalibela pilgrims",
+      "Genna Lalibela",
+      "Lalibela Christmas"
+     ]
+    },
+    {
+     "texto": "Las iglesias son Patrimonio de la Humanidad desde 1978, de los primeros lugares de la lista.",
+     "imagen": [
+      "Bete Maryam Lalibela",
+      "Lalibela church",
+      "Bete Medhane Alem"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Libros de piel",
-   "imagen": [
-    "Garima Gospels",
-    "Ethiopian illuminated manuscript"
-   ],
    "frases": [
-    "Las iglesias etíopes guardan algunos de los libros cristianos ilustrados más antiguos del mundo.",
-    "Los más famosos son los Evangelios de Garima, escritos sobre piel de animal.",
-    "Según los análisis, podrían tener más de mil cuatrocientos años."
+    {
+     "texto": "Las iglesias etíopes guardan algunos de los libros cristianos ilustrados más antiguos del mundo.",
+     "imagen": [
+      "Ethiopian illuminated manuscript",
+      "Ethiopian manuscript",
+      "Ethiopian gospel"
+     ]
+    },
+    {
+     "texto": "Los más famosos son los Evangelios de Garima, escritos sobre piel de animal.",
+     "imagen": [
+      "Garima Gospels",
+      "Garima gospel",
+      "Abba Garima"
+     ]
+    },
+    {
+     "texto": "Según los análisis, podrían tener más de mil cuatrocientos años.",
+     "imagen": [
+      "Abba Garima monastery",
+      "Garima Gospels page",
+      "Ethiopian gospel book"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Los monasterios del lago Tana",
-   "imagen": [
-    "Lake Tana monastery",
-    "Ura Kidane Mehret"
-   ],
    "frases": [
-    "En las islas y orillas del lago Tana hay monasterios con siglos de historia.",
-    "Por fuera son sencillos, a menudo redondos y con tejado de paja.",
-    "Por dentro, sus paredes están cubiertas de pinturas de colores vivos, con santos, ángeles y escenas de la Biblia.",
-    "Muchos guardan manuscritos antiguos escritos sobre piel."
+    {
+     "texto": "En las islas y orillas del lago Tana hay monasterios con siglos de historia.",
+     "imagen": [
+      "Lake Tana monastery",
+      "Ura Kidane Mehret",
+      "Lake Tana island"
+     ]
+    },
+    {
+     "texto": "Por fuera son sencillos, a menudo redondos y con tejado de paja.",
+     "imagen": [
+      "Ura Kidane Mehret",
+      "Lake Tana church",
+      "Zege peninsula church"
+     ]
+    },
+    {
+     "texto": "Por dentro, sus paredes están cubiertas de pinturas de colores vivos, con santos, ángeles y escenas de la Biblia.",
+     "imagen": [
+      "Ura Kidane Mehret painting",
+      "Lake Tana monastery painting",
+      "Ethiopian church painting"
+     ]
+    },
+    {
+     "texto": "Muchos guardan manuscritos antiguos escritos sobre piel.",
+     "imagen": [
+      "Lake Tana manuscript",
+      "Ethiopian parchment manuscript",
+      "Ethiopian manuscript"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Gondar, la ciudad de los castillos",
-   "imagen": [
-    "Fasil Ghebbi",
-    "Gondar castle"
-   ],
    "frases": [
-    "En el siglo diecisiete, el emperador Fasilidas fundó una nueva capital: Gondar.",
-    "Allí mandó construir un castillo de piedra con torres redondas, que parece sacado de un cuento europeo.",
-    "Sus sucesores añadieron más palacios, bibliotecas, baños y hasta un lugar para criar leones.",
-    "Todo ese recinto real se llama Fasil Ghebbi y es Patrimonio de la Humanidad."
+    {
+     "texto": "En el siglo diecisiete, el emperador Fasilidas fundó una nueva capital: Gondar.",
+     "imagen": [
+      "Gondar Ethiopia",
+      "Gondar city",
+      "Fasil Ghebbi"
+     ]
+    },
+    {
+     "texto": "Allí mandó construir un castillo de piedra con torres redondas, que parece sacado de un cuento europeo.",
+     "imagen": [
+      "Fasilides Castle",
+      "Gondar castle",
+      "Fasilides palace"
+     ]
+    },
+    {
+     "texto": "Sus sucesores añadieron más palacios, bibliotecas, baños y hasta un lugar para criar leones.",
+     "imagen": [
+      "Fasilides Bath",
+      "Gondar palace",
+      "Iyasu palace Gondar"
+     ]
+    },
+    {
+     "texto": "Todo ese recinto real se llama Fasil Ghebbi y es Patrimonio de la Humanidad.",
+     "imagen": [
+      "Fasil Ghebbi",
+      "Fasil Ghebbi Gondar",
+      "Gondar royal enclosure"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un techo lleno de ángeles",
-   "imagen": [
-    "Debre Berhan Selassie",
-    "Debre Berhan Selassie ceiling"
-   ],
    "frases": [
-    "Cerca de los castillos está la iglesia de Debre Berhan Selassie.",
-    "Su techo es famoso en todo el mundo: está cubierto de decenas de caras de ángeles con grandes ojos.",
-    "Parece que todos te miran a la vez, estés donde estés."
+    {
+     "texto": "Cerca de los castillos está la iglesia de Debre Berhan Selassie.",
+     "imagen": [
+      "Debre Berhan Selassie",
+      "Debre Birhan Selassie",
+      "Debre Berhan Selassie Gondar"
+     ]
+    },
+    {
+     "texto": "Su techo es famoso en todo el mundo: está cubierto de decenas de caras de ángeles con grandes ojos.",
+     "imagen": [
+      "Debre Berhan Selassie ceiling",
+      "Debre Birhan Selassie ceiling",
+      "Debre Berhan angels"
+     ]
+    },
+    {
+     "texto": "Parece que todos te miran a la vez, estés donde estés.",
+     "imagen": [
+      "Debre Berhan angels",
+      "Debre Birhan Selassie angels",
+      "Gondar church angels"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las estelas de Tiya",
-   "imagen": [
-    "Tiya stelae",
-    "Tiya Ethiopia"
-   ],
    "frases": [
-    "En el sur hay otros monumentos de piedra muy distintos a los de Aksum: las estelas de Tiya.",
-    "Son decenas de piedras clavadas en el suelo, con dibujos de espadas y otros signos.",
-    "Tienen varios siglos, y quién las levantó y por qué todavía es en parte un misterio."
+    {
+     "texto": "En el sur hay otros monumentos de piedra muy distintos a los de Aksum: las estelas de Tiya.",
+     "imagen": [
+      "Tiya stelae",
+      "Tiya Ethiopia",
+      "Tiya"
+     ]
+    },
+    {
+     "texto": "Son decenas de piedras clavadas en el suelo, con dibujos de espadas y otros signos.",
+     "imagen": [
+      "Tiya stele sword",
+      "Tiya stone",
+      "Tiya stelae"
+     ]
+    },
+    {
+     "texto": "Tienen varios siglos, y quién las levantó y por qué todavía es en parte un misterio.",
+     "imagen": [
+      "Tiya archaeological site",
+      "Tiya stelae",
+      "Tiya Ethiopia"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las terrazas de Konso",
-   "imagen": [
-    "Konso terraces",
-    "Konso Ethiopia"
-   ],
    "frases": [
-    "También en el sur está la tierra del pueblo konso.",
-    "Durante generaciones han construido muros de piedra para hacer terrazas de cultivo en las laderas.",
-    "Sus pueblos amurallados y sus estatuas de madera son Patrimonio de la Humanidad desde 2011."
+    {
+     "texto": "También en el sur está la tierra del pueblo konso.",
+     "imagen": [
+      "Konso Ethiopia",
+      "Konso village",
+      "Konso"
+     ]
+    },
+    {
+     "texto": "Durante generaciones han construido muros de piedra para hacer terrazas de cultivo en las laderas.",
+     "imagen": [
+      "Konso terraces",
+      "Konso terrace",
+      "Konso stone walls"
+     ]
+    },
+    {
+     "texto": "Sus pueblos amurallados y sus estatuas de madera son Patrimonio de la Humanidad desde 2011.",
+     "imagen": [
+      "Konso waka",
+      "Konso walled village",
+      "Konso village"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un calendario diferente",
-   "imagen": [
-    "Ethiopian calendar",
-    "Ethiopian calendar wall"
-   ],
    "frases": [
-    "Ahora, algo que sorprende a todos los que visitan Etiopía: su calendario.",
-    "El año etíope tiene trece meses.",
-    "Doce meses tienen treinta días cada uno, y el decimotercero solo tiene cinco, o seis en los años bisiestos.",
-    "Por eso hay un dicho turístico que presume de trece meses de sol."
+    {
+     "texto": "Ahora, algo que sorprende a todos los que visitan Etiopía: su calendario.",
+     "imagen": [
+      "Ethiopian calendar",
+      "Ethiopian calendar wall",
+      "Ethiopian calendar 2019"
+     ]
+    },
+    {
+     "texto": "El año etíope tiene trece meses.",
+     "imagen": [
+      "Ethiopian calendar months",
+      "Amharic calendar",
+      "Ethiopian calendar"
+     ]
+    },
+    {
+     "texto": "Doce meses tienen treinta días cada uno, y el decimotercero solo tiene cinco, o seis en los años bisiestos.",
+     "imagen": [
+      "Pagume",
+      "Ethiopian calendar page",
+      "Ethiopian calendar months"
+     ]
+    },
+    {
+     "texto": "Por eso hay un dicho turístico que presume de trece meses de sol.",
+     "imagen": [
+      "Ethiopian highlands",
+      "Ethiopian countryside",
+      "Gheralta landscape"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Siete años de diferencia",
-   "imagen": [
-    "Ethiopian calendar",
-    "Enkutatash"
-   ],
    "frases": [
-    "Además, la cuenta de los años va unos siete u ocho años por detrás de la nuestra.",
-    "Esto se debe a un cálculo distinto de la fecha del nacimiento de Cristo.",
-    "El año nuevo etíope, llamado Enkutatash, se celebra el 11 de septiembre.",
-    "Así que, mientras en España estamos en 2026, en Etiopía están en el año 2019."
+    {
+     "texto": "Además, la cuenta de los años va unos siete u ocho años por detrás de la nuestra.",
+     "imagen": [
+      "Ethiopian calendar 2019",
+      "Ethiopian calendar converter",
+      "Ethiopian calendar"
+     ]
+    },
+    {
+     "texto": "Esto se debe a un cálculo distinto de la fecha del nacimiento de Cristo.",
+     "imagen": [
+      "Ethiopian icon nativity",
+      "Nativity Ethiopian painting",
+      "Ethiopian icon"
+     ]
+    },
+    {
+     "texto": "El año nuevo etíope, llamado Enkutatash, se celebra el 11 de septiembre.",
+     "imagen": [
+      "Enkutatash",
+      "Adey Abeba flower",
+      "Ethiopian New Year"
+     ]
+    },
+    {
+     "texto": "Así que, mientras en España estamos en 2026, en Etiopía están en el año 2019.",
+     "imagen": [
+      "Ethiopian calendar wall",
+      "Ethiopian calendar",
+      "Amharic calendar"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Otra forma de contar las horas",
-   "imagen": [
-    "sunrise Ethiopia",
-    "Ethiopian sunrise"
-   ],
    "frases": [
-    "También las horas se cuentan de otra manera.",
-    "En el uso diario, el reloj empieza a contar al amanecer, hacia nuestras seis de la mañana.",
-    "Así, lo que para nosotros son las siete de la mañana, para muchos etíopes es la una del día.",
-    "Tiene mucha lógica cerca del ecuador, donde el sol sale casi a la misma hora todo el año."
+    {
+     "texto": "También las horas se cuentan de otra manera.",
+     "imagen": [
+      "Ethiopian clock",
+      "Ethiopian time clock",
+      "clock tower Addis Ababa"
+     ]
+    },
+    {
+     "texto": "En el uso diario, el reloj empieza a contar al amanecer, hacia nuestras seis de la mañana.",
+     "imagen": [
+      "sunrise Ethiopia",
+      "Ethiopian sunrise",
+      "sunrise highlands Ethiopia"
+     ]
+    },
+    {
+     "texto": "Así, lo que para nosotros son las siete de la mañana, para muchos etíopes es la una del día.",
+     "imagen": [
+      "Amharic clock",
+      "Ethiopic numerals",
+      "Ethiopian time"
+     ]
+    },
+    {
+     "texto": "Tiene mucha lógica cerca del ecuador, donde el sol sale casi a la misma hora todo el año.",
+     "imagen": [
+      "Ethiopia sunset",
+      "sunset Ethiopian highlands",
+      "Lake Tana sunset"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las fiestas: Timkat",
-   "imagen": [
-    "Timkat",
-    "Timkat Gondar"
-   ],
    "frases": [
-    "La fiesta más espectacular del año es Timkat, la Epifanía etíope, a mediados de enero.",
-    "Los sacerdotes sacan en procesión copias de las tablas sagradas, envueltas en telas de colores.",
-    "Al amanecer se bendice el agua y la gente se moja con alegría, recordando el bautismo de Jesús.",
-    "Desde 2019 es Patrimonio Cultural Inmaterial de la Humanidad."
+    {
+     "texto": "La fiesta más espectacular del año es Timkat, la Epifanía etíope, a mediados de enero.",
+     "imagen": [
+      "Timkat",
+      "Timkat Gondar",
+      "Timkat Ethiopia"
+     ]
+    },
+    {
+     "texto": "Los sacerdotes sacan en procesión copias de las tablas sagradas, envueltas en telas de colores.",
+     "imagen": [
+      "Timkat procession",
+      "Timkat tabot",
+      "Timkat priests"
+     ]
+    },
+    {
+     "texto": "Al amanecer se bendice el agua y la gente se moja con alegría, recordando el bautismo de Jesús.",
+     "imagen": [
+      "Timkat water",
+      "Timkat Fasilides Bath",
+      "Timkat Gondar pool"
+     ]
+    },
+    {
+     "texto": "Desde 2019 es Patrimonio Cultural Inmaterial de la Humanidad.",
+     "imagen": [
+      "Timkat Lalibela",
+      "Timkat celebration",
+      "Timkat festival"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Meskel, la fiesta de la hoguera",
-   "imagen": [
-    "Meskel Demera",
-    "Meskel celebration"
-   ],
    "frases": [
-    "En septiembre se celebra Meskel, la fiesta de la Cruz.",
-    "Se levanta una gran hoguera, llamada demera, coronada con flores amarillas.",
-    "Según la tradición, recuerda el humo que ayudó a la emperatriz Elena a encontrar la cruz de Cristo.",
-    "También es Patrimonio Cultural Inmaterial de la Humanidad, desde 2013."
+    {
+     "texto": "En septiembre se celebra Meskel, la fiesta de la Cruz.",
+     "imagen": [
+      "Meskel celebration",
+      "Meskel Ethiopia",
+      "Meskel"
+     ]
+    },
+    {
+     "texto": "Se levanta una gran hoguera, llamada demera, coronada con flores amarillas.",
+     "imagen": [
+      "Meskel Demera",
+      "Demera bonfire",
+      "Meskel bonfire"
+     ]
+    },
+    {
+     "texto": "Según la tradición, recuerda el humo que ayudó a la emperatriz Elena a encontrar la cruz de Cristo.",
+     "imagen": [
+      "Meskel bonfire smoke",
+      "Meskel daisy",
+      "Meskel Square"
+     ]
+    },
+    {
+     "texto": "También es Patrimonio Cultural Inmaterial de la Humanidad, desde 2013.",
+     "imagen": [
+      "Meskel Square",
+      "Meskel celebration Addis Ababa",
+      "Meskel festival"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Las cruces etíopes",
-   "imagen": [
-    "Ethiopian processional cross",
-    "Ethiopian cross"
-   ],
    "frases": [
-    "En las fiestas destacan las cruces etíopes, de metal calado y dibujos muy finos.",
-    "Cada región tiene su estilo: hay cruces de Aksum, de Lalibela o de Gondar.",
-    "Muchas personas llevan además una pequeña cruz colgada al cuello."
+    {
+     "texto": "En las fiestas destacan las cruces etíopes, de metal calado y dibujos muy finos.",
+     "imagen": [
+      "Ethiopian processional cross",
+      "Ethiopian cross",
+      "processional cross Ethiopia"
+     ]
+    },
+    {
+     "texto": "Cada región tiene su estilo: hay cruces de Aksum, de Lalibela o de Gondar.",
+     "imagen": [
+      "Lalibela cross",
+      "Gondar cross",
+      "Axum cross"
+     ]
+    },
+    {
+     "texto": "Muchas personas llevan además una pequeña cruz colgada al cuello.",
+     "imagen": [
+      "Ethiopian neck cross",
+      "Ethiopian pendant cross",
+      "Ethiopian cross pendant"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un país de muchos pueblos",
-   "imagen": [
-    "Ethiopian market",
-    "Ethiopian people market"
-   ],
    "frases": [
-    "Etiopía es un mosaico de pueblos.",
-    "Se hablan más de ochenta lenguas, como el oromo, el amhárico, el somalí o el tigriña.",
-    "El amhárico es la lengua de trabajo del gobierno federal, y el oromo es la que tiene más hablantes.",
-    "Conviven cristianos, musulmanes y otras creencias, con siglos de historia en común."
+    {
+     "texto": "Etiopía es un mosaico de pueblos.",
+     "imagen": [
+      "Ethiopian market",
+      "Merkato Addis Ababa",
+      "Bati market"
+     ]
+    },
+    {
+     "texto": "Se hablan más de ochenta lenguas, como el oromo, el amhárico, el somalí o el tigriña.",
+     "imagen": [
+      "Amharic Oromo sign",
+      "Ethiopian street sign",
+      "Amharic signboard"
+     ]
+    },
+    {
+     "texto": "El amhárico es la lengua de trabajo del gobierno federal, y el oromo es la que tiene más hablantes.",
+     "imagen": [
+      "Ethiopian Parliament building",
+      "Addis Ababa city hall",
+      "Amharic text"
+     ]
+    },
+    {
+     "texto": "Conviven cristianos, musulmanes y otras creencias, con siglos de historia en común.",
+     "imagen": [
+      "Anwar Mosque Addis Ababa",
+      "Holy Trinity Cathedral Addis",
+      "Ethiopian church"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La patria del café",
-   "imagen": [
-    "Coffea arabica",
-    "coffee plant"
-   ],
    "frases": [
-    "Y ahora, el regalo más famoso de Etiopía al mundo: el café.",
-    "La planta de café arábica es originaria de los bosques del suroeste de Etiopía.",
-    "Allí todavía crece de forma silvestre, a la sombra de árboles más altos.",
-    "Hoy, el café arábica se cultiva en decenas de países de todo el planeta."
+    {
+     "texto": "Y ahora, el regalo más famoso de Etiopía al mundo: el café.",
+     "imagen": [
+      "Ethiopian coffee",
+      "coffee cup Ethiopia",
+      "Ethiopian coffee beans"
+     ]
+    },
+    {
+     "texto": "La planta de café arábica es originaria de los bosques del suroeste de Etiopía.",
+     "imagen": [
+      "Coffea arabica",
+      "Coffea arabica plant",
+      "arabica coffee plant"
+     ]
+    },
+    {
+     "texto": "Allí todavía crece de forma silvestre, a la sombra de árboles más altos.",
+     "imagen": [
+      "wild coffee Ethiopia",
+      "Kafa coffee forest",
+      "coffee forest"
+     ]
+    },
+    {
+     "texto": "Hoy, el café arábica se cultiva en decenas de países de todo el planeta.",
+     "imagen": [
+      "coffee plantation",
+      "coffee farm",
+      "coffee harvest"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La leyenda de Kaldi",
-   "imagen": [
-    "goats grazing Ethiopia",
-    "coffee cherries"
-   ],
    "frases": [
-    "Hay una leyenda muy bonita sobre cómo se descubrió.",
-    "Dice que un pastor de cabras llamado Kaldi vio que sus cabras estaban muy animadas después de comer unos frutos rojos.",
-    "Probó los frutos, y él también sintió que se le quitaba el cansancio.",
-    "Es solo una leyenda, y se escribió por primera vez muchos siglos después, en 1671."
+    {
+     "texto": "Hay una leyenda muy bonita sobre cómo se descubrió.",
+     "imagen": [
+      "coffee cherries",
+      "ripe coffee cherries",
+      "coffee berries"
+     ]
+    },
+    {
+     "texto": "Dice que un pastor de cabras llamado Kaldi vio que sus cabras estaban muy animadas después de comer unos frutos rojos.",
+     "imagen": [
+      "goats Ethiopia",
+      "Ethiopian goats",
+      "goat herder Ethiopia"
+     ]
+    },
+    {
+     "texto": "Probó los frutos, y él también sintió que se le quitaba el cansancio.",
+     "imagen": [
+      "coffee fruit",
+      "red coffee cherries",
+      "coffee cherries branch"
+     ]
+    },
+    {
+     "texto": "Es solo una leyenda, y se escribió por primera vez muchos siglos después, en 1671.",
+     "imagen": [
+      "Ethiopian goats grazing",
+      "goats highlands Ethiopia",
+      "coffee berries"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El café viaja",
-   "imagen": [
-    "coffee beans",
-    "green coffee beans"
-   ],
    "frases": [
-    "Lo que sí sabemos es que el café cruzó el mar Rojo hacia Yemen.",
-    "Allí, hacia el siglo quince, los sufíes lo bebían para aguantar despiertos en sus oraciones nocturnas.",
-    "Desde Yemen se extendió a La Meca, El Cairo y Estambul, y después a Europa."
+    {
+     "texto": "Lo que sí sabemos es que el café cruzó el mar Rojo hacia Yemen.",
+     "imagen": [
+      "Yemen coffee terraces",
+      "Haraz Mountains",
+      "Mocha Yemen"
+     ]
+    },
+    {
+     "texto": "Allí, hacia el siglo quince, los sufíes lo bebían para aguantar despiertos en sus oraciones nocturnas.",
+     "imagen": [
+      "Sufi dervish",
+      "Whirling dervishes",
+      "Sufi prayer"
+     ]
+    },
+    {
+     "texto": "Desde Yemen se extendió a La Meca, El Cairo y Estambul, y después a Europa.",
+     "imagen": [
+      "Ottoman coffeehouse",
+      "Turkish coffee",
+      "Istanbul coffee house"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La ceremonia del café",
-   "imagen": [
-    "Ethiopian coffee ceremony",
-    "jebena"
-   ],
    "frases": [
-    "En Etiopía, tomar café es un ritual que puede durar más de una hora.",
-    "Primero se tuestan los granos verdes en una sartén, delante de los invitados, y se les deja oler el humo.",
-    "Luego se muelen y se hierven en una jarra de barro de cuello largo, llamada jebena.",
-    "Se sirve en tazas pequeñas, a menudo acompañado de palomitas y de incienso encendido."
+    {
+     "texto": "En Etiopía, tomar café es un ritual que puede durar más de una hora.",
+     "imagen": [
+      "Ethiopian coffee ceremony",
+      "coffee ceremony Ethiopia",
+      "Buna ceremony"
+     ]
+    },
+    {
+     "texto": "Primero se tuestan los granos verdes en una sartén, delante de los invitados, y se les deja oler el humo.",
+     "imagen": [
+      "roasting coffee Ethiopia",
+      "coffee roasting pan",
+      "coffee beans roasting"
+     ]
+    },
+    {
+     "texto": "Luego se muelen y se hierven en una jarra de barro de cuello largo, llamada jebena.",
+     "imagen": [
+      "jebena",
+      "jebena coffee pot",
+      "Ethiopian coffee pot"
+     ]
+    },
+    {
+     "texto": "Se sirve en tazas pequeñas, a menudo acompañado de palomitas y de incienso encendido.",
+     "imagen": [
+      "Ethiopian coffee cups",
+      "coffee ceremony popcorn",
+      "coffee ceremony incense"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Tres tazas",
-   "imagen": [
-    "Ethiopian coffee cup",
-    "Ethiopian coffee ceremony cups"
-   ],
    "frases": [
-    "La costumbre es tomar tres rondas, y cada una tiene nombre: abol, tona y baraka.",
-    "La tercera se considera una bendición.",
-    "Rechazar la ceremonia puede parecer descortés, porque es un momento para hablar y estar juntos."
+    {
+     "texto": "La costumbre es tomar tres rondas, y cada una tiene nombre: abol, tona y baraka.",
+     "imagen": [
+      "Ethiopian coffee cup",
+      "Ethiopian coffee ceremony cups",
+      "sini cups"
+     ]
+    },
+    {
+     "texto": "La tercera se considera una bendición.",
+     "imagen": [
+      "Ethiopian coffee pouring",
+      "jebena pouring",
+      "coffee ceremony Ethiopia"
+     ]
+    },
+    {
+     "texto": "Rechazar la ceremonia puede parecer descortés, porque es un momento para hablar y estar juntos.",
+     "imagen": [
+      "Ethiopian coffee ceremony",
+      "coffee ceremony",
+      "Ethiopian coffee"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La injera",
-   "imagen": [
-    "injera",
-    "Ethiopian injera"
-   ],
    "frases": [
-    "La cocina etíope también es única.",
-    "Su base es la injera, un pan muy fino y esponjoso, con forma de gran crepe y un sabor un poco ácido.",
-    "Se hace con teff, un cereal de granos diminutos que se cultiva sobre todo en Etiopía.",
-    "Con la masa fermentada se cuece en una gran plancha redonda."
+    {
+     "texto": "La cocina etíope también es única.",
+     "imagen": [
+      "Ethiopian food",
+      "Ethiopian cuisine",
+      "Ethiopian dishes"
+     ]
+    },
+    {
+     "texto": "Su base es la injera, un pan muy fino y esponjoso, con forma de gran crepe y un sabor un poco ácido.",
+     "imagen": [
+      "injera",
+      "Ethiopian injera",
+      "injera bread"
+     ]
+    },
+    {
+     "texto": "Se hace con teff, un cereal de granos diminutos que se cultiva sobre todo en Etiopía.",
+     "imagen": [
+      "Eragrostis tef",
+      "teff plant",
+      "teff"
+     ]
+    },
+    {
+     "texto": "Con la masa fermentada se cuece en una gran plancha redonda.",
+     "imagen": [
+      "injera mitad",
+      "making injera",
+      "injera baking"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El teff",
-   "imagen": [
-    "teff grain",
-    "Eragrostis tef"
-   ],
    "frases": [
-    "El teff es uno de los cereales más pequeños del mundo: cada grano mide alrededor de un milímetro.",
-    "Se cultiva en Etiopía desde hace miles de años.",
-    "No tiene gluten, y hoy se vende también en tiendas de otros países."
+    {
+     "texto": "El teff es uno de los cereales más pequeños del mundo: cada grano mide alrededor de un milímetro.",
+     "imagen": [
+      "teff grain",
+      "teff seeds",
+      "Eragrostis tef seeds"
+     ]
+    },
+    {
+     "texto": "Se cultiva en Etiopía desde hace miles de años.",
+     "imagen": [
+      "teff field",
+      "teff Ethiopia",
+      "Eragrostis tef field"
+     ]
+    },
+    {
+     "texto": "No tiene gluten, y hoy se vende también en tiendas de otros países.",
+     "imagen": [
+      "teff flour",
+      "teff grain",
+      "Eragrostis tef"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Comer con las manos",
-   "imagen": [
-    "Ethiopian food",
-    "Ethiopian cuisine"
-   ],
    "frases": [
-    "La injera hace a la vez de plato, de cubierto y de pan.",
-    "Sobre ella se sirven guisos llamados wat, de lentejas, garbanzos, verduras o carne, a menudo con una mezcla de especias picante llamada berbere.",
-    "Se come con la mano derecha, cogiendo pellizcos de injera para recoger el guiso.",
-    "Y hay un gesto precioso: dar un bocado en la boca a otra persona, como muestra de cariño."
+    {
+     "texto": "La injera hace a la vez de plato, de cubierto y de pan.",
+     "imagen": [
+      "injera platter",
+      "Ethiopian food platter",
+      "injera"
+     ]
+    },
+    {
+     "texto": "Sobre ella se sirven guisos llamados wat, de lentejas, garbanzos, verduras o carne, a menudo con una mezcla de especias picante llamada berbere.",
+     "imagen": [
+      "doro wat",
+      "misir wat",
+      "berbere"
+     ]
+    },
+    {
+     "texto": "Se come con la mano derecha, cogiendo pellizcos de injera para recoger el guiso.",
+     "imagen": [
+      "eating injera",
+      "injera hand",
+      "Ethiopian meal"
+     ]
+    },
+    {
+     "texto": "Y hay un gesto precioso: dar un bocado en la boca a otra persona, como muestra de cariño.",
+     "imagen": [
+      "gursha",
+      "Ethiopian meal sharing",
+      "Ethiopian food"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Días de ayuno",
-   "imagen": [
-    "Ethiopian vegetarian food",
-    "beyaynetu"
-   ],
    "frases": [
-    "Muchos cristianos etíopes ayunan los miércoles y los viernes, y en varias épocas del año.",
-    "En esos días no comen carne, ni leche, ni huevos.",
-    "Por eso la cocina etíope tiene una enorme variedad de platos vegetales, muy apreciados por los vegetarianos de todo el mundo."
+    {
+     "texto": "Muchos cristianos etíopes ayunan los miércoles y los viernes, y en varias épocas del año.",
+     "imagen": [
+      "Ethiopian Orthodox church",
+      "Ethiopian church Addis Ababa",
+      "Ethiopian monastery"
+     ]
+    },
+    {
+     "texto": "En esos días no comen carne, ni leche, ni huevos.",
+     "imagen": [
+      "shiro wat",
+      "misir wat",
+      "Ethiopian lentils"
+     ]
+    },
+    {
+     "texto": "Por eso la cocina etíope tiene una enorme variedad de platos vegetales, muy apreciados por los vegetarianos de todo el mundo.",
+     "imagen": [
+      "beyaynetu",
+      "Ethiopian vegetarian food",
+      "Ethiopian vegetarian platter"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El siglo diecinueve",
-   "imagen": [
-    "Magdala Ethiopia",
-    "Amba Magdala"
-   ],
    "frases": [
-    "Volvamos a la historia.",
-    "A mediados del siglo diecinueve, Etiopía estaba dividida entre señores regionales que luchaban entre sí.",
-    "El emperador Teodoro II intentó volver a unir el país y modernizarlo.",
-    "Su reinado terminó en 1868, en la fortaleza de Magdala, ante un ejército británico."
+    {
+     "texto": "Volvamos a la historia.",
+     "imagen": [
+      "Ethiopian highlands panorama",
+      "Ethiopian painting",
+      "Ethiopian highlands"
+     ]
+    },
+    {
+     "texto": "A mediados del siglo diecinueve, Etiopía estaba dividida entre señores regionales que luchaban entre sí.",
+     "imagen": [
+      "Ethiopian highlands amba",
+      "amba mountain Ethiopia",
+      "Gheralta"
+     ]
+    },
+    {
+     "texto": "El emperador Teodoro II intentó volver a unir el país y modernizarlo.",
+     "imagen": [
+      "Tewodros cannon",
+      "Sebastopol cannon Magdala",
+      "Magdala Ethiopia"
+     ]
+    },
+    {
+     "texto": "Su reinado terminó en 1868, en la fortaleza de Magdala, ante un ejército británico.",
+     "imagen": [
+      "Amba Magdala",
+      "Magdala fortress",
+      "Magdala Ethiopia"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El reparto de África",
-   "imagen": [
-    "Scramble for Africa",
-    "Africa map 1914"
-   ],
    "frases": [
-    "A finales de ese siglo, las potencias europeas se repartieron casi toda África.",
-    "En pocos años, el continente quedó dividido en colonias.",
-    "Solo dos países africanos conservaron su independencia en esa época: Liberia y Etiopía.",
-    "Y lo de Etiopía tuvo mucho que ver con una batalla."
+    {
+     "texto": "A finales de ese siglo, las potencias europeas se repartieron casi toda África.",
+     "imagen": [
+      "Scramble for Africa",
+      "Africa 1914 map",
+      "colonial Africa map"
+     ]
+    },
+    {
+     "texto": "En pocos años, el continente quedó dividido en colonias.",
+     "imagen": [
+      "Africa 1913 map",
+      "Africa colonial map",
+      "Scramble for Africa"
+     ]
+    },
+    {
+     "texto": "Solo dos países africanos conservaron su independencia en esa época: Liberia y Etiopía.",
+     "imagen": [
+      "Monrovia Liberia",
+      "Ethiopia flag",
+      "Liberia flag"
+     ]
+    },
+    {
+     "texto": "Y lo de Etiopía tuvo mucho que ver con una batalla.",
+     "imagen": [
+      "Adwa mountains",
+      "Adwa landscape",
+      "Adwa Ethiopia"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Menelik II y Taytu",
-   "imagen": [
-    "Entoto",
-    "Entoto Maryam"
-   ],
    "frases": [
-    "En 1889 llegó al trono el emperador Menelik II, junto a su esposa, la emperatriz Taytu.",
-    "Unos años antes, los dos habían fundado una nueva capital en las colinas: Addis Abeba, que quiere decir flor nueva.",
-    "Menelik compró armas modernas, trajo el teléfono e impulsó el primer ferrocarril del país.",
-    "Taytu era una mujer muy inteligente y con mucho carácter, y fue una gran consejera."
+    {
+     "texto": "En 1889 llegó al trono el emperador Menelik II, junto a su esposa, la emperatriz Taytu.",
+     "imagen": [
+      "Menelik Palace",
+      "Ethiopian imperial crown",
+      "Entoto Maryam"
+     ]
+    },
+    {
+     "texto": "Unos años antes, los dos habían fundado una nueva capital en las colinas: Addis Abeba, que quiere decir flor nueva.",
+     "imagen": [
+      "Entoto Hills",
+      "Entoto Maryam",
+      "Entoto"
+     ]
+    },
+    {
+     "texto": "Menelik compró armas modernas, trajo el teléfono e impulsó el primer ferrocarril del país.",
+     "imagen": [
+      "Djibouti Addis Ababa railway",
+      "Ethio-Djibouti Railway",
+      "Dire Dawa railway station"
+     ]
+    },
+    {
+     "texto": "Taytu era una mujer muy inteligente y con mucho carácter, y fue una gran consejera.",
+     "imagen": [
+      "Entoto Maryam church",
+      "Entoto Hills",
+      "Addis Ababa hills"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Un tratado con trampa",
-   "imagen": [
-    "Treaty of Wuchale",
-    "Wuchale"
-   ],
    "frases": [
-    "Ese mismo año, Etiopía firmó con Italia el tratado de Wuchale.",
-    "Pero había un problema: el texto en amhárico y el texto en italiano no decían lo mismo.",
-    "La versión italiana convertía a Etiopía en un protectorado de Italia.",
-    "Menelik se negó a aceptarlo, y la tensión acabó en guerra."
+    {
+     "texto": "Ese mismo año, Etiopía firmó con Italia el tratado de Wuchale.",
+     "imagen": [
+      "Treaty of Wuchale",
+      "Wuchale treaty",
+      "Wuchale"
+     ]
+    },
+    {
+     "texto": "Pero había un problema: el texto en amhárico y el texto en italiano no decían lo mismo.",
+     "imagen": [
+      "Amharic manuscript",
+      "Amharic document",
+      "Treaty of Wuchale text"
+     ]
+    },
+    {
+     "texto": "La versión italiana convertía a Etiopía en un protectorado de Italia.",
+     "imagen": [
+      "Treaty of Wuchale Italian",
+      "Wuchale treaty",
+      "Italian Eritrea map"
+     ]
+    },
+    {
+     "texto": "Menelik se negó a aceptarlo, y la tensión acabó en guerra.",
+     "imagen": [
+      "Tigray mountains",
+      "Tigray landscape",
+      "Gheralta mountains"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La batalla de Adua",
-   "imagen": [
-    "Battle of Adwa",
-    "Adwa mountains"
-   ],
    "frases": [
-    "El 1 de marzo de 1896, los dos ejércitos se enfrentaron cerca de la ciudad de Adua, en el norte.",
-    "El ejército etíope era mucho más numeroso y conocía bien el terreno.",
-    "Al final del día, el ejército italiano había sido derrotado.",
-    "Fue una de las mayores victorias de un país africano frente a una potencia europea en aquella época."
+    {
+     "texto": "El 1 de marzo de 1896, los dos ejércitos se enfrentaron cerca de la ciudad de Adua, en el norte.",
+     "imagen": [
+      "Adwa mountains",
+      "Adwa Ethiopia",
+      "Adwa"
+     ]
+    },
+    {
+     "texto": "El ejército etíope era mucho más numeroso y conocía bien el terreno.",
+     "imagen": [
+      "Battle of Adwa painting",
+      "Adwa landscape",
+      "Adwa mountains"
+     ]
+    },
+    {
+     "texto": "Al final del día, el ejército italiano había sido derrotado.",
+     "imagen": [
+      "Adwa landscape",
+      "Adwa Tigray",
+      "Soloda mountain Adwa"
+     ]
+    },
+    {
+     "texto": "Fue una de las mayores victorias de un país africano frente a una potencia europea en aquella época.",
+     "imagen": [
+      "Adwa Victory Monument",
+      "Adwa monument",
+      "Adwa Ethiopia"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Lo que significó Adua",
-   "imagen": [
-    "Adwa Victory Monument",
-    "Adwa Victory Memorial"
-   ],
    "frases": [
-    "Tras Adua, Italia tuvo que reconocer la independencia de Etiopía.",
-    "La noticia dio la vuelta al mundo y se convirtió en un símbolo de orgullo para toda África.",
-    "Hoy el aniversario de la batalla de Adua es fiesta nacional en Etiopía."
+    {
+     "texto": "Tras Adua, Italia tuvo que reconocer la independencia de Etiopía.",
+     "imagen": [
+      "Adwa Memorial Addis Ababa",
+      "Adwa Victory Memorial museum",
+      "Adwa Memorial"
+     ]
+    },
+    {
+     "texto": "La noticia dio la vuelta al mundo y se convirtió en un símbolo de orgullo para toda África.",
+     "imagen": [
+      "Ethiopian flag",
+      "Ethiopia flag",
+      "Ethiopian flag waving"
+     ]
+    },
+    {
+     "texto": "Hoy el aniversario de la batalla de Adua es fiesta nacional en Etiopía.",
+     "imagen": [
+      "Adwa Victory Day",
+      "Adwa celebration",
+      "Menelik Square"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Addis Abeba",
-   "imagen": [
-    "Addis Ababa",
-    "Addis Ababa skyline"
-   ],
    "frases": [
-    "La capital que fundaron Menelik y Taytu creció muy deprisa.",
-    "Está a unos dos mil trescientos cincuenta metros de altura, una de las capitales más altas del mundo.",
-    "Hoy es una gran ciudad de varios millones de habitantes.",
-    "Y es la sede de la Unión Africana, por eso a veces la llaman la capital diplomática de África."
+    {
+     "texto": "La capital que fundaron Menelik y Taytu creció muy deprisa.",
+     "imagen": [
+      "Addis Ababa",
+      "Addis Ababa skyline",
+      "Addis Ababa city"
+     ]
+    },
+    {
+     "texto": "Está a unos dos mil trescientos cincuenta metros de altura, una de las capitales más altas del mundo.",
+     "imagen": [
+      "Addis Ababa aerial",
+      "Addis Ababa panorama",
+      "Addis Ababa Entoto view"
+     ]
+    },
+    {
+     "texto": "Hoy es una gran ciudad de varios millones de habitantes.",
+     "imagen": [
+      "Addis Ababa skyline",
+      "Addis Ababa night",
+      "Addis Ababa street"
+     ]
+    },
+    {
+     "texto": "Y es la sede de la Unión Africana, por eso a veces la llaman la capital diplomática de África.",
+     "imagen": [
+      "African Union headquarters",
+      "African Union Conference Center",
+      "African Union Addis Ababa"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El siglo veinte",
-   "imagen": [
-    "Ethiopia 1930s",
-    "Addis Ababa 1930s"
-   ],
    "frases": [
-    "En 1930 fue coronado un nuevo emperador, Haile Selassie.",
-    "Quería modernizar el país, y en 1931 dio a Etiopía su primera constitución escrita.",
-    "Pero muy pronto llegó la amenaza de la Italia de Mussolini, que no había olvidado Adua."
+    {
+     "texto": "En 1930 fue coronado un nuevo emperador, Haile Selassie.",
+     "imagen": [
+      "Ethiopian imperial crown",
+      "Jubilee Palace Addis Ababa",
+      "Ethiopian throne"
+     ]
+    },
+    {
+     "texto": "Quería modernizar el país, y en 1931 dio a Etiopía su primera constitución escrita.",
+     "imagen": [
+      "Ethiopian constitution 1931",
+      "Ethiopian Parliament building",
+      "Addis Ababa 1930s"
+     ]
+    },
+    {
+     "texto": "Pero muy pronto llegó la amenaza de la Italia de Mussolini, que no había olvidado Adua.",
+     "imagen": [
+      "Palazzo Venezia Rome",
+      "Asmara 1930s",
+      "Ethiopian highlands"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La invasión italiana",
-   "imagen": [
-    "Second Italo-Ethiopian War",
-    "Italian invasion Ethiopia"
-   ],
    "frases": [
-    "En octubre de 1935, Italia invadió Etiopía con un ejército moderno, aviones y hasta armas químicas.",
-    "En mayo de 1936, las tropas italianas entraron en Addis Abeba.",
-    "El emperador viajó a Ginebra y pidió ayuda a la Sociedad de Naciones en un discurso que se hizo famoso.",
-    "La ayuda no llegó, pero muchos etíopes siguieron resistiendo en las montañas."
+    {
+     "texto": "En octubre de 1935, Italia invadió Etiopía con un ejército moderno, aviones y hasta armas químicas.",
+     "imagen": [
+      "Ethiopian highlands",
+      "Tigray mountains",
+      "Amhara highlands"
+     ]
+    },
+    {
+     "texto": "En mayo de 1936, las tropas italianas entraron en Addis Abeba.",
+     "imagen": [
+      "Addis Ababa 1930s",
+      "old Addis Ababa",
+      "Addis Ababa historic"
+     ]
+    },
+    {
+     "texto": "El emperador viajó a Ginebra y pidió ayuda a la Sociedad de Naciones en un discurso que se hizo famoso.",
+     "imagen": [
+      "Palace of Nations Geneva",
+      "League of Nations Geneva",
+      "Palais des Nations"
+     ]
+    },
+    {
+     "texto": "La ayuda no llegó, pero muchos etíopes siguieron resistiendo en las montañas.",
+     "imagen": [
+      "Simien Mountains",
+      "Ethiopian highlands mountains",
+      "Gheralta mountains"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La liberación",
-   "imagen": [
-    "Ethiopian patriots",
-    "Arbegnoch"
-   ],
    "frases": [
-    "La ocupación duró unos cinco años.",
-    "En 1941, en plena Segunda Guerra Mundial, las fuerzas británicas y los resistentes etíopes expulsaron a los italianos.",
-    "El emperador regresó a Addis Abeba en mayo de ese año.",
-    "Fue la primera de las tierras ocupadas por el Eje en recuperar su libertad."
+    {
+     "texto": "La ocupación duró unos cinco años.",
+     "imagen": [
+      "Ethiopian countryside",
+      "Amhara countryside",
+      "Ethiopian landscape"
+     ]
+    },
+    {
+     "texto": "En 1941, en plena Segunda Guerra Mundial, las fuerzas británicas y los resistentes etíopes expulsaron a los italianos.",
+     "imagen": [
+      "Ethiopian patriots monument",
+      "Miyazia 27 Square",
+      "Gojjam landscape"
+     ]
+    },
+    {
+     "texto": "El emperador regresó a Addis Abeba en mayo de ese año.",
+     "imagen": [
+      "Jubilee Palace Addis Ababa",
+      "National Palace Addis Ababa",
+      "Addis Ababa old"
+     ]
+    },
+    {
+     "texto": "Fue la primera de las tierras ocupadas por el Eje en recuperar su libertad.",
+     "imagen": [
+      "Ethiopian flag",
+      "Ethiopian flag waving",
+      "Ethiopia flag"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una voz para África",
-   "imagen": [
-    "Africa Hall Addis Ababa",
-    "African Union headquarters"
-   ],
    "frases": [
-    "Después de la guerra, Etiopía fue uno de los países fundadores de las Naciones Unidas.",
-    "En 1963 se fundó en Addis Abeba la Organización para la Unidad Africana, la antecesora de la actual Unión Africana.",
-    "La historia de Etiopía, que mantuvo su independencia frente al reparto colonial, inspiró a muchos movimientos de independencia del continente."
+    {
+     "texto": "Después de la guerra, Etiopía fue uno de los países fundadores de las Naciones Unidas.",
+     "imagen": [
+      "United Nations headquarters",
+      "UN headquarters New York",
+      "United Nations flags"
+     ]
+    },
+    {
+     "texto": "En 1963 se fundó en Addis Abeba la Organización para la Unidad Africana, la antecesora de la actual Unión Africana.",
+     "imagen": [
+      "Africa Hall Addis Ababa",
+      "Africa Hall",
+      "UNECA Addis Ababa"
+     ]
+    },
+    {
+     "texto": "La historia de Etiopía, que mantuvo su independencia frente al reparto colonial, inspiró a muchos movimientos de independencia del continente.",
+     "imagen": [
+      "African Union headquarters",
+      "African Union flags",
+      "African Union Addis Ababa"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Tiempos difíciles",
-   "imagen": [
-    "Ethiopian highlands farmers",
-    "Ethiopian farmland"
-   ],
    "frases": [
-    "La segunda mitad del siglo veinte fue muy dura.",
-    "En 1974 el emperador fue depuesto, y el país pasó a estar gobernado por una junta militar durante diecisiete años.",
-    "A mediados de los ochenta, una gran sequía y la guerra provocaron una hambruna terrible, que costó cientos de miles de vidas.",
-    "Aquellas imágenes conmovieron al mundo y llevaron a grandes campañas de ayuda."
+    {
+     "texto": "La segunda mitad del siglo veinte fue muy dura.",
+     "imagen": [
+      "Ethiopian farmland",
+      "Ethiopian highlands fields",
+      "Ethiopian countryside"
+     ]
+    },
+    {
+     "texto": "En 1974 el emperador fue depuesto, y el país pasó a estar gobernado por una junta militar durante diecisiete años.",
+     "imagen": [
+      "Addis Ababa 1970s",
+      "Menelik Palace",
+      "Addis Ababa old"
+     ]
+    },
+    {
+     "texto": "A mediados de los ochenta, una gran sequía y la guerra provocaron una hambruna terrible, que costó cientos de miles de vidas.",
+     "imagen": [
+      "Ethiopia dry landscape",
+      "dry riverbed Ethiopia",
+      "Tigray landscape"
+     ]
+    },
+    {
+     "texto": "Aquellas imágenes conmovieron al mundo y llevaron a grandes campañas de ayuda.",
+     "imagen": [
+      "Ethiopian terraced fields",
+      "Ethiopian farmers harvest",
+      "Ethiopian farmland"
+     ]
+    }
    ]
   },
   {
    "rotulo": "El corredor descalzo",
-   "imagen": [
-    "Arch of Constantine",
-    "Arch of Constantine night"
-   ],
    "frases": [
-    "Pero en el siglo veinte Etiopía también dio al mundo una de las historias más bonitas del deporte.",
-    "En los Juegos Olímpicos de Roma de 1960, un soldado etíope llamado Abebe Bikila corrió el maratón descalzo.",
-    "Cruzó la meta de noche, junto al Arco de Constantino, y ganó la medalla de oro con un récord mundial.",
-    "Fue el primer campeón olímpico del África subsahariana."
+    {
+     "texto": "Pero en el siglo veinte Etiopía también dio al mundo una de las historias más bonitas del deporte.",
+     "imagen": [
+      "Stadio Olimpico Rome",
+      "Olympic flag",
+      "Olympic Stadium Rome"
+     ]
+    },
+    {
+     "texto": "En los Juegos Olímpicos de Roma de 1960, un soldado etíope llamado Abebe Bikila corrió el maratón descalzo.",
+     "imagen": [
+      "Appian Way Rome",
+      "marathon runners",
+      "barefoot runner"
+     ]
+    },
+    {
+     "texto": "Cruzó la meta de noche, junto al Arco de Constantino, y ganó la medalla de oro con un récord mundial.",
+     "imagen": [
+      "Arch of Constantine night",
+      "Arch of Constantine",
+      "Arco di Costantino"
+     ]
+    },
+    {
+     "texto": "Fue el primer campeón olímpico del África subsahariana.",
+     "imagen": [
+      "Olympic gold medal",
+      "Rome 1960 Olympics medal",
+      "Olympic medal"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Una tierra de corredores",
-   "imagen": [
-    "marathon runners",
-    "long distance runners"
-   ],
    "frases": [
-    "Cuatro años después, en Tokio, Abebe volvió a ganar el maratón, esta vez con zapatillas.",
-    "Fue el primero en ganar dos maratones olímpicos seguidos.",
-    "Desde entonces, Etiopía no ha dejado de dar grandes corredores de fondo, hombres y mujeres.",
-    "Muchos entrenan en las montañas, a más de dos mil metros, donde el aire tiene menos oxígeno."
+    {
+     "texto": "Cuatro años después, en Tokio, Abebe volvió a ganar el maratón, esta vez con zapatillas.",
+     "imagen": [
+      "Tokyo 1964 Olympic",
+      "Tokyo Olympic Stadium",
+      "marathon runners"
+     ]
+    },
+    {
+     "texto": "Fue el primero en ganar dos maratones olímpicos seguidos.",
+     "imagen": [
+      "marathon runners",
+      "Olympic marathon",
+      "marathon race"
+     ]
+    },
+    {
+     "texto": "Desde entonces, Etiopía no ha dejado de dar grandes corredores de fondo, hombres y mujeres.",
+     "imagen": [
+      "cross country running",
+      "long distance runners",
+      "Ethiopian runners"
+     ]
+    },
+    {
+     "texto": "Muchos entrenan en las montañas, a más de dos mil metros, donde el aire tiene menos oxígeno.",
+     "imagen": [
+      "Entoto forest",
+      "Ethiopian highlands trail",
+      "Bekoji"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Derartu Tulu",
-   "imagen": [
-    "Barcelona Olympic Stadium",
-    "Estadi Olimpic Lluis Companys"
-   ],
    "frases": [
-    "La historia continuó en España.",
-    "En los Juegos de Barcelona de 1992, la etíope Derartu Tulu ganó los diez mil metros.",
-    "Fue la primera mujer negra africana en ganar un oro olímpico."
+    {
+     "texto": "La historia continuó en España.",
+     "imagen": [
+      "Estadi Olimpic Lluis Companys",
+      "Barcelona Olympic Stadium",
+      "Montjuic stadium"
+     ]
+    },
+    {
+     "texto": "En los Juegos de Barcelona de 1992, la etíope Derartu Tulu ganó los diez mil metros.",
+     "imagen": [
+      "Barcelona 1992 Olympic",
+      "Montjuic Olympic Ring",
+      "Estadi Olimpic Lluis Companys"
+     ]
+    },
+    {
+     "texto": "Fue la primera mujer negra africana en ganar un oro olímpico.",
+     "imagen": [
+      "athletics track race",
+      "running track lanes",
+      "Olympic gold medal"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Haile Gebrselassie",
-   "imagen": [
-    "athletics track race",
-    "long distance running track"
-   ],
    "frases": [
-    "Pocos años después llegó Haile Gebrselassie, uno de los mejores fondistas de la historia.",
-    "Ganó el oro olímpico de los diez mil metros en 1996 y en 2000.",
-    "Y batió muchísimos récords del mundo, desde la pista hasta el maratón."
+    {
+     "texto": "Pocos años después llegó Haile Gebrselassie, uno de los mejores fondistas de la historia.",
+     "imagen": [
+      "running track race",
+      "10000 metres race",
+      "athletics track"
+     ]
+    },
+    {
+     "texto": "Ganó el oro olímpico de los diez mil metros en 1996 y en 2000.",
+     "imagen": [
+      "Stadium Australia Sydney",
+      "Centennial Olympic Stadium",
+      "Olympic Stadium Sydney"
+     ]
+    },
+    {
+     "texto": "Y batió muchísimos récords del mundo, desde la pista hasta el maratón.",
+     "imagen": [
+      "Berlin Marathon",
+      "marathon race city",
+      "marathon runners"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Etiopía hoy",
-   "imagen": [
-    "Ethiopian coffee farm",
-    "Addis Ababa street"
-   ],
    "frases": [
-    "Hoy Etiopía es un país joven, con muchísima gente menor de treinta años.",
-    "Es uno de los grandes productores de café del mundo.",
-    "Y conserva más de diez lugares declarados Patrimonio de la Humanidad, desde Aksum hasta Lalibela."
+    {
+     "texto": "Hoy Etiopía es un país joven, con muchísima gente menor de treinta años.",
+     "imagen": [
+      "Addis Ababa street",
+      "Bahir Dar street",
+      "Addis Ababa market"
+     ]
+    },
+    {
+     "texto": "Es uno de los grandes productores de café del mundo.",
+     "imagen": [
+      "Ethiopian coffee farm",
+      "coffee harvest Ethiopia",
+      "coffee drying beds"
+     ]
+    },
+    {
+     "texto": "Y conserva más de diez lugares declarados Patrimonio de la Humanidad, desde Aksum hasta Lalibela.",
+     "imagen": [
+      "Simien Mountains National Park",
+      "Lalibela rock-hewn churches",
+      "Aksum stelae"
+     ]
+    }
    ]
   },
   {
    "rotulo": "Resumen del viaje",
-   "imagen": [
-    "Ethiopian highlands",
-    "Simien Mountains landscape"
-   ],
    "frases": [
-    "Hemos empezado con Lucy, que caminaba erguida hace más de tres millones de años.",
-    "Hemos visitado las estelas de Aksum, las iglesias de roca de Lalibela y los castillos de Gondar.",
-    "Hemos aprendido a contar trece meses y a tomar tres tazas de café.",
-    "Y hemos visto cómo un país de montañas defendió su independencia durante siglos."
+    {
+     "texto": "Hemos empezado con Lucy, que caminaba erguida hace más de tres millones de años.",
+     "imagen": [
+      "Lucy skeleton cast",
+      "Lucy skeleton",
+      "Australopithecus afarensis"
+     ]
+    },
+    {
+     "texto": "Hemos visitado las estelas de Aksum, las iglesias de roca de Lalibela y los castillos de Gondar.",
+     "imagen": [
+      "Bete Giyorgis Lalibela",
+      "Aksum stelae",
+      "Fasil Ghebbi Gondar"
+     ]
+    },
+    {
+     "texto": "Hemos aprendido a contar trece meses y a tomar tres tazas de café.",
+     "imagen": [
+      "Ethiopian coffee ceremony",
+      "Ethiopian calendar",
+      "jebena"
+     ]
+    },
+    {
+     "texto": "Y hemos visto cómo un país de montañas defendió su independencia durante siglos.",
+     "imagen": [
+      "Simien Mountains",
+      "Ethiopian highlands",
+      "Simien Mountains landscape"
+     ]
+    }
    ]
   },
   {
    "rotulo": "La pregunta del final",
-   "imagen": [
-    "Ethiopian coffee ceremony",
-    "jebena coffee pot"
-   ],
    "frases": [
-    "Etiopía nos recuerda que todos venimos, de alguna manera, de esas tierras.",
-    "Allí empezó a caminar erguida nuestra familia, hace millones de años.",
-    "Así que la próxima vez que tomes un café, acuérdate de dónde viene.",
-    "Y cuéntame en los comentarios qué es lo que más te ha sorprendido de este viaje."
+    {
+     "texto": "Etiopía nos recuerda que todos venimos, de alguna manera, de esas tierras.",
+     "imagen": [
+      "Great Rift Valley Ethiopia",
+      "Afar Triangle",
+      "Ethiopian highlands"
+     ]
+    },
+    {
+     "texto": "Allí empezó a caminar erguida nuestra familia, hace millones de años.",
+     "imagen": [
+      "Lucy reconstruction",
+      "Laetoli footprints",
+      "Lucy skeleton cast"
+     ]
+    },
+    {
+     "texto": "Así que la próxima vez que tomes un café, acuérdate de dónde viene.",
+     "imagen": [
+      "Ethiopian coffee cup",
+      "Ethiopian coffee ceremony",
+      "jebena"
+     ]
+    },
+    {
+     "texto": "Y cuéntame en los comentarios qué es lo que más te ha sorprendido de este viaje.",
+     "imagen": [
+      "Simien Mountains sunset",
+      "Ethiopian highlands sunset",
+      "Lake Tana sunset"
+     ]
+    }
    ]
   }
  ],
