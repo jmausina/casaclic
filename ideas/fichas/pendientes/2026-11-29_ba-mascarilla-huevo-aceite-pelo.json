@@ -4,7 +4,6 @@
  "categoria": "26",
  "id": "2026-11-29_ba-mascarilla-huevo-aceite-pelo",
  "canal": "Belleza Ancestral",
- "subir_desde": "2026-11-30",
  "inspirado_en": "https://youtube.com/shorts/Fd0XZ6aN3zI (huevo, café y aceite para el cabello, Doctoc Natural, outlier ×124). Idea propia, sin copiar.",
  "titulo": "Mascarilla casera de huevo y aceite de oliva para el pelo seco 🥚 #Shorts",
  "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUna mascarilla de toda la vida para el pelo seco: una yema de huevo y una cucharada de aceite de oliva. Si tienes alergia al huevo, no la uses.",
@@ -28,9 +27,8 @@
   {
    "texto": "Solo necesitas una yema de huevo, una cucharada de aceite de oliva y un cuenco.",
    "imagen": [
-    "olive oil pouring",
-    "olive oil drizzle",
-    "olive tree branch"
+    "olive tree branch",
+    "olives on tree"
    ],
    "rotulo": "Necesitas"
   },
@@ -45,8 +43,8 @@
   {
    "texto": "Bate la yema con el aceite, con un tenedor, hasta que quede una crema lisa.",
    "imagen": [
-    "whisking eggs",
-    "beaten eggs bowl"
+    "eggs in bowl",
+    "egg yolk bowl"
    ],
    "rotulo": "Paso 2"
   },
