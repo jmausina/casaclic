@@ -2,10 +2,15 @@ name: CasaClic - subir vídeo a YouTube
 
 on:
   schedule:
-    # Todos los días a las 07:37 UTC (08:37 en invierno, 09:37 en verano, hora de España).
-    # Cambiado el 28/11/2026: a las 09:17 UTC GitHub no lo lanzaba a su hora.
-    # El vídeo se sube antes y YouTube lo publica solo a las 13:00 hora de España.
-    # Si no sale, el "Vigilante de vídeos" de las 11:42 lo lanza a mano.
+    # 29/11/2026: en este repositorio GitHub lanza las tareas programadas
+    # entre 7 y 10 horas tarde (comprobado del 25 al 29/11 en todos los robots).
+    # Por eso hay 3 horarios: 2 la noche anterior (UTC) para que, con el retraso,
+    # salgan por la mañana, y el de siempre. El paso "Comprobar si ya se subió
+    # el vídeo de hoy" (hora de España) evita subir dos veces: los que llegan
+    # después del primero no hacen nada. Si ninguno sale, el "Vigilante de
+    # vídeos" de las 11:42 lo lanza a mano.
+    - cron: "7 22 * * *"
+    - cron: "37 23 * * *"
     - cron: "37 7 * * *"
   workflow_dispatch:
     inputs:
