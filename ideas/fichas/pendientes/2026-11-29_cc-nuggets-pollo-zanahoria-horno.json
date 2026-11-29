@@ -28,8 +28,9 @@
   {
    "texto": "Necesitas 400 gramos de pechuga de pollo, una zanahoria y un huevo.",
    "imagen": [
-    "raw chicken breast",
-    "chicken breast fillet"
+    "chicken breast meat",
+    "chicken fillets",
+    "raw chicken"
    ],
    "rotulo": "Necesitas"
   },
@@ -43,8 +44,9 @@
   {
    "texto": "Pica la pechuga muy fina en la picadora, o pídela ya picada en la carnicería.",
    "imagen": [
-    "minced chicken meat",
-    "meat grinder kitchen"
+    "ground chicken",
+    "minced meat",
+    "ground meat"
    ],
    "rotulo": "Paso 1"
   },
@@ -59,8 +61,9 @@
   {
    "texto": "Añade el huevo, el ajo en polvo y la sal, y amasa con las manos.",
    "imagen": [
-    "raw egg bowl",
-    "mixing bowl meat"
+    "eggs in bowl",
+    "cracked eggs bowl",
+    "egg in bowl"
    ]
   },
   {
@@ -74,8 +77,9 @@
   {
    "texto": "Colócalas en una bandeja con papel de horno y échales unas gotas de aceite.",
    "imagen": [
-    "baking tray parchment",
-    "baking sheet tray"
+    "baking paper",
+    "parchment paper",
+    "baking tray"
    ],
    "rotulo": "Paso 4"
   },
@@ -97,8 +101,8 @@
   {
    "texto": "Por fuera quedan doraditos y por dentro muy jugosos, sin necesidad de freírlos.",
    "imagen": [
-    "golden chicken nuggets",
-    "chicken nuggets closeup"
+    "chicken nuggets",
+    "breaded nuggets"
    ]
   },
   {
@@ -112,8 +116,9 @@
   {
    "texto": "Puedes congelarlos crudos y hornearlos otro día, unos minutos más, sin descongelar.",
    "imagen": [
-    "freezer bag food",
-    "frozen food freezer"
+    "home freezer",
+    "freezer drawer",
+    "chest freezer"
    ]
   }
  ],

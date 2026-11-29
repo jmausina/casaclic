@@ -28,16 +28,17 @@
   {
    "texto": "Solo necesitas una yema de huevo, una cucharada de aceite de oliva y un cuenco.",
    "imagen": [
-    "olive oil bottle",
-    "olive oil glass"
+    "olive oil pouring",
+    "olive oil drizzle",
+    "olive tree branch"
    ],
    "rotulo": "Necesitas"
   },
   {
    "texto": "Separa la yema de la clara. La clara puedes guardarla para cocinar otro día.",
    "imagen": [
-    "egg yolk separated",
-    "egg yolk white"
+    "egg yolk white",
+    "egg yolk separated"
    ],
    "rotulo": "Paso 1"
   },
@@ -67,8 +68,8 @@
   {
    "texto": "Pasa un peine de púas anchas para repartirla bien por todo el pelo.",
    "imagen": [
-    "wide tooth comb",
-    "wooden hair comb"
+    "hair brush",
+    "hairbrush"
    ]
   },
   {
@@ -89,15 +90,16 @@
   {
    "texto": "Después, lava el pelo con tu champú de siempre para quitar bien el olor.",
    "imagen": [
-    "shampoo bottle",
-    "shampoo bottles"
+    "shampoo bottles",
+    "hair washing"
    ]
   },
   {
    "texto": "El huevo y el aceite de oliva son un cuidado casero de generaciones en el Mediterráneo.",
    "imagen": [
-    "olive grove",
-    "olive tree branch"
+    "olive harvest",
+    "olive picking",
+    "olives on tree"
    ],
    "rotulo": "Un poco de historia"
   },

@@ -20,8 +20,8 @@
   {
    "texto": "Pan casero sin amasar y sin esperar a que suba: solo avena, yogur y huevo.",
    "imagen": [
-    "oat bread loaf",
-    "oatmeal bread"
+    "oat bread",
+    "oat bread slices"
    ],
    "rotulo": "Pan de avena"
   },
@@ -36,31 +36,34 @@
   {
    "texto": "Y además, un sobre de levadura química y una pizca de sal.",
    "imagen": [
-    "baking powder",
-    "baking powder tin"
+    "measuring spoons",
+    "baking ingredients"
    ]
   },
   {
    "texto": "Tritura los copos de avena en la batidora hasta dejarlos casi como harina.",
    "imagen": [
+    "ground oats",
     "oat flour",
-    "oat flour bowl"
+    "rolled oats bowl"
    ],
    "rotulo": "Paso 1"
   },
   {
    "texto": "En un bol, bate los huevos con los dos yogures hasta que quede todo bien mezclado.",
    "imagen": [
-    "whisking eggs",
-    "beaten eggs bowl"
+    "eggs in bowl",
+    "cracked eggs bowl",
+    "beaten eggs"
    ],
    "rotulo": "Paso 2"
   },
   {
    "texto": "Añade la harina de avena, la levadura y la sal, y remueve con una cuchara.",
    "imagen": [
-    "mixing bowl batter",
-    "cake batter bowl"
+    "dough mixing bowl",
+    "mixing bowl spoon",
+    "wooden spoon bowl"
    ],
    "rotulo": "Paso 3"
   },
@@ -82,7 +85,8 @@
   {
    "texto": "Hornea unos cuarenta minutos a 180 grados, con el horno ya caliente.",
    "imagen": [
-    "bread baking oven",
+    "electric oven",
+    "oven baking tray",
     "kitchen oven door"
    ],
    "rotulo": "Paso 5"
@@ -112,8 +116,8 @@
   {
    "texto": "Bien envuelto, aguanta tres o cuatro días en la nevera.",
    "imagen": [
-    "bread cutting board",
-    "homemade bread loaf"
+    "homemade bread loaf",
+    "whole wheat bread loaf"
    ]
   }
  ],
