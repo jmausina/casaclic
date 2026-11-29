@@ -28,7 +28,7 @@
   {
    "texto": "Necesitas 400 gramos de pechuga de pollo, una zanahoria y un huevo.",
    "imagen": [
-    "chicken breast meat",
+    "raw chicken breast",
     "chicken fillets",
     "raw chicken"
    ],
@@ -44,7 +44,7 @@
   {
    "texto": "Pica la pechuga muy fina en la picadora, o pídela ya picada en la carnicería.",
    "imagen": [
-    "ground chicken",
+    "meat grinder",
     "minced meat",
     "ground meat"
    ],
@@ -101,8 +101,9 @@
   {
    "texto": "Por fuera quedan doraditos y por dentro muy jugosos, sin necesidad de freírlos.",
    "imagen": [
-    "chicken nuggets",
-    "breaded nuggets"
+    "homemade chicken nuggets",
+    "chicken nuggets fries",
+    "chicken nuggets plate"
    ]
   },
   {
