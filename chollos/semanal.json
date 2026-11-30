@@ -1,0 +1,78 @@
+{
+ "semanas": [
+  {
+   "semana": "domingo-2026-11-29",
+   "fecha": "2026-11-30 20:01",
+   "video": "rc67PEcBcm4",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Top 8 chollos de belleza en Amazon de la semana (hasta -80%) · 24 – 30 nov",
+   "miniatura": "puesta",
+   "productos": [
+    {
+     "n": 1,
+     "asin": "B083TXY188",
+     "nombre": "Escada Magnetism Eau de Parfum 75 ml",
+     "precio": "22,78 €",
+     "antes": "114,00 €",
+     "visto": "25/11"
+    },
+    {
+     "n": 2,
+     "asin": "B094S8333N",
+     "nombre": "BOSS In Motion Eau de Toilette 100 ml",
+     "precio": "24,90 €",
+     "antes": "95,00 €",
+     "visto": "24/11"
+    },
+    {
+     "n": 3,
+     "asin": "B07V6V1JXZ",
+     "nombre": "Max Factor Colour Elixir – barra de labios tono 80",
+     "precio": "4,83 €",
+     "antes": "17,54 €",
+     "visto": "30/11"
+    },
+    {
+     "n": 4,
+     "asin": "B0976Y9RLG",
+     "nombre": "Olay Retinol 24 Crema de Noche 50 ml",
+     "precio": "14,99 €",
+     "antes": "37,99 €",
+     "visto": "24/11"
+    },
+    {
+     "n": 5,
+     "asin": "B0CZXK8L2F",
+     "nombre": "Olay Super Sérum Vitamina C + Niacinamida 30 ml",
+     "precio": "14,95 €",
+     "antes": "34,99 €",
+     "visto": "24/11"
+    },
+    {
+     "n": 6,
+     "asin": "B0HCVMB8TV",
+     "nombre": "Cepillo moldeador de aire Cecotec AirGlisse 8in1",
+     "precio": "59,00 €",
+     "antes": "124,90 €",
+     "visto": "27/11"
+    },
+    {
+     "n": 7,
+     "asin": "B009P0V9UQ",
+     "nombre": "Eucerin DermoCapillaire Champú Urea 5% 250 ml",
+     "precio": "6,55 €",
+     "antes": "14,00 €",
+     "visto": "24/11"
+    },
+    {
+     "n": 8,
+     "asin": "B0CNQ4DJRV",
+     "nombre": "L'Oréal Paris Infaillible Spray Fijador de Maquillaje 75 ml",
+     "precio": "5,58 €",
+     "antes": "11,44 €",
+     "visto": "29/11"
+    }
+   ]
+  }
+ ]
+}
