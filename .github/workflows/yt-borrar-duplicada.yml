@@ -1,0 +1,24 @@
+name: YouTube - borrar lista duplicada de CasaClic
+
+# Solo a mano. Comprueba que la lista buena tiene todo y, si BORRAR=1, borra la duplicada.
+on:
+  workflow_dispatch:
+    inputs:
+      borrar:
+        description: '1 = borrar si todo cuadra; 0 = solo comprobar'
+        required: true
+        default: '0'
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install -q google-api-python-client google-auth
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          BORRAR: ${{ github.event.inputs.borrar }}
+        run: python3 yt_borrar_duplicada.py
