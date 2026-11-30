@@ -145,7 +145,9 @@ def mmss(s):
 
 def main():
     ahora = datetime.now(TZ)
-    semana = f'{ahora.isocalendar().year}-S{ahora.isocalendar().week:02d}'
+    # la «semana» se nombra por su domingo (el de hoy o el último): así un vídeo lanzado a mano un lunes
+    # no impide el del domingo siguiente
+    semana = 'domingo-' + (ahora.date() - timedelta(days=(ahora.weekday() + 1) % 7)).isoformat()
     try:
         hist = json.load(open(HIST))
     except Exception:
