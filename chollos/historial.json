@@ -539,6 +539,33 @@
      "antes": "18,60 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "01:37",
+   "video": "iRWJrtN5bEE",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "L'Oréal Paris Revitalift Filler Glass de 19,90 € hoy por 9,20 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0FXLX85D7",
+     "nombre": "L'Oréal Paris Revitalift Filler Glass Skin – mascarillas de hidrogel (pack 4)",
+     "precio": "9,20 €",
+     "antes": "19,90 €"
+    },
+    {
+     "asin": "B0CNQ4DJRV",
+     "nombre": "L'Oréal Paris Infaillible Spray Fijador de Maquillaje 75 ml",
+     "precio": "5,58 €",
+     "antes": "11,44 €"
+    },
+    {
+     "asin": "B01N5Y8S8C",
+     "nombre": "Wilkinson Sword Quattro mujer – pack 4 recambios",
+     "precio": "5,44 €",
+     "antes": "10,99 €"
+    }
+   ]
   }
  ]
 }
