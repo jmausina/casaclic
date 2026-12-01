@@ -566,6 +566,33 @@
      "antes": "10,99 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "09:40",
+   "video": "gp7Ca5etRO4",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Max Factor Colour Elixir de 17,54 € hoy por 4,83 € #Shorts",
+   "productos": [
+    {
+     "asin": "B07V6V1JXZ",
+     "nombre": "Max Factor Colour Elixir – barra de labios tono 80",
+     "precio": "4,83 €",
+     "antes": "17,54 €"
+    },
+    {
+     "asin": "B0097A5BA8",
+     "nombre": "HUGO Man Eau de Toilette 200 ml",
+     "precio": "40,80 €",
+     "antes": "141,00 €"
+    },
+    {
+     "asin": "B00ST2GSRK",
+     "nombre": "La Roche-Posay Cicaplast Baume B5+ (40 ml)",
+     "precio": "7,59 €",
+     "antes": "14,60 €"
+    }
+   ]
   }
  ]
 }
