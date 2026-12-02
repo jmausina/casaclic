@@ -101,9 +101,7 @@
   {
    "texto": "Por fuera quedan doraditos y por dentro muy jugosos, sin necesidad de freírlos.",
    "imagen": [
-    "homemade chicken nuggets",
-    "chicken nuggets fries",
-    "chicken nuggets plate"
+    "File:Chicken nuggets on a plate.jpg"
    ]
   },
   {
@@ -125,9 +123,12 @@
  ],
  "rotulo_cierre": "Sígueme en CasaClic",
  "cierre": "¿Los acompañarías con ensalada o con tomate? Guárdalo y sígueme para más recetas.",
+ "evitar": [
+  "File:Honey glazed chicken nuggets with French fries and salsa.jpg"
+ ],
  "resultado": {
-  "video_id": null,
-  "segundos": 63.8,
+  "video_id": "kf_vHLZnNjs",
+  "segundos": 64.1,
   "creditos": [
    "Chicken nuggets on a plate.jpg — Jiafei Slay Queen (CC0)",
    "Bruntal. Chicken fillets with fries and popcorn.jpg — MOs810 (CC BY 4.0)",
@@ -139,10 +140,10 @@
    "Newone - baking paper.jpg — Newone (CC BY-SA 4.0)",
    "Hands open oven door to take out baked food from inside in a modern kitchen.jpg — Shixart1985 (CC BY 2.0)",
    "Chicken nuggets & sauce from a restaurant in Bangladesh.jpg — Sm faysal (CC BY-SA 4.0)",
-   "Honey glazed chicken nuggets with French fries and salsa.jpg — Anitah Pezz (CC BY-SA 4.0)",
+   "Chicken nuggets on a plate.jpg — Jiafei Slay Queen (CC0)",
    "Fresh Green Salad (13328172145).jpg — Prayitno / Thank you for (12 millions +) view from Los Angel (CC BY 2.0)",
    "Freezer door open on refrigerator in home kitchen in New Orleans, March 2025.jpg — Infrogmation of New Orleans (CC BY-SA 2.0)"
   ],
-  "fecha": "2026-11-29 18:38"
+  "fecha": "2026-12-02 08:05"
  }
 }
