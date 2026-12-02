@@ -593,6 +593,33 @@
      "antes": "14,60 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "16:15",
+   "video": "o4Tv8g4GlTI",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Olay Super Sérum Vitamina C + de 34,99 € hoy por 8,05 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0CZXK8L2F",
+     "nombre": "Olay Super Sérum Vitamina C + Niacinamida 30 ml",
+     "precio": "8,05 €",
+     "antes": "34,99 €"
+    },
+    {
+     "asin": "B012NOWOAO",
+     "nombre": "BOSS The Scent Eau de Toilette 100 ml (hombre)",
+     "precio": "41,93 €",
+     "antes": "141,00 €"
+    },
+    {
+     "asin": "B0976Y9RLG",
+     "nombre": "Olay Retinol 24 Crema de Noche 50 ml",
+     "precio": "11,70 €",
+     "antes": "37,99 €"
+    }
+   ]
   }
  ]
 }
