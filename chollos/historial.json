@@ -620,6 +620,33 @@
      "antes": "37,99 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "20:51",
+   "video": "zTUDnhK8W78",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Neutrogena Hydro Boost Gel Hidratante de 22,50 € hoy por 7,80 € #Shorts",
+   "productos": [
+    {
+     "asin": "B01MF9YDQN",
+     "nombre": "Neutrogena Hydro Boost Gel Hidratante 50 ml",
+     "precio": "7,80 €",
+     "antes": "22,50 €"
+    },
+    {
+     "asin": "B0FDM4W6JZ",
+     "nombre": "Pack 4 desodorantes Rexona All Over Body Fresh Citrus (4x150 ml)",
+     "precio": "7,96 €",
+     "antes": "16,48 €"
+    },
+    {
+     "asin": "B08RS474GM",
+     "nombre": "wet n wild Color Icon Paleta 10 Sombras \"Call Me Sunshine\"",
+     "precio": "3,13 €",
+     "antes": "6,49 €"
+    }
+   ]
   }
  ]
 }
