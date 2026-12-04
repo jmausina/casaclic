@@ -29,7 +29,16 @@ AUTO = not VIDEO
 if AUTO:
     if TURNO in estado["hechos"]:
         print(f"El turno {TURNO} ya está hecho ({estado['hechos'][TURNO]}). No hago nada."); sys.exit(0)
-    VIDEO = GUIONES[estado["siguiente"] % len(GUIONES)]["id"]
+    # Nunca repite: elige el primer guion que no se haya usado nunca.
+    usados = set(estado.get("usados", [])) | set(estado["hechos"].values())
+    libres = [g["id"] for g in GUIONES if g["id"] not in usados]
+    print(f"Guiones nuevos que quedan: {len(libres)}")
+    if not libres:
+        aviso = "NO QUEDAN GUIONES NUEVOS. No se repite ningún vídeo: hay que añadir guiones a tiktok/eab_guiones.json."
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(f"## {aviso}\n")
+        sys.exit(aviso)
+    VIDEO = libres[0]
 if VIDEO not in POR_ID:
     sys.exit(f"Vídeo desconocido: {VIDEO}. Hay: {', '.join(POR_ID)}")
 ESCENAS = POR_ID[VIDEO]["escenas"]
@@ -322,6 +331,7 @@ if os.environ.get("DRY_RUN", "0") != "1":
     if AUTO:
         estado["hechos"][TURNO] = VIDEO
         estado["siguiente"] = estado["siguiente"] + 1
+        estado["usados"] = sorted(set(estado.get("usados", [])) | set(estado["hechos"].values()))
         estado["hechos"] = dict(sorted(estado["hechos"].items())[-60:])
         json.dump(estado, open(ESTADO_F, "w"), ensure_ascii=False, indent=1)
 resumen = os.environ.get("GITHUB_STEP_SUMMARY")
