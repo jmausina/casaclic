@@ -1,5 +1,5 @@
 {
- "siguiente": 24,
+ "siguiente": 25,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -24,6 +24,33 @@
   "2026-12-02-m": "errores",
   "2026-12-02-t": "pulsera_amistad",
   "2026-12-03-m": "guardar_viaje",
-  "2026-12-03-t": "pulsera"
- }
+  "2026-12-03-t": "pulsera",
+  "2026-12-04-t": "navidad_ideas"
+ },
+ "usados": [
+  "anillas",
+  "anillo_elastico",
+  "chafas",
+  "cierres_pendiente",
+  "cinta_extremo",
+  "colores",
+  "cuantas_cuentas",
+  "cuentas_collar",
+  "cuidar",
+  "enhebrar",
+  "envolver_regalo",
+  "errores",
+  "guardar_viaje",
+  "herramientas",
+  "hilo_extra",
+  "inicial",
+  "largos_collar",
+  "medir_muneca",
+  "navidad_ideas",
+  "organizar",
+  "pendientes5",
+  "pulsera",
+  "pulsera_amistad",
+  "tipos_hilo"
+ ]
 }
