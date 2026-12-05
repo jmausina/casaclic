@@ -161,6 +161,34 @@ def anilla(d, cx, cy, r, modo):
         d.arc([cx - r + 20, cy - r - 40, cx + r + 20, cy + r - 40], 255, 285, fill=(150, 120, 40), width=30)
 
 
+def mosqueton(d, cx, cy, k, abierto=False, horiz=False):
+    """Cierre de mosquetón: cuerpo en gota, palanca (tono oscuro) y anilla de enganche.
+    abierto=True: la palanca queda hundida y deja un hueco. horiz=True: tumbado (anilla a la derecha)."""
+    def P(x, y):
+        return (cx + y * k, cy + x * k) if horiz else (cx + x * k, cy + y * k)
+    def forma(a):
+        return 220 * math.sin(a) * (0.55 + 0.45 * math.cos(a)), -260 * math.cos(a)
+    ang = [i * math.pi / 40 for i in range(81)]
+    cuerpo = [a for a in ang if not (0.22 * math.pi <= a <= 0.62 * math.pi)]
+    trozos, actual = [], []
+    for a in ang:
+        if 0.22 * math.pi <= a <= 0.62 * math.pi:
+            if actual: trozos.append(actual); actual = []
+        else:
+            actual.append(P(*forma(a)))
+    trozos.append(actual)
+    for t in trozos:
+        if len(t) > 1: d.line(t, fill=ORO, width=int(34 * k), joint="curve")
+    palanca = [forma(a) for a in ang if 0.22 * math.pi <= a <= 0.62 * math.pi]
+    if abierto:
+        palanca = [(x * 0.45, y) for x, y in palanca]
+    d.line([P(x, y) for x, y in palanca], fill=(150, 110, 30), width=int(30 * k), joint="curve")
+    d.ellipse([*P(-30, 230), *P(30, 290)], fill=ORO)
+    # anilla de enganche
+    x0, y0 = P(-70, 270); x1, y1 = P(70, 410)
+    d.ellipse([min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1)], outline=ORO, width=int(26 * k))
+
+
 def icono(d, clave, cy):
     cx = W / 2
     if clave.startswith("num:"):
@@ -248,6 +276,25 @@ def icono(d, clave, cy):
     elif clave == "cruz":
         d.ellipse([cx - 240, cy - 240, cx + 240, cy + 240], fill=(200, 60, 60))
         d.text((cx - 110, cy - 190), "✗", font=f(330), fill=(255, 255, 255))
+    elif clave in ("mosqueton", "mosqueton_ok", "mosqueton_abierto"):
+        mosqueton(d, cx, cy - 40, 1.0, abierto=(clave == "mosqueton_abierto"))
+        if clave == "mosqueton_ok":
+            d.text((cx + 210, cy + 120), "✓", font=f(150), fill=(40, 150, 80))
+        elif clave == "mosqueton_abierto":
+            d.text((cx + 210, cy + 120), "!", font=f(170), fill=(200, 40, 40))
+    elif clave == "tiron":
+        # cadena enganchada al cierre (tumbado) y una flecha a cada lado
+        k = 0.6
+        mosqueton(d, cx - 40, cy, k, horiz=True)
+        izq, der = cx - 40 - 260 * k, cx - 40 + 410 * k
+        for j in range(4):
+            x = izq - 30 - j * 62
+            d.ellipse([x - 34, cy - 18, x + 34, cy + 18], outline=ORO, width=10)
+            x = der + 30 + j * 62
+            d.ellipse([x - 34, cy - 18, x + 34, cy + 18], outline=ORO, width=10)
+        flecha(d, cx - 260, cy + 190, cx - 460, cy + 190, w=14)
+        flecha(d, cx + 260, cy + 190, cx + 460, cy + 190, w=14)
+        d.text((cx - d.textlength("suave", font=f(70, False)) / 2, cy + 150), "suave", font=f(70, False), fill=CIRUELA)
     elif clave == "pulsera":
         pulsera(d, cx, cy, 280)
     elif clave == "letras":

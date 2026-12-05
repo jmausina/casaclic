@@ -924,6 +924,48 @@
   ]
  },
  {
+  "id": "cierre_5_segundos",
+  "texto": "¿Compruebas el cierre de tu collar antes de salir?\nUn descuido pequeño y adiós a tu joya favorita.\nGuarda este truco y compártelo con quien lo necesite.\nMás trucos en @estudioarteybisuteria\n#Bisuteria #TrucosDeBisuteria #Joyeria #ConsejosDeJoyeria #Accesorios",
+  "escenas": [
+   [
+    "mosqueton_abierto",
+    "¡Cuidado! Tu collar puede caerse",
+    "Sin que lo notes.",
+    "Si llevas collares, mira esto antes de salir de casa."
+   ],
+   [
+    "mosqueton_ok",
+    "1. La palanca, cerrada del todo",
+    "Que vuelva hasta el final.",
+    "Mira el mosquetón: la palanquita tiene que volver hasta el final."
+   ],
+   [
+    "anilla_mal",
+    "2. La anilla, sin rendija",
+    "Si hay hueco, se escapa.",
+    "Mira la anilla donde engancha. Si tiene una rendija, por ahí se escapa la cadena."
+   ],
+   [
+    "tiron",
+    "3. Un tirón suave",
+    "A los dos lados.",
+    "Y da un tirón suave a los dos lados."
+   ],
+   [
+    "collar",
+    "5 segundos",
+    "Y tu collar sigue contigo.",
+    "Cinco segundos, y tu collar favorito sigue contigo."
+   ],
+   [
+    "check",
+    "Envíaselo a tu amiga",
+    "La que siempre lleva collares. Síguenos para más trucos.",
+    "Envíaselo a tu amiga que siempre lleva collares, y síguenos para más trucos."
+   ]
+  ]
+ },
+ {
   "id": "llavero",
   "texto": "Llavero de cuentas: un regalo fácil y útil 🔑 #bisuteria #hechoamano #diy #regalosdenavidad",
   "escenas": [
