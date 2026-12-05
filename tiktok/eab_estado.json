@@ -1,5 +1,5 @@
 {
- "siguiente": 27,
+ "siguiente": 28,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -27,7 +27,8 @@
   "2026-12-03-t": "pulsera",
   "2026-12-04-t": "navidad_ideas",
   "2026-12-05-m": "set_regalo",
-  "2026-12-05-t": "cierre_5_segundos"
+  "2026-12-05-t": "cierre_5_segundos",
+  "2026-12-06-m": "llavero"
  },
  "usados": [
   "anillas",
@@ -48,6 +49,7 @@
   "hilo_extra",
   "inicial",
   "largos_collar",
+  "llavero",
   "medir_muneca",
   "navidad_ideas",
   "organizar",
