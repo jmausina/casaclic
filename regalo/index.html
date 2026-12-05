@@ -6,10 +6,13 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500});
-  try { if (localStorage.getItem('cookies_ba') === 'si') gtag('consent', 'update', {analytics_storage: 'granted'}); } catch (e) {}
+  // Analytics solo se carga si la persona ha aceptado (modo básico: sin aceptar no se envía nada a Google)
+  function cargarGA(){ if (window._gaCargado) return; window._gaCargado = true;
+    gtag('consent', 'update', {analytics_storage: 'granted'});
+    var sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=G-NFKVQCDC4P';
+    document.head.appendChild(sc); gtag('js', new Date()); gtag('config', 'G-NFKVQCDC4P'); }
+  try { if (localStorage.getItem('cookies_ba') === 'si') cargarGA(); } catch (e) {}
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NFKVQCDC4P"></script>
-<script>gtag('js', new Date()); gtag('config', 'G-NFKVQCDC4P');</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recetario de Belleza Ancestral · Edición Regalo</title>
@@ -308,7 +311,7 @@ footer p{margin:0 0 .5rem}
 <p style="text-align:center;font-size:13px;margin:18px 0"><a href="#" onclick="document.getElementById('aviso-cookies').style.display='block';return false" style="color:inherit">Configurar cookies</a></p>
 <script>
   function cookiesBA(v){ try{localStorage.setItem('cookies_ba', v);}catch(e){}
-    gtag('consent','update',{analytics_storage: v==='si' ? 'granted' : 'denied'});
+    if (v==='si') cargarGA();
     document.getElementById('aviso-cookies').style.display='none'; }
   try { if (!localStorage.getItem('cookies_ba')) document.getElementById('aviso-cookies').style.display='block'; }
   catch(e){ document.getElementById('aviso-cookies').style.display='block'; }
