@@ -110,6 +110,17 @@ details p{margin:0 0 1rem}
 .cierre p{max-width:34rem;margin-left:auto;margin-right:auto}
 footer{padding:2rem 0;font-size:.875rem;color:rgba(24,32,46,.75)}
 footer p{margin:0 0 .5rem}
+
+/* Así es por dentro (05/12) */
+.dentro{display:grid;gap:2rem;align-items:center}
+@media (min-width:860px){.dentro{grid-template-columns:.8fr 1.2fr}}
+.dentro .libro{width:min(22rem,80vw);margin:0 auto;height:auto}
+.paginas{display:grid;gap:1rem}
+.paginas figure{margin:0}
+.paginas img{width:100%;height:auto;border-radius:6px;box-shadow:0 6px 22px rgba(24,32,46,.14);background:var(--blanco)}
+.paginas figcaption{font-size:.9375rem;color:var(--salvia);margin-top:.4rem}
+.carrusel{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.5rem;overscroll-behavior-x:contain}
+.carrusel figure{scroll-snap-align:start}
 </style>
 </head>
 <body>
@@ -140,6 +151,20 @@ footer p{margin:0 0 .5rem}
 </header>
 
 <main id="contenido">
+  <section class="bloque-claro" aria-labelledby="t-dentro">
+    <div class="envoltura">
+      <h2 id="t-dentro">Así es por dentro</h2>
+      <div class="dentro">
+        <img class="libro" src="img/recetario-libro.webp" width="498" height="560" alt="Portada del Recetario de Belleza Ancestral: 40 recetas naturales de 8 culturas para el pelo, la piel y la calma" fetchpriority="high">
+        <div class="paginas">
+          <div class="carrusel" tabindex="0" aria-label="Página de muestra del recetario">
+            <figure><img src="img/dentro-receta.webp" width="760" height="537" loading="lazy" alt="Páginas de la receta Desmaquillante de aceite de oliva: ingredientes, pasos, consejo, variante y precaución"><figcaption>Cada receta: qué necesitas, cómo se hace, un consejo, una variante y una precaución.</figcaption></figure>
+          </div>
+          <p class="nota-pago">Es una página real del libro. Así son las 40 recetas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
   <section>
     <div class="envoltura estrecho">
       <h2>¿Qué le regalo este año?</h2>
