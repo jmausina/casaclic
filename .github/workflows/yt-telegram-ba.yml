@@ -1,0 +1,26 @@
+name: YouTube BA - enlace de Telegram
+
+# Añade «📲 Una receta gratis cada día en Telegram» a las descripciones de los vídeos ya subidos
+# de Belleza Ancestral. Solo a mano. Empezar siempre por «prueba».
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'prueba, uno o todos'
+        required: true
+        default: 'prueba'
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install -q google-api-python-client google-auth
+      - name: Añadir el enlace de Telegram
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_BELLEZA_REFRESH_TOKEN: ${{ secrets.YT_BELLEZA_REFRESH_TOKEN }}
+          MODO: ${{ github.event.inputs.modo }}
+        run: python3 yt_telegram_ba.py

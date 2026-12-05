@@ -154,6 +154,7 @@ def modo_fabricar(slug, spec, subir):
         desc = RECETARIO + "\n\n" + desc
     import yt_extra
     desc = yt_extra.primera_frase(spec.get("yt_title", spec["title"]), desc)
+    desc = yt_extra.con_telegram_ba(desc)
     while len(desc.encode("utf-8")) > 4900:
         desc = desc[:-50]
     yt = youtube()

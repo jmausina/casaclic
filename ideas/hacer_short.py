@@ -368,6 +368,8 @@ def subir(ruta, ficha, creditos):
         raise SystemExit(f"ERROR: el token es de «{nombre}», no de «{ficha['canal']}». No se sube nada.")
     desc = yt_extra.primera_frase(ficha['titulo'], ficha['descripcion']) + '\n\nImágenes de Wikimedia Commons:\n' + '\n'.join('• ' + c for c in creditos) + \
         '\n\nVoz generada por ordenador. Música original.\n\n#Shorts'
+    if ficha['canal'].strip().lower() == 'belleza ancestral':
+        desc = yt_extra.con_telegram_ba(desc)
     body = {'snippet': {'title': ficha['titulo'][:100], 'description': desc[:4900], 'tags': ficha.get('tags', [])[:15],
                         'categoryId': ficha.get('categoria', '26'), 'defaultLanguage': 'es', 'defaultAudioLanguage': 'es'},
             'status': {'privacyStatus': ficha.get('privacidad', 'private'), 'selfDeclaredMadeForKids': False, **yt_extra.SINTETICO}}

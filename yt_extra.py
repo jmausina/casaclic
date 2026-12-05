@@ -27,6 +27,20 @@ def primera_frase(titulo, descripcion):
     return f"{t}\n{descripcion}"
 
 
+TELEGRAM_BA = "📲 Una receta gratis cada día en Telegram: https://t.me/BellezaAncestralES"
+
+
+def con_telegram_ba(descripcion):
+    """Belleza Ancestral (aprobado 05/12/2026): mete la línea del canal de Telegram justo debajo del enlace
+    del recetario (o, si no hay, debajo de la primera línea). No la repite si ya está."""
+    if "t.me/BellezaAncestralES" in descripcion:
+        return descripcion
+    lineas = descripcion.split("\n")
+    pos = next((i + 1 for i, l in enumerate(lineas) if "M108343227O" in l or "casaclic/regalo" in l), 1)
+    lineas.insert(min(pos, len(lineas)), TELEGRAM_BA)
+    return "\n".join(lineas)
+
+
 def _norm(s):
     s = unicodedata.normalize("NFKD", s.lower())
     return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in s if not unicodedata.combining(c))).strip()
