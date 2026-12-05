@@ -647,6 +647,33 @@
      "antes": "6,49 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "02:14",
+   "video": "4YAXhlRbRgE",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Rimmel Thrill Seeker Lip Latex · de 16,50 € hoy por 4,60 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0DNNVNLYH",
+     "nombre": "Rimmel Thrill Seeker Lip Latex · labial líquido (tono Sassy 100)",
+     "precio": "4,60 €",
+     "antes": "16,50 €"
+    },
+    {
+     "asin": "B0F137JTV3",
+     "nombre": "Revlon Professional ProYou champú anticaída · pack 4",
+     "precio": "15,80 €",
+     "antes": "36,60 €"
+    },
+    {
+     "asin": "B001P2IIZG",
+     "nombre": "Revlon ColorStay Overtime · Pintalabios larga duración (Always Sienna)",
+     "precio": "4,70 €",
+     "antes": "9,99 €"
+    }
+   ]
   }
  ]
 }
