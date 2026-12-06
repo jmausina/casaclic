@@ -674,6 +674,33 @@
      "antes": "9,99 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "01:26",
+   "video": "ox1bUiuBSDM",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "AMELIORATE de 27,00 € hoy por 14,58 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0FLQKMFRF",
+     "nombre": "AMELIORATE – Loción corporal con ácido láctico 300 ml",
+     "precio": "14,58 €",
+     "antes": "27,00 €"
+    },
+    {
+     "asin": "B0D5RJH7TM",
+     "nombre": "Adidas Vibes Full Recharge – Eau de Parfum 100 ml",
+     "precio": "11,22 €",
+     "antes": "19,99 €"
+    },
+    {
+     "asin": "B086KGPC5L",
+     "nombre": "Listerine Advanced Blanqueador – Pack 2 x 1 L",
+     "precio": "8,38 €",
+     "antes": "14,85 €"
+    }
+   ]
   }
  ]
 }
