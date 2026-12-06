@@ -73,6 +73,80 @@
      "visto": "29/11"
     }
    ]
+  },
+  {
+   "semana": "domingo-2026-12-06",
+   "fecha": "2026-12-06 19:41",
+   "video": "RVoQnBYcmr4",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Top 8 chollos de belleza en Amazon de la semana (hasta -77%) · 30 nov – 6 dic",
+   "miniatura": "puesta",
+   "productos": [
+    {
+     "n": 1,
+     "asin": "B0CZXK8L2F",
+     "nombre": "Olay Super Sérum Vitamina C + Niacinamida 30 ml",
+     "precio": "8,05 €",
+     "antes": "34,99 €",
+     "visto": "01/12"
+    },
+    {
+     "n": 2,
+     "asin": "B0DNNVNLYH",
+     "nombre": "Rimmel Thrill Seeker Lip Latex · labial líquido (tono Sassy 100)",
+     "precio": "4,60 €",
+     "antes": "16,50 €",
+     "visto": "04/12"
+    },
+    {
+     "n": 3,
+     "asin": "B07V6V1JXZ",
+     "nombre": "Max Factor Colour Elixir – barra de labios tono 80",
+     "precio": "4,83 €",
+     "antes": "17,54 €",
+     "visto": "30/11"
+    },
+    {
+     "n": 4,
+     "asin": "B0976Y9RLG",
+     "nombre": "Olay Retinol 24 Crema de Noche 50 ml",
+     "precio": "11,70 €",
+     "antes": "37,99 €",
+     "visto": "01/12"
+    },
+    {
+     "n": 5,
+     "asin": "B0F137JTV3",
+     "nombre": "Revlon Professional ProYou champú anticaída · pack 4",
+     "precio": "15,80 €",
+     "antes": "36,60 €",
+     "visto": "04/12"
+    },
+    {
+     "n": 6,
+     "asin": "B0FDM4W6JZ",
+     "nombre": "Pack 4 desodorantes Rexona All Over Body Fresh Citrus (4x150 ml)",
+     "precio": "7,96 €",
+     "antes": "16,48 €",
+     "visto": "02/12"
+    },
+    {
+     "n": 7,
+     "asin": "B09NYD7173",
+     "nombre": "Plancha de pelo Philips Serie 7000 (BHS732)",
+     "precio": "42,99 €",
+     "antes": "89,99 €",
+     "visto": "01/12"
+    },
+    {
+     "n": 8,
+     "asin": "B0D5RJH7TM",
+     "nombre": "Adidas Vibes Full Recharge – Eau de Parfum 100 ml",
+     "precio": "11,22 €",
+     "antes": "19,99 €",
+     "visto": "03/12"
+    }
+   ]
   }
  ]
 }
