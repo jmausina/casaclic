@@ -1,0 +1,45 @@
+name: Bulo a bulo - publicar Short del día
+on:
+  schedule:
+    - cron: '7 14 * * 1,3,5'    # 15:07 en Madrid (invierno): sube y lo deja programado para las 18:00
+    - cron: '37 16 * * 1,3,5'   # repetición de seguridad (si ya está subido, no hace nada)
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: 'Fecha a publicar (AAAA-MM-DD); vacío = hoy'
+        required: false
+        default: ''
+      dry_run:
+        description: '1 = solo comprobar'
+        required: false
+        default: '0'
+permissions:
+  contents: write
+concurrency:
+  group: bulo
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q google-api-python-client google-auth
+      - name: Publicar
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CIENCIA_REFRESH_TOKEN: ${{ secrets.YT_CIENCIA_REFRESH_TOKEN }}
+          FECHA: ${{ github.event.inputs.fecha }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: python3 bulo/publicar.py
+      - name: Guardar estado
+        if: always()
+        run: |
+          git config user.name "bulo-bot"; git config user.email "bulo-bot@users.noreply.github.com"
+          git add bulo/cola; git diff --cached --quiet && exit 0
+          git commit -m "Bulo a bulo: Short publicado"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
