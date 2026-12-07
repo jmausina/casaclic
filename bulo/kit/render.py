@@ -15,7 +15,7 @@ if not os.path.exists(FR):
     FR = FB
 def F(n, b=True): return ImageFont.truetype(FB if b else FR, n)
 
-GAP = 0.35
+GAP = float(os.environ.get('PAUSA', '0.55'))  # pausa entre frases (grabación de referencia: ~0,5 s)
 dur = json.load(open(f'{S}/dur.json'))
 starts, t = [], 0.6
 for d in dur:

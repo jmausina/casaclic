@@ -11,3 +11,7 @@
 2. Voz: `pip install piper-tts`; descargar `es_ES-sharvard-medium.onnx` y `.onnx.json` de huggingface.co/rhasspy/piper-voices (es/es_ES/sharvard/medium) a `~/voz/`. Luego `S=/tmp/short python3 bulo/kit/voz.py`.
 3. Vídeo: `S=/tmp/short python3 bulo/kit/render.py` → `/tmp/short/short.mp4`. Revisar fotogramas (regla 12).
 4. Copiar a `bulo/cola/AAAA-MM-DD_nombre.mp4` y crear `bulo/cola/AAAA-MM-DD_nombre.json` con: canal, video, titulo, descripcion (fuentes y créditos en una línea), tags, fecha, `"aprobado": false`, `"subido": null`.
+
+## Voz (decidido por Jose Miguel el 07/12/2026)
+- Voz de mujer (Piper es_ES-sharvard-medium, **hablante 1**), a **165 palabras por minuto**, con **0,55 s** de pausa entre frases. Son los valores por defecto del kit (variables HABLANTE, RITMO y PAUSA).
+- Duración: con este ritmo los Shorts quedan en **60–70 s**. A Jose Miguel le parece bien («llega al punto de querer dar clic… ahí está la curiosidad»). No recortar para bajar del minuto.
