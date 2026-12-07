@@ -367,6 +367,11 @@ subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{OUT}/voz.mp4", "-
                 "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0[a]",
                 "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28",
                 "-vf", "scale=720:1280", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", final], check=True)
+# Margen de 1,5 s al principio (Jose Miguel, 07/12/2026). Así lo llevan TikTok, YouTube, Instagram y Facebook.
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import yt_extra
+if yt_extra.con_margen(final, final + ".margen.mp4"):
+    os.replace(final + ".margen.mp4", final)
 print(json.dumps({"duracion": round(total, 1), "MB": round(os.path.getsize(final) / 1e6, 2)}))
 
 if os.environ.get("DRY_RUN", "0") != "1":

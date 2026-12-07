@@ -80,6 +80,13 @@ def subir_borrador(path, at=None):
     """Sube el vídeo a la bandeja de TikTok como borrador. Devuelve el publish_id."""
     at = at or acceso()
     print("Cuenta de TikTok:", cuenta(at).get("display_name"))
+    try:  # margen de 1,5 s al principio (Jose Miguel, 07/12/2026); si el vídeo ya lo lleva, no se repite
+        sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        import yt_extra
+        if yt_extra.con_margen(path, "/tmp/tt_margen.mp4"):
+            path = "/tmp/tt_margen.mp4"
+    except Exception as e:
+        print("AVISO margen:", e)
     n = os.path.getsize(path)
     if n > 64_000_000:
         sys.exit("El vídeo pasa de 64 MB; TikTok pide trocearlo y este robot no lo hace.")
