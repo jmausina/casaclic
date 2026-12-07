@@ -181,8 +181,8 @@ def stage_images(budget):
 # ---------- 3. Voz ----------
 def _tts(text, out):
     clean = re.sub(r"[*_#«»\"]", "", text)
-    r = subprocess.run([sys.executable, "-m", "piper", "-m", VOZ, "-s", "1", "--length-scale", "1.08",
-                        "--sentence-silence", "0.45", "-f", out], input=clean, capture_output=True, text=True, timeout=170)
+    r = subprocess.run([sys.executable, "-m", "piper", "-m", VOZ, "-s", "1", "--length-scale", "1.28",
+                        "--sentence-silence", "0.55", "-f", out], input=clean, capture_output=True, text=True, timeout=170)
     if r.returncode != 0:
         raise RuntimeError(r.stderr[-400:])
 

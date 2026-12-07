@@ -345,7 +345,7 @@ partes = []
 for i, (clave, tit, sub, voz) in enumerate(ESCENAS):
     png, wav, mp4 = f"{OUT}/{i}.png", f"{OUT}/{i}.wav", f"{OUT}/{i}.mp4"
     cartel(clave, tit, sub).save(png)
-    subprocess.run(["python3", "-m", "piper", "-m", VOZ, "-f", wav, "--length-scale", "1.0", "--speaker", "1"],
+    subprocess.run(["python3", "-m", "piper", "-m", VOZ, "-f", wav, "--length-scale", "1.28", "--speaker", "1"],
                    input=voz.encode(), check=True, capture_output=True)
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", wav])) + 0.5

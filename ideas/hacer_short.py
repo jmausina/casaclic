@@ -50,7 +50,11 @@ def preparar_voz():
 def hablar(voz, texto, ruta):
     with wave.open(ruta, 'wb') as wf:
         if hasattr(voz, 'synthesize_wav'):
-            voz.synthesize_wav(texto, wf)
+            try:  # 165 palabras por minuto (Jose Miguel, 07/12/2026); davefx va a ≈189 a velocidad normal
+                from piper.config import SynthesisConfig
+                voz.synthesize_wav(texto, wf, syn_config=SynthesisConfig(length_scale=1.15))
+            except (ImportError, TypeError):
+                voz.synthesize_wav(texto, wf)
         else:
             voz.synthesize(texto, wf)
     with wave.open(ruta) as wf:

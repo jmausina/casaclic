@@ -450,8 +450,8 @@ def preparar_voz():
 
 
 def hablar(texto, ruta):
-    r = subprocess.run([sys.executable, '-m', 'piper', '-m', VOZ, '-s', '1', '--length-scale', '1.02',
-                        '--sentence-silence', '0.3', '-f', ruta], input=texto, capture_output=True, text=True, timeout=300)
+    r = subprocess.run([sys.executable, '-m', 'piper', '-m', VOZ, '-s', '1', '--length-scale', '1.28',
+                        '--sentence-silence', '0.55', '-f', ruta], input=texto, capture_output=True, text=True, timeout=300)
     if r.returncode != 0 or not os.path.exists(ruta):
         raise RuntimeError('Piper falló: ' + r.stderr[-400:])
     w = wave.open(ruta)
