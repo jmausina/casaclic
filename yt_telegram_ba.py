@@ -1,4 +1,5 @@
 # Añade la línea del canal de Telegram a las descripciones de los vídeos YA subidos de Belleza Ancestral.
+# 06/12/2026: además añade ?src=youtube al enlace de Hotmart del recetario (yt_extra.con_src_ba).
 # Aprobado por Jose Miguel el 05/12/2026. Solo a mano (flujo «YouTube BA - enlace de Telegram»).
 # MODO: prueba = solo enseña qué cambiaría · uno = cambia solo el más reciente · todos = cambia todos.
 # Cupo: ~1 unidad por lectura y 50 por vídeo cambiado. Nunca pasa de 5.000 caracteres (regla 36).

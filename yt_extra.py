@@ -33,12 +33,20 @@ TELEGRAM_BA = "📲 Una receta gratis cada día en Telegram: https://t.me/Bellez
 def con_telegram_ba(descripcion):
     """Belleza Ancestral (aprobado 05/12/2026): mete la línea del canal de Telegram justo debajo del enlace
     del recetario (o, si no hay, debajo de la primera línea). No la repite si ya está."""
+    descripcion = con_src_ba(descripcion)
     if "t.me/BellezaAncestralES" in descripcion:
         return descripcion
     lineas = descripcion.split("\n")
     pos = next((i + 1 for i, l in enumerate(lineas) if "M108343227O" in l or "casaclic/regalo" in l), 1)
     lineas.insert(min(pos, len(lineas)), TELEGRAM_BA)
     return "\n".join(lineas)
+
+
+def con_src_ba(descripcion):
+    """Belleza Ancestral (aprobado 06/12/2026): añade ?src=youtube al enlace de Hotmart del recetario, para que
+    Hotmart diga en «Origen de ventas» qué ventas vienen de YouTube. No lo repite si el enlace ya lleva parámetros."""
+    import re
+    return re.sub(r"(https://go\.hotmart\.com/M108343227O)(?![?&\w])", r"\1?src=youtube", descripcion)
 
 
 def _norm(s):
