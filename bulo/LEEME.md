@@ -15,3 +15,6 @@
 ## Voz (decidido por Jose Miguel el 07/12/2026)
 - Voz de mujer (Piper es_ES-sharvard-medium, **hablante 1**), a **165 palabras por minuto**, con **0,55 s** de pausa entre frases. Son los valores por defecto del kit (variables HABLANTE, RITMO y PAUSA).
 - Duración: con este ritmo los Shorts quedan en **60–70 s**. A Jose Miguel le parece bien («llega al punto de querer dar clic… ahí está la curiosidad»). No recortar para bajar del minuto.
+
+## Temas pedidos por Jose Miguel (usar primero, en este orden)
+1. «Los desiertos son restos de árboles gigantes de silicio» (pedido el 07/12/2026). Lo que dice el bulo: bosques de árboles de kilómetros de altura talados; la arena (90 % cuarzo) serían sus «residuos industriales» y los granos angulosos probarían una trituración reciente. Desmontarlo con geología: origen del cuarzo y de la arena, erosión, forma de los granos del desierto (eólicos) y ausencia de fósiles de esos «árboles».
