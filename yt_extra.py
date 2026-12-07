@@ -64,11 +64,47 @@ def archivo_con_titulo(ruta, titulo):
     try:
         os.makedirs("/tmp/yt_nombre", exist_ok=True)
         nueva = f"/tmp/yt_nombre/{slug(titulo)}.mp4"
-        shutil.copyfile(ruta, nueva)
+        if not con_margen(ruta, nueva):
+            shutil.copyfile(ruta, nueva)
         return nueva
     except Exception as e:
         print("AVISO nombre de archivo:", e)
         return ruta
+
+
+MARGEN = 1.5  # segundos sin voz al principio (pedido por Jose Miguel el 07/12/2026: «empiezan demasiado rápido»)
+
+
+def con_margen(ruta, salida, segundos=MARGEN):
+    """Añade al principio del vídeo `segundos` con la primera imagen quieta y sin sonido, para que en el móvil
+    no se pierda la primera frase. Devuelve True si lo ha hecho. Si falta ffmpeg o algo falla, devuelve False
+    (se sube el vídeo tal cual). No lo repite si el vídeo ya lo lleva (metadato comment=margen)."""
+    import subprocess
+    try:
+        exe = shutil.which("ffmpeg")
+        if exe is None:
+            try:
+                import imageio_ffmpeg
+                exe = imageio_ffmpeg.get_ffmpeg_exe()
+            except Exception:
+                print("AVISO margen: no hay ffmpeg; se sube sin margen.")
+                return False
+        info = subprocess.run([exe, "-hide_banner", "-i", ruta], capture_output=True, text=True).stderr
+        if "margen" in info:
+            return False
+        tiene_audio = "Audio:" in info
+        ms = int(segundos * 1000)
+        cmd = [exe, "-y", "-loglevel", "error", "-i", ruta, "-vf", f"tpad=start_duration={segundos}:start_mode=clone"]
+        if tiene_audio:
+            cmd += ["-af", f"adelay={ms}:all=1", "-c:a", "aac", "-b:a", "160k"]
+        cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                "-metadata", "comment=margen", "-movflags", "+faststart", salida]
+        subprocess.run(cmd, check=True, timeout=1200)
+        print(f"Margen de {segundos} s añadido al principio.")
+        return True
+    except Exception as e:
+        print("AVISO margen:", e)
+        return False
 
 
 def a_lista(yt, video_id, nombre, descripcion="", lista_id=None):
