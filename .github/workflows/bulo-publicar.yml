@@ -40,6 +40,6 @@ jobs:
         if: always()
         run: |
           git config user.name "bulo-bot"; git config user.email "bulo-bot@users.noreply.github.com"
-          git add bulo/cola; git diff --cached --quiet && exit 0
+          git add -A bulo/cola || true; git diff --cached --quiet && exit 0
           git commit -m "Bulo a bulo: Short publicado"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
