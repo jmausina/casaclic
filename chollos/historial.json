@@ -701,6 +701,33 @@
      "antes": "14,85 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "01:30",
+   "video": "ZSggNG36lN8",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Neutrogena Hydro Boost Gel Hidratante de 22,50 € hoy por 7,80 € #Shorts",
+   "productos": [
+    {
+     "asin": "B01MF9YDQN",
+     "nombre": "Neutrogena Hydro Boost Gel Hidratante 50 ml",
+     "precio": "7,80 €",
+     "antes": "22,50 €"
+    },
+    {
+     "asin": "B0CXL31LM7",
+     "nombre": "Bruma corporal DKNY Women 250 ml",
+     "precio": "8,93 €",
+     "antes": "15,00 €"
+    },
+    {
+     "asin": "B0CVN5PX32",
+     "nombre": "NIVEA SUN Derma Skin Clear Fluido Facial SPF 50+ (40 ml)",
+     "precio": "8,34 €",
+     "antes": "13,99 €"
+    }
+   ]
   }
  ]
 }
