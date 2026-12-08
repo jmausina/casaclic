@@ -1,0 +1,156 @@
+# CasaClic · «Recetas del mundo» (pedido por Jose Miguel el 08/12/2026)
+# - Cada SEMANA cambia el reparto (actores de Pexels de una misma sesión de rodaje): repartos.json
+# - Cada DÍA una receta distinta de un país: recetas.json
+# - Las imágenes del plato salen de Pixabay (clave en el secreto PIXABAY_KEY)
+# Mismo formato y colores que antes (vertical 720x1280, rótulos verde y coral, cierre verde).
+import os, json, subprocess, datetime as dt, hashlib, requests
+from PIL import Image, ImageDraw, ImageFont
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+if not os.path.exists(FB):
+    import glob
+    FB = (glob.glob("/usr/share/fonts/**/DejaVuSans-Bold.ttf", recursive=True) or [FB])[0]
+UA = {"User-Agent": "Mozilla/5.0"}
+VERDE = (15, 107, 92, 230); CORAL = (255, 122, 89, 235)
+LUNES_0 = dt.date(2026, 12, 7)        # semana 0 = reparto 0
+DIA_0 = dt.date(2026, 12, 9)          # receta 0
+MALAS = {"ai generated", "ai", "cartoon", "3d", "animation", "anime", "illustration", "render", "generative", "ai created"}
+
+def datos():
+    rec = json.load(open(os.path.join(AQUI, "recetas.json"), encoding="utf-8"))
+    rep = json.load(open(os.path.join(AQUI, "repartos.json"), encoding="utf-8"))
+    return rec, rep
+
+def fecha_de_dia(dia):
+    return dt.date(2026, 10, 31) + dt.timedelta(days=dia - 9)
+
+def elegir(dia):
+    rec, rep = datos(); f = fecha_de_dia(dia)
+    r = rec[(f - DIA_0).days % len(rec)]
+    semana = (f - LUNES_0).days // 7
+    c = rep[semana % len(rep)]
+    return f, r, c, (f - DIA_0).days % len(rec) + 1
+
+def meta(dia):
+    f, r, c, n = elegir(dia)
+    t = f"{r['plato']} ({r['pais']}) 🌍 Receta fácil y casera"
+    pasos = "\n".join(f"{k+1}. {' '.join(p)}" for k, p in enumerate(r["pasos"]))
+    d = (f"Hoy viajamos a {r['pais']} con una receta casera: {r['plato']}.\n\n"
+         f"🛒 Ingredientes: {', '.join(r['ingredientes'])}.\n\n👩‍🍳 Paso a paso:\n{pasos}\n\n"
+         "🎁 Recetario de 120 recetas + menú organizado de 21 días: https://hotm.io/n7G5jK\n\n"
+         "🏠 CasaClic: recetas caseras de todo el mundo.\n🔔 Suscríbete: cada día un país nuevo.\n\n"
+         "Vídeos de stock: Pexels y Pixabay. Música original de CasaClic.\n\n"
+         "#Shorts #recetasdelmundo #recetasfaciles #comidasana #cocinacasera")
+    return {"yt_title": t + " #Shorts", "yt_description": d}
+
+def _caja(d, lineas, y0, tam):
+    for j, t in enumerate(lineas):
+        s = tam
+        while True:
+            f = ImageFont.truetype(FB, s); w = d.textlength(t, font=f)
+            if w <= 640 or s <= 34: break
+            s -= 2
+        d.rounded_rectangle([(720 - w) / 2 - 22, y0 - 8, (720 + w) / 2 + 22, y0 + s + 14], radius=18, fill=VERDE if j == 0 else CORAL)
+        d.text(((720 - w) / 2, y0), t, font=f, fill=(255, 255, 255)); y0 += s + 34
+
+def ov(lineas, path, cta=False):
+    im = Image.new("RGBA", (720, 1280), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if cta:
+        d.rectangle([0, 0, 720, 1280], fill=(15, 107, 92, 215)); f = ImageFont.truetype(FB, 64); y = 400
+        for t, c in [("CasaClic", (255, 255, 255)), ("recetas del mundo", (255, 180, 158)), ("", None), ("Recetario en la", (255, 255, 255)), ("descripción", (255, 255, 255))]:
+            if t: w = d.textlength(t, font=f); d.text(((720 - w) / 2, y), t, font=f, fill=c)
+            y += 80
+        fs = ImageFont.truetype(FB, 34); t = "Mañana, otro país"; w = d.textlength(t, font=fs); d.text(((720 - w) / 2, y + 40), t, font=fs, fill=(255, 255, 255))
+    else:
+        _caja(d, lineas, 1280 - 120 - 92 * len(lineas) - 140, 56)
+        d.text((40, 70), "CasaClic", font=ImageFont.truetype(FB, 30), fill=(255, 255, 255))
+    im.save(path)
+
+def _bajar(url, dest):
+    import time
+    for k in range(4):
+        r = requests.get(url, headers=UA, timeout=90)
+        if r.status_code == 429: time.sleep(8 * (k + 1)); continue
+        r.raise_for_status(); open(dest, "wb").write(r.content); return
+    r.raise_for_status()
+
+def _montar(src, lineas, out, tmp, cta=False, ini=1, foto=False):
+    o = f"{tmp}/ov.png"; ov(lineas, o, cta)
+    if foto:
+        vf = ("scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+              "zoompan=z='min(zoom+0.0010,1.15)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s=720x1280:fps=30")
+        entrada = ["-loop", "1", "-t", "5", "-i", src]
+    else:
+        vf = "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30"
+        entrada = ["-ss", str(ini), "-t", "5", "-i", src]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entrada, "-i", o, "-t", "5", "-filter_complex",
+                    f"[0:v]{vf}[b];[b][1:v]overlay=0:0,format=yuv420p", "-an", "-c:v", "libx264", "-preset", "ultrafast",
+                    "-threads", "1", "-crf", "24", out], check=True)
+
+def _px(tipo, q, key):
+    url = "https://pixabay.com/api/videos/" if tipo == "vid" else "https://pixabay.com/api/"
+    p = {"key": key, "q": q, "per_page": 50, "safesearch": "true", "category": "food"}
+    if tipo == "img": p.update(image_type="photo")
+    r = requests.get(url, params=p, timeout=30)
+    if r.status_code != 200: print("Pixabay", r.status_code); return []
+    pal = [w for w in q.lower().split() if len(w) > 2 and w not in ("food", "fresh", "healthy", "sauce")] or q.lower().split()
+    out = []
+    for h in r.json().get("hits", []):
+        tags = h["tags"].lower(); ts = {t.strip() for t in tags.split(",")}
+        if ts & MALAS or not any(w in tags for w in pal): continue
+        if tipo == "vid":
+            if h.get("duration", 0) < 6: continue
+            out.append(("vid", (h["videos"].get("medium") or h["videos"]["small"])["url"]))
+        else:
+            out.append(("img", h["largeImageURL"]))
+    return out
+
+def plato_media(r, semilla, n=4):
+    # Primero vídeos de comida que encajen con el plato; si no hay, fotos del plato (con zoom suave).
+    key = os.environ.get("PIXABAY_KEY")
+    if not key: return []
+    # Variedad: de cada búsqueda, 1 vídeo y 1 foto distintos (luego se rellena si falta).
+    res, extra = [], []
+    for q in (r["q"], r["q2"]):
+        for tipo in ("img", "vid"):
+            c = [x for x in _px(tipo, q, key) if x not in res]
+            if c:
+                k = int(hashlib.md5((semilla + q + tipo).encode()).hexdigest(), 16) % len(c)
+                c = c[k:] + c[:k]; res.append(c[0]); extra += c[1:3]
+    for x in extra:
+        if len(res) >= n: break
+        if x not in res: res.append(x)
+    return res[:n]
+
+def make(dia, tmp="/tmp/ytm"):
+    os.makedirs(tmp, exist_ok=True)
+    f, r, c, n = elegir(dia)
+    print(f"Receta del mundo n.º {n}: {r['plato']} ({r['pais']}) · Reparto de la semana: {c['nombre']}")
+    clips = c["clips"]; k0 = (f.weekday() * 4) % len(clips)
+    gente = [clips[(k0 + i) % len(clips)] for i in range(5)]
+    plato = plato_media(r, str(f))
+    ing = r["ingredientes"]
+    textos = [["Hoy viajamos a", r["pais"]], [r["plato"]], ["Ingredientes", ing[0], ing[1]], ["Ingredientes", *ing[2:4]],
+              ["Paso 1", *r["pasos"][0]], ["Paso 2", *r["pasos"][1]], ["Paso 3", *r["pasos"][2]], ["Paso 4", *r["pasos"][3]]]
+    # orden: gente, plato, gente, plato, gente, plato, gente, plato/gente
+    fuentes = []
+    for i in range(8):
+        if i % 2 == 1 and plato: fuentes.append(plato.pop(0))
+        else: fuentes.append(("pe", gente.pop(0) if gente else clips[i % len(clips)]))
+    files = []
+    for i, (tipo, s) in enumerate(fuentes):
+        src = f"{tmp}/s{i}" + (".jpg" if tipo == "img" else ".mp4"); out = f"{tmp}/c{i}.mp4"
+        try:
+            url = s if tipo in ("vid", "img") else f"https://videos.pexels.com/video-files/{s[0]}/{s[0]}-{s[1]}.mp4"
+            _bajar(url, src); _montar(src, textos[i], out, tmp, foto=(tipo == "img")); files.append(out); os.remove(src)
+        except Exception as e:
+            print("clip fallo", tipo, s, e)
+            try:  # si falla una imagen del plato, se pone otra toma del reparto
+                u = clips[(k0 + 7 + i) % len(clips)]
+                _bajar(f"https://videos.pexels.com/video-files/{u[0]}/{u[0]}-{u[1]}.mp4", src); _montar(src, textos[i], out, tmp); files.append(out)
+            except Exception as e2: print("clip fallo 2", e2)
+    src = f"{tmp}/cta.mp4"; out = f"{tmp}/c9.mp4"
+    u = clips[(k0 + 6) % len(clips)]
+    _bajar(f"https://videos.pexels.com/video-files/{u[0]}/{u[0]}-{u[1]}.mp4", src); _montar(src, [], out, tmp, cta=True); files.append(out)
+    return files

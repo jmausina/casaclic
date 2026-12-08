@@ -47,7 +47,17 @@ DESCS=["Ideas fáciles para cocinar platos sanos, sabrosos y llenos de color, pe
 "Cocina sana y sencilla para el día a día: desayunos, comidas y cenas."]
 TAGS=["recetas fáciles","comida sana","cocina saludable","cocina casera","CasaClic"]
 
+def _mundo():
+    # Recetas del mundo con reparto semanal (08/12/2026). Si falla algo, se usa el formato antiguo.
+    try:
+        sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),"casaclic_mundo"))
+        import mundo; return mundo
+    except Exception as e:
+        print("AVISO mundo:",e); return None
+
 def yt_meta(dia):
+    mu=_mundo()
+    if mu: return mu.meta(dia)
     t=TITULOS[(dia-1)%len(TITULOS)]
     frase=t.rstrip(" "+"".join(c for c in t if ord(c)>0x2000)).rstrip()
     d=(frase+". "+DESCS[(dia-1)%len(DESCS)]+"\n\n"
@@ -110,12 +120,21 @@ def _lofi(path,secs=45,bpm=92,seed=5):
 
 def make_yt(dia,tmp="/tmp/ytc"):
     os.makedirs(tmp,exist_ok=True);start=((dia-1)*7)%len(POOL);fr=((dia-1)*5)%len(FRASES);files=[]
+    mu=_mundo()
+    if mu:
+        try: files=mu.make(dia,tmp)
+        except Exception as e: print("AVISO mundo make:",e);files=[]
+        if len(files)>=7: return _unir(files,dia,tmp)
+        files=[]
     for k in range(8):
         vid,spec=POOL[(start+k)%len(POOL)];out=f"{tmp}/c{k}.mp4"
         try: _clip(vid,spec,list(FRASES[(fr+k)%len(FRASES)]),out,tmp)
         except Exception as e: print("clip fallo",vid,e);continue
         files.append(out)
     out=f"{tmp}/c9.mp4";_clip(CTA_BG[0],CTA_BG[1],[],out,tmp,cta=True);files.append(out)
+    return _unir(files,dia,tmp)
+
+def _unir(files,dia,tmp):
     with open(f"{tmp}/list.txt","w") as fh:
         for f in files: fh.write(f"file '{f}'\n")
     secs=len(files)*5;_lofi(f"{tmp}/m.wav",secs=secs,seed=dia);final=f"{tmp}/CasaClic_YT_dia{dia}.mp4"
@@ -175,6 +194,8 @@ if __name__=="__main__":
     priv=(sys.argv[2].strip() if len(sys.argv)>2 else "") or "programado"
     m=yt_meta(dia); print("Día",dia,"·",m["yt_title"])
     p=make_yt(dia); print("Vídeo generado:",p,os.path.getsize(p)//1024,"KB")
+    if priv=="prueba":
+        import shutil; os.makedirs("prueba",exist_ok=True); shutil.copy(p,"prueba/"); print("PRUEBA: no se sube nada."); sys.exit(0)
     if priv!="solo_tiktok":
         subir(p,m,priv)
     # TikTok: el mismo vídeo va como borrador a la bandeja de casaclic_oficial.

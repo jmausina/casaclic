@@ -1,0 +1,843 @@
+[
+ {
+  "pais": "Marruecos",
+  "plato": "Tajín de pollo",
+  "ingredientes": [
+   "pollo",
+   "cebolla",
+   "zanahoria",
+   "calabacín",
+   "comino y cúrcuma"
+  ],
+  "pasos": [
+   [
+    "Dora el pollo",
+    "con la cebolla"
+   ],
+   [
+    "Añade especias",
+    "y verduras"
+   ],
+   [
+    "Tapa y cuece",
+    "40 min a fuego lento"
+   ],
+   [
+    "Sirve con",
+    "cilantro fresco"
+   ]
+  ],
+  "q": "tagine",
+  "q2": "moroccan food"
+ },
+ {
+  "pais": "India",
+  "plato": "Dal de lentejas rojas",
+  "ingredientes": [
+   "lentejas rojas",
+   "cebolla y ajo",
+   "tomate",
+   "cúrcuma y comino"
+  ],
+  "pasos": [
+   [
+    "Sofríe cebolla,",
+    "ajo y especias"
+   ],
+   [
+    "Añade tomate",
+    "y las lentejas"
+   ],
+   [
+    "Cubre con agua",
+    "y cuece 20 min"
+   ],
+   [
+    "Remueve hasta",
+    "que quede cremoso"
+   ]
+  ],
+  "q": "lentils",
+  "q2": "indian food"
+ },
+ {
+  "pais": "Perú",
+  "plato": "Ensalada de quinoa",
+  "ingredientes": [
+   "quinoa",
+   "tomate y pepino",
+   "cebolla morada",
+   "limón y aceite"
+  ],
+  "pasos": [
+   [
+    "Lava la quinoa",
+    "y cuécela 15 min"
+   ],
+   [
+    "Déjala enfriar",
+    "bien"
+   ],
+   [
+    "Mezcla con las",
+    "verduras picadas"
+   ],
+   [
+    "Aliña con limón",
+    "y aceite de oliva"
+   ]
+  ],
+  "q": "quinoa",
+  "q2": "quinoa salad"
+ },
+ {
+  "pais": "Italia",
+  "plato": "Minestrone",
+  "ingredientes": [
+   "judías y patata",
+   "zanahoria y apio",
+   "tomate",
+   "pasta pequeña"
+  ],
+  "pasos": [
+   [
+    "Sofríe cebolla,",
+    "zanahoria y apio"
+   ],
+   [
+    "Añade tomate,",
+    "patata y caldo"
+   ],
+   [
+    "Cuece 25 min",
+    "y echa la pasta"
+   ],
+   [
+    "Termina con",
+    "albahaca fresca"
+   ]
+  ],
+  "q": "vegetable soup",
+  "q2": "minestrone"
+ },
+ {
+  "pais": "México",
+  "plato": "Tacos de pollo",
+  "ingredientes": [
+   "tortillas de maíz",
+   "pollo a la plancha",
+   "tomate y cebolla",
+   "aguacate y lima"
+  ],
+  "pasos": [
+   [
+    "Haz el pollo",
+    "a la plancha"
+   ],
+   [
+    "Pica tomate,",
+    "cebolla y cilantro"
+   ],
+   [
+    "Calienta las",
+    "tortillas"
+   ],
+   [
+    "Rellena y añade",
+    "aguacate y lima"
+   ]
+  ],
+  "q": "tacos",
+  "q2": "mexican food"
+ },
+ {
+  "pais": "Grecia",
+  "plato": "Ensalada griega",
+  "ingredientes": [
+   "tomate y pepino",
+   "pimiento verde",
+   "cebolla morada",
+   "queso feta y olivas"
+  ],
+  "pasos": [
+   [
+    "Corta tomate",
+    "y pepino en trozos"
+   ],
+   [
+    "Añade pimiento",
+    "y cebolla en aros"
+   ],
+   [
+    "Pon el feta",
+    "y las olivas"
+   ],
+   [
+    "Aliña con aceite",
+    "y orégano"
+   ]
+  ],
+  "q": "greek salad",
+  "q2": "feta salad"
+ },
+ {
+  "pais": "Japón",
+  "plato": "Sopa de miso",
+  "ingredientes": [
+   "pasta de miso",
+   "tofu",
+   "alga wakame",
+   "cebolleta"
+  ],
+  "pasos": [
+   [
+    "Calienta caldo",
+    "sin que hierva"
+   ],
+   [
+    "Añade el tofu",
+    "en dados y el alga"
+   ],
+   [
+    "Disuelve el miso",
+    "fuera del fuego"
+   ],
+   [
+    "Sirve con",
+    "cebolleta picada"
+   ]
+  ],
+  "q": "miso soup",
+  "q2": "japanese food"
+ },
+ {
+  "pais": "Turquía",
+  "plato": "Menemen",
+  "ingredientes": [
+   "huevos",
+   "tomate",
+   "pimiento verde",
+   "aceite de oliva"
+  ],
+  "pasos": [
+   [
+    "Sofríe el",
+    "pimiento picado"
+   ],
+   [
+    "Añade el tomate",
+    "y deja reducir"
+   ],
+   [
+    "Echa los huevos",
+    "y remueve suave"
+   ],
+   [
+    "Sirve con",
+    "pan caliente"
+   ]
+  ],
+  "q": "scrambled eggs",
+  "q2": "turkish breakfast"
+ },
+ {
+  "pais": "Tailandia",
+  "plato": "Curry verde de verduras",
+  "ingredientes": [
+   "pasta de curry verde",
+   "leche de coco",
+   "calabacín y brócoli",
+   "albahaca"
+  ],
+  "pasos": [
+   [
+    "Fríe la pasta",
+    "de curry 1 min"
+   ],
+   [
+    "Añade la",
+    "leche de coco"
+   ],
+   [
+    "Echa las verduras",
+    "y cuece 10 min"
+   ],
+   [
+    "Termina con",
+    "albahaca y arroz"
+   ]
+  ],
+  "q": "thai curry",
+  "q2": "green curry"
+ },
+ {
+  "pais": "Líbano",
+  "plato": "Hummus casero",
+  "ingredientes": [
+   "garbanzos cocidos",
+   "tahini",
+   "limón y ajo",
+   "aceite de oliva"
+  ],
+  "pasos": [
+   [
+    "Escurre los",
+    "garbanzos"
+   ],
+   [
+    "Tritura con tahini,",
+    "limón y ajo"
+   ],
+   [
+    "Añade agua fría",
+    "hasta que esté suave"
+   ],
+   [
+    "Sirve con aceite",
+    "y pimentón"
+   ]
+  ],
+  "q": "hummus",
+  "q2": "lebanese food"
+ },
+ {
+  "pais": "Francia",
+  "plato": "Ratatouille",
+  "ingredientes": [
+   "berenjena",
+   "calabacín",
+   "pimiento y tomate",
+   "tomillo"
+  ],
+  "pasos": [
+   [
+    "Corta las verduras",
+    "en dados"
+   ],
+   [
+    "Sofríe cada una",
+    "por separado"
+   ],
+   [
+    "Junta todo",
+    "con el tomate"
+   ],
+   [
+    "Cuece 30 min",
+    "con tomillo"
+   ]
+  ],
+  "q": "ratatouille",
+  "q2": "provencal vegetables"
+ },
+ {
+  "pais": "Hungría",
+  "plato": "Gulash de ternera",
+  "ingredientes": [
+   "ternera en dados",
+   "cebolla",
+   "pimentón dulce",
+   "patata y pimiento"
+  ],
+  "pasos": [
+   [
+    "Dora la carne",
+    "con la cebolla"
+   ],
+   [
+    "Añade pimentón",
+    "fuera del fuego"
+   ],
+   [
+    "Cubre con caldo",
+    "y cuece 1 hora"
+   ],
+   [
+    "Añade patata",
+    "y cuece 25 min más"
+   ]
+  ],
+  "q": "goulash",
+  "q2": "goulash soup"
+ },
+ {
+  "pais": "Vietnam",
+  "plato": "Rollitos frescos",
+  "ingredientes": [
+   "papel de arroz",
+   "fideos de arroz",
+   "lechuga y zanahoria",
+   "menta y gambas"
+  ],
+  "pasos": [
+   [
+    "Moja el papel",
+    "en agua tibia"
+   ],
+   [
+    "Pon fideos,",
+    "verduras y menta"
+   ],
+   [
+    "Añade las",
+    "gambas cocidas"
+   ],
+   [
+    "Enrolla bien",
+    "y sirve frío"
+   ]
+  ],
+  "q": "spring rolls",
+  "q2": "vietnamese food"
+ },
+ {
+  "pais": "España",
+  "plato": "Pisto manchego",
+  "ingredientes": [
+   "calabacín",
+   "pimiento rojo y verde",
+   "cebolla",
+   "tomate"
+  ],
+  "pasos": [
+   [
+    "Pocha la cebolla",
+    "a fuego suave"
+   ],
+   [
+    "Añade pimientos",
+    "y calabacín"
+   ],
+   [
+    "Echa el tomate",
+    "y cuece 20 min"
+   ],
+   [
+    "Sirve con",
+    "un huevo encima"
+   ]
+  ],
+  "q": "ratatouille",
+  "q2": "spanish food"
+ },
+ {
+  "pais": "Brasil",
+  "plato": "Moqueca de pescado",
+  "ingredientes": [
+   "pescado blanco",
+   "pimientos y tomate",
+   "cebolla",
+   "leche de coco"
+  ],
+  "pasos": [
+   [
+    "Haz capas de",
+    "cebolla y tomate"
+   ],
+   [
+    "Pon el pescado",
+    "y los pimientos"
+   ],
+   [
+    "Riega con",
+    "leche de coco"
+   ],
+   [
+    "Cuece 20 min",
+    "tapado"
+   ]
+  ],
+  "q": "fish stew",
+  "q2": "brazilian food"
+ },
+ {
+  "pais": "China",
+  "plato": "Salteado de verduras",
+  "ingredientes": [
+   "brócoli y zanahoria",
+   "pimiento",
+   "jengibre y ajo",
+   "salsa de soja"
+  ],
+  "pasos": [
+   [
+    "Calienta bien",
+    "la sartén"
+   ],
+   [
+    "Saltea ajo",
+    "y jengibre"
+   ],
+   [
+    "Añade verduras",
+    "3 o 4 minutos"
+   ],
+   [
+    "Termina con",
+    "un poco de soja"
+   ]
+  ],
+  "q": "stir fry",
+  "q2": "chinese food"
+ },
+ {
+  "pais": "Portugal",
+  "plato": "Caldo verde",
+  "ingredientes": [
+   "patata",
+   "cebolla y ajo",
+   "col en tiras finas",
+   "aceite de oliva"
+  ],
+  "pasos": [
+   [
+    "Cuece patata,",
+    "cebolla y ajo"
+   ],
+   [
+    "Tritura hasta",
+    "que quede fino"
+   ],
+   [
+    "Añade la col",
+    "y cuece 5 min"
+   ],
+   [
+    "Sirve con un",
+    "hilo de aceite"
+   ]
+  ],
+  "q": "potato soup",
+  "q2": "kale soup"
+ },
+ {
+  "pais": "Túnez",
+  "plato": "Shakshuka",
+  "ingredientes": [
+   "huevos",
+   "tomate triturado",
+   "pimiento rojo",
+   "comino y pimentón"
+  ],
+  "pasos": [
+   [
+    "Sofríe pimiento",
+    "y cebolla"
+   ],
+   [
+    "Añade tomate",
+    "y especias"
+   ],
+   [
+    "Haz huecos y",
+    "echa los huevos"
+   ],
+   [
+    "Tapa 6 min",
+    "hasta que cuajen"
+   ]
+  ],
+  "q": "shakshuka",
+  "q2": "eggs tomato sauce"
+ },
+ {
+  "pais": "India",
+  "plato": "Chana masala",
+  "ingredientes": [
+   "garbanzos cocidos",
+   "cebolla y tomate",
+   "ajo y jengibre",
+   "garam masala"
+  ],
+  "pasos": [
+   [
+    "Sofríe cebolla,",
+    "ajo y jengibre"
+   ],
+   [
+    "Añade especias",
+    "y tomate"
+   ],
+   [
+    "Echa garbanzos",
+    "y cuece 15 min"
+   ],
+   [
+    "Sirve con arroz",
+    "o pan"
+   ]
+  ],
+  "q": "chickpeas",
+  "q2": "indian food"
+ },
+ {
+  "pais": "Corea",
+  "plato": "Bibimbap",
+  "ingredientes": [
+   "arroz",
+   "espinacas y zanahoria",
+   "setas",
+   "huevo"
+  ],
+  "pasos": [
+   [
+    "Cuece el arroz",
+    "blanco"
+   ],
+   [
+    "Saltea cada verdura",
+    "por separado"
+   ],
+   [
+    "Ponlo todo",
+    "sobre el arroz"
+   ],
+   [
+    "Corona con",
+    "un huevo a la plancha"
+   ]
+  ],
+  "q": "bibimbap",
+  "q2": "korean food"
+ },
+ {
+  "pais": "Argentina",
+  "plato": "Empanadas al horno",
+  "ingredientes": [
+   "masa de empanada",
+   "carne picada",
+   "cebolla y pimiento",
+   "huevo duro"
+  ],
+  "pasos": [
+   [
+    "Sofríe cebolla",
+    "y pimiento"
+   ],
+   [
+    "Añade la carne",
+    "y deja enfriar"
+   ],
+   [
+    "Rellena y cierra",
+    "con repulgue"
+   ],
+   [
+    "Hornea 20 min",
+    "a 200 grados"
+   ]
+  ],
+  "q": "empanadas",
+  "q2": "empanada"
+ },
+ {
+  "pais": "Ucrania",
+  "plato": "Borsch",
+  "ingredientes": [
+   "remolacha",
+   "col y patata",
+   "zanahoria y cebolla",
+   "eneldo"
+  ],
+  "pasos": [
+   [
+    "Sofríe cebolla",
+    "y zanahoria"
+   ],
+   [
+    "Añade remolacha",
+    "rallada"
+   ],
+   [
+    "Echa caldo, col",
+    "y patata, 30 min"
+   ],
+   [
+    "Sirve con eneldo",
+    "y un poco de yogur"
+   ]
+  ],
+  "q": "beetroot soup",
+  "q2": "borscht"
+ },
+ {
+  "pais": "Siria",
+  "plato": "Tabulé",
+  "ingredientes": [
+   "perejil",
+   "trigo bulgur",
+   "tomate",
+   "limón y menta"
+  ],
+  "pasos": [
+   [
+    "Hidrata el bulgur",
+    "con agua"
+   ],
+   [
+    "Pica mucho perejil",
+    "y menta"
+   ],
+   [
+    "Añade tomate",
+    "en daditos"
+   ],
+   [
+    "Aliña con limón",
+    "y aceite"
+   ]
+  ],
+  "q": "tabbouleh",
+  "q2": "lebanese food"
+ },
+ {
+  "pais": "Italia",
+  "plato": "Pasta al pomodoro",
+  "ingredientes": [
+   "pasta",
+   "tomate",
+   "ajo",
+   "albahaca"
+  ],
+  "pasos": [
+   [
+    "Dora el ajo",
+    "en aceite"
+   ],
+   [
+    "Añade el tomate",
+    "y cuece 15 min"
+   ],
+   [
+    "Cuece la pasta",
+    "al dente"
+   ],
+   [
+    "Mezcla con",
+    "albahaca fresca"
+   ]
+  ],
+  "q": "pasta tomato",
+  "q2": "italian food"
+ },
+ {
+  "pais": "Colombia",
+  "plato": "Arepas",
+  "ingredientes": [
+   "harina de maíz",
+   "agua tibia",
+   "sal",
+   "queso fresco"
+  ],
+  "pasos": [
+   [
+    "Mezcla harina,",
+    "agua y sal"
+   ],
+   [
+    "Amasa y deja",
+    "reposar 5 min"
+   ],
+   [
+    "Forma bolas",
+    "y aplánalas"
+   ],
+   [
+    "Dóralas en sartén",
+    "5 min por lado"
+   ]
+  ],
+  "q": "arepa",
+  "q2": "colombian food"
+ },
+ {
+  "pais": "Indonesia",
+  "plato": "Nasi goreng",
+  "ingredientes": [
+   "arroz del día anterior",
+   "huevo",
+   "cebolleta y ajo",
+   "salsa de soja"
+  ],
+  "pasos": [
+   [
+    "Saltea ajo",
+    "y cebolleta"
+   ],
+   [
+    "Añade el arroz",
+    "frío"
+   ],
+   [
+    "Echa la soja",
+    "y remueve"
+   ],
+   [
+    "Sirve con",
+    "un huevo frito"
+   ]
+  ],
+  "q": "fried rice",
+  "q2": "indonesian food"
+ },
+ {
+  "pais": "Irlanda",
+  "plato": "Guiso irlandés",
+  "ingredientes": [
+   "cordero o ternera",
+   "patata",
+   "zanahoria",
+   "cebolla"
+  ],
+  "pasos": [
+   [
+    "Dora la carne",
+    "en la olla"
+   ],
+   [
+    "Añade verduras",
+    "en trozos"
+   ],
+   [
+    "Cubre con caldo",
+    "y cuece 1 hora"
+   ],
+   [
+    "Sirve caliente",
+    "con perejil"
+   ]
+  ],
+  "q": "stew",
+  "q2": "irish stew"
+ },
+ {
+  "pais": "Etiopía",
+  "plato": "Lentejas especiadas",
+  "ingredientes": [
+   "lentejas rojas",
+   "cebolla",
+   "ajo y jengibre",
+   "pimentón y comino"
+  ],
+  "pasos": [
+   [
+    "Pocha mucha",
+    "cebolla picada"
+   ],
+   [
+    "Añade especias,",
+    "ajo y jengibre"
+   ],
+   [
+    "Echa lentejas",
+    "y agua, 25 min"
+   ],
+   [
+    "Sirve con",
+    "pan plano"
+   ]
+  ],
+  "q": "lentils",
+  "q2": "lentil stew"
+ }
+]

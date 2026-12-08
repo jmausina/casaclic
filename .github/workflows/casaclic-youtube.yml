@@ -19,7 +19,7 @@ on:
         required: false
         default: ""
       privacidad:
-        description: "programado (13:00), public, unlisted, private o solo_tiktok"
+        description: "programado (13:00), public, unlisted, private, solo_tiktok o prueba (no sube nada)"
         required: false
         default: "programado"
 
@@ -68,12 +68,20 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
         run: |
           set -o pipefail
           python casaclic_subir.py "${{ github.event.inputs.dia }}" "${{ github.event.inputs.privacidad }}" | tee salida.txt
 
+      - name: Vídeo de prueba (no se sube)
+        if: github.event.inputs.privacidad == 'prueba'
+        uses: actions/upload-artifact@v4
+        with:
+          name: prueba-casaclic
+          path: prueba/
+
       - name: Guardar registro (mantiene activa la tarea diaria)
-        if: always() && steps.hoy.outputs.hecho != '1'
+        if: always() && steps.hoy.outputs.hecho != '1' && github.event.inputs.privacidad != 'prueba'
         run: |
           echo "$(TZ=Europe/Madrid date '+%Y-%m-%d %H:%M') $(grep SUBIDO salida.txt) $(grep -o 'TIKTOK: borrador enviado' salida.txt)" >> registro.txt
           git config user.name "casaclic-bot"
