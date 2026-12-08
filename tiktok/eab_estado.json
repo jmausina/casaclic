@@ -1,5 +1,5 @@
 {
- "siguiente": 32,
+ "siguiente": 33,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -32,7 +32,8 @@
   "2026-12-06-t": "pendientes_aro",
   "2026-12-07-m": "argolla_perfecta",
   "2026-12-07-t": "reparar_pulsera",
-  "2026-12-08-m": "marcapaginas"
+  "2026-12-08-m": "marcapaginas",
+  "2026-12-08-t": "tamanos_cuentas"
  },
  "usados": [
   "anillas",
@@ -65,6 +66,7 @@
   "pulsera_amistad",
   "reparar_pulsera",
   "set_regalo",
+  "tamanos_cuentas",
   "tipos_hilo"
  ]
 }
