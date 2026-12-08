@@ -1,5 +1,5 @@
 {
- "siguiente": 31,
+ "siguiente": 32,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -31,7 +31,8 @@
   "2026-12-06-m": "llavero",
   "2026-12-06-t": "pendientes_aro",
   "2026-12-07-m": "argolla_perfecta",
-  "2026-12-07-t": "reparar_pulsera"
+  "2026-12-07-t": "reparar_pulsera",
+  "2026-12-08-m": "marcapaginas"
  },
  "usados": [
   "anillas",
@@ -54,6 +55,7 @@
   "inicial",
   "largos_collar",
   "llavero",
+  "marcapaginas",
   "medir_muneca",
   "navidad_ideas",
   "organizar",
