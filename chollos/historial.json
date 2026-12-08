@@ -728,6 +728,33 @@
      "antes": "13,99 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "07:12",
+   "video": "L4GW8T3ywYE",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Bruma corporal GUESS Seductive 250 ml de 13,00 € hoy por 7,87 € #Shorts",
+   "productos": [
+    {
+     "asin": "B07V25CN6C",
+     "nombre": "Bruma corporal GUESS Seductive 250 ml",
+     "precio": "7,87 €",
+     "antes": "13,00 €"
+    },
+    {
+     "asin": "B0C8ZN274P",
+     "nombre": "Trofolastin Crema Antiestrías 400 ml con dispensador",
+     "precio": "25,89 €",
+     "antes": "42,10 €"
+    },
+    {
+     "asin": "B08YG7XXLC",
+     "nombre": "Pantene Pro-V Repara y Protege 3 en 1 – Pack 6 x 300 ml",
+     "precio": "19,99 €",
+     "antes": "29,94 €"
+    }
+   ]
   }
  ]
 }
