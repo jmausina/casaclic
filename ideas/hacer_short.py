@@ -88,6 +88,19 @@ def buscar_pixabay(consultas, usadas):
     for q in ([consultas] if isinstance(consultas, str) else consultas):
         if q.startswith('File:'):
             continue
+        if q.startswith('pixabay:'):  # foto concreta elegida a mano con la hoja de contactos (herramientas/pixabay_candidatos.py)
+            r = requests.get('https://pixabay.com/api/', params={'key': key, 'id': q.split(':', 1)[1]}, timeout=30)
+            hs = r.json().get('hits', []) if r.status_code == 200 else []
+            for h in hs:
+                for k in range(3):
+                    b = requests.get(h['largeImageURL'], headers={'User-Agent': 'Mozilla/5.0'}, timeout=60)
+                    if b.status_code == 429:
+                        time.sleep(6 * (k + 1)); continue
+                    if b.ok:
+                        usadas.add('pixabay:' + str(h['id'])); log('Imagen Pixabay elegida:', h['id'])
+                        return b.content, f"Pixabay {h['id']} — {h['user']} (Licencia de Pixabay)"
+                    break
+            log('No se pudo bajar la foto elegida:', q); continue
         try:
             r = requests.get('https://pixabay.com/api/', params={'key': key, 'q': q, 'image_type': 'photo', 'safesearch': 'true',
                                                               'per_page': 40, 'orientation': PIXA['orient']}, timeout=30)

@@ -1,0 +1,31 @@
+name: Pixabay - ver fotos candidatas
+
+# Solo a mano. No sube nada ni gasta cupo de YouTube. Hace hojas de contactos para elegir fotos (regla 33).
+on:
+  workflow_dispatch:
+    inputs:
+      consultas:
+        description: 'Búsquedas separadas por |'
+        required: true
+      orient:
+        description: 'vertical (Shorts) u horizontal (vídeos largos)'
+        required: false
+        default: 'vertical'
+
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq fonts-dejavu-core && pip install -q pillow requests
+      - env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          CONSULTAS: ${{ github.event.inputs.consultas }}
+          ORIENT: ${{ github.event.inputs.orient }}
+        run: python3 herramientas/pixabay_candidatos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidatos
+          path: /tmp/candidatos/*.jpg
+          retention-days: 7
