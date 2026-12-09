@@ -30,7 +30,8 @@ fichas, temas = [], set()
 for f in sorted(glob.glob("ideas/fichas/hechas/*_ba-*.json")):
     if "largo" in f or "prueba" in f or re.search(r"-v\d+\.json$", f): continue
     d = json.load(open(f)); vid = (d.get("resultado") or {}).get("video_id")
-    if vid and vid not in ya: fichas.append((f, d, vid))
+    tit = re.sub(r"\s*#\w+", "", d.get("titulo", "")).strip()
+    if vid and vid not in ya and (not tit or tit not in html): fichas.append((f, d, vid))  # el título también cuenta (vídeos rehechos)
 if not fichas:
     resumen("Telegram Belleza Ancestral: no quedan recetas nuevas en las fichas. No se publica nada."); raise SystemExit(0)
 
