@@ -1,33 +1,6 @@
 {
  "dias": [
   {
-   "fecha": "2026-11-08",
-   "hora": "16:42",
-   "video": "4mGWJ6viLjw",
-   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
-   "titulo": "BOSS The Scent Le Parfum de 139,00 € hoy por 54,99 € #Shorts",
-   "productos": [
-    {
-     "asin": "B09NS3DJY4",
-     "nombre": "BOSS The Scent Le Parfum – Perfume hombre 100 ml",
-     "precio": "54,99 €",
-     "antes": "139,00 €"
-    },
-    {
-     "asin": "B0CGCDP1YF",
-     "nombre": "Labial Revlon ColorStay Limitless Matte",
-     "precio": "5,80 €",
-     "antes": "12,50 €"
-    },
-    {
-     "asin": "B0CH2DHCS3",
-     "nombre": "Champú Babaria Cebolla Antioxidante – Pack 3 x 700 ml",
-     "precio": "7,47 €",
-     "antes": "13,56 €"
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-10",
    "hora": "02:55",
    "video": "KMc3o-eqfJI",
@@ -753,6 +726,33 @@
      "nombre": "Pantene Pro-V Repara y Protege 3 en 1 – Pack 6 x 300 ml",
      "precio": "19,99 €",
      "antes": "29,94 €"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "04:52",
+   "video": "0GGwnuVdtTA",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Elizabeth Arden True Love · Eau de 50,00 € hoy por 8,80 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0009OAISQ",
+     "nombre": "Elizabeth Arden True Love · Eau de Toilette 100 ml",
+     "precio": "8,80 €",
+     "antes": "50,00 €"
+    },
+    {
+     "asin": "B0DNNVNLYH",
+     "nombre": "Rimmel Thrill Seeker Lip Latex · labial líquido (tono Sassy 100)",
+     "precio": "4,60 €",
+     "antes": "16,50 €"
+    },
+    {
+     "asin": "B07TXV26WD",
+     "nombre": "Mizon Power Lifting · Crema con colágeno marino 75 ml",
+     "precio": "12,43 €",
+     "antes": "29,99 €"
     }
    ]
   }
