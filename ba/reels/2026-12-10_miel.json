@@ -1,0 +1,104 @@
+{
+ "id": "ba-reel-miel",
+ "canal": "Belleza Ancestral",
+ "fuente": "Recetario de Belleza Ancestral, receta 1 (Egipto), páginas 11-12",
+ "ganchos": [
+  {
+   "clave": "A",
+   "rotulo": "Piel apagada",
+   "texto": "¿Piel apagada o seca? Prueba esto con una sola cucharada de miel.",
+   "imagen": [
+    "honey jar",
+    "honey spoon"
+   ]
+  },
+  {
+   "clave": "B",
+   "rotulo": "Antiguo Egipto",
+   "texto": "Así se cuidaban la piel en el antiguo Egipto, con un ingrediente que tienes en la cocina.",
+   "imagen": [
+    "egyptian pyramids",
+    "giza pyramids"
+   ]
+  },
+  {
+   "clave": "C",
+   "rotulo": "Un ingrediente",
+   "texto": "Un solo ingrediente de tu despensa para mimar tu piel esta noche.",
+   "imagen": [
+    "honey dipper",
+    "honey jar"
+   ]
+  },
+  {
+   "clave": "D",
+   "rotulo": "Antes de comprar",
+   "texto": "Antes de comprar otra mascarilla, mira lo que hacían hace miles de años.",
+   "imagen": [
+    "honeycomb",
+    "honey comb"
+   ]
+  }
+ ],
+ "escenas": [
+  {
+   "rotulo": "Antiguo Egipto",
+   "texto": "Los egipcios usaban la miel en muchos de sus cuidados. Se han encontrado tarros de miel en sus tumbas.",
+   "imagen": [
+    "nile river",
+    "egyptian pyramids"
+   ]
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Solo necesitas una cucharada de miel.",
+   "imagen": [
+    "honey spoon",
+    "honey jar"
+   ]
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Lava la cara y déjala un poco húmeda.",
+   "imagen": [
+    "washbasin bathroom",
+    "bathroom sink"
+   ]
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Extiende la miel con los dedos, sin tocar los ojos.",
+   "imagen": [
+    "honey dipper",
+    "honey drip"
+   ]
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Déjala actuar de diez a quince minutos y retírala con agua tibia.",
+   "imagen": [
+    "water tap",
+    "bathroom sink"
+   ]
+  },
+  {
+   "rotulo": "Truco",
+   "texto": "Templa la cucharilla en agua caliente: la miel se extiende mucho mejor.",
+   "imagen": [
+    "teaspoon honey",
+    "honey spoon"
+   ]
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "No la uses si tienes alergia al polen o a la miel. Y haz siempre la prueba de piel.",
+   "imagen": [
+    "bee flower",
+    "honey bee"
+   ]
+  }
+ ],
+ "cierre": "Esta y treinta y nueve recetas más están en el recetario. Tienes tres gratis en el perfil.",
+ "rotulo_cierre": "3 recetas gratis",
+ "caption": "Mascarilla de miel, como en el antiguo Egipto 🍯\n\nUna cucharada de miel, la cara un poco húmeda y 10-15 minutos. Truco: templa la cucharilla en agua caliente y se extiende mejor.\n\nCon cuidado: no la uses si tienes alergia al polen o a la miel, y haz siempre la prueba de piel.\n\n🎁 3 recetas gratis del Recetario de Belleza Ancestral: enlace en el perfil."
+}
