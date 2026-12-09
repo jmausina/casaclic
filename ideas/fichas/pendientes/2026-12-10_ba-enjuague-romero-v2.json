@@ -38,8 +38,7 @@
    "rotulo": "Necesitas",
    "texto": "Solo necesitas un puñado de ramitas de romero y medio litro de agua.",
    "imagen": [
-    "rosemary sprig",
-    "fresh rosemary",
+    "pixabay:4912663",
     "rosemary herb"
    ]
   },
@@ -47,8 +46,7 @@
    "rotulo": "Paso 1",
    "texto": "Pon el agua a hervir y echa el romero cuando empiece a burbujear.",
    "imagen": [
-    "boiling water pot",
-    "boiling water",
+    "pixabay:1972423",
     "cooking pot"
    ]
   },
@@ -74,8 +72,7 @@
    "rotulo": "Cómo se usa",
    "texto": "Después de lavarte el pelo, échatelo como último aclarado.",
    "imagen": [
-    "hair washing",
-    "washing hair",
+    "pixabay:4887139",
     "shampoo hair"
    ]
   },
@@ -116,8 +113,7 @@
   {
    "texto": "Este y muchos otros remedios de belleza de distintas culturas están en el recetario del canal.",
    "imagen": [
-    "dried herbs",
-    "herbs jars",
+    "pixabay:7758734",
     "herbs bundle"
    ]
   }
