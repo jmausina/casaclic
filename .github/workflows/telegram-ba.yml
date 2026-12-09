@@ -1,0 +1,22 @@
+name: Telegram Belleza Ancestral (receta diaria)
+# 1 receta al día en @BellezaAncestralES. Varias horas por si GitHub se retrasa: el programa mira si ya hay publicación hoy.
+on:
+  schedule:
+    - cron: "28 8 * * *"
+    - cron: "28 13 * * *"
+    - cron: "28 17 * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "normal o prueba (solo enseña el texto)"
+        default: "prueba"
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar la receta del día
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MODO: ${{ github.event.inputs.modo || 'normal' }}
+        run: python3 telegram/telegram_ba.py
