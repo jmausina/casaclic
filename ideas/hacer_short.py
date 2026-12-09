@@ -73,7 +73,9 @@ DOC = {'activo': False}  # se enciende con "estilo": "documental" en la ficha
 
 
 PIXA_MALAS = ("ai generated", "illustration", "3d", "cartoon", "naked", "nude", "sexy", "bikini", "lingerie", "erotic", "topless",
-              "body", "monkey", "chimpanzee", "ape", "primate")
+              "body", "monkey", "chimpanzee", "ape", "primate", "coca", "cola", "beer", "alcohol", "cigarette", "weapon", "gun",
+              "cemetery", "grave", "child", "children", "kid", "baby", "school")
+PIXA = {'orient': 'vertical'}  # en los vídeos largos se cambia a 'horizontal'
 
 
 def buscar_pixabay(consultas, usadas):
@@ -88,7 +90,7 @@ def buscar_pixabay(consultas, usadas):
             continue
         try:
             r = requests.get('https://pixabay.com/api/', params={'key': key, 'q': q, 'image_type': 'photo', 'safesearch': 'true',
-                                                              'per_page': 40, 'orientation': 'vertical'}, timeout=30)
+                                                              'per_page': 40, 'orientation': PIXA['orient']}, timeout=30)
         except Exception:
             continue
         if r.status_code != 200:
@@ -96,7 +98,9 @@ def buscar_pixabay(consultas, usadas):
         pal = [w for w in re.findall(r'[a-záéíóúñ]+', q.lower()) if len(w) >= 3 and w not in VACIAS]
         for h in r.json().get('hits', []):
             tags = h['tags'].lower()
-            if 'pixabay:' + str(h['id']) in usadas or not all(w in tags for w in pal) or any(x in tags for x in PIXA_MALAS):
+            pals = set(re.findall(r'[a-z0-9]+', tags))  # palabras enteras: «ape» no debe tumbar «grape» ni «landscape»
+            if 'pixabay:' + str(h['id']) in usadas or not all(w in tags for w in pal) or \
+                    any((x in tags) if ' ' in x else (x in pals) for x in PIXA_MALAS):
                 continue
             for k in range(3):
                 b = requests.get(h['largeImageURL'], headers={'User-Agent': 'Mozilla/5.0'}, timeout=60)
@@ -113,9 +117,14 @@ def buscar_pixabay(consultas, usadas):
 def buscar_imagen(consultas, usadas):
     """Shorts y vídeos de recetas: SOLO Pixabay (regla 37: en Wikimedia salieron un chimpancé y un desnudo).
     Documentales (Ciencia y Porqués): Wikimedia, como antes."""
-    if not DOC['activo']:
-        return buscar_pixabay(consultas, usadas)
-    return buscar_imagen_wiki(consultas, usadas)
+    if DOC['activo']:
+        return buscar_imagen_wiki(consultas, usadas)
+    # «File:...» = foto concreta de Wikimedia ya revisada a mano (objetos de museo, lugares). No es una búsqueda.
+    for q in ([consultas] if isinstance(consultas, str) else consultas):
+        img, cred = (buscar_imagen_wiki([q], usadas) if q.startswith('File:') else buscar_pixabay([q], usadas))
+        if img:
+            return img, cred
+    return None, None
 
 
 def buscar_imagen_wiki(consultas, usadas):
@@ -353,6 +362,7 @@ def fabricar(ficha):
     largo = ficha.get('formato') == 'largo'
     W, H = (1280, 720) if largo else (720, 1280)
     doc = largo and ficha.get('estilo') == 'documental'; DOC['activo'] = doc
+    PIXA['orient'] = 'horizontal' if largo else 'vertical'
     if doc:  # documental: una foto por frase (cada frase trae su búsqueda) y un gancho al principio
         ficha['escenas'] = [dict(texto=g['texto'], imagen=g.get('imagen'), rotulo=None) for g in ficha.get('gancho', [])]
         for sec in ficha['secciones']:
@@ -416,7 +426,9 @@ def subir(ruta, ficha, creditos):
     nombre = yt.channels().list(part='snippet', mine=True).execute()['items'][0]['snippet']['title']
     if nombre.strip().lower() != ficha['canal'].strip().lower():
         raise SystemExit(f"ERROR: el token es de «{nombre}», no de «{ficha['canal']}». No se sube nada.")
-    desc = yt_extra.primera_frase(ficha['titulo'], ficha['descripcion']) + '\n\nImágenes de Wikimedia Commons:\n' + '\n'.join('• ' + c for c in creditos) + \
+    pixa = sum(c.startswith('Pixabay') for c in creditos); wiki = len(creditos) - pixa
+    origen = 'Pixabay' if not wiki else ('Wikimedia Commons' if not pixa else 'Pixabay y Wikimedia Commons')
+    desc = yt_extra.primera_frase(ficha['titulo'], ficha['descripcion']) + f'\n\nImágenes de {origen}:\n' + '\n'.join('• ' + c for c in creditos) + \
         '\n\nVoz generada por ordenador. Música original.\n\n#Shorts'
     if ficha['canal'].strip().lower() == 'belleza ancestral':
         desc = yt_extra.con_telegram_ba(desc)

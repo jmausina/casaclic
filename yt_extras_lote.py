@@ -45,6 +45,18 @@ for vid in ids:
             print("  Puesto en PRIVADO:", r.get("status", {}).get("privacyStatus"))
         else:
             print("  Ya estaba en privado")
+    cambio = os.environ.get("CAMBIAR_TEXTO", "")
+    if "=>" in cambio:
+        viejo, nuevo = cambio.split("=>", 1)
+        sn = it[0]["snippet"]
+        if viejo in sn.get("description", ""):
+            sn["description"] = sn["description"].replace(viejo, nuevo)
+            body = {"id": vid, "snippet": {k: sn[k] for k in ("title", "description", "tags", "categoryId", "defaultLanguage",
+                                                              "defaultAudioLanguage") if k in sn}}
+            yt.videos().update(part="snippet", body=body).execute()
+            print("  Texto cambiado en la descripción:", viejo, "→", nuevo)
+        else:
+            print("  El texto a cambiar no está en la descripción")
     if lista and not yt_extra.a_lista(yt, vid, lista):
         fallos += 1
 print("Fallos:", fallos)

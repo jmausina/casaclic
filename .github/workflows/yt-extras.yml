@@ -23,6 +23,10 @@ on:
         description: '1 = poner los vídeos en privado (no borra nada)'
         required: false
         default: '0'
+      cambiar_texto:
+        description: 'Cambiar un texto de la descripción: viejo=>nuevo (vacío = no)'
+        required: false
+        default: ''
 
 jobs:
   extras:
@@ -45,4 +49,5 @@ jobs:
           LISTA: ${{ github.event.inputs.lista }}
           SINTETICO: ${{ github.event.inputs.sintetico }}
           PRIVADO: ${{ github.event.inputs.privado }}
+          CAMBIAR_TEXTO: ${{ github.event.inputs.cambiar_texto }}
         run: python3 yt_extras_lote.py
