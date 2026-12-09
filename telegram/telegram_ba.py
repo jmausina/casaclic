@@ -26,12 +26,16 @@ subs = re.search(r'([\d\s.,]+)\s*(?:subscribers|suscriptores)', html)
 if hoy in fechas and MODO != "prueba":
     resumen(f"{hoy}: ya hay publicación hoy en el canal. No se publica nada."); raise SystemExit(0)
 
+import html as _h
+texto_canal = _h.unescape(re.sub(r"<[^>]+>", " ", html))
+def _base(t): return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", t)).strip().lower()[:40]
+canal_base = _base(texto_canal) and re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", texto_canal)).lower()
 fichas, temas = [], set()
 for f in sorted(glob.glob("ideas/fichas/hechas/*_ba-*.json")):
     if "largo" in f or "prueba" in f or re.search(r"-v\d+\.json$", f): continue
     d = json.load(open(f)); vid = (d.get("resultado") or {}).get("video_id")
     tit = re.sub(r"\s*#\w+", "", d.get("titulo", "")).strip()
-    if vid and vid not in ya and (not tit or tit not in html): fichas.append((f, d, vid))  # el título también cuenta (vídeos rehechos)
+    if vid and vid not in ya and (not tit or _base(tit) not in canal_base): fichas.append((f, d, vid))  # el título también cuenta (vídeos rehechos)
 if not fichas:
     resumen("Telegram Belleza Ancestral: no quedan recetas nuevas en las fichas. No se publica nada."); raise SystemExit(0)
 
