@@ -72,7 +72,53 @@ EXCLUIR_DOC = ['logo', 'stamp', 'protest', 'politic', 'banner', 'icon', 'flag of
 DOC = {'activo': False}  # se enciende con "estilo": "documental" en la ficha
 
 
+PIXA_MALAS = ("ai generated", "illustration", "3d", "cartoon", "naked", "nude", "sexy", "bikini", "lingerie", "erotic", "topless",
+              "body", "monkey", "chimpanzee", "ape", "primate")
+
+
+def buscar_pixabay(consultas, usadas):
+    """Fotos de Pixabay (secreto PIXABAY_KEY). Todas las palabras de la búsqueda tienen que estar en las etiquetas
+    (regla 33) y se descartan etiquetas inadecuadas (regla 37, 09/12/2026)."""
+    import requests
+    key = os.environ.get('PIXABAY_KEY')
+    if not key:
+        return None, None
+    for q in ([consultas] if isinstance(consultas, str) else consultas):
+        if q.startswith('File:'):
+            continue
+        try:
+            r = requests.get('https://pixabay.com/api/', params={'key': key, 'q': q, 'image_type': 'photo', 'safesearch': 'true',
+                                                              'per_page': 40, 'orientation': 'vertical'}, timeout=30)
+        except Exception:
+            continue
+        if r.status_code != 200:
+            continue
+        pal = [w for w in re.findall(r'[a-záéíóúñ]+', q.lower()) if len(w) >= 3 and w not in VACIAS]
+        for h in r.json().get('hits', []):
+            tags = h['tags'].lower()
+            if 'pixabay:' + str(h['id']) in usadas or not all(w in tags for w in pal) or any(x in tags for x in PIXA_MALAS):
+                continue
+            for k in range(3):
+                b = requests.get(h['largeImageURL'], headers={'User-Agent': 'Mozilla/5.0'}, timeout=60)
+                if b.status_code == 429:
+                    time.sleep(6 * (k + 1)); continue
+                if b.ok:
+                    usadas.add('pixabay:' + str(h['id'])); log('Imagen Pixabay:', q, '→', h['id'])
+                    return b.content, f"Pixabay {h['id']} — {h['user']} (Licencia de Pixabay)"
+                break
+        log('Sin foto en Pixabay para:', q)
+    return None, None
+
+
 def buscar_imagen(consultas, usadas):
+    """Shorts y vídeos de recetas: SOLO Pixabay (regla 37: en Wikimedia salieron un chimpancé y un desnudo).
+    Documentales (Ciencia y Porqués): Wikimedia, como antes."""
+    if not DOC['activo']:
+        return buscar_pixabay(consultas, usadas)
+    return buscar_imagen_wiki(consultas, usadas)
+
+
+def buscar_imagen_wiki(consultas, usadas):
     """Busca en Wikimedia Commons. Solo acepta fotos cuyo título contenga las palabras clave (evita fotos sin relación).
     `consultas` puede ser un texto o una lista de alternativas (en inglés suele haber más fotos)."""
     for q in ([consultas] if isinstance(consultas, str) else consultas):

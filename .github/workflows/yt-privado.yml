@@ -1,0 +1,19 @@
+name: YouTube BA - poner un vídeo en privado
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "ID del vídeo de Belleza Ancestral"
+        required: true
+jobs:
+  privado:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-api-python-client google-auth
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_BELLEZA_REFRESH_TOKEN: ${{ secrets.YT_BELLEZA_REFRESH_TOKEN }}
+          VIDEO_ID: ${{ github.event.inputs.video_id }}
+        run: python3 yt_privado.py
