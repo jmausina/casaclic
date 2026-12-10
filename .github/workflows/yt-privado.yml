@@ -1,10 +1,14 @@
-name: YouTube BA - poner un vídeo en privado
+name: YouTube BA - estado de un vídeo (privado, público o mirar)
 on:
   workflow_dispatch:
     inputs:
       video_id:
         description: "ID del vídeo de Belleza Ancestral"
         required: true
+      accion:
+        description: "privado (por defecto), estado (solo mirar) o publico"
+        required: false
+        default: "privado"
 jobs:
   privado:
     runs-on: ubuntu-latest
@@ -16,4 +20,5 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_BELLEZA_REFRESH_TOKEN: ${{ secrets.YT_BELLEZA_REFRESH_TOKEN }}
           VIDEO_ID: ${{ github.event.inputs.video_id }}
+          ACCION: ${{ github.event.inputs.accion }}
         run: python3 yt_privado.py
