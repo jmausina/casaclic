@@ -755,6 +755,33 @@
      "antes": "29,99 €"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "08:50",
+   "video": "5FtikGcVldU",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Revlon Professional ProYou champú de 36,60 € hoy por 15,80 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0F137JTV3",
+     "nombre": "Revlon Professional ProYou champú anticaída · pack 4",
+     "precio": "15,80 €",
+     "antes": "36,60 €"
+    },
+    {
+     "asin": "B0GKG8FCQ5",
+     "nombre": "Gel de baño Thader Pharma Atopic Probiotic 750 ml",
+     "precio": "2,79 €",
+     "antes": "6,10 €"
+    },
+    {
+     "asin": "B001P2IIZG",
+     "nombre": "Revlon ColorStay Overtime · Pintalabios larga duración (Always Sienna)",
+     "precio": "4,70 €",
+     "antes": "9,99 €"
+    }
+   ]
   }
  ]
 }
