@@ -1,5 +1,5 @@
 {
- "siguiente": 35,
+ "siguiente": 36,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -35,7 +35,8 @@
   "2026-12-08-m": "marcapaginas",
   "2026-12-08-t": "tamanos_cuentas",
   "2026-12-09-m": "cierres_collar",
-  "2026-12-10-m": "alargador"
+  "2026-12-10-m": "alargador",
+  "2026-12-11-m": "nudos_perlas"
  },
  "usados": [
   "alargador",
@@ -63,6 +64,7 @@
   "marcapaginas",
   "medir_muneca",
   "navidad_ideas",
+  "nudos_perlas",
   "organizar",
   "pendientes5",
   "pendientes_aro",
