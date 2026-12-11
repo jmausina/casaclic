@@ -31,6 +31,9 @@ yt = build('youtube', 'v3', credentials=cr, cache_discovery=False)
 nombre = yt.channels().list(part='snippet', mine=True).execute()['items'][0]['snippet']['title']
 if nombre.strip().lower() != 'ciencia y porqués':
     raise SystemExit(f'ERROR: el token es de «{nombre}». No se sube nada.')
+_rep = yt_extra.ya_en_canal(yt, f['titulo'])  # regla del 11/12/2026: nada repetido
+if _rep:
+    print('No se sube: ya está en el canal', f'https://youtu.be/{_rep}'); sys.exit(0)
 if os.environ.get('DRY_RUN') == '1':
     print('PRUEBA OK:', hoy, f['titulo'], '· canal', nombre); sys.exit(0)
 

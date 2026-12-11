@@ -59,6 +59,9 @@ yt = build('youtube', 'v3', credentials=cr, cache_discovery=False)
 ch = yt.channels().list(part='snippet', mine=True).execute()['items']
 if len(ch) != 1 or ch[0]['snippet']['title'] != CANAL:
     sys.exit(f'ERROR: el permiso no es del canal «{CANAL}» ({[c["snippet"]["title"] for c in ch]}). No se sube nada.')
+_rep = yt_extra.ya_en_canal(yt, titulo)  # regla del 11/12/2026: nada repetido
+if _rep:
+    fin(f'No se sube «{titulo}»: ya está en el canal https://youtu.be/{_rep}')
 
 body = {'snippet': {'title': titulo, 'description': desc, 'tags': tags, 'categoryId': '26',
                     'defaultLanguage': 'es', 'defaultAudioLanguage': 'es'},

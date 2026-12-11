@@ -112,6 +112,32 @@ def con_margen(ruta, salida, segundos=MARGEN):
         return False
 
 
+def ya_en_canal(yt, titulo):
+    """Regla del 11/12/2026 (Jose Miguel): si un vídeo ya está en el canal, NO se fabrica ni se sube otra vez.
+    Mira TODOS los vídeos del canal (públicos, privados y programados) y compara el título sin emojis ni #etiquetas.
+    Devuelve el id del vídeo que ya existe, o None. Cupo: 1 unidad por cada 50 vídeos.
+    Si no se puede comprobar, para (mejor no subir hoy que subir un repetido).
+    Para subir a propósito una versión nueva con el mismo título: PERMITIR_REPETIDO=1 (solo con permiso de Jose Miguel)."""
+    if os.environ.get("PERMITIR_REPETIDO") == "1":
+        return None
+    objetivo = _norm(limpia_titulo(titulo))
+    if not objetivo:
+        return None
+    try:
+        ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+        pid, pt = ch["contentDetails"]["relatedPlaylists"]["uploads"], None
+        while True:
+            r = yt.playlistItems().list(part="snippet", playlistId=pid, maxResults=50, pageToken=pt).execute()
+            for it in r.get("items", []):
+                if _norm(limpia_titulo(it["snippet"]["title"])) == objetivo:
+                    return it["snippet"]["resourceId"]["videoId"]
+            pt = r.get("nextPageToken")
+            if not pt:
+                return None
+    except Exception as e:
+        raise SystemExit(f"ERROR: no se pudo comprobar si el vídeo ya está en el canal ({str(e)[:200]}). No se sube nada.")
+
+
 def a_lista(yt, video_id, nombre, descripcion="", lista_id=None):
     """Añade el vídeo a la lista «nombre» del canal. Cupo: 1 + 50 (+50 si hay que crearla)."""
     try:

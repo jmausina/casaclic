@@ -426,19 +426,30 @@ def fabricar(ficha):
 
 
 # ---------- Subida (en PRIVADO) ----------
-def subir(ruta, ficha, creditos):
+def conectar(ficha):
+    """Devuelve (yt, nombre del canal) o (None, None) si no hay token para el canal de la ficha."""
     var = TOKENS.get(ficha['canal'])
     if not var or not os.environ.get(var):
-        log(f"SIN TOKEN para «{ficha['canal']}»: vídeo fabricado pero no subido."); return None
+        return None, None
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
-    from googleapiclient.http import MediaFileUpload
     cr = Credentials(None, refresh_token=os.environ[var], token_uri='https://oauth2.googleapis.com/token',
                      client_id=os.environ['YT_CLIENT_ID'], client_secret=os.environ['YT_CLIENT_SECRET'])
     yt = build('youtube', 'v3', credentials=cr, cache_discovery=False)
     nombre = yt.channels().list(part='snippet', mine=True).execute()['items'][0]['snippet']['title']
     if nombre.strip().lower() != ficha['canal'].strip().lower():
         raise SystemExit(f"ERROR: el token es de «{nombre}», no de «{ficha['canal']}». No se sube nada.")
+    return yt, nombre
+
+
+def subir(ruta, ficha, creditos):
+    yt, nombre = conectar(ficha)
+    if not yt:
+        log(f"SIN TOKEN para «{ficha['canal']}»: vídeo fabricado pero no subido."); return None
+    from googleapiclient.http import MediaFileUpload
+    repetido = yt_extra.ya_en_canal(yt, ficha['titulo'])
+    if repetido:
+        log(f"NO SE SUBE: ya está en el canal (https://youtu.be/{repetido})."); return None
     pixa = sum(c.startswith('Pixabay') for c in creditos); wiki = len(creditos) - pixa
     origen = 'Pixabay' if not wiki else ('Wikimedia Commons' if not pixa else 'Pixabay y Wikimedia Commons')
     desc = yt_extra.primera_frase(ficha['titulo'], ficha['descripcion']) + f'\n\nImágenes de {origen}:\n' + '\n'.join('• ' + c for c in creditos) + \
@@ -481,6 +492,19 @@ if __name__ == '__main__':
     hoy = time.strftime('%Y-%m-%d')
     if ficha.get('subir_desde', '') > hoy and os.environ.get('FORZAR') != '1':
         log(f"Ficha {ruta_ficha}: toca el {ficha['subir_desde']}. Hoy no."); sys.exit(0)
+    # Regla del 11/12/2026: si ya está en el canal, ni se fabrica ni se sube (ahorra tiempo y cupo).
+    if os.environ.get('DRY_RUN') != '1':
+        yt0, _ = conectar(ficha)
+        repetido = yt_extra.ya_en_canal(yt0, ficha['titulo']) if yt0 else None
+        if repetido:
+            log(f"REPETIDO: «{ficha['titulo']}» ya está en el canal (https://youtu.be/{repetido}). No se fabrica ni se sube.")
+            ficha['resultado'] = dict(video_id=None, repetido_de=repetido, fecha=time.strftime('%Y-%m-%d %H:%M'))
+            os.makedirs('ideas/fichas/hechas', exist_ok=True)
+            json.dump(ficha, open(os.path.join('ideas/fichas/hechas', os.path.basename(ruta_ficha)), 'w'), ensure_ascii=False, indent=1)
+            os.remove(ruta_ficha)
+            gs = os.environ.get('GITHUB_STEP_SUMMARY')
+            if gs: open(gs, 'a').write(f"### {ficha['titulo']}\n\nNo subido: ya está en el canal (https://youtu.be/{repetido}).\n\n")
+            sys.exit(0)
     video, secs, cred = fabricar(ficha)
     vid = None if os.environ.get('DRY_RUN') == '1' else subir(video, ficha, cred)
     # TikTok: los Shorts de CasaClic también van como borrador a @casaclic_oficial (Jose Miguel pulsa «Publicar»).

@@ -174,6 +174,9 @@ def subir(path,meta,privacidad="public"):
     body={"snippet":{"title":meta["yt_title"],"description":meta["yt_description"],"tags":TAGS,"categoryId":"26","defaultLanguage":"es","defaultAudioLanguage":"es"},
           "status":status}
     import yt_extra
+    _rep=yt_extra.ya_en_canal(yt,meta["yt_title"])  # regla del 11/12/2026: nada repetido
+    if _rep:
+        print(f"No se sube: ya está en el canal https://youtu.be/{_rep}"); return _rep
     path=yt_extra.archivo_con_titulo(path,meta["yt_title"])
     req=yt.videos().insert(part="snippet,status",body=body,media_body=MediaFileUpload(path,mimetype="video/mp4",chunksize=-1,resumable=True))
     resp=None

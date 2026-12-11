@@ -20,6 +20,9 @@ if nombre.strip().lower() != ficha['canal'].strip().lower():
     raise SystemExit(f"ERROR: el token es de «{nombre}», no de «{ficha['canal']}». No se sube nada.")
 if os.environ.get('DRY_RUN') == '1':
     print('PRUEBA OK: token del canal', nombre); sys.exit(0)
+_rep = yt_extra.ya_en_canal(yt, ficha['titulo'])  # regla del 11/12/2026: nada repetido
+if _rep:
+    print('No se sube: ya está en el canal', f'https://youtu.be/{_rep}'); sys.exit(0)
 body = {'snippet': {'title': ficha['titulo'][:100], 'description': ficha['descripcion'][:4900], 'tags': ficha.get('tags', [])[:15],
                     'categoryId': ficha.get('categoria', '27'), 'defaultLanguage': 'es', 'defaultAudioLanguage': 'es'},
         'status': {'privacyStatus': ficha.get('privacidad', 'private'), 'selfDeclaredMadeForKids': False, **yt_extra.SINTETICO}}

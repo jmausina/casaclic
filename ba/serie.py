@@ -97,6 +97,13 @@ def modo_fabricar(slug, spec, subir):
         log(f"YA SUBIDO antes: https://youtu.be/{r['youtube_id']} — no se repite.")
         resumen(f"«{slug}» ya estaba subido: https://youtu.be/{r['youtube_id']}")
         return
+    if subir:  # Regla del 11/12/2026: si ya está en el canal, ni se fabrica ni se sube.
+        import yt_extra
+        repetido = yt_extra.ya_en_canal(youtube(), spec.get("yt_title", spec["title"]))
+        if repetido:
+            log(f"REPETIDO: ya está en el canal (https://youtu.be/{repetido}). No se fabrica ni se sube.")
+            resumen(f"«{slug}» no se fabrica: ya está en el canal https://youtu.be/{repetido}")
+            return
     NS["new_job"](spec)
     fp = os.path.join(d, "fotos.json")
     if os.path.exists(fp):  # fotos ya revisadas: se usan tal cual
@@ -158,6 +165,11 @@ def modo_fabricar(slug, spec, subir):
     while len(desc.encode("utf-8")) > 4900:
         desc = desc[:-50]
     yt = youtube()
+    repetido = yt_extra.ya_en_canal(yt, spec.get("yt_title", spec["title"]))
+    if repetido:
+        log(f"NO SE SUBE: ya está en el canal (https://youtu.be/{repetido}).")
+        resumen(f"«{slug}» no se sube: ya está en el canal https://youtu.be/{repetido}")
+        return
     from googleapiclient.http import MediaFileUpload
     body = {"snippet": {"title": spec.get("yt_title", spec["title"])[:100], "description": desc,
                         "tags": spec.get("tags", [])[:15], "categoryId": "26",
