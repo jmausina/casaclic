@@ -1,5 +1,5 @@
 {
- "siguiente": 36,
+ "siguiente": 37,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -36,7 +36,8 @@
   "2026-12-08-t": "tamanos_cuentas",
   "2026-12-09-m": "cierres_collar",
   "2026-12-10-m": "alargador",
-  "2026-12-11-m": "nudos_perlas"
+  "2026-12-11-m": "nudos_perlas",
+  "2026-12-12-m": "elastico_grosor"
  },
  "usados": [
   "alargador",
@@ -52,6 +53,7 @@
   "cuantas_cuentas",
   "cuentas_collar",
   "cuidar",
+  "elastico_grosor",
   "enhebrar",
   "envolver_regalo",
   "errores",
