@@ -41,6 +41,7 @@ export default {
       if (!r.ok) return new Response(JSON.stringify({ error: "El preparador no está disponible ahora mismo. Inténtalo más tarde." }), { status: 502, headers: CABECERAS });
       const j = await r.json();
       const respuesta = (j.content || []).filter(b => b.type === "text").map(b => b.text).join("\n").trim();
+      if (!respuesta) return new Response(JSON.stringify({ error: "Respuesta vacía", detalle: { stop: j.stop_reason, tipos: (j.content || []).map(b => b.type), modelo: j.model } }), { status: 502, headers: CABECERAS });
       return new Response(JSON.stringify({ respuesta }), { headers: CABECERAS });
     }
     return new Response(PAGINA, { headers: { "content-type": "text/html; charset=utf-8" } });
