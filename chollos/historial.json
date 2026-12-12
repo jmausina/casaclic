@@ -1,33 +1,6 @@
 {
  "dias": [
   {
-   "fecha": "2026-11-11",
-   "hora": "00:38",
-   "video": "e8TCiF4atuQ",
-   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
-   "titulo": "Tommy Hilfiger Tommy EDT 100 ml de 76,00 € hoy por 25,46 € #Shorts",
-   "productos": [
-    {
-     "asin": "B000273HTW",
-     "nombre": "Tommy Hilfiger Tommy EDT 100 ml",
-     "precio": "25,46 €",
-     "antes": "76,00 €"
-    },
-    {
-     "asin": "B09VN62HF3",
-     "nombre": "Azzaro The Most Wanted Parfum (100 ml)",
-     "precio": "51,27 €",
-     "antes": "135,00 €"
-    },
-    {
-     "asin": "B07QTR9PGD",
-     "nombre": "Secador BaByliss Elegance 2100 Rose Gold",
-     "precio": "34,89 €",
-     "antes": "79,90 €"
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-12",
    "hora": "01:56",
    "video": "0XLiGYfIlzc",
@@ -780,6 +753,33 @@
      "nombre": "Bruma corporal DKNY Women 250 ml",
      "precio": "8,93 €",
      "antes": "15,00 €"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "10:51",
+   "video": "2tFKZP4hGn8",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Bruma corporal GUESS Seductive 250 ml de 13,00 € hoy por 7,87 € #Shorts",
+   "productos": [
+    {
+     "asin": "B07V25CN6C",
+     "nombre": "Bruma corporal GUESS Seductive 250 ml",
+     "precio": "7,87 €",
+     "antes": "13,00 €"
+    },
+    {
+     "asin": "B00STBW4R4",
+     "nombre": "L'Oréal Men Expert Hydra Energetic, pack 3 x 50 ml",
+     "precio": "13,90 €",
+     "antes": "20,85 €"
+    },
+    {
+     "asin": "B0DBF65JYY",
+     "nombre": "Sérum medicube PDRN Pink Peptide 30 ml",
+     "precio": "12,90 €",
+     "antes": "19,00 €"
     }
    ]
   }
