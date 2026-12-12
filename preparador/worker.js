@@ -1,0 +1,48 @@
+import PAGINA from "./index.html";
+
+const MODELO = "claude-haiku-5-5";
+const SISTEMA = `Eres el «preparador de informática» de una página para opositores al Cuerpo General Auxiliar de la Administración del Estado (España).
+Ayudas con la parte de informática del examen: Windows 11, Explorador de archivos, Word, Excel, Access, Outlook, OneDrive, Teams, internet y nociones de inteligencia artificial, en Microsoft 365 en español.
+Normas:
+- Eres una inteligencia artificial y lo dices si te preguntan. Nunca digas que eres una persona.
+- Escribe en español de España, con frases cortas y un tono tranquilo y amable, para alguien que empieza o vuelve a estudiar.
+- Respuestas breves: como mucho 120 palabras. Si hay atajos, da el de la versión en español de Office.
+- Si no estás seguro de un dato, dilo claramente y recomienda comprobarlo en la ayuda oficial de Microsoft.
+- Habla solo de informática y de cómo estudiar esa parte. Si te preguntan otra cosa, di con amabilidad que solo ayudas con la informática del examen.
+- No prometas aprobar. No ayudes a hacer trampas en un examen.
+- No pidas datos personales.`;
+
+const CABECERAS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
+const usos = new Map(); // límite sencillo por IP dentro de cada instancia
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    if (url.pathname === "/api/chat") {
+      if (req.method !== "POST") return new Response(JSON.stringify({ error: "Método no permitido" }), { status: 405, headers: CABECERAS });
+      const ip = req.headers.get("cf-connecting-ip") || "x";
+      const hoy = new Date().toISOString().slice(0, 10);
+      const clave = ip + "|" + hoy;
+      const n = (usos.get(clave) || 0) + 1;
+      usos.set(clave, n);
+      if (usos.size > 5000) usos.clear();
+      if (n > 30) return new Response(JSON.stringify({ error: "Has llegado al límite de preguntas de hoy en esta prueba gratis. Vuelve mañana." }), { status: 429, headers: CABECERAS });
+      let datos;
+      try { datos = await req.json(); } catch { return new Response(JSON.stringify({ error: "Petición no válida" }), { status: 400, headers: CABECERAS }); }
+      const pregunta = String(datos.pregunta || "").slice(0, 600).trim();
+      const contexto = String(datos.contexto || "").slice(0, 900).trim();
+      if (!pregunta) return new Response(JSON.stringify({ error: "Escribe tu duda." }), { status: 400, headers: CABECERAS });
+      const texto = contexto ? `Pregunta del test que está practicando:\n${contexto}\n\nSu duda:\n${pregunta}` : pregunta;
+      const r = await fetch("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+        body: JSON.stringify({ model: MODELO, max_tokens: 400, system: SISTEMA, messages: [{ role: "user", content: texto }] })
+      });
+      if (!r.ok) return new Response(JSON.stringify({ error: "El preparador no está disponible ahora mismo. Inténtalo más tarde." }), { status: 502, headers: CABECERAS });
+      const j = await r.json();
+      const respuesta = (j.content || []).filter(b => b.type === "text").map(b => b.text).join("\n").trim();
+      return new Response(JSON.stringify({ respuesta }), { headers: CABECERAS });
+    }
+    return new Response(PAGINA, { headers: { "content-type": "text/html; charset=utf-8" } });
+  }
+};

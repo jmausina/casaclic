@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preparador de informática · Auxiliar del Estado</title>
+<meta name="claude:search" content="Test de práctica de informática para la oposición de Auxiliar Administrativo del Estado, con 300 preguntas en tres niveles sobre Windows 11, Word, Excel, Access, Outlook, OneDrive, Teams, internet e IA. Cada 25 preguntas superadas se gana una estrella, cada 100 un birrete y al completar las 300 un certificado virtual sin valor oficial. Incluye simulacro de 50 preguntas con fallos que restan y repaso de fallos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--soft:light-dark(#e3ecf0,#1b2a32);--red:#e3120b;--slate:light-dark(#2e6f8e,#7fb6cf);--ok:light-dark(#1d7a3e,#6fd394);--gold:light-dark(#b8860b,#f2c14e);--line:light-dark(#d5dde1,#2b3b44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+button,input{font:inherit}button{cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+.btn{min-height:48px;padding:10px 18px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600}
+.btn.sec{background:transparent;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{border-bottom:1px solid var(--line)}
+.tab{display:inline-block;background:var(--red);color:#fff;font-size:14px;font-weight:600;padding:6px 12px}
+header .wrap{padding-block:0 18px}
+h1{font-size:clamp(30px,5vw,46px);margin-top:14px}
+.sub{margin:8px 0 0;color:var(--slate);font-size:16px}
+.note{font-size:13px;margin:10px 0 0;opacity:.8}
+</style>
+<header><div class="wrap">
+<span class="tab">Versión de prueba</span>
+<h1>Preparador de informática para el Auxiliar del Estado</h1>
+<p class="sub">300 preguntas en tres niveles. Windows 11 y Microsoft 365, explicado con calma.</p>
+<p class="note">Las preguntas y explicaciones las ha escrito una IA (Claude) y están revisadas; si ves un error, avísanos. No garantiza el aprobado. Tu progreso se guarda solo en este navegador. Tus dudas al chat se envían a la IA (Anthropic) para responderte y no las guardamos; no escribas datos personales.</p>
+</div></header>
+
+<style>
+.premios{background:var(--soft)}
+.premios .wrap{padding-block:18px;display:grid;gap:12px}
+.cont{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.cont b{font-family:"Source Serif 4",Georgia,serif;font-size:40px;line-height:1}
+.barra{height:10px;background:var(--bg);border-radius:5px;overflow:hidden}.barra i{display:block;height:100%;background:var(--gold);width:0}
+.vitrina{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.vitrina svg{width:30px;height:30px}
+.off{opacity:.18}
+.sig{font-size:14px;color:var(--slate)}
+</style>
+<section class="premios"><div class="wrap">
+<div class="cont"><b id="sup">0</b><span>de 300 preguntas superadas</span><span class="sig" id="prox"></span></div>
+<div class="barra"><i id="pb"></i></div>
+<div class="vitrina" id="vit" aria-label="Tus premios"></div>
+<div id="certBox" style="display:none"><button class="btn" id="verCert">Ver mi certificado</button></div>
+</div></section>
+
+<style>
+.menu .wrap{padding-block:22px}
+.niv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:12px}
+.niv button{text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:16px;border-radius:6px;min-height:96px;display:grid;gap:4px}
+.niv button:hover{border-color:var(--ink)}
+.niv b{font-family:"Source Serif 4",Georgia,serif;font-size:22px}
+.niv small{color:var(--slate);font-size:14px}
+.niv .sim{border-color:var(--red)}
+</style>
+<section class="menu" id="menu"><div class="wrap">
+<h2 style="font-size:28px">¿Qué quieres practicar?</h2>
+<div class="niv" id="niveles"></div>
+<p class="note" id="record"></p>
+</div></section>
+
+<style>
+.bar{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2;display:none}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding-block:10px;font-size:15px}
+.bar b{font-size:18px}
+.prog{height:6px;background:var(--soft)}.prog i{display:block;height:100%;background:var(--red);width:0}
+#juego,#fin{display:none}
+#juego .wrap,#fin .wrap{padding-block:24px 40px}
+.tema{font-size:14px;font-weight:600;color:var(--red)}
+#q{font-size:clamp(21px,3.2vw,28px);margin:6px 0 18px}
+#ops{display:grid;gap:10px}
+#ops button{display:flex;gap:12px;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:14px 16px;min-height:52px;border-radius:6px;font-size:17px}
+#ops button span{font-weight:600;color:var(--slate);flex:none}
+#ops button:hover:not(:disabled){border-color:var(--ink)}
+#ops button.bien{border:2px solid var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
+#ops button.mal{border:2px solid var(--red);background:color-mix(in srgb,var(--red) 10%,var(--bg))}
+#exp{margin-top:18px;background:var(--soft);padding:16px 18px;border-left:4px solid var(--slate);display:none}
+#exp h3{font-size:21px;margin-bottom:6px}
+.acc{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.big{display:flex;flex-wrap:wrap;gap:12px 32px;margin:18px 0}
+.big div{font-size:15px}.big b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:42px;line-height:1}
+.rows{display:grid;gap:6px;margin-top:8px}
+.rows div{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:15px}
+.rows i{display:block;height:12px;background:var(--slate)}
+.chat{margin-top:14px;display:grid;gap:8px}.chat textarea{width:100%;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}.chat .btn{justify-self:start}#resp{margin:0;white-space:pre-wrap}
+#premio{display:none;margin:16px 0;padding:14px 16px;border:2px solid var(--gold);border-radius:6px;font-weight:600}
+</style>
+<div class="bar" id="bar"><div class="wrap">
+<span id="modoT"></span>
+<span>Pregunta <b id="n">1</b> de <b id="tot">25</b></span>
+<span>Nota: <b id="nota">0,00</b></span>
+<span id="relojW">Tiempo: <b id="reloj"></b></span>
+<button class="btn sec" id="salir" style="margin-left:auto;min-height:44px">Volver al menú</button>
+</div><div class="prog"><i id="pg"></i></div></div>
+<section id="juego"><div class="wrap">
+<div class="tema" id="tema"></div>
+<h2 id="q"></h2>
+<div id="ops"></div>
+<div id="premio"></div>
+<div id="exp"><h3 id="veredicto"></h3><p id="texto" style="margin:0"></p>
+<div class="chat"><label for="duda">¿Te queda alguna duda? Pregúntale al preparador (es una IA):</label>
+<textarea id="duda" rows="2" maxlength="600" placeholder="Por ejemplo: ¿y en Excel también es así?"></textarea>
+<button class="btn sec" id="enviar">Preguntar</button><p id="resp" aria-live="polite"></p></div></div>
+<div class="acc"><button class="btn" id="sigB" style="display:none">Siguiente</button><button class="btn sec" id="blanco">Dejar en blanco</button></div>
+</div></section>
+<section id="fin"><div class="wrap">
+<h2 id="finT" style="font-size:clamp(28px,4vw,40px)"></h2>
+<div class="big"><div><b id="fA">0</b>aciertos</div><div><b id="fF">0</b>fallos</div><div><b id="fB">0</b>en blanco</div><div><b id="fN">0</b>nota sobre 10</div></div>
+<p>Nota: aciertos menos un tercio de los fallos, pasado a una nota sobre 10. Las preguntas en blanco no suman ni restan.</p>
+<h3 style="font-size:22px;margin-top:20px">Aciertos por tema</h3>
+<div class="rows" id="rows"></div>
+<div class="acc"><button class="btn" id="otra">Otra tanda</button><button class="btn sec" id="menuB">Volver al menú</button></div>
+</div></section>
+
+<style>
+#cert{position:fixed;inset:0;background:color-mix(in srgb,var(--ink) 55%,transparent);display:none;place-items:center;padding:16px;z-index:5;overflow:auto}
+.hoja{background:#fffdf6;color:#1b1b1b;max-width:720px;width:100%;padding:32px 26px;border:10px double #b8860b;text-align:center;display:grid;gap:10px}
+.hoja h2{font-size:clamp(26px,5vw,40px)}
+.hoja .nom{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(24px,5vw,36px);border-bottom:1px solid #b8860b;padding-bottom:6px;min-height:1.3em}
+.hoja small{font-size:13px;color:#555}
+.hoja input{width:100%;max-width:380px;margin:0 auto;padding:10px;font-size:16px;border:1px solid #999;border-radius:4px;background:#fff;color:#111}
+</style>
+<div id="cert" role="dialog" aria-modal="true" aria-label="Certificado"><div class="hoja">
+<svg viewBox="0 0 64 64" width="64" height="64" style="margin:0 auto" aria-hidden="true"><path d="M32 10 4 22l28 12 28-12z" fill="#1b1b1b"/><path d="M14 27v12c0 5 8 9 18 9s18-4 18-9V27l-18 8z" fill="#1b1b1b"/><path d="M56 23v16" stroke="#b8860b" stroke-width="3"/><circle cx="56" cy="41" r="3" fill="#b8860b"/></svg>
+<small>Certificado de superación</small>
+<h2>Preparador de informática del Auxiliar del Estado</h2>
+<p style="margin:0">Se certifica que</p>
+<div class="nom" id="certNom"></div>
+<p style="margin:0">ha superado las 300 preguntas de los tres niveles (Windows 11 y Microsoft 365).</p>
+<p style="margin:0" id="certFecha"></p>
+<input id="nomIn" placeholder="Escribe tu nombre para el certificado" aria-label="Tu nombre">
+<small>Certificado virtual sin valor oficial. Es un reconocimiento personal a tu esfuerzo. Para guardarlo, haz una captura de pantalla.</small>
+<div class="acc" style="justify-content:center"><button class="btn sec" id="copiar" style="background:#fff;color:#111;border-color:#111">Copiar texto para compartir</button><button class="btn" id="cerrar" style="background:#111;color:#fff">Cerrar</button></div>
+</div></div>
+
+<script>
+const N1=[
+["Windows 11","¿Qué hace el atajo Windows + E?",["Abre el Explorador de archivos","Abre el correo","Apaga el equipo","Abre la Configuración"],0,"Windows + E abre el Explorador de archivos. E de «explorar»."],
+["Windows 11","¿Qué atajo bloquea el equipo sin cerrar nada?",["Ctrl + Alt + Fin","Windows + L","Alt + F4","Windows + B"],1,"Windows + L bloquea el equipo. Para volver hay que poner la contraseña o el PIN."],
+["Windows 11","¿Qué hace Windows + D?",["Borra el archivo seleccionado","Abre el dictado","Muestra el escritorio; si lo repites, vuelven las ventanas","Duplica la pantalla"],2,"Windows + D esconde las ventanas y enseña el escritorio. Pulsándolo otra vez, vuelven como estaban."],
+["Windows 11","¿Qué atajo abre la Configuración de Windows?",["Windows + C","Windows + S","Windows + I","Windows + X"],2,"Windows + I abre la Configuración. Windows + S abre la búsqueda."],
+["Windows 11","¿Qué atajo abre la búsqueda de Windows?",["Windows + S","Windows + F4","Ctrl + B","Alt + S"],0,"Windows + S abre la búsqueda. También basta con pulsar la tecla Windows y empezar a escribir."],
+["Windows 11","¿Qué hace Alt + Tab?",["Cierra la ventana","Cambia entre las ventanas abiertas","Abre una pestaña nueva","Pone la ventana en pantalla completa"],1,"Alt + Tab cambia entre las ventanas abiertas. Manteniendo Alt y pulsando Tab varias veces, vas pasando de una a otra."],
+["Windows 11","¿Qué hace Alt + F4 sobre una ventana?",["La minimiza","La cierra","La maximiza","La mueve a otro escritorio"],1,"Alt + F4 cierra la ventana o el programa activo. Si estás en el escritorio, ofrece apagar o reiniciar."],
+["Windows 11","¿Qué atajo minimiza todas las ventanas?",["Windows + M","Windows + T","Ctrl + M","Alt + M"],0,"Windows + M minimiza todas las ventanas. Windows + D hace algo parecido, pero se puede deshacer pulsándolo otra vez."],
+["Windows 11","¿Qué atajo abre el Administrador de tareas directamente?",["Ctrl + Mayús + Esc","Ctrl + Alt + Tab","Windows + T","Alt + Esc"],0,"Ctrl + Mayús + Esc abre el Administrador de tareas, donde puedes cerrar un programa que no responde."],
+["Windows 11","¿Qué atajo abre la ventana Ejecutar?",["Windows + E","Windows + R","Windows + J","Ctrl + R"],1,"Windows + R abre Ejecutar, donde se escribe el nombre de un programa o de una carpeta para abrirlo."],
+["Windows 11","¿Para qué sirve Windows + V?",["Para abrir el historial del portapapeles","Para pegar sin formato","Para subir el volumen","Para abrir el antivirus"],0,"Windows + V abre el historial del portapapeles: eliges qué pegar de lo último copiado. La primera vez hay que activarlo."],
+["Windows 11","¿Qué atajo abre la herramienta Recortes para capturar una parte de la pantalla?",["Ctrl + C","Windows + Mayús + S","Alt + P","Windows + P"],1,"Windows + Mayús + S abre Recortes: seleccionas con el ratón la zona y queda copiada."],
+["Windows 11","¿Qué hace Windows + Impr Pant?",["Imprime la pantalla en papel","Guarda una captura de toda la pantalla en la carpeta Imágenes","Apaga la pantalla","Abre la configuración de la impresora"],1,"Windows + Impr Pant guarda una captura de toda la pantalla, normalmente en Imágenes > Capturas de pantalla."],
+["Windows 11","¿Qué atajo abre el panel de emojis y símbolos?",["Windows + punto (.)","Windows + E","Ctrl + Mayús + E","Alt + E"],0,"Windows + punto abre el panel de emojis, símbolos y GIF para insertarlos donde escribes."],
+["Windows 11","¿Qué atajo muestra la Vista de tareas, con las ventanas y escritorios abiertos?",["Windows + Tab","Alt + Tab","Ctrl + Tab","Windows + Esc"],0,"Windows + Tab abre la Vista de tareas: ves todas las ventanas y los escritorios virtuales."],
+["Windows 11","¿Qué hace Windows + flecha izquierda sobre una ventana?",["La cierra","La acopla a la mitad izquierda de la pantalla","La minimiza","La pasa a otro monitor siempre"],1,"Windows + flecha izquierda acopla la ventana a la mitad izquierda. Con flecha derecha, a la mitad derecha."],
+["Windows 11","¿Qué hace Windows + flecha arriba sobre una ventana?",["La maximiza","La cierra","La mueve al escritorio","La minimiza"],0,"Windows + flecha arriba maximiza la ventana. Windows + flecha abajo la restaura o la minimiza."],
+["Windows 11","¿Qué atajo crea un escritorio virtual nuevo?",["Windows + Tab","Windows + Ctrl + D","Alt + Tab","Ctrl + N"],1,"Windows + Ctrl + D crea un escritorio virtual nuevo, como tener otra mesa limpia."],
+["Windows 11","¿Dónde van los archivos que borras con la tecla Supr del disco del equipo?",["Se borran para siempre","A la Papelera de reciclaje","A OneDrive","A la carpeta Descargas"],1,"Con Supr el archivo va a la Papelera y se puede recuperar mientras no la vacíes."],
+["Windows 11","¿Qué pasa si seleccionas un archivo y pulsas Mayús + Supr?",["Se copia","Va a la Papelera","Se elimina sin pasar por la Papelera, tras pedir confirmación","Se renombra"],2,"Mayús + Supr borra el archivo del todo, sin Papelera. Windows pregunta antes si estás seguro."],
+["Windows 11","¿Cómo se recupera un archivo que está en la Papelera de reciclaje?",["Abriendo la Papelera, seleccionando el archivo y eligiendo Restaurar","Reiniciando el equipo","Pulsando F5 en el escritorio","No se puede recuperar"],0,"En la Papelera, seleccionas el archivo y eliges Restaurar: vuelve a la carpeta donde estaba."],
+["Windows 11","¿Qué atajo abre el menú de vínculo rápido (el del botón derecho sobre Inicio)?",["Windows + X","Windows + Q","Ctrl + X","Alt + X"],0,"Windows + X abre el menú de vínculo rápido: Administrador de dispositivos, Terminal, Configuración, etc."],
+["Windows 11","¿Qué hace Windows + P?",["Imprime","Abre las opciones de proyectar en otra pantalla","Pausa la música","Abre Paint"],1,"Windows + P sirve para elegir cómo usar una segunda pantalla o proyector: duplicar, extender o solo una."],
+["Windows 11","En Windows 11, ¿dónde está por defecto el botón Inicio?",["En la esquina superior derecha","En el centro de la barra de tareas","En el lado derecho de la pantalla","No hay botón Inicio"],1,"En Windows 11 el botón Inicio y los iconos están centrados en la barra de tareas. Se puede cambiar a la izquierda en Configuración."],
+["Windows 11","¿Qué atajo abre la configuración rápida (wifi, volumen, brillo)?",["Windows + A","Windows + W","Windows + Q","Windows + B"],0,"Windows + A abre la configuración rápida, con wifi, bluetooth, volumen y brillo."],
+["Explorador","En el Explorador de archivos, ¿qué tecla sirve para cambiar el nombre del archivo seleccionado?",["F2","F5","F12","Esc"],0,"F2 pone el nombre en modo edición. F5 sirve para actualizar la ventana."],
+["Explorador","¿Qué tecla actualiza el contenido de una ventana del Explorador?",["F1","F5","F8","F10"],1,"F5 actualiza la vista. Útil si acabas de guardar algo y aún no aparece."],
+["Explorador","¿Qué atajo crea una carpeta nueva en el Explorador?",["Ctrl + N","Ctrl + Mayús + N","Alt + N","Windows + N"],1,"Ctrl + Mayús + N crea una carpeta nueva en la ubicación abierta."],
+["Explorador","¿Qué indica la extensión .docx de un archivo?",["Que es una hoja de Excel","Que es un documento de Word","Que es una imagen","Que es un programa"],1,".docx es un documento de Word. .xlsx es de Excel y .pptx de PowerPoint."],
+["Explorador","¿De qué programa son los archivos .xlsx?",["Word","PowerPoint","Excel","Access"],2,".xlsx es el formato de los libros de Excel."],
+["Explorador","¿Qué suele ser un archivo .zip?",["Un archivo comprimido","Un vídeo","Un documento de texto","Un acceso directo"],0,".zip es un archivo comprimido: guarda uno o varios archivos ocupando menos espacio."],
+["Explorador","Para seleccionar varios archivos sueltos (no seguidos) con el ratón, ¿qué tecla mantienes pulsada?",["Mayús","Ctrl","Alt","Tab"],1,"Con Ctrl pulsado vas eligiendo archivos sueltos. Con Mayús se selecciona un bloque seguido."],
+["Explorador","¿Qué hace Mayús + clic sobre un archivo, después de haber seleccionado otro?",["Selecciona todos los archivos entre los dos","Abre los dos","Borra los dos","Los copia"],0,"Mayús + clic selecciona el bloque entero entre el primer archivo y el que pulsas."],
+["Explorador","¿Qué es un acceso directo?",["Una copia completa del archivo","Un icono que abre un archivo o programa que está en otro sitio","Un archivo comprimido","Una carpeta oculta"],1,"Un acceso directo solo apunta al original. Si lo borras, el archivo original sigue intacto."],
+["Word","En Word en español, ¿qué hace Ctrl + N?",["Abre un documento nuevo","Pone el texto en negrita","Numera las páginas","Inserta una nota"],1,"En español, Ctrl + N es negrita. En la versión inglesa abre un documento nuevo; por eso confunde."],
+["Word","En Word en español, ¿qué atajo pone el texto en cursiva?",["Ctrl + C","Ctrl + K","Ctrl + I","Ctrl + U"],1,"En español, Ctrl + K es cursiva. Ctrl + C copia."],
+["Word","En Word en español, ¿qué atajo subraya el texto?",["Ctrl + S","Ctrl + U","Ctrl + G","Ctrl + B"],0,"En español, Ctrl + S subraya. Ctrl + G guarda."],
+["Word","En Word en español, ¿qué atajo guarda el documento?",["Ctrl + S","Ctrl + U","Ctrl + G","Ctrl + D"],2,"En español, Ctrl + G guarda (G de guardar)."],
+["Word","En Word en español, ¿qué atajo abre un documento nuevo en blanco?",["Ctrl + N","Ctrl + U","Ctrl + A","Ctrl + G"],1,"En español, Ctrl + U crea un documento nuevo. Ctrl + A abre uno que ya existe."],
+["Word","En Word en español, ¿qué atajo abre un documento que ya existe?",["Ctrl + A","Ctrl + E","Ctrl + O","Ctrl + U"],0,"En español, Ctrl + A sirve para abrir."],
+["Word","En Word en español, ¿qué atajo selecciona todo el documento?",["Ctrl + A","Ctrl + E","Ctrl + T","Ctrl + S"],1,"En español, Ctrl + E selecciona todo. Ctrl + A abre."],
+["Word","¿Qué hace Ctrl + Z?",["Cierra el documento","Deshace la última acción","Hace zoom","Guarda"],1,"Ctrl + Z deshace lo último que has hecho. Se puede pulsar varias veces."],
+["Word","¿Qué atajo copia el texto seleccionado?",["Ctrl + X","Ctrl + C","Ctrl + V","Ctrl + P"],1,"Ctrl + C copia, Ctrl + X corta y Ctrl + V pega."],
+["Word","¿Qué hace Ctrl + X con el texto seleccionado?",["Lo copia","Lo corta para pegarlo en otro sitio","Lo borra para siempre","Lo pone en mayúsculas"],1,"Ctrl + X corta: el texto desaparece de su sitio y queda listo para pegarlo con Ctrl + V."],
+["Word","¿Qué atajo inserta un salto de página?",["Mayús + Intro","Ctrl + Intro","Alt + Intro","Tab"],1,"Ctrl + Intro manda lo siguiente a una página nueva. Mayús + Intro solo salta de línea."],
+["Word","En Word en español, ¿qué atajo centra el párrafo?",["Ctrl + E","Ctrl + T","Ctrl + C","Ctrl + Q"],1,"En español, Ctrl + T centra. Ctrl + Q alinea a la izquierda y Ctrl + D a la derecha."],
+["Word","En Word en español, ¿qué atajo justifica el párrafo?",["Ctrl + J","Ctrl + G","Ctrl + U","Ctrl + Y"],0,"Ctrl + J justifica: el texto llega recto a los dos márgenes."],
+["Word","¿Qué tecla abre la revisión de ortografía y gramática?",["F1","F5","F7","F12"],2,"F7 abre el panel de ortografía y gramática."],
+["Word","¿Qué tecla abre Guardar como?",["F2","F7","F10","F12"],3,"F12 abre Guardar como, para guardar con otro nombre o en otra carpeta."],
+["Word","¿Qué hace Ctrl + P?",["Pega","Abre Imprimir","Pone en pausa","Abre un párrafo"],1,"Ctrl + P abre la pantalla de imprimir (P de print)."],
+["Word","En Word, ¿qué hace la herramienta Copiar formato (la brocha)?",["Copia el texto","Copia solo el aspecto (letra, color, tamaño) para aplicarlo a otro texto","Borra el formato","Cambia el idioma"],1,"La brocha copia el formato, no el texto. Doble clic sobre ella la deja activa para varios textos."],
+["Word","¿Qué es el interlineado?",["El espacio entre letras","El espacio entre líneas de un párrafo","El margen izquierdo","El tamaño de la letra"],1,"El interlineado es la separación entre las líneas de un párrafo: sencillo, 1,5, doble…"],
+["Word","¿Dónde se pone un texto que se repite arriba en todas las páginas?",["En el pie de página","En el encabezado","En una nota al pie","En un cuadro de texto"],1,"El encabezado se repite arriba en todas las páginas; el pie de página, abajo."],
+["Word","En Word, ¿qué atajo lleva al principio del documento?",["Inicio","Ctrl + Inicio","Re Pág","Alt + Inicio"],1,"Ctrl + Inicio va al principio del documento; Ctrl + Fin, al final. Inicio solo, al principio de la línea."],
+["Excel","¿Qué fórmula suma las celdas de A1 a A5?",["=SUMA(A1;A5)","=SUMA(A1:A5)","=TOTAL(A1-A5)","=A1+A5"],1,"Los dos puntos significan «hasta». Con punto y coma solo sumaría A1 y A5."],
+["Excel","¿Con qué signo empieza siempre una fórmula en Excel?",["Con el signo =","Con el signo +","Con un paréntesis","Con el signo #"],0,"Toda fórmula empieza por =. Si no, Excel lo toma como texto."],
+["Excel","¿Qué es una celda?",["Una hoja del libro","El cruce de una fila y una columna","Un gráfico","Un archivo"],1,"La celda es el cruce de una columna (letra) y una fila (número), por ejemplo B3."],
+["Excel","¿Cómo se llama un archivo de Excel?",["Libro","Cuaderno","Documento","Presentación"],0,"Un archivo de Excel es un libro, y dentro tiene una o varias hojas."],
+["Excel","¿Qué función calcula la media de A1 a A10?",["=MEDIA(A1:A10)","=PROMEDIO(A1:A10)","=SUMA(A1:A10)/2","=MEDIANA(A1:A10)"],1,"=PROMEDIO calcula la media. MEDIANA es el valor central, que no es lo mismo."],
+["Excel","¿Qué función devuelve el valor más alto de un rango?",["=MAX()","=ALTO()","=SUPERIOR()","=TOPE()"],0,"=MAX devuelve el mayor y =MIN el menor."],
+["Excel","¿Qué función devuelve el valor más bajo de un rango?",["=BAJO()","=MIN()","=MENOR()","=INF()"],1,"=MIN devuelve el valor más pequeño del rango."],
+["Excel","¿Qué tecla sirve para modificar el contenido de la celda en la que estás?",["F1","F2","F4","F9"],1,"F2 entra a editar la celda sin borrar lo que tiene."],
+["Excel","Una celda muestra #### (almohadillas). ¿Qué suele pasar?",["La fórmula está mal","La columna es demasiado estrecha para el número","Se ha dividido entre cero","El archivo está dañado"],1,"Las almohadillas casi siempre significan que el número no cabe. Ensancha la columna."],
+["Excel","Una celda muestra #¡DIV/0!. ¿Qué ha pasado?",["La columna es estrecha","Se ha dividido entre cero o entre una celda vacía","Falta un paréntesis","La función está mal escrita"],1,"#¡DIV/0! sale al dividir entre cero o entre una celda vacía."],
+["Excel","¿Cómo se escribe un salto de línea dentro de la misma celda?",["Intro","Alt + Intro","Ctrl + Intro","Tab"],1,"Alt + Intro baja de línea sin salir de la celda."],
+["Excel","¿Qué atajo abre la ventana Formato de celdas?",["Ctrl + 1","Ctrl + F","Alt + 1","F3"],0,"Ctrl + 1 abre Formato de celdas: número, alineación, fuente, bordes…"],
+["Excel","¿Qué atajo inserta una hoja nueva en el libro?",["Ctrl + H","Mayús + F11","F11","Ctrl + N"],1,"Mayús + F11 inserta una hoja nueva. F11 solo crea un gráfico en una hoja aparte."],
+["Excel","¿Qué hace Ctrl + Av Pág en Excel?",["Baja una pantalla","Pasa a la hoja siguiente","Borra la hoja","Va al final de los datos"],1,"Ctrl + Av Pág pasa a la hoja siguiente y Ctrl + Re Pág a la anterior."],
+["Excel","¿Qué atajo lleva a la celda A1?",["Inicio","Ctrl + Inicio","Ctrl + A","Alt + 1"],1,"Ctrl + Inicio te lleva a A1 (o a la primera celda libre si hay paneles inmovilizados)."],
+["Excel","¿Para qué sirve el controlador de relleno (el cuadradito de la esquina de la celda)?",["Para borrar la celda","Para arrastrar y copiar o continuar una serie","Para cambiar el color","Para insertar una fila"],1,"Arrastrándolo copias la fórmula o sigues una serie: 1, 2, 3… o lunes, martes…"],
+["Excel","¿Qué es un rango?",["Una hoja","Un grupo de celdas, como A1:C5","Un tipo de gráfico","Un filtro"],1,"Un rango es un grupo de celdas, por ejemplo A1:C5, de A1 a C5."],
+["Excel","¿Qué hace Inmovilizar paneles?",["Protege la hoja con contraseña","Deja fijas filas o columnas mientras te desplazas","Bloquea el archivo","Oculta columnas"],1,"Inmovilizar paneles (ficha Vista) deja fijas, por ejemplo, la fila de títulos al bajar."],
+["Outlook","En un correo, ¿qué pasa con las personas que pones en CCO?",["Reciben el correo, pero los demás no ven sus direcciones","No lo reciben","Lo reciben sin adjuntos","Lo reciben como urgente"],0,"CCO es «con copia oculta»: reciben el correo y nadie ve sus direcciones."],
+["Outlook","¿Qué significa CC en un correo?",["Correo confidencial","Con copia: reciben el correo y todos ven sus direcciones","Correo cancelado","Copia de seguridad"],1,"CC es «con copia». Todos los destinatarios ven quién está en CC."],
+["Outlook","¿Qué diferencia hay entre Responder y Responder a todos?",["Ninguna","Responder contesta solo al remitente; Responder a todos, también a los demás destinatarios","Responder a todos incluye a los de CCO","Responder a todos reenvía los adjuntos"],1,"Responder va solo a quien te escribió. Responder a todos incluye a los de Para y CC (no a los de CCO)."],
+["Outlook","¿Qué hace Reenviar?",["Manda el mismo correo a otra persona","Lo devuelve al remitente","Lo borra","Lo marca como leído"],0,"Reenviar manda el correo, con sus adjuntos, a otra persona que tú elijas."],
+["Outlook","¿En qué carpeta están los correos que aún no han salido?",["Elementos enviados","Bandeja de salida","Borradores","Archivo"],1,"La Bandeja de salida guarda lo que está pendiente de enviar. Cuando sale, pasa a Elementos enviados."],
+["Outlook","¿Dónde se guarda un correo que has empezado a escribir y no has enviado?",["En Borradores","En la Bandeja de entrada","En Correo no deseado","En Elementos eliminados"],0,"Lo que dejas a medias queda en Borradores."],
+["Outlook","¿Qué es la firma en Outlook?",["Una contraseña","Un texto que se añade solo al final de tus correos","Un certificado digital obligatorio","Un tipo de adjunto"],1,"La firma es el texto de despedida (nombre, cargo, teléfono) que Outlook pone al final."],
+["Outlook","¿Para qué sirven las respuestas automáticas (fuera de la oficina)?",["Para borrar correos viejos","Para contestar solo cuando estás de vacaciones o ausente","Para reenviar todo a tu jefe","Para cifrar el correo"],1,"Las respuestas automáticas avisan a quien te escribe de que estás ausente."],
+["OneDrive","¿Qué es OneDrive?",["Un antivirus","El almacenamiento en la nube de Microsoft","Un navegador","Un programa de correo"],1,"OneDrive guarda tus archivos en la nube para verlos desde cualquier dispositivo."],
+["OneDrive","En el Explorador, un archivo de OneDrive tiene un icono de nube. ¿Qué significa?",["Que está dañado","Que solo está en línea y se descarga al abrirlo","Que está compartido con todos","Que se está borrando"],1,"La nube indica «solo en línea»: no ocupa espacio en el equipo hasta que lo abres."],
+["OneDrive","¿Qué indican las dos flechas en círculo en un archivo de OneDrive?",["Que se está sincronizando","Que tiene virus","Que está duplicado","Que está en la Papelera"],0,"Las flechas en círculo indican que el archivo se está sincronizando con la nube."],
+["OneDrive","¿Cuánto espacio gratis da OneDrive con una cuenta personal sin suscripción?",["1 GB","5 GB","15 GB","1 TB"],1,"La cuenta gratuita da 5 GB. Con Microsoft 365 Personal suben a 1 TB."],
+["Teams","En Microsoft Teams, ¿dónde están los canales?",["Dentro de cada equipo","En el calendario","En la Configuración de Windows","En la Papelera"],0,"Un equipo reúne a un grupo de personas y dentro tiene canales para cada tema."],
+["Teams","En Teams, ¿para qué sirve escribir @ y el nombre de alguien?",["Para borrarlo del equipo","Para mencionarlo y que reciba un aviso","Para llamarle","Para mandarle un correo"],1,"La @mención avisa a esa persona de que la nombras."],
+["Teams","En Teams, ¿qué significa el estado en verde junto a una persona?",["Ocupada","Disponible","Ausente","Desconectada"],1,"Verde es disponible; rojo, ocupado o no molestar; amarillo, ausente."],
+["Teams","En una reunión de Teams, ¿para qué sirve Compartir?",["Para enseñar tu pantalla o una ventana a los demás","Para mandar el enlace por correo","Para grabar","Para silenciar a todos"],0,"Compartir enseña a los asistentes tu pantalla, una ventana o una presentación."],
+["Internet","¿Qué indica el candado junto a la dirección de una web?",["Que la web es oficial del Gobierno","Que la conexión va cifrada (https)","Que la web no tiene virus","Que es de pago"],1,"El candado indica conexión cifrada (https). No garantiza que la web sea honrada."],
+["Internet","¿Qué atajo abre una pestaña nueva en el navegador?",["Ctrl + N","Ctrl + T","Ctrl + P","Ctrl + W"],1,"Ctrl + T abre una pestaña nueva y Ctrl + W cierra la actual."],
+["Internet","En Microsoft Edge, ¿qué es una ventana InPrivate?",["Una ventana que no guarda historial ni cookies al cerrarla","Una ventana sin internet","Una ventana con antivirus","Una ventana para pagar"],0,"InPrivate no guarda historial, cookies ni datos de formularios al cerrarla. No te hace invisible en internet."],
+["Internet","¿Qué es el phishing?",["Un tipo de antivirus","Un engaño para robar contraseñas o datos haciéndose pasar por alguien de confianza","Una red wifi","Una copia de seguridad"],1,"El phishing imita a un banco, a Hacienda, etc., para que des tus datos. Nunca pulses enlaces de correos sospechosos."],
+["Internet","¿Qué tecla recarga la página web?",["F5","F2","F11","Esc"],0,"F5 recarga la página. F11 la pone a pantalla completa."],
+["Internet","¿Qué es la verificación en dos pasos?",["Escribir la contraseña dos veces","Pedir, además de la contraseña, un código o aprobación en otro dispositivo","Tener dos cuentas","Cambiar la contraseña cada mes"],1,"Añade un segundo control, como un código en el móvil, aunque alguien sepa tu contraseña."],
+["Windows 11","¿Qué atajo abre el centro de notificaciones y el calendario?",["Windows + N","Windows + C","Windows + O","Windows + Y"],0,"Windows + N abre las notificaciones y el calendario."],
+["Windows 11","¿Qué atajo abre los widgets (tiempo, noticias…)?",["Windows + W","Windows + G","Windows + U","Windows + J"],0,"Windows + W abre el panel de widgets."],
+["Explorador","¿Qué atajo abre las Propiedades del archivo seleccionado?",["Alt + Intro","Ctrl + P","F4","Alt + P"],0,"Alt + Intro abre Propiedades: tamaño, fechas, ubicación…"],
+["Explorador","Si borras un archivo de una memoria USB, ¿va a la Papelera del equipo?",["Sí, siempre","No, se borra directamente","Solo si es un documento de Word","Solo si pesa poco"],1,"Lo que borras de una memoria USB no pasa por la Papelera: se elimina directamente. Cuidado."],
+["Word","¿Qué hace Ctrl + Y en Word?",["Rehace o repite la última acción","Abre la ayuda","Inserta una tabla","Cierra Word"],0,"Ctrl + Y rehace lo que deshiciste con Ctrl + Z, o repite la última acción."],
+["Excel","¿Qué tipo de referencia es A1, sin signos $?",["Absoluta","Relativa: cambia al copiar la fórmula","Mixta","Externa"],1,"A1 es relativa: al copiar la fórmula hacia abajo pasa a A2, A3…"]
+];
+const N2=[
+["Windows 11","¿Qué hace Windows + K en Windows 11?",["Abre las opciones para transmitir a una pantalla inalámbrica (Cast)","Bloquea el teclado","Abre la calculadora","Cambia el idioma"],0,"Windows + K busca pantallas inalámbricas para enviar la imagen (Cast)."],
+["Windows 11","¿Qué hace Windows + 1?",["Abre el primer programa anclado en la barra de tareas","Cambia al escritorio 1","Abre la ayuda","Pone el zoom al 100 %"],0,"Windows + número abre el programa anclado en esa posición de la barra de tareas."],
+["Excel","¿Qué hace =MAYUSC(A1)?",["Pone todo el texto en mayúsculas","Cuenta las mayúsculas","Pone solo la primera letra en mayúscula","Borra las minúsculas"],0,"MAYUSC convierte todo a mayúsculas y MINUSC a minúsculas."],
+["Word","¿Qué hace Ctrl + F4 en Word?",["Cierra el documento activo","Cierra Word entero con todos sus documentos","Abre Buscar","Repite la última acción"],0,"Ctrl + F4 cierra el documento activo; Alt + F4 cierra el programa."],
+["Windows 11","¿Qué hace Windows + Z en Windows 11?",["Deshace","Muestra los diseños de acoplamiento para colocar la ventana","Abre el zoom","Cierra todas las ventanas"],1,"Windows + Z muestra los diseños de acoplamiento (Snap): eliges en qué parte de la pantalla va la ventana."],
+["Windows 11","¿Qué atajo pasa al escritorio virtual de la derecha?",["Windows + Ctrl + flecha derecha","Alt + flecha derecha","Ctrl + Tab","Windows + D"],0,"Windows + Ctrl + flechas izquierda o derecha cambia de escritorio virtual."],
+["Windows 11","¿Qué atajo cierra el escritorio virtual en el que estás?",["Alt + F4","Windows + Ctrl + F4","Ctrl + W","Windows + Esc"],1,"Windows + Ctrl + F4 cierra el escritorio virtual; sus ventanas pasan al escritorio de al lado."],
+["Windows 11","¿Qué atajo activa el dictado por voz en Windows 11?",["Windows + H","Windows + V","Windows + D","Ctrl + H"],0,"Windows + H activa el dictado: hablas y Windows escribe."],
+["Windows 11","En Windows 11, ¿dónde se gestionan las actualizaciones del sistema?",["Configuración > Windows Update","Panel de Teams","Explorador > Inicio","Microsoft Store > Biblioteca"],0,"Las actualizaciones están en Configuración > Windows Update."],
+["Windows 11","¿Cómo se llama el antivirus que trae Windows 11?",["Antivirus de Microsoft Defender, dentro de Seguridad de Windows","McAfee","Avast","No trae ninguno"],0,"Windows 11 trae el Antivirus de Microsoft Defender, que se gestiona desde Seguridad de Windows."],
+["Windows 11","¿Qué es una cuenta local en Windows?",["Una cuenta que solo existe en ese equipo, sin cuenta de Microsoft","Una cuenta de correo","La cuenta de administrador de la red","Una cuenta de OneDrive"],0,"La cuenta local solo vive en ese equipo. La cuenta Microsoft sincroniza ajustes y OneDrive."],
+["Windows 11","¿Para qué sirve el Administrador de tareas?",["Para ver y cerrar programas, y ver el uso de memoria y procesador","Para escribir tareas pendientes","Para programar reuniones","Para instalar Office"],0,"En el Administrador de tareas ves qué consume el equipo y puedes finalizar un programa colgado."],
+["Windows 11","En Windows 11, ¿dónde se cambia la impresora predeterminada?",["Configuración > Bluetooth y dispositivos > Impresoras y escáneres","Configuración > Cuentas","Explorador > Vista","Panel de Outlook"],0,"Impresoras y escáneres está dentro de Bluetooth y dispositivos en Configuración."],
+["Windows 11","¿Qué sistema de archivos usa normalmente el disco de Windows 11?",["FAT16","NTFS","HFS+","ext4"],1,"El disco de Windows usa NTFS. HFS+ es de Mac y ext4 de Linux."],
+["Windows 11","¿Qué límite tiene FAT32 para un solo archivo?",["2 MB","4 GB","32 GB","No tiene límite"],1,"En FAT32 un archivo no puede pasar de 4 GB. Por eso a veces no se puede copiar una película a un USB."],
+["Windows 11","¿Qué es un punto de restauración?",["Una copia del estado del sistema para volver atrás si algo falla","Una carpeta de fotos","Una copia en OneDrive","Un tipo de reinicio"],0,"Un punto de restauración guarda la configuración del sistema para volver a ella si algo va mal."],
+["Windows 11","¿Qué hace Windows + Ctrl + Mayús + B?",["Reinicia el controlador de la pantalla cuando la imagen se queda en negro o congelada","Bloquea el equipo","Abre Bluetooth","Apaga el equipo"],0,"Ese atajo reinicia el controlador de gráficos. Suena un pitido y parpadea la pantalla."],
+["Windows 11","¿Qué es el modo de suspensión?",["Apagar del todo","Un estado de bajo consumo que vuelve rápido a donde estabas","Reiniciar","Cerrar la sesión"],1,"En suspensión el equipo gasta muy poco y, al volver, todo sigue como lo dejaste."],
+["Windows 11","¿Qué hace Cerrar sesión?",["Apaga el equipo","Cierra tus programas y sale de tu usuario, sin apagar","Bloquea la pantalla","Suspende"],1,"Cerrar sesión sale de tu usuario y cierra tus programas; el equipo sigue encendido."],
+["Explorador","En el Explorador, ¿qué hace Alt + P?",["Muestra u oculta el panel de vista previa","Imprime","Abre Propiedades","Pega"],0,"Alt + P muestra el panel de vista previa para ver el contenido sin abrir el archivo."],
+["Explorador","¿Qué hace Alt + Mayús + P en el Explorador?",["Muestra el panel de detalles","Pega como acceso directo","Imprime","Cambia el nombre"],0,"Alt + Mayús + P muestra el panel de detalles del archivo seleccionado."],
+["Explorador","¿Qué pasa al arrastrar un archivo a otra carpeta del mismo disco?",["Se copia","Se mueve","Se borra","Se comprime"],1,"Dentro del mismo disco, arrastrar mueve. A otro disco o a un USB, copia."],
+["Explorador","¿Qué pasa al arrastrar un archivo del disco a una memoria USB?",["Se mueve","Se copia","Se borra del disco","Se convierte en acceso directo"],1,"Entre discos distintos, arrastrar copia. Con Mayús pulsada, movería."],
+["Explorador","Para ver las extensiones de los archivos (.docx, .pdf…), ¿qué haces en el Explorador?",["Vista > Mostrar > Extensiones de nombre de archivo","Inicio > Propiedades","Compartir > Correo","No se puede"],0,"En Vista > Mostrar se marca «Extensiones de nombre de archivo»."],
+["Explorador","¿Qué es una carpeta comprimida?",["Una carpeta con contraseña","Un archivo .zip que contiene otros archivos","Una carpeta oculta","Una carpeta de OneDrive"],1,"Una carpeta comprimida es un .zip. Con clic derecho > Extraer todo, se descomprime."],
+["Explorador","¿Qué carpeta guarda por defecto lo que descargas de internet?",["Documentos","Descargas","Escritorio","Imágenes"],1,"El navegador guarda las descargas en la carpeta Descargas, salvo que lo cambies."],
+["Word","En Word en español, ¿qué atajo abre Buscar?",["Ctrl + F","Ctrl + B","Ctrl + L","Ctrl + U"],1,"En español, Ctrl + B abre Buscar y Ctrl + L, Reemplazar."],
+["Word","En Word en español, ¿qué atajo abre Reemplazar?",["Ctrl + L","Ctrl + H","Ctrl + R","Ctrl + B"],0,"En español, Ctrl + L abre Buscar y reemplazar."],
+["Word","¿Qué hace Mayús + F3 sobre un texto seleccionado?",["Lo borra","Cambia entre mayúsculas, minúsculas y tipo oración","Lo pone en cursiva","Le cambia la fuente"],1,"Mayús + F3 va alternando mayúsculas, minúsculas y la primera en mayúscula."],
+["Word","¿Qué atajo pone interlineado doble?",["Ctrl + 1","Ctrl + 2","Ctrl + 5","Ctrl + D"],1,"Ctrl + 1 sencillo, Ctrl + 2 doble y Ctrl + 5 de 1,5 líneas."],
+["Word","¿Qué atajo pone interlineado de 1,5 líneas?",["Ctrl + 1","Ctrl + 2","Ctrl + 5","Ctrl + 15"],2,"Ctrl + 5 aplica interlineado de 1,5 líneas."],
+["Word","¿Qué es un salto de sección?",["Un espacio entre párrafos","Una división que permite cambiar orientación, márgenes o encabezados en una parte del documento","Un salto de línea","Una página en blanco"],1,"El salto de sección permite que una parte tenga otra orientación, márgenes o encabezados."],
+["Word","¿Qué hace la opción Combinar correspondencia?",["Une dos documentos","Crea cartas o etiquetas personalizadas con datos de una lista","Envía correos desde Outlook sin datos","Combina celdas de una tabla"],1,"Combinar correspondencia junta una plantilla con una lista (por ejemplo, de Excel) para hacer cartas con cada nombre."],
+["Word","¿Qué es un estilo en Word (Título 1, Normal…)?",["Un tipo de archivo","Un conjunto de formatos con nombre que se aplica de una vez","Un tema de color de Windows","Una plantilla de correo"],1,"Un estilo guarda fuente, tamaño, espaciado… Los títulos con estilos permiten crear el índice automático."],
+["Word","¿Qué hace falta para insertar una tabla de contenido automática?",["Que los títulos tengan estilos de título","Escribir los números de página a mano","Tener una tabla","Guardar en PDF"],0,"La tabla de contenido se construye a partir de los títulos con estilo Título 1, Título 2…"],
+["Word","¿Para qué sirve Control de cambios?",["Para proteger con contraseña","Para que se vean marcadas las modificaciones que hace cada persona","Para cambiar el idioma","Para comparar precios"],1,"Con Control de cambios, cada inserción o borrado queda marcado para aceptarlo o rechazarlo."],
+["Word","¿Qué es una nota al pie?",["El número de página","Una aclaración que aparece al final de la página, unida a una llamada en el texto","El pie de página","Un comentario en el margen"],1,"La nota al pie aparece abajo de la página, con un número que la une al texto."],
+["Word","¿En qué formato guarda Word un archivo para que nadie lo cambie fácilmente y se vea igual en todos lados?",[".txt",".pdf",".docm",".rtf"],1,"PDF conserva el aspecto en cualquier equipo y no se edita fácilmente."],
+["Word","¿Qué es una plantilla (.dotx)?",["Un documento base para crear otros con el mismo diseño","Un documento protegido","Un archivo de imagen","Una macro"],0,"Una plantilla .dotx es un modelo: cada documento nuevo parte de él."],
+["Word","¿Qué extensión tiene un documento de Word con macros?",[".docx",".docm",".dotx",".xlsm"],1,".docm es un documento de Word con macros. .xlsm es lo mismo para Excel."],
+["Word","¿Qué es la orientación horizontal de la página?",["Más ancha que alta","Más alta que ancha","Con dos columnas","Sin márgenes"],0,"Horizontal es apaisada: más ancha que alta. Vertical es la normal."],
+["Excel","¿Qué significa $A$1 en una fórmula?",["Formato moneda","Referencia absoluta: no cambia al copiar","Celda protegida","Referencia a otra hoja"],1,"El $ fija columna y fila. Con F4 vas alternando los tipos de referencia."],
+["Excel","¿Qué tipo de referencia es $A1?",["Relativa","Absoluta","Mixta: la columna fija y la fila cambia","Circular"],2,"$A1 es mixta: la columna A no cambia, la fila sí."],
+["Excel","¿Qué tecla alterna entre referencias relativas, absolutas y mixtas?",["F2","F4","F9","F11"],1,"Con el cursor sobre la referencia, F4 va pasando de A1 a $A$1, A$1 y $A1."],
+["Excel","¿Para qué sirve CONTAR.SI?",["Para sumar celdas que cumplen una condición","Para contar las celdas que cumplen una condición","Para contar todas las celdas","Para ver si una celda está vacía"],1,"Ejemplo: =CONTAR.SI(B2:B50;\"Madrid\") cuenta cuántas veces aparece Madrid."],
+["Excel","¿Para qué sirve SUMAR.SI?",["Para sumar solo las cifras que cumplen una condición","Para contar","Para sumar todo","Para sumar fechas"],0,"=SUMAR.SI(rango;criterio;rango_suma) suma solo lo que cumple la condición."],
+["Excel","¿Qué hace la función SI?",["Devuelve un valor si se cumple una condición y otro si no","Suma si hay datos","Busca en una tabla","Cuenta celdas"],0,"Ejemplo: =SI(A1>=5;\"Apto\";\"No apto\")."],
+["Excel","¿Qué función cuenta las celdas que tienen números?",["CONTAR","CONTARA","CONTAR.BLANCO","SUMA"],0,"CONTAR cuenta números. CONTARA cuenta las celdas que no están vacías."],
+["Excel","¿Qué cuenta la función CONTARA?",["Solo números","Las celdas que no están vacías","Las celdas vacías","Las filas"],1,"CONTARA cuenta todo lo que no está vacío: números, textos, fechas…"],
+["Excel","¿Qué cuenta CONTAR.BLANCO?",["Las celdas vacías","Las celdas con texto en blanco y negro","Las filas ocultas","Las celdas con cero"],0,"CONTAR.BLANCO cuenta las celdas vacías del rango."],
+["Excel","¿Qué devuelve =HOY()?",["La fecha de hoy","La fecha y la hora","El día de la semana","El año"],0,"=HOY() da la fecha actual. =AHORA() da fecha y hora."],
+["Excel","¿Qué hace =REDONDEAR(A1;2)?",["Redondea a 2 decimales","Suma 2","Multiplica por 2","Quita 2 decimales sin redondear"],0,"REDONDEAR(número;decimales) redondea al número de decimales indicado."],
+["Excel","¿Qué hace la función CONCAT (o CONCATENAR)?",["Une textos de varias celdas en uno","Suma celdas","Separa texto","Cuenta caracteres"],0,"Une textos: =CONCAT(A1;\" \";B1) junta nombre y apellido con un espacio."],
+["Excel","¿Qué devuelve =LARGO(A1)?",["El número de caracteres del texto","El ancho de la columna","El número de palabras","El tamaño de la letra"],0,"LARGO cuenta los caracteres, incluidos los espacios."],
+["Excel","¿Qué hace la función ESPACIOS?",["Quita los espacios sobrantes del texto, dejando uno entre palabras","Añade espacios","Cuenta espacios","Borra todo el texto"],0,"ESPACIOS limpia espacios al principio, al final y dobles entre palabras."],
+["Excel","¿Qué significa el error #N/D?",["Valor no disponible, por ejemplo cuando BUSCARV no encuentra el dato","División entre cero","Columna estrecha","Nombre mal escrito"],0,"#N/D sale cuando una búsqueda no encuentra lo que busca."],
+["Excel","¿Qué significa el error #¿NOMBRE??",["Que Excel no reconoce el nombre de una función o rango","Que falta un dato","Que se ha dividido entre cero","Que la celda está protegida"],0,"Suele ser una función mal escrita, como =SUMAA(A1:A3)."],
+["Excel","¿Qué significa el error #¡REF!?",["Que una referencia ya no es válida, por ejemplo porque se borró la celda","Que el número es enorme","Que falta un paréntesis","Que la columna es estrecha"],0,"#¡REF! aparece cuando la fórmula apunta a celdas que se han eliminado."],
+["Excel","¿Qué significa el error #¡VALOR!?",["Que se usa un tipo de dato equivocado, como sumar un texto","Que falta el signo =","Que la hoja está vacía","Que no hay internet"],0,"#¡VALOR! sale cuando la fórmula recibe un dato del tipo equivocado."],
+["Excel","¿Para qué sirve un filtro (Autofiltro)?",["Para ver solo las filas que cumplen lo que eliges","Para borrar filas","Para ordenar hojas","Para proteger la hoja"],0,"El filtro oculta las filas que no cumplen el criterio; no las borra."],
+["Excel","¿Qué hace el formato condicional?",["Cambia el aspecto de las celdas según su valor","Protege celdas","Ordena datos","Calcula medias"],0,"Por ejemplo, pone en rojo las cantidades negativas de forma automática."],
+["Excel","¿Qué hace F11 en Excel con datos seleccionados?",["Crea un gráfico en una hoja nueva","Guarda","Imprime","Inserta una fila"],0,"F11 crea al momento un gráfico en una hoja nueva."],
+["Excel","¿Qué hace Ctrl + flecha abajo en una columna con datos?",["Baja una celda","Salta hasta el final del bloque de datos","Inserta una fila","Borra la celda"],1,"Ctrl + flecha salta al borde del bloque de datos en esa dirección."],
+["Excel","¿Qué extensión tiene un libro de Excel con macros?",[".xlsx",".xlsm",".xls",".csv"],1,".xlsm guarda macros. .xlsx no puede guardarlas."],
+["Excel","¿Qué es un archivo .csv?",["Un libro con macros","Texto con los datos separados por comas o punto y coma","Una imagen","Un gráfico"],1,"CSV es texto plano con los valores separados. No guarda formatos ni fórmulas."],
+["Outlook","¿Para qué sirven las reglas en Outlook?",["Para hacer algo automático con ciertos correos, como moverlos a una carpeta","Para medir el tamaño del buzón","Para escribir correos","Para imprimir"],0,"Una regla, por ejemplo, mueve a una carpeta todo lo que llega de una persona."],
+["Outlook","¿Qué es un archivo .pst de Outlook?",["Un archivo de datos donde se guardan correos, contactos y calendario","Una imagen","Un documento de Word","Una plantilla"],0,"El .pst es un archivo de datos de Outlook, muy usado para copias o archivos antiguos."],
+["Outlook","En el calendario de Outlook, ¿qué diferencia hay entre una cita y una reunión?",["Ninguna","La cita es solo tuya; la reunión incluye invitar a otras personas","La reunión es siempre por vídeo","La cita dura más"],1,"Una cita solo ocupa tu calendario. Una reunión envía invitaciones a otros."],
+["Outlook","¿Qué hace la marca de seguimiento (la banderita)?",["Borra el correo","Marca el correo como tarea pendiente","Lo envía otra vez","Lo marca como spam"],1,"La bandera convierte el correo en algo pendiente que aparece en tus tareas."],
+["Outlook","¿Qué pasa con un correo marcado con importancia alta?",["Llega antes","Aparece con un signo de exclamación para el destinatario","Se cifra","No se puede borrar"],1,"Solo se ve con una marca de importancia; no viaja más rápido."],
+["Outlook","¿Dónde van los correos que Outlook considera publicidad o sospechosos?",["Elementos eliminados","Correo no deseado","Archivo","Borradores"],1,"Van a Correo no deseado. Conviene revisarla de vez en cuando."],
+["OneDrive","¿Qué significa un círculo blanco con una marca verde en un archivo de OneDrive?",["Que está siempre guardado en el equipo por decisión tuya","Que se ha descargado al abrirlo y está disponible sin conexión","Que está borrado","Que está compartido"],1,"El círculo blanco con marca verde indica que se descargó al usarlo; Windows puede liberarlo si falta espacio."],
+["OneDrive","¿Qué significa un círculo verde relleno con marca blanca en OneDrive?",["Que está marcado como «Mantener siempre en este dispositivo»","Que está solo en la nube","Que tiene un error","Que se está subiendo"],0,"El círculo verde relleno indica que pediste mantenerlo siempre en el equipo."],
+["OneDrive","¿Qué es el Almacén personal de OneDrive?",["Una carpeta protegida con verificación extra para documentos sensibles","La Papelera","Una carpeta pública","Un disco externo"],0,"El Almacén personal pide una verificación extra y se bloquea solo tras un rato sin uso."],
+["OneDrive","¿Cómo se comparte un archivo de OneDrive?",["Con la opción Compartir, que crea un enlace o invita a personas","Solo enviándolo por correo","Copiándolo a un USB","No se puede"],0,"Compartir crea un enlace y decides si pueden ver o también editar."],
+["OneDrive","¿Qué ventaja tiene el historial de versiones de OneDrive?",["Permite recuperar una versión anterior de un archivo","Hace el archivo más pequeño","Lo protege de virus","Lo traduce"],0,"Si estropeas un documento, puedes volver a una versión anterior."],
+["Teams","En Teams, ¿qué es un canal privado?",["Un canal que solo ven las personas que se añaden a él","Un chat de dos personas","Un canal sin archivos","Un canal de solo lectura"],0,"Un canal privado solo lo ven algunos miembros del equipo."],
+["Teams","¿Dónde se guardan los archivos que se comparten en un canal de Teams?",["En el SharePoint del equipo","En el escritorio de cada uno","En Outlook","En la Papelera"],0,"Los archivos de los canales se guardan en el sitio de SharePoint del equipo."],
+["Teams","¿Dónde se guardan los archivos que compartes en un chat privado de Teams?",["En tu OneDrive","En SharePoint del equipo","En Outlook","En el equipo de la otra persona"],0,"Los archivos de los chats se guardan en el OneDrive de quien los comparte."],
+["Teams","En una reunión de Teams, ¿qué es la sala de espera?",["Donde esperan los asistentes hasta que el organizador les deja entrar","La lista de grabaciones","El chat de la reunión","El calendario"],0,"La sala de espera retiene a los asistentes hasta que alguien los admite."],
+["Teams","¿Qué hace Desenfocar el fondo en una videollamada de Teams?",["Difumina lo que hay detrás de ti","Apaga la cámara","Baja la calidad del sonido","Cambia tu nombre"],0,"Desenfoca lo que hay detrás para que no se vea tu casa o tu oficina."],
+["Internet","¿Qué atajo reabre la última pestaña cerrada del navegador?",["Ctrl + Mayús + T","Ctrl + Z","Alt + T","Ctrl + R"],0,"Ctrl + Mayús + T recupera la pestaña que acabas de cerrar."],
+["Internet","¿Qué atajo abre el historial del navegador?",["Ctrl + H","Ctrl + J","Ctrl + D","Ctrl + B"],0,"Ctrl + H abre el historial. Ctrl + J abre las descargas."],
+["Internet","¿Qué atajo guarda la página actual en Favoritos?",["Ctrl + D","Ctrl + F","Ctrl + S","Ctrl + G"],0,"Ctrl + D añade la página a Favoritos o Marcadores."],
+["Internet","¿Qué atajo abre una ventana InPrivate en Microsoft Edge?",["Ctrl + Mayús + N","Ctrl + N","Ctrl + P","Alt + I"],0,"Ctrl + Mayús + N abre una ventana InPrivate."],
+["Internet","¿Qué son las cookies?",["Pequeños archivos que guardan las webs en tu equipo para recordar datos","Virus","Contraseñas","Anuncios"],0,"Las cookies recuerdan, por ejemplo, tu sesión o el idioma de la web."],
+["Internet","¿Qué hace Ctrl + L en el navegador?",["Selecciona la barra de direcciones","Abre la lista de lectura","Bloquea la pestaña","Abre los ajustes"],0,"Ctrl + L te pone en la barra de direcciones para escribir una web."],
+["Internet","¿Qué es una URL?",["La dirección de una página web","Un tipo de virus","Una contraseña","Un correo"],0,"La URL es la dirección completa, por ejemplo https://www.boe.es."],
+["Access","¿Qué es Microsoft Access?",["Un programa de bases de datos","Un navegador","Un programa de presentaciones","Un antivirus"],0,"Access guarda datos en tablas relacionadas y permite consultarlos."],
+["Access","En una tabla de Access, ¿qué es un registro?",["Una fila con los datos de un elemento","Una columna","Una tabla","Una consulta"],0,"Cada fila es un registro (por ejemplo, un cliente). Cada columna es un campo."],
+["Access","En Access, ¿qué es un campo?",["Una columna de la tabla, como Nombre o Teléfono","Una fila","Un informe","Una base de datos entera"],0,"El campo es la columna: guarda un tipo de dato de cada registro."],
+["Access","¿Qué es la clave principal de una tabla?",["Un campo que identifica cada registro sin repetirse","La contraseña de la base de datos","El primer campo siempre","Un informe"],0,"La clave principal no se repite ni puede estar vacía; identifica cada registro."],
+["Access","¿Qué extensión tienen las bases de datos actuales de Access?",[".accdb",".xlsx",".mdbx",".dbx"],0,"Las bases de datos actuales de Access son .accdb (las antiguas, .mdb)."],
+["Access","En Access, ¿para qué sirve una consulta?",["Para ver o cambiar datos que cumplen unas condiciones","Para imprimir el programa","Para crear un correo","Para diseñar el logotipo"],0,"Una consulta selecciona o modifica datos según criterios."],
+["Access","En Access, ¿para qué sirve un formulario?",["Para introducir y ver datos de forma cómoda","Para imprimir listados","Para borrar la base","Para crear tablas vacías"],0,"El formulario es la pantalla cómoda para meter y consultar datos."],
+["Access","En Access, ¿para qué sirve un informe?",["Para presentar e imprimir los datos con buen formato","Para introducir datos","Para crear relaciones","Para hacer copias"],0,"El informe sirve para presentar o imprimir los datos ordenados y con formato."],
+["Access","¿Qué tipo de dato pone un número que sube solo en cada registro nuevo?",["Autonumeración","Número","Texto corto","Moneda"],0,"Autonumeración se rellena sola y suele usarse como clave principal."],
+["IA","¿Qué es Copilot en Microsoft 365?",["Un asistente de inteligencia artificial integrado en Word, Excel, Outlook o Teams","Un antivirus","Un tipo de archivo","Un navegador"],0,"Copilot ayuda a redactar, resumir y analizar dentro de las aplicaciones de Microsoft 365."],
+["IA","¿Qué es una «alucinación» de la inteligencia artificial?",["Una respuesta inventada que parece cierta","Un fallo de pantalla","Un virus","Una imagen bonita"],0,"La IA puede inventar datos con seguridad. Por eso hay que revisar lo que produce."],
+["IA","¿Qué es un prompt?",["La instrucción o pregunta que se escribe a una IA","Un programa antivirus","Una contraseña","Un formato de archivo"],0,"El prompt es lo que le pides a la IA. Cuanto más claro, mejor respuesta."]
+];
+const N3=[
+["Excel","¿Qué devuelve =NOMPROPIO(\"ana pérez\")?",["Ana Pérez","ANA PÉREZ","ana pérez","Da error"],0,"NOMPROPIO pone en mayúscula la primera letra de cada palabra."],
+["Windows 11","¿Qué combinación abre la pantalla de seguridad desde la que puedes bloquear, cambiar de usuario o abrir el Administrador de tareas?",["Ctrl + Alt + Supr","Ctrl + Mayús + Esc","Windows + L","Alt + F4"],0,"Ctrl + Alt + Supr abre la pantalla de seguridad con varias opciones. Ctrl + Mayús + Esc va directo al Administrador de tareas."],
+["Windows 11","En Windows 11, ¿qué herramienta permite ver cuánto espacio ocupa cada cosa y liberar disco?",["Configuración > Sistema > Almacenamiento","Paint","Bloc de notas","Microsoft Store"],0,"En Sistema > Almacenamiento ves qué ocupa espacio y puedes activar el Sensor de almacenamiento."],
+["Windows 11","¿Qué hace el Sensor de almacenamiento?",["Libera espacio solo, borrando archivos temporales o la Papelera antigua","Mide la temperatura del disco","Cifra el disco","Hace copias en un USB"],0,"El Sensor de almacenamiento borra archivos temporales y vacía la Papelera cada cierto tiempo, si lo activas."],
+["Windows 11","¿Qué es BitLocker?",["El cifrado de unidades de Windows","Un antivirus","Un gestor de contraseñas del navegador","Un programa de copias"],0,"BitLocker cifra el disco para que nadie lea los datos si roban el equipo."],
+["Windows 11","¿Qué tipo de cuenta de usuario puede instalar programas y cambiar ajustes de todo el equipo?",["Administrador","Estándar","Invitado","Familiar"],0,"El administrador puede cambiar todo el equipo. La cuenta estándar necesita su permiso para esas acciones."],
+["Windows 11","¿Qué es el Control de cuentas de usuario (UAC)?",["El aviso que pide permiso antes de cambios importantes en el equipo","La lista de usuarios","Un antivirus","El inicio de sesión con huella"],0,"El UAC es la ventana que pregunta «¿Quieres permitir que esta aplicación haga cambios?»."],
+["Windows 11","¿Qué es Windows Hello?",["El inicio de sesión con cara, huella o PIN","Un asistente de voz","Un chat","La pantalla de bienvenida de Office"],0,"Windows Hello permite entrar con reconocimiento facial, huella o PIN."],
+["Windows 11","En Windows 11, ¿qué es el Historial de archivos?",["Una herramienta que guarda copias de tus carpetas en otro disco","La lista de archivos recientes","El historial del navegador","La Papelera"],0,"El Historial de archivos hace copias periódicas de tus carpetas en un disco externo o de red."],
+["Windows 11","¿Qué atajo abre el Explorador directamente en «Este equipo» u otra carpeta según tu configuración?",["Windows + E","Windows + R","Windows + F","Windows + C"],0,"Windows + E abre el Explorador; en Opciones de carpeta eliges si empieza en Inicio o en Este equipo."],
+["Windows 11","¿Qué hace la combinación Windows + Mayús + flecha derecha?",["Mueve la ventana al monitor de la derecha","La acopla a la derecha","La maximiza","Cambia de escritorio"],0,"Windows + Mayús + flecha mueve la ventana a otro monitor."],
+["Windows 11","¿Qué aplicación de Windows 11 sustituye al antiguo Panel de control para casi todo?",["Configuración","Terminal","Explorador","Microsoft Store"],0,"La mayoría de los ajustes están en Configuración; el Panel de control sigue existiendo para algunas opciones."],
+["Windows 11","¿Qué es la Terminal de Windows?",["Una aplicación para escribir órdenes (PowerShell, Símbolo del sistema…)","Un antivirus","Un navegador","La barra de tareas"],0,"La Terminal reúne PowerShell, el Símbolo del sistema y otras consolas."],
+["Windows 11","¿Qué atajo abre la Barra de juegos, que también permite grabar la pantalla?",["Windows + G","Windows + J","Alt + G","Ctrl + G"],0,"Windows + G abre la Barra de juegos de Xbox, que puede grabar lo que pasa en pantalla."],
+["Windows 11","En Windows 11, ¿qué son los grupos de acoplamiento?",["Ventanas colocadas juntas que se pueden recuperar a la vez desde la barra de tareas","Carpetas comprimidas","Grupos de usuarios","Escritorios virtuales"],0,"Al acoplar varias ventanas, Windows recuerda el grupo para volver a abrirlas juntas."],
+["Windows 11","¿Qué ocurre al pulsar Ctrl + rueda del ratón en el Explorador?",["Cambia el tamaño de los iconos","Borra archivos","Cambia de carpeta","Ordena por fecha"],0,"Ctrl + rueda agranda o reduce los iconos (y en muchos programas, el zoom)."],
+["Windows 11","¿Qué carpeta de Windows guarda los programas instalados normalmente?",["C:\\Archivos de programa","C:\\Usuarios\\Descargas","C:\\Temp","C:\\Documentos"],0,"Los programas se instalan normalmente en C:\\Archivos de programa (Program Files)."],
+["Windows 11","¿Qué es un controlador (driver)?",["Un programa que permite a Windows usar un dispositivo, como la impresora","Un usuario administrador","Un antivirus","Un tipo de archivo de texto"],0,"El controlador hace de traductor entre Windows y el aparato (impresora, tarjeta gráfica…)."],
+["Explorador","En el Explorador de Windows 11, ¿qué es Acceso rápido o Inicio?",["Una vista con carpetas ancladas y archivos recientes","La carpeta raíz del disco","El menú Inicio","La Papelera"],0,"Inicio (antes Acceso rápido) muestra carpetas ancladas, favoritos y archivos recientes."],
+["Explorador","¿Qué atributo de archivo impide modificarlo pero no borrarlo?",["Solo lectura","Oculto","Comprimido","Sistema"],0,"Solo lectura impide guardar cambios, pero el archivo sí se puede borrar."],
+["Explorador","¿Qué hace la vista Detalles en el Explorador?",["Muestra los archivos en lista con columnas de fecha, tipo y tamaño","Abre el archivo","Muestra miniaturas grandes","Oculta las carpetas"],0,"Detalles enseña columnas; pulsando en su título ordenas por nombre, fecha o tamaño."],
+["Explorador","En el Explorador, ¿qué hace arrastrar un archivo con el botón derecho del ratón?",["Al soltar, pregunta si copiar, mover o crear acceso directo","Lo borra","Lo abre","Lo comprime siempre"],0,"Arrastrar con el botón derecho muestra un menú para elegir copiar, mover o crear acceso directo."],
+["Explorador","¿Qué hace Ctrl + arrastrar un archivo a otra carpeta del mismo disco?",["Lo copia en vez de moverlo","Lo borra","Crea un acceso directo","Lo comprime"],0,"Con Ctrl pulsado, al arrastrar se copia aunque sea en el mismo disco."],
+["Explorador","¿Qué hace Alt + arrastrar un archivo?",["Crea un acceso directo","Lo mueve","Lo copia","Lo comprime"],0,"Con Alt pulsado al arrastrar se crea un acceso directo."],
+["Explorador","¿Qué son las bibliotecas de Windows?",["Agrupaciones que muestran juntas carpetas de distintos sitios","Libros electrónicos","Copias de seguridad","Programas instalados"],0,"Una biblioteca reúne varias carpetas, aunque estén en distintos discos."],
+["Word","¿Qué atajo inserta un salto de columna?",["Ctrl + Mayús + Intro","Ctrl + Intro","Alt + Intro","Mayús + Intro"],0,"Ctrl + Mayús + Intro salta a la siguiente columna; Ctrl + Intro, a la página siguiente."],
+["Word","En Word en español, ¿qué hace Ctrl + I?",["Pone cursiva","Abre «Ir a»","Inserta una imagen","Imprime"],1,"En español, Ctrl + I abre Ir a (por ejemplo, ir a una página). La cursiva es Ctrl + K."],
+["Word","¿Qué hace Mayús + Intro en Word?",["Salto de línea manual dentro del mismo párrafo","Salto de página","Nuevo párrafo","Salto de sección"],0,"Mayús + Intro baja de línea sin empezar un párrafo nuevo."],
+["Word","¿Qué hace Ctrl + Barra espaciadora sobre un texto seleccionado?",["Quita el formato de carácter y lo deja como el estilo del párrafo","Añade un espacio","Selecciona todo","Centra el texto"],0,"Ctrl + Barra espaciadora quita negritas, cursivas y demás formato de carácter."],
+["Word","¿Qué es la sangría francesa?",["La primera línea empieza más a la izquierda que el resto del párrafo","Todo el párrafo centrado","Un párrafo en francés","Un margen grande"],0,"En la sangría francesa la primera línea queda fuera y el resto entra hacia dentro."],
+["Word","¿Qué es la viuda en un párrafo?",["La última línea de un párrafo que queda sola arriba de la página siguiente","Una palabra en negrita","Un espacio doble","Una tabla vacía"],0,"Control de líneas viudas y huérfanas evita que quede una línea suelta al principio o al final de una página."],
+["Word","¿Para qué sirve insertar una referencia cruzada?",["Para citar otra parte del documento (página, figura, título) y que se actualice sola","Para enlazar una web","Para traducir","Para comparar documentos"],0,"La referencia cruzada apunta, por ejemplo, a «ver página 12» y se actualiza si cambia."],
+["Word","¿Qué hace Revisar > Comparar?",["Muestra las diferencias entre dos versiones de un documento","Revisa la ortografía","Traduce","Cuenta palabras"],0,"Comparar crea un documento con los cambios entre dos versiones."],
+["Word","¿Qué es un marcador en Word?",["Un nombre que se pone a un lugar del documento para ir a él o enlazarlo","Un subrayador amarillo","Una nota al pie","Un estilo"],0,"El marcador señala un punto concreto para saltar a él o crear un hipervínculo interno."],
+["Word","¿Qué tecla actualiza un campo, como la fecha o la tabla de contenido?",["F9","F2","F5","F7"],0,"F9 actualiza los campos seleccionados."],
+["Word","¿Qué es una macro?",["Una serie de acciones grabadas que se repiten con un clic","Un tipo de letra grande","Una imagen","Una plantilla de correo"],0,"La macro graba pasos y los repite. Se guarda en documentos .docm."],
+["Word","¿Qué permite Proteger documento > Restringir edición?",["Limitar qué cambios pueden hacer otros","Cifrar el disco","Comprimir el archivo","Imprimir sin color"],0,"Restringir edición permite, por ejemplo, solo rellenar formularios o solo comentar."],
+["Word","¿Qué es la vista Esquema?",["Una vista que muestra la estructura por niveles de títulos","Una vista de impresión","Un modo de lectura","Una plantilla"],0,"En vista Esquema reorganizas el documento moviendo títulos con su contenido."],
+["Word","En una tabla de Word, ¿qué hace la tecla Tab en la última celda?",["Crea una fila nueva","Borra la tabla","Inserta una tabulación","Sale de la tabla"],0,"Tab en la última celda añade otra fila al final."],
+["Word","¿Qué hace Combinar celdas en una tabla?",["Une varias celdas en una sola","Separa una celda","Borra el contenido","Ordena la tabla"],0,"Combinar convierte varias celdas en una. Dividir hace lo contrario."],
+["Excel","¿Para qué sirve BUSCARV?",["Para buscar un valor en la primera columna de una tabla y devolver un dato de su fila","Para buscar texto en un documento","Para contar valores","Para ordenar"],0,"=BUSCARV(valor;tabla;columna;FALSO) busca en la primera columna y devuelve el dato de la columna indicada."],
+["Excel","En BUSCARV, ¿qué significa poner FALSO en el último argumento?",["Coincidencia exacta","Coincidencia aproximada","Que devuelva un error","Que busque hacia arriba"],0,"FALSO pide coincidencia exacta. VERDADERO o vacío, aproximada (con la tabla ordenada)."],
+["Excel","¿Qué ventaja tiene BUSCARX frente a BUSCARV?",["Puede buscar en cualquier columna y devolver a izquierda o derecha","Es más antigua","Solo busca números","No necesita rango"],0,"BUSCARX no obliga a que la columna de búsqueda sea la primera y tiene coincidencia exacta por defecto."],
+["Excel","¿Qué hace SI.ERROR?",["Devuelve otro valor si la fórmula da error","Busca errores en la hoja","Borra errores","Cuenta errores"],0,"=SI.ERROR(fórmula;\"No encontrado\") muestra ese texto en lugar del error."],
+["Excel","¿Qué hace la función Y dentro de un SI?",["Exige que se cumplan todas las condiciones","Exige que se cumpla al menos una","Suma condiciones","Cambia el resultado a texto"],0,"=Y(A1>0;B1>0) es VERDADERO solo si se cumplen las dos. O basta con una."],
+["Excel","¿Qué hace CONTAR.SI.CONJUNTO?",["Cuenta las celdas que cumplen varias condiciones a la vez","Cuenta todas las hojas","Cuenta celdas vacías","Suma con condiciones"],0,"Permite varias parejas de rango y criterio."],
+["Excel","¿Qué hace SUMAR.SI.CONJUNTO?",["Suma valores que cumplen varias condiciones","Suma todas las hojas","Suma solo positivos","Suma fechas"],0,"Primero va el rango a sumar y después parejas de rango y criterio."],
+["Excel","¿Qué devuelve =EXTRAE(\"Madrid\";2;3)?",["adr","Mad","rid","dri"],0,"EXTRAE(texto;posición;número): desde la letra 2, tres letras: «adr»."],
+["Excel","¿Qué devuelve =IZQUIERDA(\"Valencia\";3)?",["Val","cia","Vale","alen"],0,"IZQUIERDA toma los primeros caracteres: «Val»."],
+["Excel","¿Qué hace =RESIDUO(10;3)?",["Devuelve 1, el resto de dividir 10 entre 3","Devuelve 3","Devuelve 3,33","Devuelve 30"],0,"RESIDUO da el resto de la división: 10 entre 3 es 3 y sobra 1."],
+["Excel","¿Qué hace =ENTERO(7,8)?",["Devuelve 7","Devuelve 8","Devuelve 7,8","Da error"],0,"ENTERO redondea hacia abajo hasta el entero: 7."],
+["Excel","¿Qué devuelve =DIASEM(fecha)?",["Un número que indica el día de la semana","El número de días del mes","La semana del año","La fecha de hoy"],0,"DIASEM devuelve un número: por defecto 1 es domingo y 7 sábado."],
+["Excel","¿Qué hace la función FILTRAR?",["Devuelve las filas de un rango que cumplen una condición, en celdas que se rellenan solas","Pone un autofiltro","Borra filas","Ordena columnas"],0,"FILTRAR es una función de matriz dinámica: el resultado se desborda a las celdas de al lado."],
+["Excel","¿Qué significa el error #¡DESBORDAMIENTO!?",["Que una fórmula de matriz dinámica no tiene sitio libre para mostrar sus resultados","Que el número es muy grande","Que falta memoria","Que la hoja está llena"],0,"Sale cuando las celdas donde debe desbordarse el resultado no están vacías."],
+["Excel","¿Qué hace la función UNICOS?",["Devuelve la lista sin valores repetidos","Cuenta valores","Ordena","Suma valores únicos"],0,"UNICOS saca los valores distintos de un rango."],
+["Excel","¿Para qué sirve una tabla dinámica?",["Para resumir y analizar muchos datos arrastrando campos","Para dibujar","Para proteger celdas","Para escribir texto"],0,"La tabla dinámica agrupa y resume datos (sumas, cuentas) sin escribir fórmulas."],
+["Excel","¿Qué hace Datos > Validación de datos?",["Limita lo que se puede escribir en una celda, por ejemplo una lista desplegable","Comprueba la ortografía","Revisa fórmulas","Hace una copia"],0,"Con validación de datos creas listas desplegables o impides valores fuera de rango."],
+["Excel","¿Qué es una referencia circular?",["Una fórmula que se refiere, directa o indirectamente, a su propia celda","Una referencia a otra hoja","Un gráfico circular","Un rango con nombre"],0,"Excel avisa porque la fórmula depende de sí misma y no puede calcularse bien."],
+["Excel","¿Cómo se escribe una referencia a la celda A1 de la hoja Ventas?",["Ventas!A1","Ventas:A1","Ventas.A1","A1@Ventas"],0,"Se pone el nombre de la hoja, signo de exclamación y la celda: Ventas!A1."],
+["Excel","¿Qué hace Proteger hoja?",["Impide cambiar las celdas bloqueadas de esa hoja","Cifra el libro entero","Oculta la hoja","Hace una copia"],0,"Por defecto todas las celdas están bloqueadas; al proteger la hoja ya no se pueden cambiar, salvo las que desbloquees."],
+["Excel","¿Qué hace Quitar duplicados?",["Borra las filas repetidas según las columnas elegidas","Oculta duplicados","Colorea duplicados","Cuenta duplicados"],0,"Datos > Quitar duplicados elimina las filas repetidas."],
+["Excel","¿Qué tipo de gráfico es mejor para ver la evolución de un dato a lo largo del tiempo?",["De líneas","Circular","De anillos","Radial"],0,"El gráfico de líneas muestra bien cómo cambia algo con el tiempo."],
+["Excel","¿Qué es un minigráfico?",["Un gráfico pequeñito dentro de una celda","Un gráfico en otra hoja","Un icono","Una imagen"],0,"Los minigráficos (líneas, columnas) caben en una celda y resumen una fila."],
+["Excel","¿Cuántas filas tiene una hoja de Excel en Microsoft 365?",["65.536","100.000","1.048.576","10.000.000"],2,"1.048.576 filas y 16.384 columnas; la última columna es XFD."],
+["Excel","¿Cuál es la última columna de una hoja de Excel?",["ZZ","XFD","IV","AZZ"],1,"La última es XFD (16.384 columnas). IV era la última en Excel 2003."],
+["Excel","¿Qué hace el Relleno rápido de Excel?",["Completa una columna siguiendo el patrón de los ejemplos que escribes","Rellena colores","Copia la hoja","Borra datos"],0,"Relleno rápido detecta el patrón (por ejemplo, separar nombre y apellido) y completa el resto. Se activa desde la ficha Datos."],
+["Outlook","¿Se puede recuperar (retirar) un correo ya enviado en Outlook?",["Solo en algunos casos, sobre todo dentro de la misma organización de Exchange y si no se ha leído","Siempre","Nunca","Solo con Gmail"],0,"Retirar el mensaje funciona dentro de la misma organización y no está garantizado."],
+["Outlook","¿Qué es el modo de trabajo sin conexión en Outlook?",["Trabajar con los correos guardados sin enviar ni recibir","Borrar la cuenta","Cerrar Outlook","Usar solo el calendario"],0,"Sin conexión ves y escribes correos; se envían cuando vuelves a conectarte."],
+["Outlook","¿Qué hace Programar entrega (retrasar la entrega) en un correo?",["Lo envía en la fecha y hora que elijas","Lo envía más rápido","Lo cifra","Lo marca como urgente"],0,"El correo espera en la Bandeja de salida hasta la hora indicada."],
+["Outlook","¿Qué es una lista de distribución o grupo de contactos?",["Un nombre que agrupa varias direcciones para escribir a todas a la vez","Una carpeta de correos","Un calendario compartido","Una regla"],0,"Escribes al grupo y el correo llega a todos sus miembros."],
+["Outlook","¿Qué es el Calendario compartido?",["Un calendario que otras personas pueden ver o editar según permisos","Un calendario de festivos","Un archivo de Excel","Una reunión de Teams"],0,"Puedes dar permiso para ver tu disponibilidad o todos los detalles."],
+["Outlook","¿Qué hace la opción Limpiar conversación?",["Borra los mensajes repetidos dentro de una conversación","Vacía la Papelera","Borra el buzón","Quita los adjuntos"],0,"Limpiar elimina mensajes que ya están citados en otros de la misma conversación."],
+["OneDrive","¿Cuánto tiempo guarda normalmente la Papelera de OneDrive (cuenta personal) lo que borras?",["24 horas","30 días","1 año","Para siempre"],1,"En cuentas personales, la Papelera de OneDrive guarda lo borrado unos 30 días."],
+["OneDrive","¿Qué hace la Copia de seguridad de carpetas de OneDrive?",["Sincroniza Escritorio, Documentos e Imágenes con la nube","Copia el disco entero","Hace una copia en USB","Borra lo antiguo"],0,"OneDrive puede proteger las carpetas Escritorio, Documentos e Imágenes guardándolas en la nube."],
+["OneDrive","¿Qué permite la coautoría en documentos guardados en OneDrive?",["Que varias personas editen el mismo documento a la vez","Que se cifre","Que se convierta a PDF","Que se imprima a la vez"],0,"Varias personas pueden escribir a la vez en el mismo documento de Word, Excel o PowerPoint."],
+["OneDrive","¿Qué opción de enlace de OneDrive permite que lo abra cualquiera que lo reciba, sin iniciar sesión?",["Cualquier persona con el vínculo","Personas específicas","Solo yo","Personas de mi organización"],0,"«Cualquier persona con el vínculo» no pide identificarse; úsalo con cuidado."],
+["Teams","¿Qué es un canal compartido en Teams?",["Un canal al que se puede invitar a personas de fuera del equipo, incluso de otra organización","Un chat de dos","Un canal de solo lectura","Un calendario"],0,"Los canales compartidos permiten colaborar con personas ajenas al equipo sin añadirlas a todo el equipo."],
+["Teams","En Teams, ¿qué diferencia hay entre un chat y una publicación en un canal?",["El chat es entre personas concretas; la publicación la ve todo el canal","Ninguna","El chat queda en SharePoint","La publicación es privada"],0,"Los chats son privados entre quienes participan. Las publicaciones del canal las ven sus miembros."],
+["Teams","¿Qué es un seminario web (webinar) en Teams?",["Una reunión con inscripción para un público grande","Un chat de grupo","Un canal privado","Un archivo"],0,"El seminario web permite registro de asistentes y presentación a mucha gente."],
+["Teams","¿Qué hace la transcripción de una reunión de Teams?",["Escribe lo que se dice, con quién lo dijo","Traduce los archivos","Graba solo el vídeo","Silencia a los asistentes"],0,"La transcripción deja por escrito lo hablado, identificando a cada persona."],
+["Teams","¿Qué son las salas para grupos pequeños en una reunión de Teams?",["Subgrupos en los que el organizador reparte a los asistentes","Chats privados permanentes","Canales nuevos","Llamadas de teléfono"],0,"El organizador divide a los asistentes en salas y luego los reúne otra vez."],
+["Internet","¿Qué es una VPN?",["Una conexión cifrada que hace que tu tráfico pase por otro servidor","Un antivirus","Un navegador","Un tipo de cable"],0,"La VPN cifra la conexión, por ejemplo para trabajar desde casa con la red de la oficina."],
+["Internet","¿Qué es el malware?",["Cualquier programa malicioso: virus, troyanos, ransomware…","Un navegador lento","Un correo no deseado legítimo","Un antivirus"],0,"Malware es el nombre general de los programas dañinos."],
+["Internet","¿Qué hace el ransomware?",["Cifra tus archivos y pide un rescate","Muestra publicidad","Borra el navegador","Acelera el equipo"],0,"El ransomware secuestra tus archivos. Las copias de seguridad son la mejor defensa."],
+["Internet","¿Qué es la caché del navegador?",["Copias guardadas de páginas para cargarlas más rápido","El historial de contraseñas","Un virus","Las descargas"],0,"La caché guarda imágenes y partes de páginas para que carguen antes."],
+["Access","En Access, ¿cuántos caracteres admite como máximo un campo de Texto corto?",["50","255","1.000","Sin límite"],1,"Texto corto admite hasta 255 caracteres. Para más, se usa Texto largo."],
+["Access","¿Qué es una relación uno a varios?",["Un registro de una tabla se relaciona con muchos de otra","Dos tablas iguales","Una consulta","Un formulario"],0,"Por ejemplo, un cliente (uno) puede tener muchos pedidos (varios)."],
+["Access","¿Qué asegura la integridad referencial?",["Que no haya registros relacionados que apunten a algo que no existe","Que la base tenga contraseña","Que no haya duplicados en ningún campo","Que todo esté en mayúsculas"],0,"Impide, por ejemplo, un pedido de un cliente que no existe."],
+["Access","¿Qué tipo de consulta cambia datos de muchos registros a la vez?",["Consulta de actualización","Consulta de selección","Consulta de tabla de referencias cruzadas","Formulario"],0,"La consulta de actualización modifica campos en todos los registros que cumplen el criterio."],
+["Access","¿Qué tipo de consulta añade registros a una tabla que ya existe?",["Consulta de datos anexados","Consulta de eliminación","Consulta de creación de tabla","Consulta de selección"],0,"La consulta de datos anexados copia registros a otra tabla existente."],
+["Access","¿En qué vista se cambian los tipos de datos de los campos de una tabla?",["Vista Diseño","Vista Hoja de datos","Vista Informe","Vista Formulario"],0,"En Vista Diseño se definen campos, tipos de datos y clave principal."],
+["Access","¿Qué tipo de dato usarías en Access para guardar importes en euros?",["Moneda","Texto corto","Sí/No","Autonumeración"],0,"El tipo Moneda evita errores de redondeo en cálculos con dinero."],
+["Access","En una consulta de Access, ¿para qué sirve la fila Criterios?",["Para poner las condiciones que deben cumplir los registros","Para ordenar","Para cambiar el nombre del campo","Para ocultar la tabla"],0,"Por ejemplo, en el campo Ciudad escribes \"Valencia\" para ver solo esos registros."],
+["IA","¿Cómo se llama la norma europea que regula la inteligencia artificial?",["Reglamento de Inteligencia Artificial (Reglamento (UE) 2024/1689)","RGPD","Ley de Cookies","Directiva NIS"],0,"El Reglamento (UE) 2024/1689 es la ley europea de IA. El RGPD trata de datos personales."],
+["IA","¿Qué es la inteligencia artificial generativa?",["La que crea contenido nuevo: textos, imágenes o audio","La que solo ordena datos","Un antivirus","Un tipo de cable"],0,"La IA generativa produce contenido a partir de lo que le pides."],
+["IA","¿Qué conviene hacer siempre con un texto creado por una IA antes de usarlo en el trabajo?",["Revisarlo y comprobar los datos","Enviarlo tal cual","Traducirlo","Imprimirlo"],0,"La IA puede equivocarse o inventar. Hay que revisar y comprobar antes de usarlo."],
+["IA","¿Qué datos no deberías escribir en una IA pública?",["Datos personales o confidenciales","Preguntas generales","Peticiones de resumen de textos públicos","Dudas de ortografía"],0,"No metas datos personales ni confidenciales en herramientas que no estén autorizadas."],
+["Word","¿Qué hace Ctrl + Mayús + C y luego Ctrl + Mayús + V en Word?",["Copia y pega solo el formato","Copia y pega sin formato","Corta y pega","Duplica la página"],0,"Es el atajo de Copiar formato: primero copias el aspecto y luego lo aplicas."],
+["Excel","¿Qué hace el atajo Ctrl + Z en Excel tras borrar una hoja?",["No recupera la hoja: eliminar una hoja no se puede deshacer","Recupera la hoja","Cierra el libro","Guarda"],0,"Eliminar una hoja no se puede deshacer con Ctrl + Z. Por eso Excel avisa antes."],
+["Windows 11","¿Qué ocurre si pulsas Windows + L y otra persona inicia sesión con su usuario?",["Tus programas siguen abiertos en tu sesión","Se cierran tus programas","Se apaga el equipo","Se borra tu perfil"],0,"Bloquear no cierra nada: al volver a tu usuario, todo sigue como lo dejaste."]
+];
+
+{
+const NIV=[N1,N2,N3],NOM=["Nivel 1 · Básico","Nivel 2 · Medio","Nivel 3 · Examen"],DESC=["Atajos, archivos y lo esencial","Funciones, carpetas y herramientas","Como en el examen, con trampas"];
+const Q={};NIV.forEach((a,l)=>a.forEach((q,i)=>Q[(l+1)+"-"+i]={id:(l+1)+"-"+i,niv:l+1,t:q[0],p:q[1],o:q[2],c:q[3],e:q[4]}));
+const TOT=Object.keys(Q).length,K="prepAux2",L="abcd";
+let S={sup:{},ult:{},rec:null,nom:""};
+let R={modo:"",lista:[],i:0,res:{},ord:[],t:0,niv:0};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+try{const s=JSON.parse(localStorage.getItem(K));if(s&&s.sup)S=Object.assign(S,s)}catch(e){}
+const mez=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fmt=x=>x.toFixed(2).replace(".",",");
+const nSup=()=>Object.keys(S.sup).length;
+const STAR='<svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21.1l1.4-7L2 9.3l7-.8z" fill="var(--gold)"/></svg>';
+const CAP='<svg viewBox="0 0 64 64"><path d="M32 10 4 22l28 12 28-12z" fill="var(--ink)"/><path d="M14 27v12c0 5 8 9 18 9s18-4 18-9V27l-18 8z" fill="var(--ink)"/><path d="M56 23v16" stroke="var(--gold)" stroke-width="3"/><circle cx="56" cy="41" r="3" fill="var(--gold)"/></svg>';
+const DOC='<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="1" fill="none" stroke="var(--gold)" stroke-width="2"/><circle cx="12" cy="17" r="3.5" fill="var(--red)"/><path d="M7 8h10M7 11h7" stroke="var(--gold)" stroke-width="1.6"/></svg>';
+function premios(){
+ const n=nSup();$("sup").textContent=n;$("pb").style.width=(n/TOT*100)+"%";
+ let h="";for(let k=1;k<=12;k++){h+=`<span class="${n>=k*25?"":"off"}" title="Estrella ${k}: ${k*25} superadas">${STAR}</span>`;if(k%4===0)h+=`<span class="${n>=k*25?"":"off"}" title="Birrete: ${k*25} superadas">${CAP}</span>`}
+ h+=`<span class="${n>=TOT?"":"off"}" title="Certificado: las 300">${DOC}</span>`;$("vit").innerHTML=h;
+ const f=25-n%25;$("prox").textContent=n>=TOT?"¡Todas superadas!":`Te faltan ${f} para la próxima estrella`;
+ $("certBox").style.display=n>=TOT?"":"none";
+ $("niveles").innerHTML=NIV.map((a,l)=>{const s=a.filter((_,i)=>S.sup[(l+1)+"-"+i]).length;return`<button data-n="${l+1}"><b>${NOM[l]}</b><span>${DESC[l]}</span><small>${s} de ${a.length} superadas · tandas de 25</small></button>`}).join("")+
+ `<button data-n="f"><b>Repasar fallos</b><span>Solo lo que fallaste la última vez</span><small>${Object.values(S.ult).filter(v=>v==="f").length} pendientes</small></button><button data-n="s" class="sim"><b>Simulacro de examen</b><span>50 preguntas de los tres niveles, 50 minutos</span><small>Los fallos restan un tercio</small></button>`;
+ $("record").textContent=S.rec!=null?`Tu mejor nota en simulacro: ${fmt(S.rec)} sobre 10. ¡A batirla!`:"";
+}
+const ver=v=>{$("menu").style.display=v==="menu"?"":"none";$("juego").style.display=v==="juego"?"block":"none";$("fin").style.display=v==="fin"?"block":"none";$("bar").style.display=v==="juego"?"block":"none";window.scrollTo(0,0)};
+function empezar(m){
+ let ids;
+ if(m==="s"){ids=mez(Object.keys(Q)).slice(0,50);R.t=3000}
+ else if(m==="f"){ids=mez(Object.keys(S.ult).filter(k=>S.ult[k]==="f")).slice(0,25);R.t=0;if(!ids.length){alertar("No tienes fallos pendientes. ¡Bien hecho!");return}}
+ else{const l=+m,todos=Object.keys(Q).filter(k=>Q[k].niv===l),pend=mez(todos.filter(k=>!S.sup[k])),hech=mez(todos.filter(k=>S.sup[k]));ids=pend.concat(hech).slice(0,25);R.t=0}
+ R={modo:m,lista:ids,i:0,res:{},ord:[],t:R.t,niv:m};
+ $("modoT").textContent=m==="s"?"Simulacro":m==="f"?"Repaso de fallos":NOM[+m-1];
+ $("relojW").style.display=m==="s"?"":"none";$("reloj").textContent="50:00";ver("juego");pinta();
+}
+function alertar(t){$("record").textContent=t}
+function nota(){let a=0,f=0;for(const k of R.lista){if(R.res[k]==="a")a++;else if(R.res[k]==="f")f++}return Math.max(0,(a-f/3)/R.lista.length*10)}
+function pinta(){
+ if(R.i>=R.lista.length)return fin();
+ const q=Q[R.lista[R.i]];R.ord=mez([0,1,2,3]);
+ $("n").textContent=R.i+1;$("tot").textContent=R.lista.length;$("nota").textContent=fmt(nota());$("pg").style.width=(R.i/R.lista.length*100)+"%";
+ $("tema").textContent=q.t+" · Nivel "+q.niv;$("q").textContent=q.p;
+ $("ops").innerHTML=R.ord.map((o,j)=>`<button data-j="${j}"><span>${L[j]})</span>${esc(q.o[o])}</button>`).join("");
+ $("exp").style.display="none";$("premio").style.display="none";$("sigB").style.display="none";$("blanco").style.display="";
+}
+function responde(j){
+ const k=R.lista[R.i],q=Q[k],bs=$("ops").querySelectorAll("button");bs.forEach(b=>b.disabled=true);
+ const ok=R.ord.indexOf(q.c),bien=j===ok;
+ if(j>=0)bs[j].classList.add(bien?"bien":"mal");bs[ok].classList.add("bien");
+ R.res[k]=j<0?"b":bien?"a":"f";
+ const antes=nSup();
+ if(bien){S.sup[k]=1;delete S.ult[k]}else if(j>=0)S.ult[k]="f";
+ save();const ahora=nSup();
+ if(ahora>antes){let t="";if(ahora===TOT)t="¡Las 300 superadas! Ya tienes tu certificado.";else if(ahora%100===0)t=`¡Birrete conseguido! Llevas ${ahora} preguntas superadas.`;else if(ahora%25===0)t=`¡Nueva estrella! Llevas ${ahora} preguntas superadas.`;if(t){$("premio").textContent=t;$("premio").style.display="block"}premios()}
+ $("veredicto").textContent=j<0?"En blanco: no suma ni resta":bien?"¡Correcto!":"No es esta. Vamos a verlo con calma:";
+ $("texto").textContent=q.e;$("duda").value="";$("resp").textContent="";$("exp").style.display="block";$("sigB").style.display="";$("blanco").style.display="none";$("nota").textContent=fmt(nota());$("sigB").focus();
+}
+function fin(){
+ let a=0,f=0,b=0;const tm={};
+ for(const k of R.lista){const r=R.res[k]||"b";if(r==="a")a++;else if(r==="f")f++;else b++;const t=Q[k].t;tm[t]=tm[t]||[0,0];tm[t][1]++;if(r==="a")tm[t][0]++}
+ const nt=nota();$("fA").textContent=a;$("fF").textContent=f;$("fB").textContent=b;$("fN").textContent=fmt(nt);
+ let tit=R.modo==="s"?"Simulacro terminado":"Tanda terminada";
+ if(R.modo==="s"){if(S.rec==null||nt>S.rec){S.rec=nt;tit="¡Nuevo récord personal en el simulacro!"}save()}
+ $("finT").textContent=tit;
+ $("rows").innerHTML=Object.entries(tm).map(([t,[x,n]])=>`<div><span>${esc(t)}</span><span><i style="width:${x/n*100}%"></i></span><span>${x}/${n}</span></div>`).join("");
+ premios();ver("fin");
+}
+function abreCert(){
+ $("certNom").textContent=S.nom||"";$("nomIn").value=S.nom||"";
+ const d=new Date();$("certFecha").textContent="Fecha: "+d.toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric"});
+ $("cert").style.display="grid";$("nomIn").focus();
+}
+$("niveles").addEventListener("click",e=>{const b=e.target.closest("button");if(b)empezar(b.dataset.n)});
+$("ops").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&!b.disabled)responde(+b.dataset.j)});
+$("blanco").onclick=()=>responde(-1);
+$("sigB").onclick=()=>{R.i++;pinta()};
+$("salir").onclick=()=>{premios();ver("menu")};
+$("menuB").onclick=()=>ver("menu");
+$("otra").onclick=()=>empezar(R.modo);
+$("verCert").onclick=abreCert;
+$("enviar").onclick=async()=>{const d=$("duda").value.trim();if(!d)return;const q=Q[R.lista[R.i]];$("enviar").disabled=true;$("resp").textContent="Pensando…";
+ try{const r=await fetch("/api/chat",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({pregunta:d,contexto:q.p+" Respuesta correcta: "+q.o[q.c]+". Explicación: "+q.e})});const j=await r.json();$("resp").textContent=j.respuesta||j.error||"No hay respuesta."}
+ catch(e){$("resp").textContent="El chat solo funciona en la página pública de la prueba."}
+ $("enviar").disabled=false};
+$("cerrar").onclick=()=>{$("cert").style.display="none"};
+$("nomIn").oninput=e=>{S.nom=e.target.value.slice(0,60);$("certNom").textContent=S.nom;save()};
+$("copiar").onclick=async()=>{const t=`He superado las 300 preguntas del Preparador de informática del Auxiliar del Estado. ¿Te atreves?`;try{await navigator.clipboard.writeText(t);$("copiar").textContent="Copiado"}catch(e){$("copiar").textContent="No se pudo copiar"}};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("cert").style.display="none"});
+setInterval(()=>{if(R.modo!=="s"||$("juego").style.display!=="block")return;if(R.t<=0){fin();return}R.t--;$("reloj").textContent=Math.floor(R.t/60)+":"+String(R.t%60).padStart(2,"0")},1000);
+premios();ver("menu");
+}
+</script>
+</body>
+</html>
