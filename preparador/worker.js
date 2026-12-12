@@ -1,4 +1,5 @@
 import PAGINA from "./index.html";
+import REFERENCIA from "./referencia.txt";
 
 const MODELO = "claude-haiku-5-5";
 const SISTEMA = `Eres el «preparador de informática» de una página para opositores al Cuerpo General Auxiliar de la Administración del Estado (España).
@@ -10,7 +11,9 @@ Normas:
 - Si no estás seguro de un dato, dilo claramente y recomienda comprobarlo en la ayuda oficial de Microsoft.
 - Habla solo de informática y de cómo estudiar esa parte. Si te preguntan otra cosa, di con amabilidad que solo ayudas con la informática del examen.
 - No prometas aprobar. No ayudes a hacer trampas en un examen.
-- No pidas datos personales.`;
+- No pidas datos personales.
+- Escribe en texto normal, sin asteriscos ni formato markdown.
+- MUY IMPORTANTE: en Office en español los atajos cambian respecto al inglés (por ejemplo, Ctrl + N es negrita, Ctrl + U es documento nuevo, Ctrl + G es guardar, Ctrl + K es cursiva, Ctrl + S es subrayado). Usa SIEMPRE la referencia de abajo, que está revisada. Si la duda no está en la referencia y no estás totalmente seguro, dilo y recomienda comprobarlo en la ayuda de Microsoft.`;
 
 const CABECERAS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const usos = new Map(); // límite sencillo por IP dentro de cada instancia
@@ -36,7 +39,7 @@ export default {
       const r = await fetch("https://api.anthropic.com/v1/messages", {
         method: "POST",
         headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-        body: JSON.stringify({ model: MODELO, max_tokens: 400, system: SISTEMA, messages: [{ role: "user", content: texto }] })
+        body: JSON.stringify({ model: MODELO, max_tokens: 400, system: [{ type: "text", text: SISTEMA }, { type: "text", text: "REFERENCIA REVISADA (preguntas del test, respuesta correcta y explicación):\n" + REFERENCIA, cache_control: { type: "ephemeral" } }], messages: [{ role: "user", content: texto }] })
       });
       if (!r.ok) return new Response(JSON.stringify({ error: "El preparador no está disponible ahora mismo. Inténtalo más tarde." }), { status: 502, headers: CABECERAS });
       const j = await r.json();

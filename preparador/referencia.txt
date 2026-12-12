@@ -1,0 +1,300 @@
+- [Windows 11] ¿Qué hace el atajo Windows + E? → Abre el Explorador de archivos. Windows + E abre el Explorador de archivos. E de «explorar».
+- [Windows 11] ¿Qué atajo bloquea el equipo sin cerrar nada? → Windows + L. Windows + L bloquea el equipo. Para volver hay que poner la contraseña o el PIN.
+- [Windows 11] ¿Qué hace Windows + D? → Muestra el escritorio; si lo repites, vuelven las ventanas. Windows + D esconde las ventanas y enseña el escritorio. Pulsándolo otra vez, vuelven como estaban.
+- [Windows 11] ¿Qué atajo abre la Configuración de Windows? → Windows + I. Windows + I abre la Configuración. Windows + S abre la búsqueda.
+- [Windows 11] ¿Qué atajo abre la búsqueda de Windows? → Windows + S. Windows + S abre la búsqueda. También basta con pulsar la tecla Windows y empezar a escribir.
+- [Windows 11] ¿Qué hace Alt + Tab? → Cambia entre las ventanas abiertas. Alt + Tab cambia entre las ventanas abiertas. Manteniendo Alt y pulsando Tab varias veces, vas pasando de una a otra.
+- [Windows 11] ¿Qué hace Alt + F4 sobre una ventana? → La cierra. Alt + F4 cierra la ventana o el programa activo. Si estás en el escritorio, ofrece apagar o reiniciar.
+- [Windows 11] ¿Qué atajo minimiza todas las ventanas? → Windows + M. Windows + M minimiza todas las ventanas. Windows + D hace algo parecido, pero se puede deshacer pulsándolo otra vez.
+- [Windows 11] ¿Qué atajo abre el Administrador de tareas directamente? → Ctrl + Mayús + Esc. Ctrl + Mayús + Esc abre el Administrador de tareas, donde puedes cerrar un programa que no responde.
+- [Windows 11] ¿Qué atajo abre la ventana Ejecutar? → Windows + R. Windows + R abre Ejecutar, donde se escribe el nombre de un programa o de una carpeta para abrirlo.
+- [Windows 11] ¿Para qué sirve Windows + V? → Para abrir el historial del portapapeles. Windows + V abre el historial del portapapeles: eliges qué pegar de lo último copiado. La primera vez hay que activarlo.
+- [Windows 11] ¿Qué atajo abre la herramienta Recortes para capturar una parte de la pantalla? → Windows + Mayús + S. Windows + Mayús + S abre Recortes: seleccionas con el ratón la zona y queda copiada.
+- [Windows 11] ¿Qué hace Windows + Impr Pant? → Guarda una captura de toda la pantalla en la carpeta Imágenes. Windows + Impr Pant guarda una captura de toda la pantalla, normalmente en Imágenes > Capturas de pantalla.
+- [Windows 11] ¿Qué atajo abre el panel de emojis y símbolos? → Windows + punto (.). Windows + punto abre el panel de emojis, símbolos y GIF para insertarlos donde escribes.
+- [Windows 11] ¿Qué atajo muestra la Vista de tareas, con las ventanas y escritorios abiertos? → Windows + Tab. Windows + Tab abre la Vista de tareas: ves todas las ventanas y los escritorios virtuales.
+- [Windows 11] ¿Qué hace Windows + flecha izquierda sobre una ventana? → La acopla a la mitad izquierda de la pantalla. Windows + flecha izquierda acopla la ventana a la mitad izquierda. Con flecha derecha, a la mitad derecha.
+- [Windows 11] ¿Qué hace Windows + flecha arriba sobre una ventana? → La maximiza. Windows + flecha arriba maximiza la ventana. Windows + flecha abajo la restaura o la minimiza.
+- [Windows 11] ¿Qué atajo crea un escritorio virtual nuevo? → Windows + Ctrl + D. Windows + Ctrl + D crea un escritorio virtual nuevo, como tener otra mesa limpia.
+- [Windows 11] ¿Dónde van los archivos que borras con la tecla Supr del disco del equipo? → A la Papelera de reciclaje. Con Supr el archivo va a la Papelera y se puede recuperar mientras no la vacíes.
+- [Windows 11] ¿Qué pasa si seleccionas un archivo y pulsas Mayús + Supr? → Se elimina sin pasar por la Papelera, tras pedir confirmación. Mayús + Supr borra el archivo del todo, sin Papelera. Windows pregunta antes si estás seguro.
+- [Windows 11] ¿Cómo se recupera un archivo que está en la Papelera de reciclaje? → Abriendo la Papelera, seleccionando el archivo y eligiendo Restaurar. En la Papelera, seleccionas el archivo y eliges Restaurar: vuelve a la carpeta donde estaba.
+- [Windows 11] ¿Qué atajo abre el menú de vínculo rápido (el del botón derecho sobre Inicio)? → Windows + X. Windows + X abre el menú de vínculo rápido: Administrador de dispositivos, Terminal, Configuración, etc.
+- [Windows 11] ¿Qué hace Windows + P? → Abre las opciones de proyectar en otra pantalla. Windows + P sirve para elegir cómo usar una segunda pantalla o proyector: duplicar, extender o solo una.
+- [Windows 11] En Windows 11, ¿dónde está por defecto el botón Inicio? → En el centro de la barra de tareas. En Windows 11 el botón Inicio y los iconos están centrados en la barra de tareas. Se puede cambiar a la izquierda en Configuración.
+- [Windows 11] ¿Qué atajo abre la configuración rápida (wifi, volumen, brillo)? → Windows + A. Windows + A abre la configuración rápida, con wifi, bluetooth, volumen y brillo.
+- [Explorador] En el Explorador de archivos, ¿qué tecla sirve para cambiar el nombre del archivo seleccionado? → F2. F2 pone el nombre en modo edición. F5 sirve para actualizar la ventana.
+- [Explorador] ¿Qué tecla actualiza el contenido de una ventana del Explorador? → F5. F5 actualiza la vista. Útil si acabas de guardar algo y aún no aparece.
+- [Explorador] ¿Qué atajo crea una carpeta nueva en el Explorador? → Ctrl + Mayús + N. Ctrl + Mayús + N crea una carpeta nueva en la ubicación abierta.
+- [Explorador] ¿Qué indica la extensión .docx de un archivo? → Que es un documento de Word. .docx es un documento de Word. .xlsx es de Excel y .pptx de PowerPoint.
+- [Explorador] ¿De qué programa son los archivos .xlsx? → Excel. .xlsx es el formato de los libros de Excel.
+- [Explorador] ¿Qué suele ser un archivo .zip? → Un archivo comprimido. .zip es un archivo comprimido: guarda uno o varios archivos ocupando menos espacio.
+- [Explorador] Para seleccionar varios archivos sueltos (no seguidos) con el ratón, ¿qué tecla mantienes pulsada? → Ctrl. Con Ctrl pulsado vas eligiendo archivos sueltos. Con Mayús se selecciona un bloque seguido.
+- [Explorador] ¿Qué hace Mayús + clic sobre un archivo, después de haber seleccionado otro? → Selecciona todos los archivos entre los dos. Mayús + clic selecciona el bloque entero entre el primer archivo y el que pulsas.
+- [Explorador] ¿Qué es un acceso directo? → Un icono que abre un archivo o programa que está en otro sitio. Un acceso directo solo apunta al original. Si lo borras, el archivo original sigue intacto.
+- [Word] En Word en español, ¿qué hace Ctrl + N? → Pone el texto en negrita. En español, Ctrl + N es negrita. En la versión inglesa abre un documento nuevo; por eso confunde.
+- [Word] En Word en español, ¿qué atajo pone el texto en cursiva? → Ctrl + K. En español, Ctrl + K es cursiva. Ctrl + C copia.
+- [Word] En Word en español, ¿qué atajo subraya el texto? → Ctrl + S. En español, Ctrl + S subraya. Ctrl + G guarda.
+- [Word] En Word en español, ¿qué atajo guarda el documento? → Ctrl + G. En español, Ctrl + G guarda (G de guardar).
+- [Word] En Word en español, ¿qué atajo abre un documento nuevo en blanco? → Ctrl + U. En español, Ctrl + U crea un documento nuevo. Ctrl + A abre uno que ya existe.
+- [Word] En Word en español, ¿qué atajo abre un documento que ya existe? → Ctrl + A. En español, Ctrl + A sirve para abrir.
+- [Word] En Word en español, ¿qué atajo selecciona todo el documento? → Ctrl + E. En español, Ctrl + E selecciona todo. Ctrl + A abre.
+- [Word] ¿Qué hace Ctrl + Z? → Deshace la última acción. Ctrl + Z deshace lo último que has hecho. Se puede pulsar varias veces.
+- [Word] ¿Qué atajo copia el texto seleccionado? → Ctrl + C. Ctrl + C copia, Ctrl + X corta y Ctrl + V pega.
+- [Word] ¿Qué hace Ctrl + X con el texto seleccionado? → Lo corta para pegarlo en otro sitio. Ctrl + X corta: el texto desaparece de su sitio y queda listo para pegarlo con Ctrl + V.
+- [Word] ¿Qué atajo inserta un salto de página? → Ctrl + Intro. Ctrl + Intro manda lo siguiente a una página nueva. Mayús + Intro solo salta de línea.
+- [Word] En Word en español, ¿qué atajo centra el párrafo? → Ctrl + T. En español, Ctrl + T centra. Ctrl + Q alinea a la izquierda y Ctrl + D a la derecha.
+- [Word] En Word en español, ¿qué atajo justifica el párrafo? → Ctrl + J. Ctrl + J justifica: el texto llega recto a los dos márgenes.
+- [Word] ¿Qué tecla abre la revisión de ortografía y gramática? → F7. F7 abre el panel de ortografía y gramática.
+- [Word] ¿Qué tecla abre Guardar como? → F12. F12 abre Guardar como, para guardar con otro nombre o en otra carpeta.
+- [Word] ¿Qué hace Ctrl + P? → Abre Imprimir. Ctrl + P abre la pantalla de imprimir (P de print).
+- [Word] En Word, ¿qué hace la herramienta Copiar formato (la brocha)? → Copia solo el aspecto (letra, color, tamaño) para aplicarlo a otro texto. La brocha copia el formato, no el texto. Doble clic sobre ella la deja activa para varios textos.
+- [Word] ¿Qué es el interlineado? → El espacio entre líneas de un párrafo. El interlineado es la separación entre las líneas de un párrafo: sencillo, 1,5, doble…
+- [Word] ¿Dónde se pone un texto que se repite arriba en todas las páginas? → En el encabezado. El encabezado se repite arriba en todas las páginas; el pie de página, abajo.
+- [Word] En Word, ¿qué atajo lleva al principio del documento? → Ctrl + Inicio. Ctrl + Inicio va al principio del documento; Ctrl + Fin, al final. Inicio solo, al principio de la línea.
+- [Excel] ¿Qué fórmula suma las celdas de A1 a A5? → =SUMA(A1:A5). Los dos puntos significan «hasta». Con punto y coma solo sumaría A1 y A5.
+- [Excel] ¿Con qué signo empieza siempre una fórmula en Excel? → Con el signo =. Toda fórmula empieza por =. Si no, Excel lo toma como texto.
+- [Excel] ¿Qué es una celda? → El cruce de una fila y una columna. La celda es el cruce de una columna (letra) y una fila (número), por ejemplo B3.
+- [Excel] ¿Cómo se llama un archivo de Excel? → Libro. Un archivo de Excel es un libro, y dentro tiene una o varias hojas.
+- [Excel] ¿Qué función calcula la media de A1 a A10? → =PROMEDIO(A1:A10). =PROMEDIO calcula la media. MEDIANA es el valor central, que no es lo mismo.
+- [Excel] ¿Qué función devuelve el valor más alto de un rango? → =MAX(). =MAX devuelve el mayor y =MIN el menor.
+- [Excel] ¿Qué función devuelve el valor más bajo de un rango? → =MIN(). =MIN devuelve el valor más pequeño del rango.
+- [Excel] ¿Qué tecla sirve para modificar el contenido de la celda en la que estás? → F2. F2 entra a editar la celda sin borrar lo que tiene.
+- [Excel] Una celda muestra #### (almohadillas). ¿Qué suele pasar? → La columna es demasiado estrecha para el número. Las almohadillas casi siempre significan que el número no cabe. Ensancha la columna.
+- [Excel] Una celda muestra #¡DIV/0!. ¿Qué ha pasado? → Se ha dividido entre cero o entre una celda vacía. #¡DIV/0! sale al dividir entre cero o entre una celda vacía.
+- [Excel] ¿Cómo se escribe un salto de línea dentro de la misma celda? → Alt + Intro. Alt + Intro baja de línea sin salir de la celda.
+- [Excel] ¿Qué atajo abre la ventana Formato de celdas? → Ctrl + 1. Ctrl + 1 abre Formato de celdas: número, alineación, fuente, bordes…
+- [Excel] ¿Qué atajo inserta una hoja nueva en el libro? → Mayús + F11. Mayús + F11 inserta una hoja nueva. F11 solo crea un gráfico en una hoja aparte.
+- [Excel] ¿Qué hace Ctrl + Av Pág en Excel? → Pasa a la hoja siguiente. Ctrl + Av Pág pasa a la hoja siguiente y Ctrl + Re Pág a la anterior.
+- [Excel] ¿Qué atajo lleva a la celda A1? → Ctrl + Inicio. Ctrl + Inicio te lleva a A1 (o a la primera celda libre si hay paneles inmovilizados).
+- [Excel] ¿Para qué sirve el controlador de relleno (el cuadradito de la esquina de la celda)? → Para arrastrar y copiar o continuar una serie. Arrastrándolo copias la fórmula o sigues una serie: 1, 2, 3… o lunes, martes…
+- [Excel] ¿Qué es un rango? → Un grupo de celdas, como A1:C5. Un rango es un grupo de celdas, por ejemplo A1:C5, de A1 a C5.
+- [Excel] ¿Qué hace Inmovilizar paneles? → Deja fijas filas o columnas mientras te desplazas. Inmovilizar paneles (ficha Vista) deja fijas, por ejemplo, la fila de títulos al bajar.
+- [Outlook] En un correo, ¿qué pasa con las personas que pones en CCO? → Reciben el correo, pero los demás no ven sus direcciones. CCO es «con copia oculta»: reciben el correo y nadie ve sus direcciones.
+- [Outlook] ¿Qué significa CC en un correo? → Con copia: reciben el correo y todos ven sus direcciones. CC es «con copia». Todos los destinatarios ven quién está en CC.
+- [Outlook] ¿Qué diferencia hay entre Responder y Responder a todos? → Responder contesta solo al remitente; Responder a todos, también a los demás destinatarios. Responder va solo a quien te escribió. Responder a todos incluye a los de Para y CC (no a los de CCO).
+- [Outlook] ¿Qué hace Reenviar? → Manda el mismo correo a otra persona. Reenviar manda el correo, con sus adjuntos, a otra persona que tú elijas.
+- [Outlook] ¿En qué carpeta están los correos que aún no han salido? → Bandeja de salida. La Bandeja de salida guarda lo que está pendiente de enviar. Cuando sale, pasa a Elementos enviados.
+- [Outlook] ¿Dónde se guarda un correo que has empezado a escribir y no has enviado? → En Borradores. Lo que dejas a medias queda en Borradores.
+- [Outlook] ¿Qué es la firma en Outlook? → Un texto que se añade solo al final de tus correos. La firma es el texto de despedida (nombre, cargo, teléfono) que Outlook pone al final.
+- [Outlook] ¿Para qué sirven las respuestas automáticas (fuera de la oficina)? → Para contestar solo cuando estás de vacaciones o ausente. Las respuestas automáticas avisan a quien te escribe de que estás ausente.
+- [OneDrive] ¿Qué es OneDrive? → El almacenamiento en la nube de Microsoft. OneDrive guarda tus archivos en la nube para verlos desde cualquier dispositivo.
+- [OneDrive] En el Explorador, un archivo de OneDrive tiene un icono de nube. ¿Qué significa? → Que solo está en línea y se descarga al abrirlo. La nube indica «solo en línea»: no ocupa espacio en el equipo hasta que lo abres.
+- [OneDrive] ¿Qué indican las dos flechas en círculo en un archivo de OneDrive? → Que se está sincronizando. Las flechas en círculo indican que el archivo se está sincronizando con la nube.
+- [OneDrive] ¿Cuánto espacio gratis da OneDrive con una cuenta personal sin suscripción? → 5 GB. La cuenta gratuita da 5 GB. Con Microsoft 365 Personal suben a 1 TB.
+- [Teams] En Microsoft Teams, ¿dónde están los canales? → Dentro de cada equipo. Un equipo reúne a un grupo de personas y dentro tiene canales para cada tema.
+- [Teams] En Teams, ¿para qué sirve escribir @ y el nombre de alguien? → Para mencionarlo y que reciba un aviso. La @mención avisa a esa persona de que la nombras.
+- [Teams] En Teams, ¿qué significa el estado en verde junto a una persona? → Disponible. Verde es disponible; rojo, ocupado o no molestar; amarillo, ausente.
+- [Teams] En una reunión de Teams, ¿para qué sirve Compartir? → Para enseñar tu pantalla o una ventana a los demás. Compartir enseña a los asistentes tu pantalla, una ventana o una presentación.
+- [Internet] ¿Qué indica el candado junto a la dirección de una web? → Que la conexión va cifrada (https). El candado indica conexión cifrada (https). No garantiza que la web sea honrada.
+- [Internet] ¿Qué atajo abre una pestaña nueva en el navegador? → Ctrl + T. Ctrl + T abre una pestaña nueva y Ctrl + W cierra la actual.
+- [Internet] En Microsoft Edge, ¿qué es una ventana InPrivate? → Una ventana que no guarda historial ni cookies al cerrarla. InPrivate no guarda historial, cookies ni datos de formularios al cerrarla. No te hace invisible en internet.
+- [Internet] ¿Qué es el phishing? → Un engaño para robar contraseñas o datos haciéndose pasar por alguien de confianza. El phishing imita a un banco, a Hacienda, etc., para que des tus datos. Nunca pulses enlaces de correos sospechosos.
+- [Internet] ¿Qué tecla recarga la página web? → F5. F5 recarga la página. F11 la pone a pantalla completa.
+- [Internet] ¿Qué es la verificación en dos pasos? → Pedir, además de la contraseña, un código o aprobación en otro dispositivo. Añade un segundo control, como un código en el móvil, aunque alguien sepa tu contraseña.
+- [Windows 11] ¿Qué atajo abre el centro de notificaciones y el calendario? → Windows + N. Windows + N abre las notificaciones y el calendario.
+- [Windows 11] ¿Qué atajo abre los widgets (tiempo, noticias…)? → Windows + W. Windows + W abre el panel de widgets.
+- [Explorador] ¿Qué atajo abre las Propiedades del archivo seleccionado? → Alt + Intro. Alt + Intro abre Propiedades: tamaño, fechas, ubicación…
+- [Explorador] Si borras un archivo de una memoria USB, ¿va a la Papelera del equipo? → No, se borra directamente. Lo que borras de una memoria USB no pasa por la Papelera: se elimina directamente. Cuidado.
+- [Word] ¿Qué hace Ctrl + Y en Word? → Rehace o repite la última acción. Ctrl + Y rehace lo que deshiciste con Ctrl + Z, o repite la última acción.
+- [Excel] ¿Qué tipo de referencia es A1, sin signos $? → Relativa: cambia al copiar la fórmula. A1 es relativa: al copiar la fórmula hacia abajo pasa a A2, A3…
+- [Windows 11] ¿Qué hace Windows + K en Windows 11? → Abre las opciones para transmitir a una pantalla inalámbrica (Cast). Windows + K busca pantallas inalámbricas para enviar la imagen (Cast).
+- [Windows 11] ¿Qué hace Windows + 1? → Abre el primer programa anclado en la barra de tareas. Windows + número abre el programa anclado en esa posición de la barra de tareas.
+- [Excel] ¿Qué hace =MAYUSC(A1)? → Pone todo el texto en mayúsculas. MAYUSC convierte todo a mayúsculas y MINUSC a minúsculas.
+- [Word] ¿Qué hace Ctrl + F4 en Word? → Cierra el documento activo. Ctrl + F4 cierra el documento activo; Alt + F4 cierra el programa.
+- [Windows 11] ¿Qué hace Windows + Z en Windows 11? → Muestra los diseños de acoplamiento para colocar la ventana. Windows + Z muestra los diseños de acoplamiento (Snap): eliges en qué parte de la pantalla va la ventana.
+- [Windows 11] ¿Qué atajo pasa al escritorio virtual de la derecha? → Windows + Ctrl + flecha derecha. Windows + Ctrl + flechas izquierda o derecha cambia de escritorio virtual.
+- [Windows 11] ¿Qué atajo cierra el escritorio virtual en el que estás? → Windows + Ctrl + F4. Windows + Ctrl + F4 cierra el escritorio virtual; sus ventanas pasan al escritorio de al lado.
+- [Windows 11] ¿Qué atajo activa el dictado por voz en Windows 11? → Windows + H. Windows + H activa el dictado: hablas y Windows escribe.
+- [Windows 11] En Windows 11, ¿dónde se gestionan las actualizaciones del sistema? → Configuración > Windows Update. Las actualizaciones están en Configuración > Windows Update.
+- [Windows 11] ¿Cómo se llama el antivirus que trae Windows 11? → Antivirus de Microsoft Defender, dentro de Seguridad de Windows. Windows 11 trae el Antivirus de Microsoft Defender, que se gestiona desde Seguridad de Windows.
+- [Windows 11] ¿Qué es una cuenta local en Windows? → Una cuenta que solo existe en ese equipo, sin cuenta de Microsoft. La cuenta local solo vive en ese equipo. La cuenta Microsoft sincroniza ajustes y OneDrive.
+- [Windows 11] ¿Para qué sirve el Administrador de tareas? → Para ver y cerrar programas, y ver el uso de memoria y procesador. En el Administrador de tareas ves qué consume el equipo y puedes finalizar un programa colgado.
+- [Windows 11] En Windows 11, ¿dónde se cambia la impresora predeterminada? → Configuración > Bluetooth y dispositivos > Impresoras y escáneres. Impresoras y escáneres está dentro de Bluetooth y dispositivos en Configuración.
+- [Windows 11] ¿Qué sistema de archivos usa normalmente el disco de Windows 11? → NTFS. El disco de Windows usa NTFS. HFS+ es de Mac y ext4 de Linux.
+- [Windows 11] ¿Qué límite tiene FAT32 para un solo archivo? → 4 GB. En FAT32 un archivo no puede pasar de 4 GB. Por eso a veces no se puede copiar una película a un USB.
+- [Windows 11] ¿Qué es un punto de restauración? → Una copia del estado del sistema para volver atrás si algo falla. Un punto de restauración guarda la configuración del sistema para volver a ella si algo va mal.
+- [Windows 11] ¿Qué hace Windows + Ctrl + Mayús + B? → Reinicia el controlador de la pantalla cuando la imagen se queda en negro o congelada. Ese atajo reinicia el controlador de gráficos. Suena un pitido y parpadea la pantalla.
+- [Windows 11] ¿Qué es el modo de suspensión? → Un estado de bajo consumo que vuelve rápido a donde estabas. En suspensión el equipo gasta muy poco y, al volver, todo sigue como lo dejaste.
+- [Windows 11] ¿Qué hace Cerrar sesión? → Cierra tus programas y sale de tu usuario, sin apagar. Cerrar sesión sale de tu usuario y cierra tus programas; el equipo sigue encendido.
+- [Explorador] En el Explorador, ¿qué hace Alt + P? → Muestra u oculta el panel de vista previa. Alt + P muestra el panel de vista previa para ver el contenido sin abrir el archivo.
+- [Explorador] ¿Qué hace Alt + Mayús + P en el Explorador? → Muestra el panel de detalles. Alt + Mayús + P muestra el panel de detalles del archivo seleccionado.
+- [Explorador] ¿Qué pasa al arrastrar un archivo a otra carpeta del mismo disco? → Se mueve. Dentro del mismo disco, arrastrar mueve. A otro disco o a un USB, copia.
+- [Explorador] ¿Qué pasa al arrastrar un archivo del disco a una memoria USB? → Se copia. Entre discos distintos, arrastrar copia. Con Mayús pulsada, movería.
+- [Explorador] Para ver las extensiones de los archivos (.docx, .pdf…), ¿qué haces en el Explorador? → Vista > Mostrar > Extensiones de nombre de archivo. En Vista > Mostrar se marca «Extensiones de nombre de archivo».
+- [Explorador] ¿Qué es una carpeta comprimida? → Un archivo .zip que contiene otros archivos. Una carpeta comprimida es un .zip. Con clic derecho > Extraer todo, se descomprime.
+- [Explorador] ¿Qué carpeta guarda por defecto lo que descargas de internet? → Descargas. El navegador guarda las descargas en la carpeta Descargas, salvo que lo cambies.
+- [Word] En Word en español, ¿qué atajo abre Buscar? → Ctrl + B. En español, Ctrl + B abre Buscar y Ctrl + L, Reemplazar.
+- [Word] En Word en español, ¿qué atajo abre Reemplazar? → Ctrl + L. En español, Ctrl + L abre Buscar y reemplazar.
+- [Word] ¿Qué hace Mayús + F3 sobre un texto seleccionado? → Cambia entre mayúsculas, minúsculas y tipo oración. Mayús + F3 va alternando mayúsculas, minúsculas y la primera en mayúscula.
+- [Word] ¿Qué atajo pone interlineado doble? → Ctrl + 2. Ctrl + 1 sencillo, Ctrl + 2 doble y Ctrl + 5 de 1,5 líneas.
+- [Word] ¿Qué atajo pone interlineado de 1,5 líneas? → Ctrl + 5. Ctrl + 5 aplica interlineado de 1,5 líneas.
+- [Word] ¿Qué es un salto de sección? → Una división que permite cambiar orientación, márgenes o encabezados en una parte del documento. El salto de sección permite que una parte tenga otra orientación, márgenes o encabezados.
+- [Word] ¿Qué hace la opción Combinar correspondencia? → Crea cartas o etiquetas personalizadas con datos de una lista. Combinar correspondencia junta una plantilla con una lista (por ejemplo, de Excel) para hacer cartas con cada nombre.
+- [Word] ¿Qué es un estilo en Word (Título 1, Normal…)? → Un conjunto de formatos con nombre que se aplica de una vez. Un estilo guarda fuente, tamaño, espaciado… Los títulos con estilos permiten crear el índice automático.
+- [Word] ¿Qué hace falta para insertar una tabla de contenido automática? → Que los títulos tengan estilos de título. La tabla de contenido se construye a partir de los títulos con estilo Título 1, Título 2…
+- [Word] ¿Para qué sirve Control de cambios? → Para que se vean marcadas las modificaciones que hace cada persona. Con Control de cambios, cada inserción o borrado queda marcado para aceptarlo o rechazarlo.
+- [Word] ¿Qué es una nota al pie? → Una aclaración que aparece al final de la página, unida a una llamada en el texto. La nota al pie aparece abajo de la página, con un número que la une al texto.
+- [Word] ¿En qué formato guarda Word un archivo para que nadie lo cambie fácilmente y se vea igual en todos lados? → .pdf. PDF conserva el aspecto en cualquier equipo y no se edita fácilmente.
+- [Word] ¿Qué es una plantilla (.dotx)? → Un documento base para crear otros con el mismo diseño. Una plantilla .dotx es un modelo: cada documento nuevo parte de él.
+- [Word] ¿Qué extensión tiene un documento de Word con macros? → .docm. .docm es un documento de Word con macros. .xlsm es lo mismo para Excel.
+- [Word] ¿Qué es la orientación horizontal de la página? → Más ancha que alta. Horizontal es apaisada: más ancha que alta. Vertical es la normal.
+- [Excel] ¿Qué significa $A$1 en una fórmula? → Referencia absoluta: no cambia al copiar. El $ fija columna y fila. Con F4 vas alternando los tipos de referencia.
+- [Excel] ¿Qué tipo de referencia es $A1? → Mixta: la columna fija y la fila cambia. $A1 es mixta: la columna A no cambia, la fila sí.
+- [Excel] ¿Qué tecla alterna entre referencias relativas, absolutas y mixtas? → F4. Con el cursor sobre la referencia, F4 va pasando de A1 a $A$1, A$1 y $A1.
+- [Excel] ¿Para qué sirve CONTAR.SI? → Para contar las celdas que cumplen una condición. Ejemplo: =CONTAR.SI(B2:B50;"Madrid") cuenta cuántas veces aparece Madrid.
+- [Excel] ¿Para qué sirve SUMAR.SI? → Para sumar solo las cifras que cumplen una condición. =SUMAR.SI(rango;criterio;rango_suma) suma solo lo que cumple la condición.
+- [Excel] ¿Qué hace la función SI? → Devuelve un valor si se cumple una condición y otro si no. Ejemplo: =SI(A1>=5;"Apto";"No apto").
+- [Excel] ¿Qué función cuenta las celdas que tienen números? → CONTAR. CONTAR cuenta números. CONTARA cuenta las celdas que no están vacías.
+- [Excel] ¿Qué cuenta la función CONTARA? → Las celdas que no están vacías. CONTARA cuenta todo lo que no está vacío: números, textos, fechas…
+- [Excel] ¿Qué cuenta CONTAR.BLANCO? → Las celdas vacías. CONTAR.BLANCO cuenta las celdas vacías del rango.
+- [Excel] ¿Qué devuelve =HOY()? → La fecha de hoy. =HOY() da la fecha actual. =AHORA() da fecha y hora.
+- [Excel] ¿Qué hace =REDONDEAR(A1;2)? → Redondea a 2 decimales. REDONDEAR(número;decimales) redondea al número de decimales indicado.
+- [Excel] ¿Qué hace la función CONCAT (o CONCATENAR)? → Une textos de varias celdas en uno. Une textos: =CONCAT(A1;" ";B1) junta nombre y apellido con un espacio.
+- [Excel] ¿Qué devuelve =LARGO(A1)? → El número de caracteres del texto. LARGO cuenta los caracteres, incluidos los espacios.
+- [Excel] ¿Qué hace la función ESPACIOS? → Quita los espacios sobrantes del texto, dejando uno entre palabras. ESPACIOS limpia espacios al principio, al final y dobles entre palabras.
+- [Excel] ¿Qué significa el error #N/D? → Valor no disponible, por ejemplo cuando BUSCARV no encuentra el dato. #N/D sale cuando una búsqueda no encuentra lo que busca.
+- [Excel] ¿Qué significa el error #¿NOMBRE?? → Que Excel no reconoce el nombre de una función o rango. Suele ser una función mal escrita, como =SUMAA(A1:A3).
+- [Excel] ¿Qué significa el error #¡REF!? → Que una referencia ya no es válida, por ejemplo porque se borró la celda. #¡REF! aparece cuando la fórmula apunta a celdas que se han eliminado.
+- [Excel] ¿Qué significa el error #¡VALOR!? → Que se usa un tipo de dato equivocado, como sumar un texto. #¡VALOR! sale cuando la fórmula recibe un dato del tipo equivocado.
+- [Excel] ¿Para qué sirve un filtro (Autofiltro)? → Para ver solo las filas que cumplen lo que eliges. El filtro oculta las filas que no cumplen el criterio; no las borra.
+- [Excel] ¿Qué hace el formato condicional? → Cambia el aspecto de las celdas según su valor. Por ejemplo, pone en rojo las cantidades negativas de forma automática.
+- [Excel] ¿Qué hace F11 en Excel con datos seleccionados? → Crea un gráfico en una hoja nueva. F11 crea al momento un gráfico en una hoja nueva.
+- [Excel] ¿Qué hace Ctrl + flecha abajo en una columna con datos? → Salta hasta el final del bloque de datos. Ctrl + flecha salta al borde del bloque de datos en esa dirección.
+- [Excel] ¿Qué extensión tiene un libro de Excel con macros? → .xlsm. .xlsm guarda macros. .xlsx no puede guardarlas.
+- [Excel] ¿Qué es un archivo .csv? → Texto con los datos separados por comas o punto y coma. CSV es texto plano con los valores separados. No guarda formatos ni fórmulas.
+- [Outlook] ¿Para qué sirven las reglas en Outlook? → Para hacer algo automático con ciertos correos, como moverlos a una carpeta. Una regla, por ejemplo, mueve a una carpeta todo lo que llega de una persona.
+- [Outlook] ¿Qué es un archivo .pst de Outlook? → Un archivo de datos donde se guardan correos, contactos y calendario. El .pst es un archivo de datos de Outlook, muy usado para copias o archivos antiguos.
+- [Outlook] En el calendario de Outlook, ¿qué diferencia hay entre una cita y una reunión? → La cita es solo tuya; la reunión incluye invitar a otras personas. Una cita solo ocupa tu calendario. Una reunión envía invitaciones a otros.
+- [Outlook] ¿Qué hace la marca de seguimiento (la banderita)? → Marca el correo como tarea pendiente. La bandera convierte el correo en algo pendiente que aparece en tus tareas.
+- [Outlook] ¿Qué pasa con un correo marcado con importancia alta? → Aparece con un signo de exclamación para el destinatario. Solo se ve con una marca de importancia; no viaja más rápido.
+- [Outlook] ¿Dónde van los correos que Outlook considera publicidad o sospechosos? → Correo no deseado. Van a Correo no deseado. Conviene revisarla de vez en cuando.
+- [OneDrive] ¿Qué significa un círculo blanco con una marca verde en un archivo de OneDrive? → Que se ha descargado al abrirlo y está disponible sin conexión. El círculo blanco con marca verde indica que se descargó al usarlo; Windows puede liberarlo si falta espacio.
+- [OneDrive] ¿Qué significa un círculo verde relleno con marca blanca en OneDrive? → Que está marcado como «Mantener siempre en este dispositivo». El círculo verde relleno indica que pediste mantenerlo siempre en el equipo.
+- [OneDrive] ¿Qué es el Almacén personal de OneDrive? → Una carpeta protegida con verificación extra para documentos sensibles. El Almacén personal pide una verificación extra y se bloquea solo tras un rato sin uso.
+- [OneDrive] ¿Cómo se comparte un archivo de OneDrive? → Con la opción Compartir, que crea un enlace o invita a personas. Compartir crea un enlace y decides si pueden ver o también editar.
+- [OneDrive] ¿Qué ventaja tiene el historial de versiones de OneDrive? → Permite recuperar una versión anterior de un archivo. Si estropeas un documento, puedes volver a una versión anterior.
+- [Teams] En Teams, ¿qué es un canal privado? → Un canal que solo ven las personas que se añaden a él. Un canal privado solo lo ven algunos miembros del equipo.
+- [Teams] ¿Dónde se guardan los archivos que se comparten en un canal de Teams? → En el SharePoint del equipo. Los archivos de los canales se guardan en el sitio de SharePoint del equipo.
+- [Teams] ¿Dónde se guardan los archivos que compartes en un chat privado de Teams? → En tu OneDrive. Los archivos de los chats se guardan en el OneDrive de quien los comparte.
+- [Teams] En una reunión de Teams, ¿qué es la sala de espera? → Donde esperan los asistentes hasta que el organizador les deja entrar. La sala de espera retiene a los asistentes hasta que alguien los admite.
+- [Teams] ¿Qué hace Desenfocar el fondo en una videollamada de Teams? → Difumina lo que hay detrás de ti. Desenfoca lo que hay detrás para que no se vea tu casa o tu oficina.
+- [Internet] ¿Qué atajo reabre la última pestaña cerrada del navegador? → Ctrl + Mayús + T. Ctrl + Mayús + T recupera la pestaña que acabas de cerrar.
+- [Internet] ¿Qué atajo abre el historial del navegador? → Ctrl + H. Ctrl + H abre el historial. Ctrl + J abre las descargas.
+- [Internet] ¿Qué atajo guarda la página actual en Favoritos? → Ctrl + D. Ctrl + D añade la página a Favoritos o Marcadores.
+- [Internet] ¿Qué atajo abre una ventana InPrivate en Microsoft Edge? → Ctrl + Mayús + N. Ctrl + Mayús + N abre una ventana InPrivate.
+- [Internet] ¿Qué son las cookies? → Pequeños archivos que guardan las webs en tu equipo para recordar datos. Las cookies recuerdan, por ejemplo, tu sesión o el idioma de la web.
+- [Internet] ¿Qué hace Ctrl + L en el navegador? → Selecciona la barra de direcciones. Ctrl + L te pone en la barra de direcciones para escribir una web.
+- [Internet] ¿Qué es una URL? → La dirección de una página web. La URL es la dirección completa, por ejemplo https://www.boe.es.
+- [Access] ¿Qué es Microsoft Access? → Un programa de bases de datos. Access guarda datos en tablas relacionadas y permite consultarlos.
+- [Access] En una tabla de Access, ¿qué es un registro? → Una fila con los datos de un elemento. Cada fila es un registro (por ejemplo, un cliente). Cada columna es un campo.
+- [Access] En Access, ¿qué es un campo? → Una columna de la tabla, como Nombre o Teléfono. El campo es la columna: guarda un tipo de dato de cada registro.
+- [Access] ¿Qué es la clave principal de una tabla? → Un campo que identifica cada registro sin repetirse. La clave principal no se repite ni puede estar vacía; identifica cada registro.
+- [Access] ¿Qué extensión tienen las bases de datos actuales de Access? → .accdb. Las bases de datos actuales de Access son .accdb (las antiguas, .mdb).
+- [Access] En Access, ¿para qué sirve una consulta? → Para ver o cambiar datos que cumplen unas condiciones. Una consulta selecciona o modifica datos según criterios.
+- [Access] En Access, ¿para qué sirve un formulario? → Para introducir y ver datos de forma cómoda. El formulario es la pantalla cómoda para meter y consultar datos.
+- [Access] En Access, ¿para qué sirve un informe? → Para presentar e imprimir los datos con buen formato. El informe sirve para presentar o imprimir los datos ordenados y con formato.
+- [Access] ¿Qué tipo de dato pone un número que sube solo en cada registro nuevo? → Autonumeración. Autonumeración se rellena sola y suele usarse como clave principal.
+- [IA] ¿Qué es Copilot en Microsoft 365? → Un asistente de inteligencia artificial integrado en Word, Excel, Outlook o Teams. Copilot ayuda a redactar, resumir y analizar dentro de las aplicaciones de Microsoft 365.
+- [IA] ¿Qué es una «alucinación» de la inteligencia artificial? → Una respuesta inventada que parece cierta. La IA puede inventar datos con seguridad. Por eso hay que revisar lo que produce.
+- [IA] ¿Qué es un prompt? → La instrucción o pregunta que se escribe a una IA. El prompt es lo que le pides a la IA. Cuanto más claro, mejor respuesta.
+- [Excel] ¿Qué devuelve =NOMPROPIO("ana pérez")? → Ana Pérez. NOMPROPIO pone en mayúscula la primera letra de cada palabra.
+- [Windows 11] ¿Qué combinación abre la pantalla de seguridad desde la que puedes bloquear, cambiar de usuario o abrir el Administrador de tareas? → Ctrl + Alt + Supr. Ctrl + Alt + Supr abre la pantalla de seguridad con varias opciones. Ctrl + Mayús + Esc va directo al Administrador de tareas.
+- [Windows 11] En Windows 11, ¿qué herramienta permite ver cuánto espacio ocupa cada cosa y liberar disco? → Configuración > Sistema > Almacenamiento. En Sistema > Almacenamiento ves qué ocupa espacio y puedes activar el Sensor de almacenamiento.
+- [Windows 11] ¿Qué hace el Sensor de almacenamiento? → Libera espacio solo, borrando archivos temporales o la Papelera antigua. El Sensor de almacenamiento borra archivos temporales y vacía la Papelera cada cierto tiempo, si lo activas.
+- [Windows 11] ¿Qué es BitLocker? → El cifrado de unidades de Windows. BitLocker cifra el disco para que nadie lea los datos si roban el equipo.
+- [Windows 11] ¿Qué tipo de cuenta de usuario puede instalar programas y cambiar ajustes de todo el equipo? → Administrador. El administrador puede cambiar todo el equipo. La cuenta estándar necesita su permiso para esas acciones.
+- [Windows 11] ¿Qué es el Control de cuentas de usuario (UAC)? → El aviso que pide permiso antes de cambios importantes en el equipo. El UAC es la ventana que pregunta «¿Quieres permitir que esta aplicación haga cambios?».
+- [Windows 11] ¿Qué es Windows Hello? → El inicio de sesión con cara, huella o PIN. Windows Hello permite entrar con reconocimiento facial, huella o PIN.
+- [Windows 11] En Windows 11, ¿qué es el Historial de archivos? → Una herramienta que guarda copias de tus carpetas en otro disco. El Historial de archivos hace copias periódicas de tus carpetas en un disco externo o de red.
+- [Windows 11] ¿Qué atajo abre el Explorador directamente en «Este equipo» u otra carpeta según tu configuración? → Windows + E. Windows + E abre el Explorador; en Opciones de carpeta eliges si empieza en Inicio o en Este equipo.
+- [Windows 11] ¿Qué hace la combinación Windows + Mayús + flecha derecha? → Mueve la ventana al monitor de la derecha. Windows + Mayús + flecha mueve la ventana a otro monitor.
+- [Windows 11] ¿Qué aplicación de Windows 11 sustituye al antiguo Panel de control para casi todo? → Configuración. La mayoría de los ajustes están en Configuración; el Panel de control sigue existiendo para algunas opciones.
+- [Windows 11] ¿Qué es la Terminal de Windows? → Una aplicación para escribir órdenes (PowerShell, Símbolo del sistema…). La Terminal reúne PowerShell, el Símbolo del sistema y otras consolas.
+- [Windows 11] ¿Qué atajo abre la Barra de juegos, que también permite grabar la pantalla? → Windows + G. Windows + G abre la Barra de juegos de Xbox, que puede grabar lo que pasa en pantalla.
+- [Windows 11] En Windows 11, ¿qué son los grupos de acoplamiento? → Ventanas colocadas juntas que se pueden recuperar a la vez desde la barra de tareas. Al acoplar varias ventanas, Windows recuerda el grupo para volver a abrirlas juntas.
+- [Windows 11] ¿Qué ocurre al pulsar Ctrl + rueda del ratón en el Explorador? → Cambia el tamaño de los iconos. Ctrl + rueda agranda o reduce los iconos (y en muchos programas, el zoom).
+- [Windows 11] ¿Qué carpeta de Windows guarda los programas instalados normalmente? → C:\Archivos de programa. Los programas se instalan normalmente en C:\Archivos de programa (Program Files).
+- [Windows 11] ¿Qué es un controlador (driver)? → Un programa que permite a Windows usar un dispositivo, como la impresora. El controlador hace de traductor entre Windows y el aparato (impresora, tarjeta gráfica…).
+- [Explorador] En el Explorador de Windows 11, ¿qué es Acceso rápido o Inicio? → Una vista con carpetas ancladas y archivos recientes. Inicio (antes Acceso rápido) muestra carpetas ancladas, favoritos y archivos recientes.
+- [Explorador] ¿Qué atributo de archivo impide modificarlo pero no borrarlo? → Solo lectura. Solo lectura impide guardar cambios, pero el archivo sí se puede borrar.
+- [Explorador] ¿Qué hace la vista Detalles en el Explorador? → Muestra los archivos en lista con columnas de fecha, tipo y tamaño. Detalles enseña columnas; pulsando en su título ordenas por nombre, fecha o tamaño.
+- [Explorador] En el Explorador, ¿qué hace arrastrar un archivo con el botón derecho del ratón? → Al soltar, pregunta si copiar, mover o crear acceso directo. Arrastrar con el botón derecho muestra un menú para elegir copiar, mover o crear acceso directo.
+- [Explorador] ¿Qué hace Ctrl + arrastrar un archivo a otra carpeta del mismo disco? → Lo copia en vez de moverlo. Con Ctrl pulsado, al arrastrar se copia aunque sea en el mismo disco.
+- [Explorador] ¿Qué hace Alt + arrastrar un archivo? → Crea un acceso directo. Con Alt pulsado al arrastrar se crea un acceso directo.
+- [Explorador] ¿Qué son las bibliotecas de Windows? → Agrupaciones que muestran juntas carpetas de distintos sitios. Una biblioteca reúne varias carpetas, aunque estén en distintos discos.
+- [Word] ¿Qué atajo inserta un salto de columna? → Ctrl + Mayús + Intro. Ctrl + Mayús + Intro salta a la siguiente columna; Ctrl + Intro, a la página siguiente.
+- [Word] En Word en español, ¿qué hace Ctrl + I? → Abre «Ir a». En español, Ctrl + I abre Ir a (por ejemplo, ir a una página). La cursiva es Ctrl + K.
+- [Word] ¿Qué hace Mayús + Intro en Word? → Salto de línea manual dentro del mismo párrafo. Mayús + Intro baja de línea sin empezar un párrafo nuevo.
+- [Word] ¿Qué hace Ctrl + Barra espaciadora sobre un texto seleccionado? → Quita el formato de carácter y lo deja como el estilo del párrafo. Ctrl + Barra espaciadora quita negritas, cursivas y demás formato de carácter.
+- [Word] ¿Qué es la sangría francesa? → La primera línea empieza más a la izquierda que el resto del párrafo. En la sangría francesa la primera línea queda fuera y el resto entra hacia dentro.
+- [Word] ¿Qué es la viuda en un párrafo? → La última línea de un párrafo que queda sola arriba de la página siguiente. Control de líneas viudas y huérfanas evita que quede una línea suelta al principio o al final de una página.
+- [Word] ¿Para qué sirve insertar una referencia cruzada? → Para citar otra parte del documento (página, figura, título) y que se actualice sola. La referencia cruzada apunta, por ejemplo, a «ver página 12» y se actualiza si cambia.
+- [Word] ¿Qué hace Revisar > Comparar? → Muestra las diferencias entre dos versiones de un documento. Comparar crea un documento con los cambios entre dos versiones.
+- [Word] ¿Qué es un marcador en Word? → Un nombre que se pone a un lugar del documento para ir a él o enlazarlo. El marcador señala un punto concreto para saltar a él o crear un hipervínculo interno.
+- [Word] ¿Qué tecla actualiza un campo, como la fecha o la tabla de contenido? → F9. F9 actualiza los campos seleccionados.
+- [Word] ¿Qué es una macro? → Una serie de acciones grabadas que se repiten con un clic. La macro graba pasos y los repite. Se guarda en documentos .docm.
+- [Word] ¿Qué permite Proteger documento > Restringir edición? → Limitar qué cambios pueden hacer otros. Restringir edición permite, por ejemplo, solo rellenar formularios o solo comentar.
+- [Word] ¿Qué es la vista Esquema? → Una vista que muestra la estructura por niveles de títulos. En vista Esquema reorganizas el documento moviendo títulos con su contenido.
+- [Word] En una tabla de Word, ¿qué hace la tecla Tab en la última celda? → Crea una fila nueva. Tab en la última celda añade otra fila al final.
+- [Word] ¿Qué hace Combinar celdas en una tabla? → Une varias celdas en una sola. Combinar convierte varias celdas en una. Dividir hace lo contrario.
+- [Excel] ¿Para qué sirve BUSCARV? → Para buscar un valor en la primera columna de una tabla y devolver un dato de su fila. =BUSCARV(valor;tabla;columna;FALSO) busca en la primera columna y devuelve el dato de la columna indicada.
+- [Excel] En BUSCARV, ¿qué significa poner FALSO en el último argumento? → Coincidencia exacta. FALSO pide coincidencia exacta. VERDADERO o vacío, aproximada (con la tabla ordenada).
+- [Excel] ¿Qué ventaja tiene BUSCARX frente a BUSCARV? → Puede buscar en cualquier columna y devolver a izquierda o derecha. BUSCARX no obliga a que la columna de búsqueda sea la primera y tiene coincidencia exacta por defecto.
+- [Excel] ¿Qué hace SI.ERROR? → Devuelve otro valor si la fórmula da error. =SI.ERROR(fórmula;"No encontrado") muestra ese texto en lugar del error.
+- [Excel] ¿Qué hace la función Y dentro de un SI? → Exige que se cumplan todas las condiciones. =Y(A1>0;B1>0) es VERDADERO solo si se cumplen las dos. O basta con una.
+- [Excel] ¿Qué hace CONTAR.SI.CONJUNTO? → Cuenta las celdas que cumplen varias condiciones a la vez. Permite varias parejas de rango y criterio.
+- [Excel] ¿Qué hace SUMAR.SI.CONJUNTO? → Suma valores que cumplen varias condiciones. Primero va el rango a sumar y después parejas de rango y criterio.
+- [Excel] ¿Qué devuelve =EXTRAE("Madrid";2;3)? → adr. EXTRAE(texto;posición;número): desde la letra 2, tres letras: «adr».
+- [Excel] ¿Qué devuelve =IZQUIERDA("Valencia";3)? → Val. IZQUIERDA toma los primeros caracteres: «Val».
+- [Excel] ¿Qué hace =RESIDUO(10;3)? → Devuelve 1, el resto de dividir 10 entre 3. RESIDUO da el resto de la división: 10 entre 3 es 3 y sobra 1.
+- [Excel] ¿Qué hace =ENTERO(7,8)? → Devuelve 7. ENTERO redondea hacia abajo hasta el entero: 7.
+- [Excel] ¿Qué devuelve =DIASEM(fecha)? → Un número que indica el día de la semana. DIASEM devuelve un número: por defecto 1 es domingo y 7 sábado.
+- [Excel] ¿Qué hace la función FILTRAR? → Devuelve las filas de un rango que cumplen una condición, en celdas que se rellenan solas. FILTRAR es una función de matriz dinámica: el resultado se desborda a las celdas de al lado.
+- [Excel] ¿Qué significa el error #¡DESBORDAMIENTO!? → Que una fórmula de matriz dinámica no tiene sitio libre para mostrar sus resultados. Sale cuando las celdas donde debe desbordarse el resultado no están vacías.
+- [Excel] ¿Qué hace la función UNICOS? → Devuelve la lista sin valores repetidos. UNICOS saca los valores distintos de un rango.
+- [Excel] ¿Para qué sirve una tabla dinámica? → Para resumir y analizar muchos datos arrastrando campos. La tabla dinámica agrupa y resume datos (sumas, cuentas) sin escribir fórmulas.
+- [Excel] ¿Qué hace Datos > Validación de datos? → Limita lo que se puede escribir en una celda, por ejemplo una lista desplegable. Con validación de datos creas listas desplegables o impides valores fuera de rango.
+- [Excel] ¿Qué es una referencia circular? → Una fórmula que se refiere, directa o indirectamente, a su propia celda. Excel avisa porque la fórmula depende de sí misma y no puede calcularse bien.
+- [Excel] ¿Cómo se escribe una referencia a la celda A1 de la hoja Ventas? → Ventas!A1. Se pone el nombre de la hoja, signo de exclamación y la celda: Ventas!A1.
+- [Excel] ¿Qué hace Proteger hoja? → Impide cambiar las celdas bloqueadas de esa hoja. Por defecto todas las celdas están bloqueadas; al proteger la hoja ya no se pueden cambiar, salvo las que desbloquees.
+- [Excel] ¿Qué hace Quitar duplicados? → Borra las filas repetidas según las columnas elegidas. Datos > Quitar duplicados elimina las filas repetidas.
+- [Excel] ¿Qué tipo de gráfico es mejor para ver la evolución de un dato a lo largo del tiempo? → De líneas. El gráfico de líneas muestra bien cómo cambia algo con el tiempo.
+- [Excel] ¿Qué es un minigráfico? → Un gráfico pequeñito dentro de una celda. Los minigráficos (líneas, columnas) caben en una celda y resumen una fila.
+- [Excel] ¿Cuántas filas tiene una hoja de Excel en Microsoft 365? → 1.048.576. 1.048.576 filas y 16.384 columnas; la última columna es XFD.
+- [Excel] ¿Cuál es la última columna de una hoja de Excel? → XFD. La última es XFD (16.384 columnas). IV era la última en Excel 2003.
+- [Excel] ¿Qué hace el Relleno rápido de Excel? → Completa una columna siguiendo el patrón de los ejemplos que escribes. Relleno rápido detecta el patrón (por ejemplo, separar nombre y apellido) y completa el resto. Se activa desde la ficha Datos.
+- [Outlook] ¿Se puede recuperar (retirar) un correo ya enviado en Outlook? → Solo en algunos casos, sobre todo dentro de la misma organización de Exchange y si no se ha leído. Retirar el mensaje funciona dentro de la misma organización y no está garantizado.
+- [Outlook] ¿Qué es el modo de trabajo sin conexión en Outlook? → Trabajar con los correos guardados sin enviar ni recibir. Sin conexión ves y escribes correos; se envían cuando vuelves a conectarte.
+- [Outlook] ¿Qué hace Programar entrega (retrasar la entrega) en un correo? → Lo envía en la fecha y hora que elijas. El correo espera en la Bandeja de salida hasta la hora indicada.
+- [Outlook] ¿Qué es una lista de distribución o grupo de contactos? → Un nombre que agrupa varias direcciones para escribir a todas a la vez. Escribes al grupo y el correo llega a todos sus miembros.
+- [Outlook] ¿Qué es el Calendario compartido? → Un calendario que otras personas pueden ver o editar según permisos. Puedes dar permiso para ver tu disponibilidad o todos los detalles.
+- [Outlook] ¿Qué hace la opción Limpiar conversación? → Borra los mensajes repetidos dentro de una conversación. Limpiar elimina mensajes que ya están citados en otros de la misma conversación.
+- [OneDrive] ¿Cuánto tiempo guarda normalmente la Papelera de OneDrive (cuenta personal) lo que borras? → 30 días. En cuentas personales, la Papelera de OneDrive guarda lo borrado unos 30 días.
+- [OneDrive] ¿Qué hace la Copia de seguridad de carpetas de OneDrive? → Sincroniza Escritorio, Documentos e Imágenes con la nube. OneDrive puede proteger las carpetas Escritorio, Documentos e Imágenes guardándolas en la nube.
+- [OneDrive] ¿Qué permite la coautoría en documentos guardados en OneDrive? → Que varias personas editen el mismo documento a la vez. Varias personas pueden escribir a la vez en el mismo documento de Word, Excel o PowerPoint.
+- [OneDrive] ¿Qué opción de enlace de OneDrive permite que lo abra cualquiera que lo reciba, sin iniciar sesión? → Cualquier persona con el vínculo. «Cualquier persona con el vínculo» no pide identificarse; úsalo con cuidado.
+- [Teams] ¿Qué es un canal compartido en Teams? → Un canal al que se puede invitar a personas de fuera del equipo, incluso de otra organización. Los canales compartidos permiten colaborar con personas ajenas al equipo sin añadirlas a todo el equipo.
+- [Teams] En Teams, ¿qué diferencia hay entre un chat y una publicación en un canal? → El chat es entre personas concretas; la publicación la ve todo el canal. Los chats son privados entre quienes participan. Las publicaciones del canal las ven sus miembros.
+- [Teams] ¿Qué es un seminario web (webinar) en Teams? → Una reunión con inscripción para un público grande. El seminario web permite registro de asistentes y presentación a mucha gente.
+- [Teams] ¿Qué hace la transcripción de una reunión de Teams? → Escribe lo que se dice, con quién lo dijo. La transcripción deja por escrito lo hablado, identificando a cada persona.
+- [Teams] ¿Qué son las salas para grupos pequeños en una reunión de Teams? → Subgrupos en los que el organizador reparte a los asistentes. El organizador divide a los asistentes en salas y luego los reúne otra vez.
+- [Internet] ¿Qué es una VPN? → Una conexión cifrada que hace que tu tráfico pase por otro servidor. La VPN cifra la conexión, por ejemplo para trabajar desde casa con la red de la oficina.
+- [Internet] ¿Qué es el malware? → Cualquier programa malicioso: virus, troyanos, ransomware…. Malware es el nombre general de los programas dañinos.
+- [Internet] ¿Qué hace el ransomware? → Cifra tus archivos y pide un rescate. El ransomware secuestra tus archivos. Las copias de seguridad son la mejor defensa.
+- [Internet] ¿Qué es la caché del navegador? → Copias guardadas de páginas para cargarlas más rápido. La caché guarda imágenes y partes de páginas para que carguen antes.
+- [Access] En Access, ¿cuántos caracteres admite como máximo un campo de Texto corto? → 255. Texto corto admite hasta 255 caracteres. Para más, se usa Texto largo.
+- [Access] ¿Qué es una relación uno a varios? → Un registro de una tabla se relaciona con muchos de otra. Por ejemplo, un cliente (uno) puede tener muchos pedidos (varios).
+- [Access] ¿Qué asegura la integridad referencial? → Que no haya registros relacionados que apunten a algo que no existe. Impide, por ejemplo, un pedido de un cliente que no existe.
+- [Access] ¿Qué tipo de consulta cambia datos de muchos registros a la vez? → Consulta de actualización. La consulta de actualización modifica campos en todos los registros que cumplen el criterio.
+- [Access] ¿Qué tipo de consulta añade registros a una tabla que ya existe? → Consulta de datos anexados. La consulta de datos anexados copia registros a otra tabla existente.
+- [Access] ¿En qué vista se cambian los tipos de datos de los campos de una tabla? → Vista Diseño. En Vista Diseño se definen campos, tipos de datos y clave principal.
+- [Access] ¿Qué tipo de dato usarías en Access para guardar importes en euros? → Moneda. El tipo Moneda evita errores de redondeo en cálculos con dinero.
+- [Access] En una consulta de Access, ¿para qué sirve la fila Criterios? → Para poner las condiciones que deben cumplir los registros. Por ejemplo, en el campo Ciudad escribes "Valencia" para ver solo esos registros.
+- [IA] ¿Cómo se llama la norma europea que regula la inteligencia artificial? → Reglamento de Inteligencia Artificial (Reglamento (UE) 2024/1689). El Reglamento (UE) 2024/1689 es la ley europea de IA. El RGPD trata de datos personales.
+- [IA] ¿Qué es la inteligencia artificial generativa? → La que crea contenido nuevo: textos, imágenes o audio. La IA generativa produce contenido a partir de lo que le pides.
+- [IA] ¿Qué conviene hacer siempre con un texto creado por una IA antes de usarlo en el trabajo? → Revisarlo y comprobar los datos. La IA puede equivocarse o inventar. Hay que revisar y comprobar antes de usarlo.
+- [IA] ¿Qué datos no deberías escribir en una IA pública? → Datos personales o confidenciales. No metas datos personales ni confidenciales en herramientas que no estén autorizadas.
+- [Word] ¿Qué hace Ctrl + Mayús + C y luego Ctrl + Mayús + V en Word? → Copia y pega solo el formato. Es el atajo de Copiar formato: primero copias el aspecto y luego lo aplicas.
+- [Excel] ¿Qué hace el atajo Ctrl + Z en Excel tras borrar una hoja? → No recupera la hoja: eliminar una hoja no se puede deshacer. Eliminar una hoja no se puede deshacer con Ctrl + Z. Por eso Excel avisa antes.
+- [Windows 11] ¿Qué ocurre si pulsas Windows + L y otra persona inicia sesión con su usuario? → Tus programas siguen abiertos en tu sesión. Bloquear no cierra nada: al volver a tu usuario, todo sigue como lo dejaste.
