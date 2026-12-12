@@ -6,15 +6,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Comprobar secretos
+      - name: Comprobar secretos y sacar el número de cuenta
+        id: cuenta
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          AK: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          test -n "${{ secrets.CLOUDFLARE_API_TOKEN }}" || { echo "Falta CLOUDFLARE_API_TOKEN"; exit 1; }
-          test -n "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}" || { echo "Falta CLOUDFLARE_ACCOUNT_ID"; exit 1; }
-          test -n "${{ secrets.ANTHROPIC_API_KEY }}" || { echo "Falta ANTHROPIC_API_KEY"; exit 1; }
+          test -n "$CF_TOKEN" || { echo "Falta CLOUDFLARE_API_TOKEN"; exit 1; }
+          test -n "$AK" || { echo "Falta ANTHROPIC_API_KEY"; exit 1; }
+          if [ -z "$CF_ID" ]; then
+            CF_ID=$(curl -s -H "Authorization: Bearer $CF_TOKEN" https://api.cloudflare.com/client/v4/accounts | python3 -c "import sys,json;r=json.load(sys.stdin)['result'];print(r[0]['id'] if r else '')")
+          fi
+          test -n "$CF_ID" || { echo "No se pudo sacar el número de cuenta"; exit 1; }
+          echo "::add-mask::$CF_ID"
+          echo "id=$CF_ID" >> "$GITHUB_OUTPUT"
       - uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          accountId: ${{ steps.cuenta.outputs.id }}
           workingDirectory: preparador
           command: deploy
           secrets: |
