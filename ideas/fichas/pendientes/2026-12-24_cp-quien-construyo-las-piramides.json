@@ -1,0 +1,3070 @@
+{
+ "id": "2026-12-24_cp-quien-construyo-las-piramides",
+ "canal": "Ciencia y Porqués",
+ "formato": "largo",
+ "subir_desde": "2026-12-24",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "inspirado_en": "Tema: «Grok AI Finally Reveals Who Built The Pyramids…» y «…How Ancient Egyptians Cut Solid Granite» (vídeos en inglés con outlier alto). Solo el tema. Guion propio en español escrito desde cero, con datos arqueológicos comprobados; nada traducido.",
+ "titulo": "¿Quién construyó de verdad las pirámides de Egipto? Los obreros, el diario de Merer y las rampas",
+ "miniatura_texto": "¿Quién hizo las pirámides?",
+ "descripcion": "Quién construyó de verdad las pirámides de Giza y cómo lo hizo: de las mastabas y la pirámide escalonada de Djoser a los intentos de Snefru y la Gran Pirámide de Keops. Veremos las tumbas y el poblado de los trabajadores, sus panaderías, el diario de Merer (los papiros escritos más antiguos que se conocen), el granito de Asuán, la arena mojada, las rampas de Hatnub, el interior de la pirámide, la barca de Keops, la Esfinge y los descubrimientos con muones.\n\nUn documental tranquilo, con datos comprobados, sobre la obra más famosa del antiguo Egipto.\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués: documentales nuevos los martes y jueves.",
+ "tags": [
+  "pirámides de Egipto",
+  "Gran Pirámide",
+  "Keops",
+  "Giza",
+  "quién construyó las pirámides",
+  "diario de Merer",
+  "Esfinge",
+  "antiguo Egipto",
+  "documental de historia",
+  "documental en español"
+ ],
+ "estilo": "documental",
+ "gancho": [
+  {
+   "texto": "La Gran Pirámide fue el edificio más alto del mundo durante casi cuatro mil años.",
+   "imagen": [
+    "Great Pyramid of Giza",
+    "Pyramid of Khufu",
+    "Giza pyramids"
+   ]
+  },
+  {
+   "texto": "Cleopatra vivió más cerca de nuestra época que de cuando se construyó.",
+   "imagen": [
+    "Cleopatra VII coin",
+    "Cleopatra bust Berlin",
+    "Cleopatra coin"
+   ]
+  },
+  {
+   "texto": "Durante siglos se dijo que la levantaron esclavos, gigantes o incluso extraterrestres.",
+   "imagen": [
+    "Giza pyramids engraving",
+    "Description de l'Egypte Giza",
+    "Giza pyramids"
+   ]
+  },
+  {
+   "texto": "Pero en el desierto han aparecido las casas, las tumbas y hasta el diario de los que la hicieron.",
+   "imagen": [
+    "Diary of Merer",
+    "Wadi al-Jarf papyrus",
+    "Merer papyrus"
+   ]
+  },
+  {
+   "texto": "¿Quién construyó de verdad las pirámides? Vamos a descubrirlo.",
+   "imagen": [
+    "Giza pyramids sunset",
+    "Giza pyramids desert",
+    "Giza pyramids"
+   ]
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "Giza",
+   "frases": [
+    {
+     "texto": "A las afueras de El Cairo, donde termina la ciudad y empieza el desierto, se alza una meseta de roca.",
+     "imagen": [
+      "Giza plateau Cairo",
+      "Giza plateau",
+      "Giza pyramids Cairo"
+     ]
+    },
+    {
+     "texto": "Allí están las tres pirámides más famosas del mundo.",
+     "imagen": [
+      "Giza pyramid complex",
+      "Giza pyramids",
+      "Pyramids of Giza"
+     ]
+    },
+    {
+     "texto": "Delante de ellas, una gran esfinge con cuerpo de león y cabeza humana vigila el horizonte.",
+     "imagen": [
+      "Great Sphinx of Giza",
+      "Sphinx Giza",
+      "Giza Sphinx"
+     ]
+    },
+    {
+     "texto": "Es la meseta de Giza, y lleva más de cuatro mil quinientos años en pie.",
+     "imagen": [
+      "Giza pyramids aerial",
+      "Giza plateau",
+      "Giza pyramid complex"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las tres pirámides",
+   "frases": [
+    {
+     "texto": "La más grande es la de Keops, también llamada la Gran Pirámide.",
+     "imagen": [
+      "Great Pyramid north face",
+      "Pyramid of Khufu",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "A su lado está la de Kefrén, su hijo, que parece más alta porque está sobre un terreno más elevado.",
+     "imagen": [
+      "Pyramid of Khafre",
+      "Khafre pyramid",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "La tercera, mucho más pequeña, es la de Micerino.",
+     "imagen": [
+      "Pyramid of Menkaure",
+      "Menkaure pyramid",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Alrededor hay pirámides menores, templos y cientos de tumbas.",
+     "imagen": [
+      "Queens pyramids Giza",
+      "Giza mastaba",
+      "Giza necropolis"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las preguntas",
+   "frases": [
+    {
+     "texto": "Durante siglos, viajeros de todo el mundo se han hecho las mismas preguntas ante ellas.",
+     "imagen": [
+      "David Roberts pyramids Giza",
+      "Description de l'Egypte pyramids",
+      "Giza pyramids engraving"
+     ]
+    },
+    {
+     "texto": "¿Quién las construyó? ¿Cómo subieron bloques tan pesados?",
+     "imagen": [
+      "Great Pyramid blocks",
+      "Khufu pyramid stones",
+      "Great Pyramid Giza"
+     ]
+    },
+    {
+     "texto": "¿Cuánta gente hizo falta, y cuánto tiempo tardaron?",
+     "imagen": [
+      "Rekhmire tomb workers",
+      "Rekhmire brick makers",
+      "Egyptian tomb painting"
+     ]
+    },
+    {
+     "texto": "Hoy la arqueología tiene respuestas muy concretas, y vamos a verlas paso a paso.",
+     "imagen": [
+      "Giza excavation",
+      "workers village Giza",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las cifras",
+   "frases": [
+    {
+     "texto": "La Gran Pirámide medía unos ciento cuarenta y seis metros de altura cuando se terminó.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Khufu pyramid",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Hoy mide unos ciento treinta y ocho, porque perdió la punta y el revestimiento.",
+     "imagen": [
+      "Great Pyramid casing stones",
+      "Khufu pyramid casing",
+      "Great Pyramid Giza"
+     ]
+    },
+    {
+     "texto": "Cada lado de la base mide unos doscientos treinta metros.",
+     "imagen": [
+      "Great Pyramid base",
+      "Khufu pyramid base",
+      "Great Pyramid Giza"
+     ]
+    },
+    {
+     "texto": "Se calcula que tiene más de dos millones de bloques de piedra.",
+     "imagen": [
+      "Great Pyramid stones",
+      "Khufu pyramid blocks",
+      "Great Pyramid Giza"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La más alta",
+   "frases": [
+    {
+     "texto": "Durante casi cuatro mil años fue el edificio más alto construido por el ser humano.",
+     "imagen": [
+      "Great Pyramid Giza sunset",
+      "Great Pyramid of Giza",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "No la superó ninguna torre ni ningún templo hasta la Edad Media.",
+     "imagen": [
+      "Giza pyramids aerial",
+      "Giza pyramid complex",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Fue la torre de la catedral de Lincoln, en Inglaterra, ya en el siglo catorce.",
+     "imagen": [
+      "Lincoln Cathedral tower",
+      "Lincoln Cathedral",
+      "Lincoln Cathedral west front"
+     ]
+    },
+    {
+     "texto": "Es la única de las siete maravillas del mundo antiguo que sigue en pie.",
+     "imagen": [
+      "Heemskerck Pyramids Egypt",
+      "Seven Wonders World",
+      "Great Pyramid of Giza"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cleopatra y la pirámide",
+   "frases": [
+    {
+     "texto": "Para hacernos una idea de lo antigua que es, pensemos en Cleopatra.",
+     "imagen": [
+      "Cleopatra bust Berlin",
+      "Cleopatra VII bust",
+      "Cleopatra coin"
+     ]
+    },
+    {
+     "texto": "Cleopatra murió en el año treinta antes de Cristo.",
+     "imagen": [
+      "Cleopatra VII coin",
+      "Cleopatra coin",
+      "Cleopatra VII"
+     ]
+    },
+    {
+     "texto": "Para entonces, la Gran Pirámide ya tenía unos dos mil quinientos años.",
+     "imagen": [
+      "Great Pyramid Khufu",
+      "Pyramid of Khufu",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Así que Cleopatra vivió más cerca de la llegada del hombre a la Luna que de la construcción de la pirámide.",
+     "imagen": [
+      "Apollo 11 lunar module",
+      "Apollo 11 footprint",
+      "Apollo 11 Moon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El Imperio Antiguo",
+   "frases": [
+    {
+     "texto": "Las grandes pirámides pertenecen a una época llamada Imperio Antiguo.",
+     "imagen": [
+      "Menkaure triad",
+      "Menkaure Khamerernebty",
+      "Old Kingdom statue"
+     ]
+    },
+    {
+     "texto": "Egipto ya era un reino unido a lo largo del Nilo, gobernado por un faraón.",
+     "imagen": [
+      "Narmer Palette",
+      "Nile river Egypt",
+      "Nile Egypt"
+     ]
+    },
+    {
+     "texto": "El faraón era visto como un intermediario entre los dioses y las personas.",
+     "imagen": [
+      "Khafre statue",
+      "Khafre enthroned",
+      "pharaoh statue Egypt"
+     ]
+    },
+    {
+     "texto": "Y su tumba era un asunto de todo el país.",
+     "imagen": [
+      "Great Pyramid Giza",
+      "Pyramid of Khufu",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El Nilo",
+   "frases": [
+    {
+     "texto": "Nada de esto se entiende sin el Nilo.",
+     "imagen": [
+      "Nile felucca",
+      "Nile river Aswan",
+      "Nile river"
+     ]
+    },
+    {
+     "texto": "Cada verano, el río crecía e inundaba los campos durante semanas.",
+     "imagen": [
+      "Nile flood",
+      "Nile flood Giza",
+      "Nile inundation"
+     ]
+    },
+    {
+     "texto": "Al retirarse, dejaba un barro negro muy fértil donde se cultivaba trigo y cebada.",
+     "imagen": [
+      "Menna tomb harvest",
+      "Nile valley fields",
+      "Egyptian harvest painting"
+     ]
+    },
+    {
+     "texto": "Gracias a ese río, Egipto tenía comida de sobra para alimentar a miles de trabajadores.",
+     "imagen": [
+      "Sennedjem harvest",
+      "Nile valley farmland",
+      "Nile fields"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Antes de las pirámides",
+   "frases": [
+    {
+     "texto": "Antes de las pirámides, los reyes y nobles se enterraban en mastabas.",
+     "imagen": [
+      "mastaba Saqqara",
+      "Saqqara mastaba",
+      "mastaba Egypt"
+     ]
+    },
+    {
+     "texto": "Una mastaba es una tumba con forma de banco alargado, hecha de adobe o de piedra.",
+     "imagen": [
+      "mastaba Giza",
+      "mastaba tomb Egypt",
+      "mastaba Saqqara"
+     ]
+    },
+    {
+     "texto": "Debajo, excavada en la roca, estaba la cámara con el difunto.",
+     "imagen": [
+      "mastaba burial chamber",
+      "burial chamber Saqqara",
+      "mastaba Saqqara"
+     ]
+    },
+    {
+     "texto": "Arriba, una capilla donde la familia dejaba ofrendas.",
+     "imagen": [
+      "mastaba offering chapel",
+      "false door Saqqara",
+      "offering table Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La primera pirámide",
+   "frases": [
+    {
+     "texto": "Hacia el año dos mil seiscientos sesenta antes de Cristo, todo cambió.",
+     "imagen": [
+      "Pyramid of Djoser",
+      "Djoser pyramid",
+      "Saqqara pyramid"
+     ]
+    },
+    {
+     "texto": "El faraón Djoser encargó una tumba nueva en Saqqara, cerca de Menfis.",
+     "imagen": [
+      "Djoser statue",
+      "Djoser statue Cairo",
+      "Djoser Saqqara"
+     ]
+    },
+    {
+     "texto": "Su arquitecto, Imhotep, apiló seis mastabas de piedra, cada una más pequeña que la anterior.",
+     "imagen": [
+      "Djoser step pyramid",
+      "Pyramid of Djoser",
+      "Saqqara step pyramid"
+     ]
+    },
+    {
+     "texto": "Así nació la pirámide escalonada, el primer gran edificio de piedra tallada de la historia.",
+     "imagen": [
+      "Saqqara step pyramid",
+      "Pyramid of Djoser",
+      "Djoser pyramid"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Imhotep",
+   "frases": [
+    {
+     "texto": "Imhotep fue uno de los personajes más admirados del antiguo Egipto.",
+     "imagen": [
+      "Imhotep statue",
+      "Imhotep statuette",
+      "Imhotep"
+     ]
+    },
+    {
+     "texto": "Además de arquitecto, fue un alto funcionario del faraón.",
+     "imagen": [
+      "Imhotep statuette Louvre",
+      "Imhotep bronze",
+      "Imhotep"
+     ]
+    },
+    {
+     "texto": "Siglos después de su muerte, los egipcios llegaron a venerarlo como un dios de la sabiduría.",
+     "imagen": [
+      "Imhotep bronze",
+      "Imhotep statue",
+      "Imhotep"
+     ]
+    },
+    {
+     "texto": "Su nombre aparece grabado en la base de una estatua de Djoser.",
+     "imagen": [
+      "Imhotep inscription Djoser",
+      "Djoser statue base",
+      "Djoser statue"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Aprender a base de errores",
+   "frases": [
+    {
+     "texto": "Pasar de una pirámide escalonada a una lisa no fue fácil.",
+     "imagen": [
+      "Pyramid of Djoser",
+      "Djoser pyramid",
+      "Saqqara pyramid"
+     ]
+    },
+    {
+     "texto": "El faraón Snefru, padre de Keops, construyó al menos tres pirámides.",
+     "imagen": [
+      "Sneferu statue",
+      "Snefru statue",
+      "Sneferu"
+     ]
+    },
+    {
+     "texto": "La de Meidum se derrumbó en parte, y hoy parece una torre rodeada de escombros.",
+     "imagen": [
+      "Meidum pyramid",
+      "Pyramid of Meidum",
+      "Meidum"
+     ]
+    },
+    {
+     "texto": "Con cada intento, los constructores aprendían algo nuevo.",
+     "imagen": [
+      "Dahshur pyramids",
+      "Dahshur pyramid",
+      "Red Pyramid Dahshur"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La pirámide acodada",
+   "frases": [
+    {
+     "texto": "En Dahshur, Snefru levantó una pirámide muy rara, con dos inclinaciones distintas.",
+     "imagen": [
+      "Bent Pyramid Dahshur",
+      "Bent Pyramid",
+      "Dahshur pyramid"
+     ]
+    },
+    {
+     "texto": "Empieza muy empinada y, a media altura, cambia a una pendiente más suave.",
+     "imagen": [
+      "Bent Pyramid",
+      "Bent Pyramid Dahshur",
+      "Dahshur pyramid"
+     ]
+    },
+    {
+     "texto": "Probablemente vieron grietas y cambiaron el ángulo para no cargar tanto peso.",
+     "imagen": [
+      "Bent Pyramid casing",
+      "Bent Pyramid",
+      "Dahshur pyramid"
+     ]
+    },
+    {
+     "texto": "Por eso hoy se la conoce como la pirámide acodada.",
+     "imagen": [
+      "Bent Pyramid Sneferu",
+      "Bent Pyramid",
+      "Dahshur"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La pirámide roja",
+   "frases": [
+    {
+     "texto": "Muy cerca, Snefru construyó otra con la pendiente suave desde el principio.",
+     "imagen": [
+      "Red Pyramid",
+      "Red Pyramid Dahshur",
+      "Dahshur pyramid"
+     ]
+    },
+    {
+     "texto": "Es la pirámide roja, llamada así por el color rojizo de su piedra.",
+     "imagen": [
+      "Red Pyramid Dahshur",
+      "Red Pyramid",
+      "Dahshur pyramid"
+     ]
+    },
+    {
+     "texto": "Es la primera pirámide lisa que se terminó con éxito.",
+     "imagen": [
+      "Red Pyramid Sneferu",
+      "Red Pyramid",
+      "Dahshur pyramid"
+     ]
+    },
+    {
+     "texto": "Con esa experiencia, su hijo Keops estaba listo para algo aún más grande.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Pyramid of Khufu",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Keops",
+   "frases": [
+    {
+     "texto": "Keops reinó hacia el año dos mil quinientos ochenta antes de Cristo.",
+     "imagen": [
+      "Khufu cartouche",
+      "Khufu statuette",
+      "Khufu"
+     ]
+    },
+    {
+     "texto": "Curiosamente, de él solo conocemos una estatua completa, y mide unos siete centímetros.",
+     "imagen": [
+      "Khufu statuette",
+      "Khufu ivory statuette",
+      "Khufu"
+     ]
+    },
+    {
+     "texto": "Es una figurita de marfil que se encontró en Abidos.",
+     "imagen": [
+      "Khufu ivory statuette",
+      "Khufu statuette",
+      "Khufu"
+     ]
+    },
+    {
+     "texto": "El faraón de la pirámide más grande nos ha llegado en la estatua más pequeña.",
+     "imagen": [
+      "Khufu statuette Cairo",
+      "Khufu statuette",
+      "Khufu"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La teoría de los esclavos",
+   "frases": [
+    {
+     "texto": "Durante mucho tiempo se pensó que las pirámides las construyeron esclavos.",
+     "imagen": [
+      "Description de l'Egypte pyramids",
+      "Giza pyramids engraving",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Esa idea viene en parte del historiador griego Heródoto.",
+     "imagen": [
+      "Herodotus bust",
+      "Herodotus",
+      "Herodotus statue"
+     ]
+    },
+    {
+     "texto": "Visitó Egipto hacia el año cuatrocientos cincuenta antes de Cristo, unos dos mil años después de la obra.",
+     "imagen": [
+      "Herodotus statue Vienna",
+      "Herodotus statue",
+      "Herodotus"
+     ]
+    },
+    {
+     "texto": "Escribió que cien mil hombres trabajaron por turnos de tres meses.",
+     "imagen": [
+      "Djehutihotep colossus",
+      "Djehutihotep",
+      "colossus transport Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El cine",
+   "frases": [
+    {
+     "texto": "Más tarde, las películas popularizaron la imagen de miles de esclavos arrastrando bloques a latigazos.",
+     "imagen": [
+      "Poynter Israel in Egypt",
+      "Israel in Egypt painting",
+      "Edward Poynter Egypt"
+     ]
+    },
+    {
+     "texto": "Pero las excavaciones de las últimas décadas cuentan una historia diferente.",
+     "imagen": [
+      "Giza excavation",
+      "workers village Giza",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Para entenderla, hay que mirar no a las pirámides, sino a lo que hay a su alrededor.",
+     "imagen": [
+      "Giza necropolis",
+      "Giza plateau",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Porque los constructores dejaron sus casas y sus tumbas muy cerca.",
+     "imagen": [
+      "workers village Giza",
+      "workers tombs Giza",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un caballo tropieza",
+   "frases": [
+    {
+     "texto": "En mil novecientos noventa, en el sur de la meseta de Giza, un caballo tropezó con un muro de adobe.",
+     "imagen": [
+      "mudbrick wall Giza",
+      "mud brick wall Egypt",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Bajo la arena apareció un cementerio con cientos de tumbas.",
+     "imagen": [
+      "workers tombs Giza",
+      "workers cemetery Giza",
+      "Giza necropolis"
+     ]
+    },
+    {
+     "texto": "No eran tumbas de reyes ni de nobles.",
+     "imagen": [
+      "Tombs pyramid builders Giza",
+      "workers tombs Giza",
+      "Giza necropolis"
+     ]
+    },
+    {
+     "texto": "Eran las tumbas de los trabajadores de las pirámides.",
+     "imagen": [
+      "workers cemetery Giza",
+      "workers tombs Giza",
+      "Giza necropolis"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las tumbas de los obreros",
+   "frases": [
+    {
+     "texto": "Las tumbas eran pequeñas, hechas de adobe y restos de piedra.",
+     "imagen": [
+      "mudbrick tomb Giza",
+      "workers tombs Giza",
+      "mudbrick tomb Egypt"
+     ]
+    },
+    {
+     "texto": "Algunas tenían forma de pequeñas pirámides o de cúpulas.",
+     "imagen": [
+      "workers tombs Giza",
+      "small pyramid tomb Giza",
+      "Giza necropolis"
+     ]
+    },
+    {
+     "texto": "Dentro había jarras de pan y cerveza para la otra vida.",
+     "imagen": [
+      "Egyptian beer jar",
+      "Egyptian pottery jar",
+      "Egyptian jar"
+     ]
+    },
+    {
+     "texto": "Y en las paredes, inscripciones con sus nombres y sus oficios.",
+     "imagen": [
+      "Egyptian tomb inscription",
+      "hieroglyphs tomb Giza",
+      "hieroglyphs"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Orgullosos de su trabajo",
+   "frases": [
+    {
+     "texto": "Las inscripciones hablan de capataces, canteros, artesanos y panaderos.",
+     "imagen": [
+      "Egyptian craftsmen relief",
+      "Rekhmire craftsmen",
+      "Egyptian relief workers"
+     ]
+    },
+    {
+     "texto": "Algunos se presentaban con títulos como «supervisor del lado de la pirámide».",
+     "imagen": [
+      "hieroglyphic inscription Giza",
+      "Giza hieroglyphs",
+      "hieroglyphs"
+     ]
+    },
+    {
+     "texto": "Ser enterrado a la sombra de la tumba del faraón era un honor.",
+     "imagen": [
+      "Great Pyramid shadow",
+      "Great Pyramid from south",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "No parece el cementerio de esclavos, sino de gente orgullosa de su obra.",
+     "imagen": [
+      "workers tombs Giza",
+      "workers cemetery Giza",
+      "Giza necropolis"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Heridas curadas",
+   "frases": [
+    {
+     "texto": "Los esqueletos también cuentan su historia.",
+     "imagen": [
+      "Giza cemetery excavation",
+      "Giza excavation",
+      "Giza necropolis"
+     ]
+    },
+    {
+     "texto": "Muchos tienen la espalda desgastada por levantar peso durante años.",
+     "imagen": [
+      "Meketre model",
+      "Egyptian servant statue",
+      "Egyptian tomb model"
+     ]
+    },
+    {
+     "texto": "Pero algunos muestran fracturas bien curadas, e incluso huesos que se recolocaron.",
+     "imagen": [
+      "Edwin Smith papyrus",
+      "Egyptian medical papyrus",
+      "Ebers papyrus"
+     ]
+    },
+    {
+     "texto": "Eso indica que los heridos recibían atención y cuidados.",
+     "imagen": [
+      "Ebers papyrus",
+      "Egyptian medical papyrus",
+      "Edwin Smith papyrus"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La ciudad perdida",
+   "frases": [
+    {
+     "texto": "Muy cerca del cementerio, los arqueólogos encontraron algo aún más grande.",
+     "imagen": [
+      "workers village Giza",
+      "Heit el-Ghurab",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Era un barrio entero donde vivían y comían los trabajadores.",
+     "imagen": [
+      "Heit el-Ghurab",
+      "workers village Giza",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Lo excavaron durante años equipos dirigidos por Mark Lehner y Zahi Hawass.",
+     "imagen": [
+      "Giza excavation",
+      "Giza archaeology",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Hoy se le conoce como Heit el Ghurab, que en árabe significa «el muro del cuervo».",
+     "imagen": [
+      "Wall of the Crow Giza",
+      "Wall of the Crow",
+      "Heit el-Ghurab"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las galerías",
+   "frases": [
+    {
+     "texto": "En ese barrio había largas galerías, como barracones, donde dormían grupos de trabajadores.",
+     "imagen": [
+      "workers village Giza",
+      "Heit el-Ghurab",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Había también casas más grandes, quizá para los jefes.",
+     "imagen": [
+      "Heit el-Ghurab",
+      "workers village Giza",
+      "Giza ruins"
+     ]
+    },
+    {
+     "texto": "Y almacenes, talleres y un gran muro de piedra que separaba la zona de la meseta.",
+     "imagen": [
+      "Wall of the Crow",
+      "Wall of the Crow Giza",
+      "Giza wall"
+     ]
+    },
+    {
+     "texto": "Era una pequeña ciudad organizada para construir pirámides.",
+     "imagen": [
+      "Giza plateau aerial",
+      "workers village Giza",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las panaderías",
+   "frases": [
+    {
+     "texto": "Una de las sorpresas fueron las panaderías.",
+     "imagen": [
+      "Egyptian bakery model",
+      "Egyptian bread mould",
+      "Egyptian bread"
+     ]
+    },
+    {
+     "texto": "Aparecieron hornos, moldes de cerámica para el pan y grandes cubas para la masa.",
+     "imagen": [
+      "Egyptian bread mould",
+      "bread mould Egypt",
+      "Egyptian bread"
+     ]
+    },
+    {
+     "texto": "Allí se horneaba pan para miles de personas cada día.",
+     "imagen": [
+      "Egyptian bread",
+      "Egyptian bakery model",
+      "bread Egypt"
+     ]
+    },
+    {
+     "texto": "El pan y la cerveza eran la base de la comida en el antiguo Egipto.",
+     "imagen": [
+      "Egyptian brewing model",
+      "Egyptian beer model",
+      "Egyptian bread"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Mucha carne",
+   "frases": [
+    {
+     "texto": "También se encontraron miles de huesos de animales.",
+     "imagen": [
+      "Egyptian cattle relief",
+      "cattle Egypt tomb",
+      "Egyptian cattle"
+     ]
+    },
+    {
+     "texto": "Había vacas, ovejas y cabras, además de muchos restos de pescado.",
+     "imagen": [
+      "Nebamun cattle",
+      "Egyptian fish relief",
+      "Egyptian cattle"
+     ]
+    },
+    {
+     "texto": "Los cálculos indican que se comía carne en abundancia.",
+     "imagen": [
+      "Egyptian butchers relief",
+      "Egyptian butcher model",
+      "Egyptian offering table"
+     ]
+    },
+    {
+     "texto": "Los trabajadores estaban bien alimentados, porque un obrero hambriento no rinde.",
+     "imagen": [
+      "Egyptian offering table",
+      "Egyptian food offerings",
+      "Egyptian offerings"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Cuántos eran?",
+   "frases": [
+    {
+     "texto": "¿Cuánta gente trabajaba en la Gran Pirámide? No lo sabemos con exactitud.",
+     "imagen": [
+      "Great Pyramid Khufu",
+      "Great Pyramid of Giza",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Muchos arqueólogos calculan que había unas veinte mil personas a la vez, entre todos los oficios.",
+     "imagen": [
+      "Rekhmire tomb workers",
+      "Egyptian workers painting",
+      "Egyptian tomb painting"
+     ]
+    },
+    {
+     "texto": "Es mucho menos de lo que decía Heródoto.",
+     "imagen": [
+      "Herodotus bust",
+      "Herodotus",
+      "Herodotus statue"
+     ]
+    },
+    {
+     "texto": "Pero sigue siendo una cifra enorme para aquella época.",
+     "imagen": [
+      "Giza pyramids aerial",
+      "Giza pyramid complex",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un trabajo por turnos",
+   "frases": [
+    {
+     "texto": "Se cree que había un grupo fijo de especialistas que trabajaba todo el año.",
+     "imagen": [
+      "Egyptian craftsmen painting",
+      "Rekhmire craftsmen",
+      "Egyptian craftsmen"
+     ]
+    },
+    {
+     "texto": "Eran canteros, arquitectos, escribas y artesanos con mucha experiencia.",
+     "imagen": [
+      "Seated Scribe Louvre",
+      "Seated Scribe",
+      "Egyptian scribe statue"
+     ]
+    },
+    {
+     "texto": "A ellos se sumaban campesinos que venían por temporadas, en turnos.",
+     "imagen": [
+      "Egyptian farmers painting",
+      "Sennedjem tomb fields",
+      "Egyptian farmers"
+     ]
+    },
+    {
+     "texto": "Muchos llegarían durante la crecida del Nilo, cuando sus campos estaban bajo el agua.",
+     "imagen": [
+      "Nile flood",
+      "Nile inundation",
+      "Nile river"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Esclavos o no?",
+   "frases": [
+    {
+     "texto": "Entonces, ¿eran esclavos? La mayoría de los expertos cree que no, al menos en el sentido de las películas.",
+     "imagen": [
+      "Giza pyramids sunset",
+      "Giza pyramids",
+      "Great Pyramid Giza"
+     ]
+    },
+    {
+     "texto": "Eran trabajadores que recibían comida, alojamiento y cuidados.",
+     "imagen": [
+      "workers village Giza",
+      "Heit el-Ghurab",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Eso no quiere decir que pudieran negarse: en Egipto existía el trabajo obligatorio para el Estado.",
+     "imagen": [
+      "Djehutihotep colossus",
+      "Djehutihotep",
+      "Egyptian workers relief"
+     ]
+    },
+    {
+     "texto": "Era una especie de impuesto que se pagaba con trabajo.",
+     "imagen": [
+      "Meketre cattle count",
+      "Meketre model",
+      "Egyptian scribe statue"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los equipos",
+   "frases": [
+    {
+     "texto": "Los trabajadores se organizaban en equipos con nombre propio.",
+     "imagen": [
+      "Egyptian workers relief",
+      "Rekhmire workers",
+      "Egyptian tomb painting"
+     ]
+    },
+    {
+     "texto": "Cada equipo se dividía en grupos más pequeños, y cada grupo tenía su capataz.",
+     "imagen": [
+      "Sheikh el-Beled",
+      "Kaaper statue",
+      "Egyptian official statue"
+     ]
+    },
+    {
+     "texto": "Sabemos los nombres de algunos equipos gracias a pintadas que dejaron en las piedras.",
+     "imagen": [
+      "workers graffiti Giza",
+      "Great Pyramid graffiti",
+      "Khufu cartouche"
+     ]
+    },
+    {
+     "texto": "Uno de ellos se llamaba «Los amigos de Keops».",
+     "imagen": [
+      "Khufu cartouche",
+      "Khufu graffiti",
+      "Khufu name"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las pintadas escondidas",
+   "frases": [
+    {
+     "texto": "Encima de la cámara del rey, dentro de la pirámide, hay cinco pequeñas cámaras.",
+     "imagen": [
+      "relieving chambers Great Pyramid",
+      "King's Chamber Khufu",
+      "Great Pyramid chamber"
+     ]
+    },
+    {
+     "texto": "Sirven para repartir el peso de la piedra que tienen encima.",
+     "imagen": [
+      "Great Pyramid cross section",
+      "Great Pyramid section",
+      "King's Chamber Khufu"
+     ]
+    },
+    {
+     "texto": "En mil ochocientos treinta y siete se abrieron, y aparecieron pintadas en rojo de los obreros.",
+     "imagen": [
+      "Khufu cartouche relieving chamber",
+      "Khufu cartouche",
+      "Great Pyramid graffiti"
+     ]
+    },
+    {
+     "texto": "Entre ellas está el nombre de Keops, escrito dentro de un óvalo real.",
+     "imagen": [
+      "Khufu cartouche",
+      "Khufu cartouche Great Pyramid",
+      "Khufu name"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El diario de Merer",
+   "frases": [
+    {
+     "texto": "Pero el hallazgo más emocionante llegó en dos mil trece.",
+     "imagen": [
+      "Wadi al-Jarf papyrus",
+      "Wadi al-Jarf",
+      "Diary of Merer"
+     ]
+    },
+    {
+     "texto": "En Wadi el Jarf, a orillas del mar Rojo, un equipo dirigido por Pierre Tallet encontró unos papiros.",
+     "imagen": [
+      "Wadi al-Jarf",
+      "Wadi al-Jarf papyrus",
+      "Red Sea coast Egypt"
+     ]
+    },
+    {
+     "texto": "Son los papiros escritos más antiguos que se conocen.",
+     "imagen": [
+      "Diary of Merer",
+      "Merer papyrus",
+      "Wadi al-Jarf papyrus"
+     ]
+    },
+    {
+     "texto": "Y uno de ellos es el cuaderno de trabajo de un inspector llamado Merer.",
+     "imagen": [
+      "Merer papyrus",
+      "Diary of Merer",
+      "Wadi al-Jarf papyrus"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Wadi el Jarf",
+   "frases": [
+    {
+     "texto": "Wadi el Jarf fue un puerto en la época de Keops.",
+     "imagen": [
+      "Wadi al-Jarf harbour",
+      "Wadi al-Jarf",
+      "Red Sea coast Egypt"
+     ]
+    },
+    {
+     "texto": "Es el puerto más antiguo conocido en el mar Rojo.",
+     "imagen": [
+      "Red Sea coast Egypt",
+      "Gulf of Suez",
+      "Red Sea Egypt"
+     ]
+    },
+    {
+     "texto": "Desde allí partían barcos hacia el Sinaí en busca de cobre y turquesa.",
+     "imagen": [
+      "Serabit el-Khadim",
+      "Sinai turquoise",
+      "Sinai mountains"
+     ]
+    },
+    {
+     "texto": "Allí se guardaron los papiros, quizá al final de una expedición.",
+     "imagen": [
+      "Wadi al-Jarf papyrus",
+      "Diary of Merer",
+      "Merer papyrus"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que cuenta Merer",
+   "frases": [
+    {
+     "texto": "Merer dirigía un equipo de unos cuarenta hombres.",
+     "imagen": [
+      "Diary of Merer",
+      "Merer papyrus",
+      "Wadi al-Jarf papyrus"
+     ]
+    },
+    {
+     "texto": "En su diario apunta, día a día, lo que hacían durante varios meses.",
+     "imagen": [
+      "Merer papyrus",
+      "Diary of Merer",
+      "Wadi al-Jarf papyrus"
+     ]
+    },
+    {
+     "texto": "Iban en barco hasta las canteras de Tura, al otro lado del Nilo.",
+     "imagen": [
+      "Tura limestone quarry",
+      "Tura quarry",
+      "Tura limestone"
+     ]
+    },
+    {
+     "texto": "Cargaban bloques de caliza blanca y los llevaban río abajo hasta Giza.",
+     "imagen": [
+      "Egyptian boat model",
+      "Meketre boat model",
+      "Nile felucca"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Por el agua",
+   "frases": [
+    {
+     "texto": "El diario cuenta que los barcos llegaban hasta muy cerca de la pirámide por canales.",
+     "imagen": [
+      "Nile canal Giza",
+      "Giza pyramids Nile",
+      "Nile canal"
+     ]
+    },
+    {
+     "texto": "Durante la crecida, el agua del Nilo alcanzaba el borde de la meseta.",
+     "imagen": [
+      "Nile flood Giza",
+      "Giza pyramids flood",
+      "Nile flood"
+     ]
+    },
+    {
+     "texto": "Allí había un puerto con un gran estanque, desde donde se descargaban las piedras.",
+     "imagen": [
+      "Khufu harbour Giza",
+      "Giza pyramids Nile",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Así, el río hacía la mayor parte del trabajo pesado.",
+     "imagen": [
+      "Nile felucca",
+      "Nile boat",
+      "Nile river"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un hermano del rey",
+   "frases": [
+    {
+     "texto": "El diario también nombra al responsable de toda la obra en ese momento.",
+     "imagen": [
+      "Merer papyrus",
+      "Diary of Merer",
+      "Wadi al-Jarf papyrus"
+     ]
+    },
+    {
+     "texto": "Era Anjaf, medio hermano de Keops, un alto cargo del reino.",
+     "imagen": [
+      "Ankhhaf bust",
+      "Ankhhaf",
+      "Ankhhaf Boston"
+     ]
+    },
+    {
+     "texto": "De Anjaf se conserva un busto muy realista, uno de los retratos más bonitos del antiguo Egipto.",
+     "imagen": [
+      "Ankhhaf bust Boston",
+      "Ankhhaf bust",
+      "Ankhhaf"
+     ]
+    },
+    {
+     "texto": "Hoy está en el Museo de Bellas Artes de Boston.",
+     "imagen": [
+      "Museum of Fine Arts Boston",
+      "Ankhhaf bust",
+      "Boston Museum Fine Arts"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El año veintisiete",
+   "frases": [
+    {
+     "texto": "El diario de Merer se fecha hacia el año veintisiete del reinado de Keops.",
+     "imagen": [
+      "Diary of Merer",
+      "Merer papyrus",
+      "Wadi al-Jarf papyrus"
+     ]
+    },
+    {
+     "texto": "En ese momento, la pirámide estaba ya casi terminada.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Pyramid of Khufu",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Por eso Merer transportaba la caliza fina de Tura, la del revestimiento exterior.",
+     "imagen": [
+      "Great Pyramid casing stones",
+      "Tura limestone",
+      "Great Pyramid casing"
+     ]
+    },
+    {
+     "texto": "Era el toque final: una capa de piedra blanca y pulida.",
+     "imagen": [
+      "Khafre pyramid casing",
+      "Pyramid of Khafre summit",
+      "Pyramid of Khafre"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las piedras",
+   "frases": [
+    {
+     "texto": "La mayoría de los bloques del interior se sacaron de la misma meseta de Giza.",
+     "imagen": [
+      "Giza quarry",
+      "Giza plateau quarry",
+      "Great Pyramid blocks"
+     ]
+    },
+    {
+     "texto": "Allí se ven todavía las canteras, a pocos cientos de metros de las pirámides.",
+     "imagen": [
+      "Giza plateau quarry",
+      "Giza quarry",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "La piedra blanca del revestimiento venía de Tura, a unos quince kilómetros.",
+     "imagen": [
+      "Tura limestone",
+      "Tura quarry",
+      "Great Pyramid casing stones"
+     ]
+    },
+    {
+     "texto": "Y el granito rojo venía de Asuán, a unos ochocientos kilómetros al sur.",
+     "imagen": [
+      "Aswan granite quarry",
+      "Aswan quarry",
+      "Aswan granite"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El granito de Asuán",
+   "frases": [
+    {
+     "texto": "El granito es una piedra mucho más dura que la caliza.",
+     "imagen": [
+      "red granite Aswan",
+      "Aswan granite",
+      "granite Egypt"
+     ]
+    },
+    {
+     "texto": "Se usó en la cámara del rey, donde algunos bloques pesan decenas de toneladas.",
+     "imagen": [
+      "King's Chamber Khufu",
+      "King's Chamber Great Pyramid",
+      "Great Pyramid chamber"
+     ]
+    },
+    {
+     "texto": "Para llevarlo hasta Giza, lo bajaban en barcos por el Nilo.",
+     "imagen": [
+      "Nile felucca Aswan",
+      "Nile Aswan",
+      "Nile river"
+     ]
+    },
+    {
+     "texto": "Era un viaje largo, pero el río corría a favor.",
+     "imagen": [
+      "Nile river Aswan",
+      "Nile river",
+      "Nile Egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El obelisco inacabado",
+   "frases": [
+    {
+     "texto": "En Asuán hay una pista de cómo se trabajaba el granito.",
+     "imagen": [
+      "Aswan quarry",
+      "Aswan granite quarry",
+      "Aswan granite"
+     ]
+    },
+    {
+     "texto": "Allí sigue, tumbado en la cantera, un obelisco gigantesco que nunca se terminó.",
+     "imagen": [
+      "Unfinished obelisk Aswan",
+      "Unfinished obelisk",
+      "Aswan obelisk"
+     ]
+    },
+    {
+     "texto": "Se rajó mientras lo tallaban y lo abandonaron.",
+     "imagen": [
+      "Unfinished obelisk crack",
+      "Unfinished obelisk",
+      "Aswan obelisk"
+     ]
+    },
+    {
+     "texto": "Es de una época posterior, pero muestra las técnicas de los canteros egipcios.",
+     "imagen": [
+      "Unfinished obelisk quarry",
+      "Unfinished obelisk",
+      "Aswan quarry"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Bolas de dolerita",
+   "frases": [
+    {
+     "texto": "Alrededor del obelisco se encontraron bolas de una piedra muy dura llamada dolerita.",
+     "imagen": [
+      "dolerite pounder",
+      "dolerite ball Egypt",
+      "dolerite"
+     ]
+    },
+    {
+     "texto": "Los canteros golpeaban el granito con ellas una y otra vez.",
+     "imagen": [
+      "dolerite pounder Aswan",
+      "dolerite pounder",
+      "dolerite"
+     ]
+    },
+    {
+     "texto": "Así iban rebajando la roca, polvo a polvo.",
+     "imagen": [
+      "Unfinished obelisk trench",
+      "Unfinished obelisk",
+      "Aswan quarry"
+     ]
+    },
+    {
+     "texto": "Era un trabajo lentísimo, pero funcionaba.",
+     "imagen": [
+      "Unfinished obelisk Aswan",
+      "Unfinished obelisk",
+      "Aswan quarry"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cobre y arena",
+   "frases": [
+    {
+     "texto": "Para la caliza usaban cinceles de cobre y mazos de madera.",
+     "imagen": [
+      "Egyptian copper chisel",
+      "copper chisel Egypt",
+      "Egyptian tools museum"
+     ]
+    },
+    {
+     "texto": "Para cortar granito, usaban sierras de cobre junto con arena muy dura.",
+     "imagen": [
+      "Egyptian granite quarry Aswan",
+      "Aswan granite quarry",
+      "Unfinished obelisk Aswan"
+     ]
+    },
+    {
+     "texto": "El cobre no cortaba por sí solo: era la arena, frotada una y otra vez, la que desgastaba la piedra.",
+     "imagen": [
+      "Unfinished obelisk",
+      "Aswan granite",
+      "Aswan quarry"
+     ]
+    },
+    {
+     "texto": "En algunos bloques se ven todavía las marcas de esas sierras y de los taladros.",
+     "imagen": [
+      "drill core granite Egypt",
+      "Egyptian drill hole",
+      "Giza saw marks"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo mover un bloque",
+   "frases": [
+    {
+     "texto": "Un bloque normal de la Gran Pirámide pesa unas dos toneladas y media.",
+     "imagen": [
+      "Great Pyramid blocks",
+      "Khufu pyramid blocks",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Para moverlo por tierra, lo ponían sobre un trineo de madera.",
+     "imagen": [
+      "Djehutihotep sledge",
+      "Egyptian sledge",
+      "Djehutihotep tomb"
+     ]
+    },
+    {
+     "texto": "Y aquí entra un detalle muy curioso que aparece en una pintura antigua.",
+     "imagen": [
+      "Djehutihotep colossus",
+      "Djehutihotep statue",
+      "Djehutihotep tomb"
+     ]
+    },
+    {
+     "texto": "Es la tumba de un noble llamado Dyehutihotep, en un lugar llamado Deir el Bersha.",
+     "imagen": [
+      "Deir el-Bersha",
+      "Deir el Bersha tombs",
+      "Djehutihotep tomb"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El hombre del agua",
+   "frases": [
+    {
+     "texto": "La pintura muestra una estatua enorme sobre un trineo, arrastrado por muchos hombres.",
+     "imagen": [
+      "Djehutihotep colossus transport",
+      "Djehutihotep colossus",
+      "Djehutihotep statue"
+     ]
+    },
+    {
+     "texto": "Delante del trineo, un hombre echa agua sobre la arena.",
+     "imagen": [
+      "Djehutihotep sledge",
+      "Djehutihotep colossus",
+      "Djehutihotep tomb"
+     ]
+    },
+    {
+     "texto": "Durante mucho tiempo se pensó que era un gesto ceremonial.",
+     "imagen": [
+      "Djehutihotep tomb",
+      "Deir el-Bersha",
+      "Djehutihotep"
+     ]
+    },
+    {
+     "texto": "Pero en dos mil catorce, unos físicos de Ámsterdam comprobaron que tenía una razón práctica.",
+     "imagen": [
+      "Giza desert sand",
+      "Giza pyramids sand",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La arena mojada",
+   "frases": [
+    {
+     "texto": "Los físicos probaron a arrastrar un trineo sobre arena seca y sobre arena húmeda.",
+     "imagen": [
+      "Egyptian sledge",
+      "Djehutihotep sledge",
+      "Djehutihotep colossus"
+     ]
+    },
+    {
+     "texto": "Con la cantidad justa de agua, la arena se vuelve más firme y el trineo no se hunde.",
+     "imagen": [
+      "wet sand desert",
+      "Egypt desert sand",
+      "Giza desert sand"
+     ]
+    },
+    {
+     "texto": "Así, la fuerza necesaria para arrastrarlo se reduce aproximadamente a la mitad.",
+     "imagen": [
+      "Djehutihotep colossus",
+      "Djehutihotep sledge",
+      "Djehutihotep tomb"
+     ]
+    },
+    {
+     "texto": "Un truco sencillo que los egipcios ya conocían hace miles de años.",
+     "imagen": [
+      "Giza pyramids sunset",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las rampas",
+   "frases": [
+    {
+     "texto": "El gran misterio es cómo subieron los bloques hasta arriba.",
+     "imagen": [
+      "Great Pyramid north face",
+      "Great Pyramid of Giza",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Casi todos los expertos creen que usaron rampas, pero no se ponen de acuerdo en cómo eran.",
+     "imagen": [
+      "Sinki pyramid ramp",
+      "Egyptian construction ramp",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Unos piensan en una rampa recta y larga, otros en una rampa que daba vueltas alrededor.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Khufu pyramid",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Y otros proponen una rampa dentro de la propia pirámide.",
+     "imagen": [
+      "Great Pyramid north face chevrons",
+      "Great Pyramid north face",
+      "Great Pyramid of Giza"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La rampa de Hatnub",
+   "frases": [
+    {
+     "texto": "En dos mil dieciocho apareció una pista muy importante.",
+     "imagen": [
+      "Hatnub quarry",
+      "Hatnub",
+      "Egyptian alabaster quarry"
+     ]
+    },
+    {
+     "texto": "En una cantera de alabastro llamada Hatnub, se encontró una rampa muy empinada.",
+     "imagen": [
+      "Hatnub",
+      "Hatnub quarry",
+      "Egyptian alabaster"
+     ]
+    },
+    {
+     "texto": "A los lados tenía escaleras y agujeros para postes de madera.",
+     "imagen": [
+      "Hatnub quarry",
+      "Hatnub",
+      "Egyptian quarry"
+     ]
+    },
+    {
+     "texto": "Con cuerdas atadas a esos postes, se podía subir un bloque por una pendiente muy fuerte.",
+     "imagen": [
+      "Egyptian rope",
+      "ancient Egyptian rope",
+      "Hatnub quarry"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "De la época de Keops",
+   "frases": [
+    {
+     "texto": "Lo más interesante es la fecha de esa rampa.",
+     "imagen": [
+      "Hatnub",
+      "Hatnub quarry",
+      "Egyptian quarry"
+     ]
+    },
+    {
+     "texto": "Las inscripciones cercanas indican que se usó, como muy tarde, en tiempos de Keops.",
+     "imagen": [
+      "Khufu statuette",
+      "Khufu ivory statuette",
+      "Khufu cartouche"
+     ]
+    },
+    {
+     "texto": "Eso demuestra que los egipcios de entonces ya tenían sistemas para subir piedras por rampas muy inclinadas.",
+     "imagen": [
+      "Hatnub quarry",
+      "Hatnub",
+      "Egyptian quarry"
+     ]
+    },
+    {
+     "texto": "No es la rampa de la pirámide, pero es una pieza más del rompecabezas.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Khufu pyramid",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Palancas",
+   "frases": [
+    {
+     "texto": "En la parte más alta, donde ya no cabía una rampa grande, quizá usaron palancas.",
+     "imagen": [
+      "Great Pyramid summit",
+      "Great Pyramid top",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Con palancas de madera, un bloque se podía levantar poco a poco, de escalón en escalón.",
+     "imagen": [
+      "Great Pyramid steps",
+      "Great Pyramid blocks",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Heródoto habló de «máquinas hechas de maderos cortos».",
+     "imagen": [
+      "Herodotus bust",
+      "Herodotus statue",
+      "Herodotus"
+     ]
+    },
+    {
+     "texto": "Es posible que se refiriera a algo así.",
+     "imagen": [
+      "Great Pyramid blocks",
+      "Khufu pyramid blocks",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El codo real",
+   "frases": [
+    {
+     "texto": "Los egipcios medían con el codo real, una medida de unos cincuenta y dos centímetros.",
+     "imagen": [
+      "royal cubit rod",
+      "Egyptian cubit rod",
+      "cubit rod"
+     ]
+    },
+    {
+     "texto": "Usaban varas de madera o de piedra con las divisiones marcadas.",
+     "imagen": [
+      "cubit rod Louvre",
+      "royal cubit rod",
+      "Egyptian cubit"
+     ]
+    },
+    {
+     "texto": "La base de la Gran Pirámide mide cuatrocientos cuarenta codos por lado.",
+     "imagen": [
+      "Great Pyramid base",
+      "Great Pyramid of Giza",
+      "Khufu pyramid"
+     ]
+    },
+    {
+     "texto": "Y su altura original era de doscientos ochenta codos.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Khufu pyramid",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Orientación casi perfecta",
+   "frases": [
+    {
+     "texto": "Hay un detalle de la Gran Pirámide que asombra a los ingenieros.",
+     "imagen": [
+      "Great Pyramid corner",
+      "Great Pyramid of Giza",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Sus lados están orientados hacia los cuatro puntos cardinales con un error mínimo.",
+     "imagen": [
+      "Giza pyramids aerial",
+      "Giza pyramid complex",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Se desvían una fracción muy pequeña de grado, algo difícil de lograr incluso hoy.",
+     "imagen": [
+      "Great Pyramid south face",
+      "Great Pyramid of Giza",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "¿Cómo lo consiguieron sin brújula ni instrumentos modernos?",
+     "imagen": [
+      "Giza pyramids desert",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las estrellas o el sol",
+   "frases": [
+    {
+     "texto": "Hay varias explicaciones posibles.",
+     "imagen": [
+      "Giza pyramids night",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Una dice que usaron estrellas que giran alrededor del polo norte del cielo.",
+     "imagen": [
+      "star trails pyramid",
+      "circumpolar star trails",
+      "Giza pyramids night"
+     ]
+    },
+    {
+     "texto": "Otra, que siguieron la sombra de un palo vertical durante un día, cerca del equinoccio.",
+     "imagen": [
+      "Egyptian merkhet",
+      "merkhet",
+      "Giza pyramids shadow"
+     ]
+    },
+    {
+     "texto": "Las dos funcionan, y demuestran unos conocimientos de astronomía muy buenos.",
+     "imagen": [
+      "Giza pyramids sunset",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Dentro de la pirámide",
+   "frases": [
+    {
+     "texto": "Ahora vamos a entrar en la pirámide.",
+     "imagen": [
+      "Great Pyramid entrance",
+      "Great Pyramid of Giza",
+      "Khufu pyramid"
+     ]
+    },
+    {
+     "texto": "La entrada original está en la cara norte, a unos diecisiete metros de altura.",
+     "imagen": [
+      "Great Pyramid north face",
+      "Great Pyramid entrance",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Desde allí, un pasillo estrecho baja hacia una cámara excavada en la roca, que nunca se terminó.",
+     "imagen": [
+      "Great Pyramid descending passage",
+      "Great Pyramid passage",
+      "Great Pyramid entrance"
+     ]
+    },
+    {
+     "texto": "Otro pasillo sube hacia el corazón del monumento.",
+     "imagen": [
+      "Great Pyramid ascending passage",
+      "Great Pyramid passage",
+      "Great Pyramid of Giza"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La gran galería",
+   "frases": [
+    {
+     "texto": "El pasillo que sube se abre de pronto en una sala altísima y estrecha.",
+     "imagen": [
+      "Grand Gallery Khufu",
+      "Grand Gallery Great Pyramid",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "Es la gran galería, de unos cuarenta y siete metros de largo y más de ocho de alto.",
+     "imagen": [
+      "Grand Gallery Great Pyramid",
+      "Grand Gallery Khufu",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "Sus paredes se van estrechando hacia arriba, en escalones.",
+     "imagen": [
+      "Grand Gallery corbel",
+      "Grand Gallery Khufu",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "Es una de las obras más impresionantes de toda la ingeniería antigua.",
+     "imagen": [
+      "Grand Gallery Khufu",
+      "Grand Gallery Great Pyramid",
+      "Great Pyramid interior"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La cámara de la reina",
+   "frases": [
+    {
+     "texto": "Hay también otra cámara a media altura, llamada la cámara de la reina.",
+     "imagen": [
+      "Queen's Chamber Khufu",
+      "Queen's Chamber Great Pyramid",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "El nombre es un error de los primeros exploradores árabes: allí no se enterró a ninguna reina.",
+     "imagen": [
+      "Queen's Chamber Great Pyramid",
+      "Queen's Chamber Khufu",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "De ella salen dos conductos muy estrechos que suben por dentro de la piedra.",
+     "imagen": [
+      "Great Pyramid shafts",
+      "Great Pyramid cross section",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "Unos robots los exploraron y encontraron pequeñas puertas de piedra cerrándolos.",
+     "imagen": [
+      "Upuaut robot",
+      "Great Pyramid shafts",
+      "Queen's Chamber Khufu"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La cámara del rey",
+   "frases": [
+    {
+     "texto": "Al final de la gran galería está la cámara del rey, toda de granito rojo.",
+     "imagen": [
+      "King's Chamber Khufu",
+      "King's Chamber Great Pyramid",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "Dentro solo queda un sarcófago de granito, sin tapa y vacío.",
+     "imagen": [
+      "Khufu sarcophagus",
+      "King's Chamber sarcophagus",
+      "King's Chamber Khufu"
+     ]
+    },
+    {
+     "texto": "No se ha encontrado la momia de Keops.",
+     "imagen": [
+      "Khufu statuette",
+      "Khufu ivory statuette",
+      "Khufu"
+     ]
+    },
+    {
+     "texto": "La pirámide fue saqueada hace muchísimo tiempo.",
+     "imagen": [
+      "King's Chamber Great Pyramid",
+      "King's Chamber Khufu",
+      "Great Pyramid interior"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Saqueos",
+   "frases": [
+    {
+     "texto": "En Egipto, las tumbas reales eran un imán para los ladrones.",
+     "imagen": [
+      "Egyptian tomb entrance",
+      "Saqqara tomb entrance",
+      "Giza tomb"
+     ]
+    },
+    {
+     "texto": "Contenían oro, joyas y objetos preciosos para la otra vida.",
+     "imagen": [
+      "Tutankhamun treasure",
+      "Egyptian gold jewelry",
+      "Egyptian jewelry"
+     ]
+    },
+    {
+     "texto": "Casi todas las pirámides se saquearon ya en la Antigüedad.",
+     "imagen": [
+      "Pyramid of Meidum",
+      "Meidum pyramid",
+      "Dahshur pyramid"
+     ]
+    },
+    {
+     "texto": "Por eso los faraones posteriores prefirieron esconder sus tumbas en el Valle de los Reyes.",
+     "imagen": [
+      "Valley of the Kings",
+      "Valley of Kings",
+      "Theban Necropolis"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El túnel de los ladrones",
+   "frases": [
+    {
+     "texto": "Hoy los turistas no entran por la puerta original, sino por un túnel más bajo.",
+     "imagen": [
+      "Great Pyramid robbers tunnel",
+      "Great Pyramid entrance",
+      "Great Pyramid north face"
+     ]
+    },
+    {
+     "texto": "La tradición dice que lo abrieron hacia el año ochocientos veinte, por orden del califa Al Mamún.",
+     "imagen": [
+      "Great Pyramid Mamun",
+      "Great Pyramid entrance",
+      "Great Pyramid north face"
+     ]
+    },
+    {
+     "texto": "Buscaban tesoros, pero dicen que la encontraron vacía.",
+     "imagen": [
+      "Great Pyramid tunnel",
+      "Great Pyramid entrance",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "Ese túnel acabó encontrándose con los pasillos antiguos.",
+     "imagen": [
+      "Great Pyramid passage",
+      "Great Pyramid ascending passage",
+      "Great Pyramid interior"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El revestimiento perdido",
+   "frases": [
+    {
+     "texto": "Al principio, la pirámide estaba cubierta de caliza blanca y pulida.",
+     "imagen": [
+      "Great Pyramid casing stones",
+      "Great Pyramid casing",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Bajo el sol de Egipto debía de brillar muchísimo.",
+     "imagen": [
+      "Giza pyramids sun",
+      "Giza pyramids sunset",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "En la Edad Media, después de un fuerte terremoto, gran parte de esas piedras se aflojaron.",
+     "imagen": [
+      "Great Pyramid casing",
+      "Great Pyramid casing stones",
+      "Great Pyramid base"
+     ]
+    },
+    {
+     "texto": "Muchas se aprovecharon para construir mezquitas y edificios de El Cairo.",
+     "imagen": [
+      "Mosque of Ibn Tulun",
+      "Cairo citadel",
+      "Islamic Cairo"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La punta",
+   "frases": [
+    {
+     "texto": "En lo alto de una pirámide había una piedra especial con forma de pequeña pirámide.",
+     "imagen": [
+      "pyramidion Amenemhat",
+      "Amenemhat pyramidion",
+      "Egyptian pyramidion"
+     ]
+    },
+    {
+     "texto": "Se llama piramidión, y a veces estaba decorado o grabado.",
+     "imagen": [
+      "pyramidion Egyptian Museum",
+      "Egyptian pyramidion",
+      "pyramidion Amenemhat"
+     ]
+    },
+    {
+     "texto": "El de la Gran Pirámide se ha perdido.",
+     "imagen": [
+      "Great Pyramid summit",
+      "Great Pyramid top",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Pero en el museo de El Cairo se conservan piramidiones de otras pirámides.",
+     "imagen": [
+      "pyramidion Amenemhat",
+      "Amenemhat pyramidion",
+      "Egyptian Museum Cairo"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La barca de Keops",
+   "frases": [
+    {
+     "texto": "En mil novecientos cincuenta y cuatro, junto a la Gran Pirámide, se hizo otro descubrimiento.",
+     "imagen": [
+      "Khufu ship",
+      "Khufu boat",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "En una fosa sellada con grandes losas aparecieron más de mil doscientas piezas de madera de cedro.",
+     "imagen": [
+      "Khufu boat pit",
+      "Khufu ship pit",
+      "Khufu boat"
+     ]
+    },
+    {
+     "texto": "Eran las piezas de un barco desmontado.",
+     "imagen": [
+      "Khufu boat museum",
+      "Khufu ship",
+      "Khufu boat"
+     ]
+    },
+    {
+     "texto": "Tras años de trabajo, se volvió a montar: mide más de cuarenta metros de largo.",
+     "imagen": [
+      "Khufu ship",
+      "Khufu boat museum",
+      "Khufu boat"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un barco para el más allá",
+   "frases": [
+    {
+     "texto": "Nadie sabe con seguridad para qué servía esa barca.",
+     "imagen": [
+      "Khufu boat",
+      "Khufu ship",
+      "Khufu boat museum"
+     ]
+    },
+    {
+     "texto": "Quizá llevó el cuerpo del faraón hasta Giza por el río.",
+     "imagen": [
+      "Nile river Giza",
+      "Nile felucca",
+      "Nile river"
+     ]
+    },
+    {
+     "texto": "O quizá era un barco simbólico para que el rey navegara junto al dios del sol.",
+     "imagen": [
+      "Egyptian solar barque",
+      "solar boat Egypt",
+      "Khufu ship"
+     ]
+    },
+    {
+     "texto": "Hoy se puede ver en el Gran Museo Egipcio, cerca de las pirámides.",
+     "imagen": [
+      "Grand Egyptian Museum",
+      "Grand Egyptian Museum Giza",
+      "Khufu boat museum"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una ciudad de tumbas",
+   "frases": [
+    {
+     "texto": "Alrededor de la Gran Pirámide hay filas y filas de mastabas, como calles de una ciudad.",
+     "imagen": [
+      "Giza mastabas",
+      "Giza West Field mastabas",
+      "Giza necropolis"
+     ]
+    },
+    {
+     "texto": "Eran las tumbas de familiares del rey y de altos funcionarios.",
+     "imagen": [
+      "Giza mastaba",
+      "Giza mastabas",
+      "Giza necropolis"
+     ]
+    },
+    {
+     "texto": "Ser enterrado cerca del faraón era la mejor garantía para la otra vida.",
+     "imagen": [
+      "Giza necropolis",
+      "Giza mastabas",
+      "Giza pyramid complex"
+     ]
+    },
+    {
+     "texto": "En sus paredes se ven escenas de la vida diaria: campos, barcos, mercados y banquetes.",
+     "imagen": [
+      "mastaba relief Saqqara",
+      "Ti mastaba relief",
+      "Saqqara relief"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Templos y calzadas",
+   "frases": [
+    {
+     "texto": "Cada pirámide no estaba sola: formaba un conjunto con dos templos.",
+     "imagen": [
+      "Giza pyramid complex",
+      "Giza pyramid complex map",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Uno estaba junto al río, en el borde del valle, y otro pegado a la pirámide.",
+     "imagen": [
+      "Khafre mortuary temple",
+      "Khafre valley temple",
+      "Giza pyramid complex"
+     ]
+    },
+    {
+     "texto": "Los unía una larga calzada de piedra, por donde subía la procesión del funeral.",
+     "imagen": [
+      "Khafre causeway",
+      "Giza causeway",
+      "Giza pyramid complex"
+     ]
+    },
+    {
+     "texto": "El templo del valle de Kefrén, hecho de enormes bloques de granito, todavía se conserva muy bien.",
+     "imagen": [
+      "Khafre valley temple",
+      "Valley Temple Khafre",
+      "Khafre temple"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Kefrén y la esfinge",
+   "frases": [
+    {
+     "texto": "Después de Keops reinaron sus hijos.",
+     "imagen": [
+      "Khafre statue",
+      "Khafre diorite statue",
+      "Khafre"
+     ]
+    },
+    {
+     "texto": "Uno de ellos, Kefrén, construyó la segunda pirámide de Giza.",
+     "imagen": [
+      "Pyramid of Khafre",
+      "Khafre pyramid Giza",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Su pirámide todavía conserva un trozo del revestimiento en la punta.",
+     "imagen": [
+      "Pyramid of Khafre summit",
+      "Khafre pyramid casing",
+      "Pyramid of Khafre"
+     ]
+    },
+    {
+     "texto": "Y muy probablemente fue él quien mandó tallar la Gran Esfinge.",
+     "imagen": [
+      "Great Sphinx of Giza",
+      "Sphinx Giza",
+      "Giza Sphinx"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La Gran Esfinge",
+   "frases": [
+    {
+     "texto": "La esfinge se talló directamente en la roca de la meseta.",
+     "imagen": [
+      "Great Sphinx side",
+      "Great Sphinx of Giza",
+      "Sphinx Giza"
+     ]
+    },
+    {
+     "texto": "Mide unos setenta y tres metros de largo y unos veinte de alto.",
+     "imagen": [
+      "Great Sphinx Khafre pyramid",
+      "Great Sphinx of Giza",
+      "Sphinx Giza"
+     ]
+    },
+    {
+     "texto": "Su cara representa casi seguro a un faraón, probablemente Kefrén.",
+     "imagen": [
+      "Great Sphinx face",
+      "Great Sphinx head",
+      "Great Sphinx of Giza"
+     ]
+    },
+    {
+     "texto": "Durante siglos estuvo enterrada por la arena hasta los hombros.",
+     "imagen": [
+      "Sphinx buried sand",
+      "Sphinx 19th century",
+      "Great Sphinx of Giza"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una estela entre las patas",
+   "frases": [
+    {
+     "texto": "Entre sus patas hay una gran losa de piedra grabada, llamada la Estela del Sueño.",
+     "imagen": [
+      "Dream Stele",
+      "Dream Stela Sphinx",
+      "Great Sphinx of Giza"
+     ]
+    },
+    {
+     "texto": "La mandó poner el faraón Tutmosis cuarto, más de mil años después.",
+     "imagen": [
+      "Thutmose statue",
+      "Thutmose",
+      "Dream Stele"
+     ]
+    },
+    {
+     "texto": "Cuenta que la esfinge se le apareció en sueños y le prometió el trono si la liberaba de la arena.",
+     "imagen": [
+      "Dream Stele",
+      "Dream Stela",
+      "Great Sphinx of Giza"
+     ]
+    },
+    {
+     "texto": "Así que ya en la Antigüedad la gente restauraba monumentos que para ellos eran antiquísimos.",
+     "imagen": [
+      "Great Sphinx of Giza",
+      "Sphinx Giza",
+      "Giza Sphinx"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Micerino",
+   "frases": [
+    {
+     "texto": "La tercera pirámide es la de Micerino, mucho más pequeña.",
+     "imagen": [
+      "Pyramid of Menkaure",
+      "Menkaure pyramid Giza",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Parte de su revestimiento era de granito rojo traído de Asuán.",
+     "imagen": [
+      "Menkaure pyramid granite casing",
+      "Menkaure pyramid casing",
+      "Pyramid of Menkaure"
+     ]
+    },
+    {
+     "texto": "En su templo se encontraron estatuas preciosas del rey acompañado de diosas.",
+     "imagen": [
+      "Menkaure triad",
+      "Menkaure triad statue",
+      "Menkaure statue"
+     ]
+    },
+    {
+     "texto": "Con Micerino termina la época de las pirámides gigantes de Giza.",
+     "imagen": [
+      "Giza pyramids panorama",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Más de cien pirámides",
+   "frases": [
+    {
+     "texto": "Egipto no tiene solo tres pirámides: se conocen más de cien.",
+     "imagen": [
+      "Egyptian pyramids map",
+      "Pyramids Egypt",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Las hay en Giza, Saqqara, Dahshur, Abusir y muchos otros lugares.",
+     "imagen": [
+      "Abusir pyramids",
+      "Dahshur pyramids",
+      "Saqqara pyramid"
+     ]
+    },
+    {
+     "texto": "Con el tiempo se hicieron más pequeñas y con materiales más pobres.",
+     "imagen": [
+      "Pyramid of Teti",
+      "Saqqara pyramid",
+      "Abusir pyramids"
+     ]
+    },
+    {
+     "texto": "Muchas hoy parecen simples montones de escombros.",
+     "imagen": [
+      "Pyramid of Userkaf",
+      "Saqqara pyramid ruins",
+      "Abusir pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los textos de las pirámides",
+   "frases": [
+    {
+     "texto": "Las pirámides de Giza no tienen inscripciones religiosas en su interior.",
+     "imagen": [
+      "Great Pyramid interior",
+      "King's Chamber Khufu",
+      "Great Pyramid passage"
+     ]
+    },
+    {
+     "texto": "Pero unos doscientos años después, en Saqqara, la pirámide del faraón Unas sí las tiene.",
+     "imagen": [
+      "Pyramid of Unas",
+      "Unas pyramid Saqqara",
+      "Saqqara pyramid"
+     ]
+    },
+    {
+     "texto": "Sus paredes están cubiertas de jeroglíficos con oraciones para el viaje del rey al más allá.",
+     "imagen": [
+      "Pyramid Texts Unas",
+      "Unas Pyramid Texts",
+      "Pyramid Texts"
+     ]
+    },
+    {
+     "texto": "Están entre los textos religiosos más antiguos que se conservan en el mundo.",
+     "imagen": [
+      "Pyramid Texts",
+      "Pyramid Texts Teti",
+      "Pyramid Texts Unas"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Por qué una pirámide",
+   "frases": [
+    {
+     "texto": "¿Y por qué precisamente la forma de pirámide?",
+     "imagen": [
+      "Giza pyramids",
+      "Giza pyramid complex",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Para los egipcios, el mundo nació de un montículo que surgió de las aguas del principio.",
+     "imagen": [
+      "Nile flood",
+      "Nile river",
+      "Nile valley"
+     ]
+    },
+    {
+     "texto": "Esa colina sagrada se representaba con una piedra puntiaguda llamada benben.",
+     "imagen": [
+      "benben",
+      "benben stone",
+      "pyramidion Amenemhat"
+     ]
+    },
+    {
+     "texto": "Además, la forma recordaba a los rayos del sol bajando del cielo, una escalera para que el rey subiera hacia los dioses.",
+     "imagen": [
+      "Giza pyramids sun rays",
+      "Giza pyramids sunset",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una obra de Estado",
+   "frases": [
+    {
+     "texto": "Construir una pirámide era mucho más que poner piedras.",
+     "imagen": [
+      "Giza pyramids aerial",
+      "Giza pyramid complex",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "Había que organizar canteras, barcos, canales, panaderías, almacenes y miles de personas.",
+     "imagen": [
+      "Heit el-Ghurab",
+      "Giza workers village",
+      "Giza bakery"
+     ]
+    },
+    {
+     "texto": "Había que llevar cuentas, repartir raciones y planificar durante años.",
+     "imagen": [
+      "Egyptian scribe statue",
+      "Seated Scribe",
+      "Egyptian scribe"
+     ]
+    },
+    {
+     "texto": "En cierto modo, la pirámide hizo crecer al propio Estado egipcio.",
+     "imagen": [
+      "Giza pyramid complex",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La escritura y las cuentas",
+   "frases": [
+    {
+     "texto": "Para todo eso hacían falta escribas que supieran leer, escribir y contar.",
+     "imagen": [
+      "Egyptian scribe statue",
+      "Seated Scribe Louvre",
+      "Egyptian scribe"
+     ]
+    },
+    {
+     "texto": "Ellos apuntaban los bloques, las raciones y los días de trabajo.",
+     "imagen": [
+      "Egyptian scribe palette",
+      "scribe palette",
+      "Egyptian papyrus"
+     ]
+    },
+    {
+     "texto": "El diario de Merer es justamente eso: un cuaderno de cuentas.",
+     "imagen": [
+      "Merer papyrus",
+      "Diary of Merer",
+      "Wadi al-Jarf papyrus"
+     ]
+    },
+    {
+     "texto": "Gracias a esa costumbre de apuntarlo todo, hoy conocemos sus nombres.",
+     "imagen": [
+      "Egyptian papyrus hieratic",
+      "hieratic papyrus",
+      "Egyptian papyrus"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cuánto tardaron",
+   "frases": [
+    {
+     "texto": "Según Heródoto, la Gran Pirámide se construyó en unos veinte años.",
+     "imagen": [
+      "Herodotus bust",
+      "Herodotus statue",
+      "Herodotus"
+     ]
+    },
+    {
+     "texto": "Encaja con un reinado largo como el de Keops, de más de veinte años.",
+     "imagen": [
+      "Khufu statuette",
+      "Khufu ivory statuette",
+      "Khufu"
+     ]
+    },
+    {
+     "texto": "El diario de Merer, del año veintisiete, encaja con una obra larga que estaba terminando.",
+     "imagen": [
+      "Diary of Merer",
+      "Merer papyrus",
+      "Wadi al-Jarf"
+     ]
+    },
+    {
+     "texto": "Es un ritmo increíble: cientos de bloques colocados cada día.",
+     "imagen": [
+      "Great Pyramid blocks",
+      "Great Pyramid steps",
+      "Great Pyramid of Giza"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Napoleón",
+   "frases": [
+    {
+     "texto": "En mil setecientos noventa y ocho, el ejército de Napoleón llegó a Egipto.",
+     "imagen": [
+      "Battle of the Pyramids",
+      "Battle of the Pyramids painting",
+      "Description de l'Egypte"
+     ]
+    },
+    {
+     "texto": "Con él viajaban también científicos, dibujantes e ingenieros.",
+     "imagen": [
+      "Description de l'Egypte",
+      "Description de l'Egypte pyramids",
+      "Description de l'Egypte Sphinx"
+     ]
+    },
+    {
+     "texto": "Midieron y dibujaron los monumentos, y publicaron una obra enorme llamada Descripción de Egipto.",
+     "imagen": [
+      "Description de l'Egypte pyramids",
+      "Description de l'Egypte",
+      "Description de l'Egypte Giza"
+     ]
+    },
+    {
+     "texto": "Aquel trabajo despertó en Europa una gran pasión por el antiguo Egipto.",
+     "imagen": [
+      "Description de l'Egypte Sphinx",
+      "Description de l'Egypte",
+      "Description de l'Egypte pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los mitos",
+   "frases": [
+    {
+     "texto": "Alrededor de las pirámides circulan muchas ideas sin pruebas.",
+     "imagen": [
+      "Giza pyramids",
+      "Giza pyramid complex",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Se ha dicho que las hicieron gigantes, una civilización perdida o seres de otro planeta.",
+     "imagen": [
+      "Giza pyramids night",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "También circulan vídeos que dicen tener pruebas definitivas, a veces apoyadas en una inteligencia artificial.",
+     "imagen": [
+      "Giza excavation",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Pero una inteligencia artificial no excava, y no sustituye a las pruebas arqueológicas.",
+     "imagen": [
+      "Egypt excavation",
+      "archaeological excavation Egypt",
+      "Giza excavation"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que dicen las pruebas",
+   "frases": [
+    {
+     "texto": "Las pruebas reales están en el terreno.",
+     "imagen": [
+      "Giza excavation",
+      "Giza workers village",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Están las canteras con las marcas de los cinceles, y los nombres de los equipos en las piedras.",
+     "imagen": [
+      "Giza quarry",
+      "Egyptian quarry",
+      "Hatnub quarry"
+     ]
+    },
+    {
+     "texto": "Están las casas, las panaderías y las tumbas de los obreros.",
+     "imagen": [
+      "Giza workers tombs",
+      "Giza workers village",
+      "Giza tombs"
+     ]
+    },
+    {
+     "texto": "Y está el diario de un hombre llamado Merer, que cuenta su trabajo día a día.",
+     "imagen": [
+      "Diary of Merer",
+      "Merer papyrus",
+      "Wadi al-Jarf papyrus"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Nuevos descubrimientos",
+   "frases": [
+    {
+     "texto": "Aun así, la Gran Pirámide sigue guardando secretos.",
+     "imagen": [
+      "Great Pyramid north face",
+      "Great Pyramid of Giza",
+      "Khufu pyramid"
+     ]
+    },
+    {
+     "texto": "En dos mil diecisiete, el proyecto ScanPyramids estudió su interior con unas partículas que llegan del espacio, llamadas muones.",
+     "imagen": [
+      "ScanPyramids",
+      "muon detector",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Así detectó un gran espacio vacío encima de la gran galería, todavía sin explorar.",
+     "imagen": [
+      "Grand Gallery Khufu",
+      "Great Pyramid cross section",
+      "Great Pyramid interior"
+     ]
+    },
+    {
+     "texto": "En dos mil veintitrés confirmaron además un pasillo escondido detrás de la entrada norte.",
+     "imagen": [
+      "Great Pyramid north face chevrons",
+      "Great Pyramid north face",
+      "Great Pyramid entrance"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Ver sin romper",
+   "frases": [
+    {
+     "texto": "Lo mejor de esta técnica es que no hace falta romper nada.",
+     "imagen": [
+      "Great Pyramid casing stones",
+      "Great Pyramid blocks",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Los muones atraviesan la piedra, y unos detectores miden cuántos llegan.",
+     "imagen": [
+      "muon detector",
+      "ScanPyramids",
+      "muon"
+     ]
+    },
+    {
+     "texto": "Donde llegan más, hay menos piedra, y eso delata un hueco.",
+     "imagen": [
+      "Great Pyramid cross section",
+      "Great Pyramid interior",
+      "Great Pyramid of Giza"
+     ]
+    },
+    {
+     "texto": "Así se puede investigar sin dañar un monumento de cuatro mil quinientos años.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Khufu pyramid",
+      "Giza pyramids"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un trabajo humano",
+   "frases": [
+    {
+     "texto": "Al final, la respuesta a la gran pregunta es clara.",
+     "imagen": [
+      "Giza pyramids sunset",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Las pirámides las construyeron egipcios: canteros, marineros, panaderos, escribas y campesinos.",
+     "imagen": [
+      "Egyptian workers relief",
+      "Saqqara relief workers",
+      "mastaba relief Saqqara"
+     ]
+    },
+    {
+     "texto": "Lo hicieron con cobre, piedra, madera, cuerdas y mucha organización.",
+     "imagen": [
+      "Egyptian copper chisel",
+      "Egyptian tools",
+      "Egyptian rope"
+     ]
+    },
+    {
+     "texto": "Y lo hicieron hace más de cuatro mil quinientos años.",
+     "imagen": [
+      "Giza pyramids panorama",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Resumen",
+   "frases": [
+    {
+     "texto": "Recapitulemos lo que hemos aprendido.",
+     "imagen": [
+      "Giza pyramid complex",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Las pirámides nacieron de las mastabas, con la escalonada de Djoser y los intentos de Snefru.",
+     "imagen": [
+      "Pyramid of Djoser",
+      "Djoser step pyramid",
+      "Bent Pyramid"
+     ]
+    },
+    {
+     "texto": "La Gran Pirámide de Keops la hicieron trabajadores bien alimentados, organizados en equipos.",
+     "imagen": [
+      "Great Pyramid of Giza",
+      "Khufu pyramid",
+      "Giza pyramids"
+     ]
+    },
+    {
+     "texto": "La piedra llegó por el Nilo y por canales, como cuenta el diario de Merer.",
+     "imagen": [
+      "Nile river",
+      "Nile felucca",
+      "Nile valley"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La mayor tumba",
+   "frases": [
+    {
+     "texto": "La Gran Pirámide fue la tumba de un solo hombre.",
+     "imagen": [
+      "Great Pyramid north face",
+      "Great Pyramid of Giza",
+      "Khufu pyramid"
+     ]
+    },
+    {
+     "texto": "Pero hoy es mucho más que eso: es el recuerdo de miles de personas anónimas.",
+     "imagen": [
+      "Giza pyramids sunset",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    },
+    {
+     "texto": "Personas que dejaron sus nombres pintados en las piedras, sus panes en los hornos y sus huesos al pie de la obra.",
+     "imagen": [
+      "Giza workers tombs",
+      "Giza workers village",
+      "Giza tombs"
+     ]
+    },
+    {
+     "texto": "Ellas son los verdaderos constructores de las pirámides.",
+     "imagen": [
+      "Giza pyramids panorama",
+      "Giza pyramids",
+      "Giza plateau"
+     ]
+    }
+   ]
+  }
+ ],
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Gracias por acompañarme. Suscríbete para un nuevo porqué cada semana.",
+ "evitar": []
+}
