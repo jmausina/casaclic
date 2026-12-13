@@ -1,0 +1,6417 @@
+{
+ "id": "2026-12-22_cp-stonehenge-quien-lo-construyo",
+ "canal": "Ciencia y Porqués",
+ "formato": "largo",
+ "subir_desde": "2026-12-22",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "inspirado_en": "Tema: «Stonehenge Was Reanalyzed by AI…» (vídeo en inglés con outlier alto en el buscador). Solo el tema (Stonehenge). Guion propio en español escrito desde cero, con estructura y datos propios comprobados; nada traducido.",
+ "titulo": "Stonehenge: quién lo construyó, cómo movieron sus piedras gigantes y para qué servía",
+ "miniatura_texto": "¿Quién hizo Stonehenge?",
+ "descripcion": "Un viaje a Stonehenge, el círculo de piedras más famoso del mundo: los postes de madera de hace diez mil años, el primer cementerio circular, los sarsens de West Woods, las piedras azules de Gales y la Piedra del Altar llegada desde Escocia. Veremos cómo se movieron y levantaron, su orientación hacia los solsticios, el poblado de los constructores en Durrington Walls, el arquero de Amesbury, la leyenda de Merlín y los druidas, y lo que todavía no sabemos.\n\nUn documental tranquilo, con datos comprobados, sobre una de las grandes obras de la prehistoria.\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués: documentales nuevos los martes y jueves.",
+ "tags": [
+  "Stonehenge",
+  "historia de Stonehenge",
+  "Neolítico",
+  "prehistoria",
+  "piedras azules",
+  "solsticio de invierno",
+  "Durrington Walls",
+  "arquero de Amesbury",
+  "documental de historia",
+  "documental en español"
+ ],
+ "estilo": "documental",
+ "gancho": [
+  {
+   "texto": "Hace unos cinco mil años, alguien levantó en una llanura inglesa un círculo de piedras gigantes.",
+   "imagen": [
+    "Stonehenge aerial",
+    "Stonehenge Salisbury Plain",
+    "Stonehenge"
+   ]
+  },
+  {
+   "texto": "Algunas pesan tanto como cuatro elefantes juntos.",
+   "imagen": [
+    "Stonehenge sarsen",
+    "sarsen stone",
+    "Stonehenge"
+   ]
+  },
+  {
+   "texto": "Otras llegaron desde montañas que están a más de doscientos kilómetros.",
+   "imagen": [
+    "Preseli Hills",
+    "Mynydd Preseli",
+    "Pembrokeshire"
+   ]
+  },
+  {
+   "texto": "Y una de ellas viajó desde el norte de Escocia, a más de setecientos kilómetros.",
+   "imagen": [
+    "Stonehenge Altar Stone",
+    "Stonehenge interior",
+    "Stonehenge"
+   ]
+  },
+  {
+   "texto": "¿Quién lo hizo, cómo lo hizo y para qué? Vamos a descubrirlo.",
+   "imagen": [
+    "Stonehenge sunset",
+    "Stonehenge sunrise",
+    "Stonehenge"
+   ]
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "Stonehenge",
+   "frases": [
+    {
+     "texto": "En el sur de Inglaterra hay una llanura verde y abierta, barrida por el viento.",
+     "imagen": [
+      "Salisbury Plain",
+      "Salisbury Plain Wiltshire",
+      "Wiltshire landscape"
+     ]
+    },
+    {
+     "texto": "En medio de esa llanura se levanta un círculo de piedras enormes.",
+     "imagen": [
+      "Stonehenge panorama",
+      "Stonehenge distance",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Unas están de pie, otras tumbadas, y algunas sostienen encima otras piedras como si fueran puertas.",
+     "imagen": [
+      "Stonehenge trilithon",
+      "Stonehenge lintel",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Se llama Stonehenge, y es uno de los monumentos prehistóricos más famosos del mundo.",
+     "imagen": [
+      "Stonehenge summer",
+      "Stonehenge sky",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las preguntas",
+   "frases": [
+    {
+     "texto": "Durante siglos, la gente se ha hecho las mismas preguntas al verlo.",
+     "imagen": [
+      "Constable Stonehenge",
+      "Turner Stonehenge",
+      "Stonehenge painting"
+     ]
+    },
+    {
+     "texto": "¿Quién lo construyó? ¿Cómo movieron piedras tan pesadas sin ruedas ni metal?",
+     "imagen": [
+      "Stonehenge lintel",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "¿Era un templo, un calendario, un cementerio o todo a la vez?",
+     "imagen": [
+      "Stonehenge winter",
+      "Stonehenge snow",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Hoy la arqueología tiene muchas respuestas, y algunas son sorprendentes.",
+     "imagen": [
+      "Stonehenge excavation",
+      "Stonehenge archaeology",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Dónde está",
+   "frases": [
+    {
+     "texto": "Stonehenge está en la llanura de Salisbury, en el condado de Wiltshire.",
+     "imagen": [
+      "Stonehenge Wiltshire",
+      "Salisbury Plain",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Desde Londres hay unos ciento cuarenta kilómetros hacia el suroeste.",
+     "imagen": [
+      "Stonehenge A303",
+      "Stonehenge road",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Alrededor hay campos de cultivo, ovejas y cientos de túmulos funerarios antiguos.",
+     "imagen": [
+      "Normanton Down Barrows",
+      "Winterbourne Stoke barrows",
+      "Stonehenge barrows"
+     ]
+    },
+    {
+     "texto": "Porque Stonehenge no está solo: forma parte de todo un paisaje sagrado.",
+     "imagen": [
+      "Stonehenge landscape",
+      "Stonehenge aerial",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un suelo de tiza",
+   "frases": [
+    {
+     "texto": "La llanura de Salisbury está hecha de creta, una roca blanca y blanda parecida a la tiza.",
+     "imagen": [
+      "Salisbury Plain chalk",
+      "chalk downland",
+      "chalk Wiltshire"
+     ]
+    },
+    {
+     "texto": "Bajo una capa fina de hierba, el suelo es blanco.",
+     "imagen": [
+      "chalk soil",
+      "chalk downland",
+      "chalk"
+     ]
+    },
+    {
+     "texto": "Por eso, cuando se cavaba un foso, el círculo recién hecho brillaba de un blanco intenso.",
+     "imagen": [
+      "Stonehenge ditch",
+      "Stonehenge bank",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Desde lejos debía de verse como un anillo de luz en medio del verde.",
+     "imagen": [
+      "Stonehenge aerial view",
+      "Stonehenge aerial",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Patrimonio de la Humanidad",
+   "frases": [
+    {
+     "texto": "En mil novecientos ochenta y seis, la Unesco lo declaró Patrimonio de la Humanidad.",
+     "imagen": [
+      "Stonehenge World Heritage",
+      "Stonehenge sign",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Lo hizo junto a otro gran círculo de piedras cercano, el de Avebury.",
+     "imagen": [
+      "Avebury stone circle",
+      "Avebury stones",
+      "Avebury"
+     ]
+    },
+    {
+     "texto": "Hoy lo cuidan English Heritage y el National Trust.",
+     "imagen": [
+      "Stonehenge visitor centre",
+      "Stonehenge visitor center",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Cada año lo visitan más de un millón de personas.",
+     "imagen": [
+      "Stonehenge walkway",
+      "Stonehenge path",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Antes de las piedras",
+   "frases": [
+    {
+     "texto": "La historia de este lugar empieza mucho antes que las piedras.",
+     "imagen": [
+      "Stonehenge dawn",
+      "Stonehenge morning",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "En los años sesenta, al construir un aparcamiento, aparecieron unos agujeros muy antiguos.",
+     "imagen": [
+      "Stonehenge car park",
+      "Stonehenge postholes",
+      "Stonehenge visitor centre"
+     ]
+    },
+    {
+     "texto": "Allí hubo grandes postes de madera de pino, plantados hace unos diez mil años.",
+     "imagen": [
+      "Stonehenge postholes",
+      "Scots pine forest",
+      "Scots pine"
+     ]
+    },
+    {
+     "texto": "Los levantaron cazadores y recolectores, mucho antes de que existiera la agricultura en Gran Bretaña.",
+     "imagen": [
+      "Mesolithic flint",
+      "Mesolithic tools",
+      "Mesolithic"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Blick Mead",
+   "frases": [
+    {
+     "texto": "Muy cerca, junto a un manantial llamado Blick Mead, hubo también un campamento de cazadores.",
+     "imagen": [
+      "Blick Mead",
+      "River Avon Amesbury",
+      "Amesbury"
+     ]
+    },
+    {
+     "texto": "Allí se han encontrado miles de herramientas de sílex y huesos de uro, un toro salvaje ya extinguido.",
+     "imagen": [
+      "Mesolithic flint tools",
+      "aurochs skull",
+      "aurochs"
+     ]
+    },
+    {
+     "texto": "El manantial nunca se hiela y sus piedras se tiñen de un color rosado por unas algas.",
+     "imagen": [
+      "Hildenbrandia rivularis",
+      "Hildenbrandia",
+      "River Avon Amesbury"
+     ]
+    },
+    {
+     "texto": "Quizá por eso la gente volvía una y otra vez a este rincón del paisaje.",
+     "imagen": [
+      "River Avon Amesbury",
+      "Amesbury Avon",
+      "Amesbury"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El Cursus",
+   "frases": [
+    {
+     "texto": "Hacia el año tres mil quinientos antes de Cristo apareció otra obra misteriosa.",
+     "imagen": [
+      "Stonehenge Cursus aerial",
+      "Stonehenge Cursus",
+      "Cursus"
+     ]
+    },
+    {
+     "texto": "Es una larga franja de tierra marcada por dos zanjas paralelas, de casi tres kilómetros.",
+     "imagen": [
+      "Stonehenge Cursus",
+      "Greater Cursus",
+      "Cursus"
+     ]
+    },
+    {
+     "texto": "Los arqueólogos del siglo dieciocho creyeron que era una pista de carreras.",
+     "imagen": [
+      "Stukeley Stonehenge",
+      "Stonehenge engraving",
+      "Stonehenge Cursus"
+     ]
+    },
+    {
+     "texto": "Por eso la llamaron «cursus», que en latín significa carrera, aunque nadie sabe para qué servía.",
+     "imagen": [
+      "Cursus Barrows",
+      "Stonehenge Cursus",
+      "Cursus"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El primer Stonehenge",
+   "frases": [
+    {
+     "texto": "Hacia el año tres mil antes de Cristo, alguien cavó un foso circular en este lugar.",
+     "imagen": [
+      "Stonehenge earthwork",
+      "Stonehenge ditch",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Con la tierra sacada levantaron un terraplén, formando un círculo de unos cien metros.",
+     "imagen": [
+      "Stonehenge bank",
+      "Stonehenge enclosure",
+      "Stonehenge aerial"
+     ]
+    },
+    {
+     "texto": "Para cavar usaron picos hechos con astas de ciervo.",
+     "imagen": [
+      "Neolithic antler pick",
+      "antler pick",
+      "red deer antler"
+     ]
+    },
+    {
+     "texto": "Algunas de esas astas se dejaron en el fondo del foso, y gracias a ellas hoy podemos fecharlo.",
+     "imagen": [
+      "Stonehenge antler pick",
+      "antler pick",
+      "Stonehenge ditch"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Picos de asta de ciervo",
+   "frases": [
+    {
+     "texto": "Un pico de asta de ciervo era una herramienta sencilla, pero muy eficaz.",
+     "imagen": [
+      "red deer antler pick",
+      "antler pick",
+      "antler"
+     ]
+    },
+    {
+     "texto": "Con la punta se rompía la creta, y con omoplatos de vaca se recogían los trozos como con una pala.",
+     "imagen": [
+      "scapula shovel",
+      "cattle scapula",
+      "Neolithic tools"
+     ]
+    },
+    {
+     "texto": "Al cabo de un tiempo los picos se gastaban y se tiraban.",
+     "imagen": [
+      "Grimes Graves antler",
+      "antler pick",
+      "antler"
+     ]
+    },
+    {
+     "texto": "Miles de años después, esos picos gastados son un regalo para los arqueólogos.",
+     "imagen": [
+      "antler pick museum",
+      "Salisbury Museum",
+      "antler pick"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La datación por radiocarbono",
+   "frases": [
+    {
+     "texto": "Las astas de ciervo contienen carbono, y una parte de ese carbono se desintegra con el tiempo a un ritmo conocido.",
+     "imagen": [
+      "red deer antlers",
+      "deer antler",
+      "antler"
+     ]
+    },
+    {
+     "texto": "Midiendo cuánto queda, los científicos calculan cuándo murió el animal.",
+     "imagen": [
+      "radiocarbon laboratory",
+      "mass spectrometer",
+      "radiocarbon"
+     ]
+    },
+    {
+     "texto": "Es la técnica del radiocarbono, inventada a mediados del siglo veinte.",
+     "imagen": [
+      "radiocarbon dating",
+      "carbon dating",
+      "radiocarbon"
+     ]
+    },
+    {
+     "texto": "Gracias a ella sabemos que el foso de Stonehenge se cavó hace unos cinco mil años.",
+     "imagen": [
+      "Stonehenge ditch",
+      "Stonehenge earthwork",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los agujeros de Aubrey",
+   "frases": [
+    {
+     "texto": "Dentro del círculo había cincuenta y seis agujeros, colocados en anillo.",
+     "imagen": [
+      "Stonehenge Aubrey holes",
+      "Aubrey holes",
+      "Stonehenge interior"
+     ]
+    },
+    {
+     "texto": "Se llaman agujeros de Aubrey, por John Aubrey, el anticuario que los describió en el siglo diecisiete.",
+     "imagen": [
+      "John Aubrey Stonehenge",
+      "Aubrey hole",
+      "Stonehenge plan"
+     ]
+    },
+    {
+     "texto": "En muchos de ellos se encontraron restos de personas incineradas.",
+     "imagen": [
+      "Neolithic cremation",
+      "cremation urn",
+      "burial urn"
+     ]
+    },
+    {
+     "texto": "Así que el primer Stonehenge fue, sobre todo, un gran cementerio.",
+     "imagen": [
+      "Stonehenge interior",
+      "Stonehenge stones",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Quiénes eran",
+   "frases": [
+    {
+     "texto": "Los análisis de esos huesos quemados han dado una sorpresa.",
+     "imagen": [
+      "Stonehenge cremation",
+      "cremated remains",
+      "cremation urn"
+     ]
+    },
+    {
+     "texto": "Algunas de esas personas no habían pasado su vida cerca de Stonehenge.",
+     "imagen": [
+      "Stonehenge fields",
+      "Stonehenge landscape",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Su química apunta al oeste de Gran Bretaña, probablemente a Gales.",
+     "imagen": [
+      "Pembrokeshire landscape",
+      "Preseli Hills",
+      "Wales"
+     ]
+    },
+    {
+     "texto": "Justo de donde vienen algunas de las piedras, como veremos después.",
+     "imagen": [
+      "Stonehenge bluestones",
+      "bluestone Stonehenge",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los constructores",
+   "frases": [
+    {
+     "texto": "¿Quién levantó Stonehenge? No fueron los romanos, ni los druidas, ni Merlín.",
+     "imagen": [
+      "Merlin Stonehenge",
+      "Merlin building Stonehenge",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Fueron los pueblos del Neolítico, los primeros agricultores de Gran Bretaña.",
+     "imagen": [
+      "Stonehenge Neolithic houses",
+      "Neolithic house reconstruction",
+      "Neolithic house"
+     ]
+    },
+    {
+     "texto": "Criaban vacas y cerdos, cultivaban trigo y cebada, y hacían cerámica.",
+     "imagen": [
+      "Grooved Ware",
+      "Neolithic pottery",
+      "Neolithic"
+     ]
+    },
+    {
+     "texto": "No tenían escritura, ni metal, ni rueda, pero sí una organización asombrosa.",
+     "imagen": [
+      "Neolithic polished axe",
+      "Neolithic axe",
+      "flint axe"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La vida diaria",
+   "frases": [
+    {
+     "texto": "¿Cómo era un día normal para aquella gente?",
+     "imagen": [
+      "Neolithic house interior",
+      "Neolithic house reconstruction",
+      "Neolithic house"
+     ]
+    },
+    {
+     "texto": "Por la mañana había que cuidar los animales, recoger leña y moler el grano a mano.",
+     "imagen": [
+      "Neolithic saddle quern",
+      "saddle quern",
+      "quern"
+     ]
+    },
+    {
+     "texto": "Comían carne, cereales, avellanas y frutos del bosque, y usaban cuencos de cerámica.",
+     "imagen": [
+      "Neolithic bowl",
+      "Neolithic pottery",
+      "hazelnuts"
+     ]
+    },
+    {
+     "texto": "Y en ciertas épocas del año, muchos dejaban su casa para trabajar en el gran monumento.",
+     "imagen": [
+      "Durrington Walls",
+      "Durrington Walls henge",
+      "Woodhenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Dos tipos de piedras",
+   "frases": [
+    {
+     "texto": "Stonehenge tiene dos tipos de piedras muy distintos.",
+     "imagen": [
+      "Stonehenge bluestone sarsen",
+      "Stonehenge stones",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Las grandes se llaman sarsens, y son de una arenisca muy dura.",
+     "imagen": [
+      "Stonehenge sarsen",
+      "sarsen stone",
+      "sarsen"
+     ]
+    },
+    {
+     "texto": "Las pequeñas se llaman piedras azules, porque recién partidas tienen un tono azulado.",
+     "imagen": [
+      "Stonehenge bluestone",
+      "Preseli bluestone",
+      "bluestone"
+     ]
+    },
+    {
+     "texto": "Y cada tipo vino de un lugar diferente.",
+     "imagen": [
+      "Stonehenge interior",
+      "Stonehenge stones",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Por qué se llaman sarsens",
+   "frases": [
+    {
+     "texto": "Nadie sabe con certeza de dónde viene la palabra sarsen.",
+     "imagen": [
+      "sarsen stones",
+      "sarsen",
+      "Stonehenge sarsen"
+     ]
+    },
+    {
+     "texto": "Una idea es que viene de «sarraceno», una forma antigua de llamar a lo extraño o pagano.",
+     "imagen": [
+      "Grey Wethers",
+      "sarsen field",
+      "sarsen"
+     ]
+    },
+    {
+     "texto": "Estas piedras aparecen sueltas por los campos del sur de Inglaterra.",
+     "imagen": [
+      "Fyfield Down",
+      "Fyfield Down sarsen",
+      "sarsen stones"
+     ]
+    },
+    {
+     "texto": "Se formaron hace millones de años, cuando la arena se endureció como un cemento natural.",
+     "imagen": [
+      "sarsen sandstone",
+      "sarsen stone",
+      "sandstone"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los sarsens",
+   "frases": [
+    {
+     "texto": "Los sarsens son los gigantes del monumento.",
+     "imagen": [
+      "Stonehenge sarsen circle",
+      "Stonehenge sarsens",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "De media pesan unas veinticinco toneladas, y los mayores superan las treinta.",
+     "imagen": [
+      "Stonehenge stone detail",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Algunos miden más de siete metros, contando la parte enterrada.",
+     "imagen": [
+      "Stonehenge tallest stone",
+      "Stonehenge trilithon",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Para colocarlos hacía falta mucha gente, mucha cuerda y mucha paciencia.",
+     "imagen": [
+      "Stonehenge sledge",
+      "Stonehenge replica stone",
+      "Stonehenge visitor centre"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "De dónde salieron",
+   "frases": [
+    {
+     "texto": "Durante mucho tiempo nadie supo con seguridad de dónde venían los sarsens.",
+     "imagen": [
+      "Stonehenge morning",
+      "Stonehenge mist",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "La respuesta llegó en dos mil veinte, gracias a un trozo de piedra olvidado.",
+     "imagen": [
+      "Stonehenge core",
+      "Stonehenge restoration",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "En los años cincuenta, unos obreros sacaron un cilindro de roca de una de las piedras al repararla.",
+     "imagen": [
+      "Stonehenge 1958",
+      "Stonehenge restoration",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Uno de ellos se lo llevó de recuerdo y lo guardó durante más de sesenta años.",
+     "imagen": [
+      "Stonehenge trilithon detail",
+      "Stonehenge trilithon",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El cilindro que volvió",
+   "frases": [
+    {
+     "texto": "Ya anciano, ese hombre devolvió el cilindro para que lo estudiaran.",
+     "imagen": [
+      "Stonehenge core sample",
+      "drill core",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Los geólogos analizaron su química y la compararon con piedras de toda la zona.",
+     "imagen": [
+      "rock core samples",
+      "rock samples",
+      "geology"
+     ]
+    },
+    {
+     "texto": "Casi todos los sarsens coinciden con un lugar llamado West Woods.",
+     "imagen": [
+      "West Woods Wiltshire",
+      "West Woods",
+      "Marlborough Downs"
+     ]
+    },
+    {
+     "texto": "Está a unos veinticinco kilómetros al norte de Stonehenge.",
+     "imagen": [
+      "Marlborough Downs",
+      "West Woods Wiltshire",
+      "Wiltshire downs"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo moverlos",
+   "frases": [
+    {
+     "texto": "Veinticinco kilómetros no parecen mucho, pero con piedras de treinta toneladas es una hazaña.",
+     "imagen": [
+      "Stonehenge sarsen detail",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Lo más probable es que usaran trineos de madera.",
+     "imagen": [
+      "Stonehenge sledge",
+      "wooden sledge",
+      "sledge"
+     ]
+    },
+    {
+     "texto": "Los arrastraban sobre raíles o troncos, tirando con cuerdas de fibras vegetales.",
+     "imagen": [
+      "megalith transport experiment",
+      "megalith transport",
+      "Stonehenge sledge"
+     ]
+    },
+    {
+     "texto": "Varios experimentos modernos han demostrado que un grupo bien organizado puede hacerlo.",
+     "imagen": [
+      "Stonehenge experiment",
+      "megalith moving experiment",
+      "megalith transport"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un trabajo de todos",
+   "frases": [
+    {
+     "texto": "Para mover un solo sarsen harían falta decenas o incluso cientos de personas.",
+     "imagen": [
+      "Stonehenge construction",
+      "Stonehenge building",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Además, había que cortar árboles, trenzar cuerdas y dar de comer a todos.",
+     "imagen": [
+      "Neolithic rope",
+      "rope making",
+      "rope"
+     ]
+    },
+    {
+     "texto": "Es un esfuerzo que solo una comunidad grande y bien coordinada podía hacer.",
+     "imagen": [
+      "Durrington Walls aerial",
+      "Durrington Walls",
+      "Stonehenge landscape"
+     ]
+    },
+    {
+     "texto": "Por eso Stonehenge también nos habla de cómo vivía y se organizaba aquella gente.",
+     "imagen": [
+      "Stonehenge Neolithic houses",
+      "Neolithic house reconstruction",
+      "Stonehenge visitor centre"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las piedras azules",
+   "frases": [
+    {
+     "texto": "Las piedras azules son más pequeñas: pesan entre dos y cinco toneladas.",
+     "imagen": [
+      "Stonehenge bluestones",
+      "bluestone Stonehenge",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Pero su viaje fue mucho más largo.",
+     "imagen": [
+      "Pembrokeshire hills",
+      "Wales hills",
+      "Pembrokeshire"
+     ]
+    },
+    {
+     "texto": "Vienen de las colinas de Preseli, en el oeste de Gales.",
+     "imagen": [
+      "Mynydd Preseli",
+      "Preseli Hills",
+      "Pembrokeshire"
+     ]
+    },
+    {
+     "texto": "Están a unos doscientos cuarenta kilómetros de Stonehenge.",
+     "imagen": [
+      "Foel Cwmcerwyn",
+      "Preseli Hills",
+      "Pembrokeshire"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las canteras de Gales",
+   "frases": [
+    {
+     "texto": "Los arqueólogos han encontrado las canteras exactas de donde salieron algunas.",
+     "imagen": [
+      "Carn Goedog",
+      "Preseli quarry",
+      "Preseli Hills"
+     ]
+    },
+    {
+     "texto": "Se llaman Carn Goedog y Craig Rhos y Felin.",
+     "imagen": [
+      "Craig Rhos-y-felin",
+      "Carn Goedog",
+      "Preseli Hills"
+     ]
+    },
+    {
+     "texto": "Allí la roca se parte de forma natural en columnas alargadas.",
+     "imagen": [
+      "Carn Goedog dolerite",
+      "dolerite columns",
+      "Carn Goedog"
+     ]
+    },
+    {
+     "texto": "Los constructores solo tenían que separarlas con cuñas y bajarlas con cuidado.",
+     "imagen": [
+      "Carn Menyn",
+      "Preseli tors",
+      "Preseli Hills"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Piedras con manchas",
+   "frases": [
+    {
+     "texto": "Muchas piedras azules son de una roca volcánica llamada dolerita.",
+     "imagen": [
+      "dolerite rock",
+      "dolerite",
+      "Stonehenge bluestone"
+     ]
+    },
+    {
+     "texto": "Algunas tienen pequeñas manchas blancas, como si alguien las hubiera salpicado de pintura.",
+     "imagen": [
+      "spotted dolerite",
+      "Preseli bluestone",
+      "Stonehenge bluestone"
+     ]
+    },
+    {
+     "texto": "Ese dibujo es tan característico que permitió seguirles la pista hasta su cantera.",
+     "imagen": [
+      "Carn Goedog Preseli",
+      "Carn Goedog",
+      "Preseli Hills"
+     ]
+    },
+    {
+     "texto": "Otras piedras azules son de riolita o de tobas volcánicas, también de Gales.",
+     "imagen": [
+      "rhyolite rock",
+      "rhyolite",
+      "volcanic tuff"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Por tierra o por mar",
+   "frases": [
+    {
+     "texto": "¿Cómo llegaron hasta Inglaterra? Hay dos ideas principales.",
+     "imagen": [
+      "Stonehenge bluestone circle",
+      "Stonehenge bluestones",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Una dice que las llevaron por mar, bordeando la costa en balsas.",
+     "imagen": [
+      "Pembrokeshire coast",
+      "Bristol Channel",
+      "Wales coast"
+     ]
+    },
+    {
+     "texto": "La otra, hoy más aceptada, dice que las arrastraron por tierra, siguiendo valles y ríos.",
+     "imagen": [
+      "Towy valley",
+      "Welsh valley",
+      "Wales valley"
+     ]
+    },
+    {
+     "texto": "En cualquier caso, fue un viaje de meses, o quizá de años.",
+     "imagen": [
+      "bluestone transport",
+      "megalith transport",
+      "Stonehenge bluestone"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Por qué tan lejos",
+   "frases": [
+    {
+     "texto": "Lo más curioso es que en la llanura de Salisbury había piedra de sobra.",
+     "imagen": [
+      "Salisbury Plain",
+      "Salisbury Plain Wiltshire",
+      "Wiltshire"
+     ]
+    },
+    {
+     "texto": "Entonces, ¿por qué traer piedras desde tan lejos?",
+     "imagen": [
+      "Stonehenge bluestone",
+      "Stonehenge bluestones",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Muchos arqueólogos creen que esas piedras tenían un significado especial.",
+     "imagen": [
+      "Stonehenge sunset silhouette",
+      "Stonehenge silhouette",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Quizá eran sagradas, o recordaban el lugar de origen de los antepasados.",
+     "imagen": [
+      "Stonehenge mist",
+      "Stonehenge fog",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un círculo en Gales",
+   "frases": [
+    {
+     "texto": "Algunos investigadores proponen una idea aún más llamativa.",
+     "imagen": [
+      "Stonehenge clouds",
+      "Stonehenge sky",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Creen que las piedras azules formaron antes un círculo en Gales, en un lugar llamado Waun Mawn.",
+     "imagen": [
+      "Waun Mawn stone circle",
+      "Waun Mawn",
+      "Preseli Hills"
+     ]
+    },
+    {
+     "texto": "Según esta hipótesis, al emigrar, la gente se llevó su monumento consigo.",
+     "imagen": [
+      "Preseli Hills panorama",
+      "Preseli Hills",
+      "Pembrokeshire"
+     ]
+    },
+    {
+     "texto": "Es una idea discutida y todavía no está demostrada.",
+     "imagen": [
+      "Waun Mawn",
+      "Waun Mawn stones",
+      "Preseli"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La Piedra del Altar",
+   "frases": [
+    {
+     "texto": "En el centro de Stonehenge hay una losa tumbada que se llama la Piedra del Altar.",
+     "imagen": [
+      "Stonehenge Altar Stone",
+      "Altar Stone",
+      "Stonehenge interior"
+     ]
+    },
+    {
+     "texto": "Pesa unas seis toneladas y está medio enterrada bajo otras piedras caídas.",
+     "imagen": [
+      "Stonehenge fallen stones",
+      "Stonehenge fallen",
+      "Stonehenge interior"
+     ]
+    },
+    {
+     "texto": "Durante mucho tiempo se pensó que también venía de Gales.",
+     "imagen": [
+      "Brecon Beacons",
+      "Preseli Hills",
+      "Wales"
+     ]
+    },
+    {
+     "texto": "Pero en dos mil veinticuatro se descubrió que no era así.",
+     "imagen": [
+      "Altar Stone Stonehenge",
+      "Stonehenge interior",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Desde Escocia",
+   "frases": [
+    {
+     "texto": "Unos geólogos estudiaron los diminutos cristales que hay dentro de la piedra.",
+     "imagen": [
+      "zircon crystal",
+      "zircon",
+      "mineral crystals"
+     ]
+    },
+    {
+     "texto": "Esos cristales tienen una especie de reloj químico que indica su origen.",
+     "imagen": [
+      "apatite crystal",
+      "zircon microscope",
+      "zircon"
+     ]
+    },
+    {
+     "texto": "El resultado fue sorprendente: la piedra viene del noreste de Escocia.",
+     "imagen": [
+      "Caithness coast",
+      "Moray Firth",
+      "Scotland coast"
+     ]
+    },
+    {
+     "texto": "Viajó más de setecientos kilómetros, la distancia más larga conocida para una piedra así en la prehistoria.",
+     "imagen": [
+      "Scottish Highlands",
+      "Cairngorms",
+      "Scotland"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un viaje enorme",
+   "frases": [
+    {
+     "texto": "Nadie sabe todavía cómo la llevaron.",
+     "imagen": [
+      "Stonehenge night",
+      "Stonehenge dusk",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Por tierra habría que cruzar montañas, ríos y bosques muy densos.",
+     "imagen": [
+      "Caledonian forest",
+      "Scottish Highlands river",
+      "Scottish Highlands"
+     ]
+    },
+    {
+     "texto": "Por mar habría que rodear media isla de Gran Bretaña.",
+     "imagen": [
+      "Aberdeenshire coast",
+      "North Sea Scotland",
+      "Scotland coast"
+     ]
+    },
+    {
+     "texto": "Sea como sea, demuestra que hace cinco mil años la isla estaba mucho más conectada de lo que pensábamos.",
+     "imagen": [
+      "Ring of Brodgar",
+      "Ring of Brodgar Orkney",
+      "Orkney stone circle"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las piedras de estación",
+   "frases": [
+    {
+     "texto": "En el borde del círculo hay dos piedras pequeñas, llamadas piedras de estación.",
+     "imagen": [
+      "Stonehenge Station Stone",
+      "Station Stone",
+      "Stonehenge bank"
+     ]
+    },
+    {
+     "texto": "Originalmente eran cuatro y formaban un rectángulo casi perfecto.",
+     "imagen": [
+      "Stonehenge plan",
+      "Stonehenge ground plan",
+      "Stonehenge aerial"
+     ]
+    },
+    {
+     "texto": "Los lados cortos de ese rectángulo apuntan hacia el sol de los solsticios.",
+     "imagen": [
+      "Stonehenge summer solstice sunrise",
+      "Stonehenge solstice",
+      "Stonehenge sunrise"
+     ]
+    },
+    {
+     "texto": "Y los lados largos, según algunos estudios, hacia ciertas posiciones de la luna.",
+     "imagen": [
+      "Stonehenge moonrise",
+      "Stonehenge moon",
+      "Stonehenge night"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La Piedra Talón",
+   "frases": [
+    {
+     "texto": "Fuera del círculo, junto a la entrada, hay un gran bloque sin tallar: la Piedra Talón.",
+     "imagen": [
+      "Stonehenge Heel Stone",
+      "Heel Stone",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Es un sarsen enorme, de unas treinta toneladas.",
+     "imagen": [
+      "Heel Stone sarsen",
+      "Heel Stone",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Su nombre viene de una leyenda: el diablo lanzó una piedra a un monje y le dio en el talón.",
+     "imagen": [
+      "Friar Heel",
+      "Heel Stone sunrise",
+      "Heel Stone"
+     ]
+    },
+    {
+     "texto": "Cerca de ella hay otra losa caída, la llamada Piedra de la Matanza, aunque nunca se usó para sacrificios.",
+     "imagen": [
+      "Stonehenge Slaughter Stone",
+      "Slaughter Stone",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Hacia el año 2500 a. C.",
+   "frases": [
+    {
+     "texto": "El gran momento de Stonehenge llegó hacia el año dos mil quinientos antes de Cristo.",
+     "imagen": [
+      "Stonehenge sarsen circle",
+      "Stonehenge sunrise",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Fue entonces cuando se levantaron los sarsens tal y como hoy los conocemos.",
+     "imagen": [
+      "Stonehenge sarsens",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Formaron un gran círculo exterior, con piedras de pie unidas por dinteles.",
+     "imagen": [
+      "Stonehenge outer circle",
+      "Stonehenge lintels",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Y dentro, una herradura de cinco trilitos gigantes.",
+     "imagen": [
+      "Stonehenge horseshoe",
+      "Stonehenge trilithons",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los trilitos",
+   "frases": [
+    {
+     "texto": "Un trilito son tres piedras: dos de pie y una tumbada encima.",
+     "imagen": [
+      "Stonehenge trilithon",
+      "trilithon",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "La palabra viene del griego y significa precisamente «tres piedras».",
+     "imagen": [
+      "trilithon engraving",
+      "Stonehenge engraving",
+      "trilithon"
+     ]
+    },
+    {
+     "texto": "El trilito más alto de Stonehenge superaba los siete metros sobre el suelo.",
+     "imagen": [
+      "Great Trilithon",
+      "Stonehenge Great Trilithon",
+      "Stonehenge trilithon"
+     ]
+    },
+    {
+     "texto": "Hoy solo una de sus dos piedras sigue de pie.",
+     "imagen": [
+      "Stonehenge leaning stone",
+      "Great Trilithon",
+      "Stonehenge trilithon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Carpintería en piedra",
+   "frases": [
+    {
+     "texto": "Lo más asombroso son las uniones entre las piedras.",
+     "imagen": [
+      "Stonehenge mortise",
+      "Stonehenge tenon",
+      "Stonehenge lintel"
+     ]
+    },
+    {
+     "texto": "Los constructores usaron técnicas de carpintería, como si trabajaran madera.",
+     "imagen": [
+      "mortise tenon joint",
+      "mortise tenon",
+      "Stonehenge tenon"
+     ]
+    },
+    {
+     "texto": "Hicieron salientes en las piedras de pie y agujeros en los dinteles para encajarlos.",
+     "imagen": [
+      "Stonehenge tenon",
+      "Stonehenge mortise",
+      "Stonehenge lintel"
+     ]
+    },
+    {
+     "texto": "Y los dinteles del círculo encajan entre sí, como las piezas de un mueble.",
+     "imagen": [
+      "Stonehenge lintels",
+      "Stonehenge lintel",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Dinteles curvos",
+   "frases": [
+    {
+     "texto": "Hay otro detalle que casi nadie nota a simple vista.",
+     "imagen": [
+      "Stonehenge detail",
+      "Stonehenge close-up",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Los dinteles del círculo exterior están ligeramente curvados.",
+     "imagen": [
+      "Stonehenge curved lintel",
+      "Stonehenge lintel",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Así, todos juntos forman un anillo casi perfecto en lo alto.",
+     "imagen": [
+      "Stonehenge lintel ring",
+      "Stonehenge outer circle",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Todo eso, tallado a mano con piedras más duras que la propia arenisca.",
+     "imagen": [
+      "Stonehenge stone surface",
+      "Stonehenge tooling",
+      "Stonehenge sarsen"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Herramientas de piedra",
+   "frases": [
+    {
+     "texto": "Para dar forma a los sarsens usaron mazas de piedra.",
+     "imagen": [
+      "sarsen maul",
+      "stone maul",
+      "hammerstone"
+     ]
+    },
+    {
+     "texto": "Golpe a golpe, iban alisando la superficie y quitando lo que sobraba.",
+     "imagen": [
+      "Stonehenge stone texture",
+      "Stonehenge surface",
+      "Stonehenge sarsen"
+     ]
+    },
+    {
+     "texto": "En el suelo de Stonehenge se han encontrado montones de esquirlas de este trabajo.",
+     "imagen": [
+      "Stonehenge debitage",
+      "sarsen debitage",
+      "Stonehenge excavation"
+     ]
+    },
+    {
+     "texto": "Era una tarea lentísima, que debió de durar años.",
+     "imagen": [
+      "Stonehenge sarsen texture",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo los levantaron",
+   "frases": [
+    {
+     "texto": "Para poner de pie un sarsen, primero cavaban un hoyo con un lado inclinado.",
+     "imagen": [
+      "Stonehenge raising stone",
+      "megalith raising",
+      "Stonehenge construction"
+     ]
+    },
+    {
+     "texto": "Luego empujaban la piedra hasta que caía dentro y quedaba medio levantada.",
+     "imagen": [
+      "megalith raising experiment",
+      "megalith raising",
+      "Stonehenge construction"
+     ]
+    },
+    {
+     "texto": "Con cuerdas, palancas y mucha gente, la terminaban de enderezar.",
+     "imagen": [
+      "megalith ropes",
+      "Stonehenge replica stone",
+      "Stonehenge visitor centre"
+     ]
+    },
+    {
+     "texto": "Después rellenaban el hoyo con piedras y tierra para que no se moviera.",
+     "imagen": [
+      "Stonehenge stone base",
+      "Stonehenge upright",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Subir los dinteles",
+   "frases": [
+    {
+     "texto": "Subir un dintel de varias toneladas a siete metros era otro reto.",
+     "imagen": [
+      "Stonehenge lintel",
+      "Stonehenge lintels",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Una idea es que construyeran plataformas de troncos cada vez más altas.",
+     "imagen": [
+      "Stonehenge timber platform",
+      "timber crib",
+      "Stonehenge construction"
+     ]
+    },
+    {
+     "texto": "Con palancas, levantaban la piedra un poco, metían otro tronco debajo y volvían a empezar.",
+     "imagen": [
+      "Stonehenge lintel raising",
+      "Stonehenge construction",
+      "Stonehenge lintel"
+     ]
+    },
+    {
+     "texto": "Así, poco a poco, el dintel llegaba arriba.",
+     "imagen": [
+      "Stonehenge trilithon lintel",
+      "Stonehenge trilithon",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El sol",
+   "frases": [
+    {
+     "texto": "Ahora vamos a lo más famoso de Stonehenge: su relación con el sol.",
+     "imagen": [
+      "Stonehenge sunburst",
+      "Stonehenge sun",
+      "Stonehenge sunrise"
+     ]
+    },
+    {
+     "texto": "El monumento está orientado según un eje muy preciso.",
+     "imagen": [
+      "Stonehenge Avenue",
+      "Stonehenge axis",
+      "Stonehenge aerial"
+     ]
+    },
+    {
+     "texto": "En un sentido apunta a la salida del sol en el solsticio de verano.",
+     "imagen": [
+      "Stonehenge summer solstice",
+      "Stonehenge solstice sunrise",
+      "Stonehenge solstice"
+     ]
+    },
+    {
+     "texto": "En el sentido contrario, a la puesta del sol en el solsticio de invierno.",
+     "imagen": [
+      "Stonehenge winter solstice sunset",
+      "Stonehenge winter solstice",
+      "Stonehenge sunset"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Solsticio de verano",
+   "frases": [
+    {
+     "texto": "En el solsticio de verano, hacia el veintiuno de junio, el sol sale casi alineado con la entrada.",
+     "imagen": [
+      "Stonehenge summer solstice sunrise",
+      "Stonehenge sunrise",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Desde el centro del círculo, aparece cerca de una gran piedra que está fuera, llamada la Piedra Talón.",
+     "imagen": [
+      "Stonehenge Heel Stone",
+      "Heel Stone",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Hoy miles de personas se reúnen allí esa mañana para verlo.",
+     "imagen": [
+      "Stonehenge summer solstice",
+      "Stonehenge solstice",
+      "Stonehenge sunrise"
+     ]
+    },
+    {
+     "texto": "Es una de las pocas ocasiones en que se puede entrar dentro del círculo.",
+     "imagen": [
+      "Stonehenge inside circle",
+      "Stonehenge interior",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La entrada",
+   "frases": [
+    {
+     "texto": "La entrada del círculo de sarsens mira hacia el noreste.",
+     "imagen": [
+      "Stonehenge from the northeast",
+      "Stonehenge Heel Stone",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Por ella se ve el horizonte por donde sale el sol en pleno verano.",
+     "imagen": [
+      "Stonehenge sunrise",
+      "Stonehenge dawn",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Las piedras más grandes y mejor talladas están colocadas mirando hacia ese lado.",
+     "imagen": [
+      "Stonehenge trilithon",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Los constructores querían que el monumento se viera mejor desde la Avenida.",
+     "imagen": [
+      "Stonehenge Avenue",
+      "Stonehenge from the north",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Solsticio de invierno",
+   "frases": [
+    {
+     "texto": "Pero muchos arqueólogos creen que el momento más importante era el invierno.",
+     "imagen": [
+      "Stonehenge winter",
+      "Stonehenge snow",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "En el solsticio de invierno, hacia el veintiuno de diciembre, el sol se pone en la dirección opuesta.",
+     "imagen": [
+      "Stonehenge winter solstice sunset",
+      "Stonehenge sunset",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Es el día más corto del año, la noche más larga.",
+     "imagen": [
+      "Stonehenge winter solstice",
+      "Stonehenge dusk",
+      "Stonehenge night"
+     ]
+    },
+    {
+     "texto": "A partir de ahí, los días vuelven a crecer.",
+     "imagen": [
+      "Stonehenge snow",
+      "Stonehenge frost",
+      "Stonehenge winter"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un calendario",
+   "frases": [
+    {
+     "texto": "Para gente que vivía de la tierra, saber cuándo volvía la luz era muy importante.",
+     "imagen": [
+      "Salisbury Plain",
+      "Salisbury Plain landscape",
+      "Stonehenge landscape"
+     ]
+    },
+    {
+     "texto": "Marcaba el paso de las estaciones, la siembra y el ciclo de los animales.",
+     "imagen": [
+      "Stonehenge field",
+      "Stonehenge sheep",
+      "Stonehenge landscape"
+     ]
+    },
+    {
+     "texto": "Por eso Stonehenge pudo servir como una especie de calendario de piedra.",
+     "imagen": [
+      "Stonehenge aerial",
+      "Stonehenge from above",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Aunque no era un reloj exacto, sino más bien un lugar para celebrar el ciclo del año.",
+     "imagen": [
+      "Stonehenge sunset",
+      "Stonehenge evening",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Predecía eclipses?",
+   "frases": [
+    {
+     "texto": "En los años sesenta, un astrónomo llamado Gerald Hawkins usó un ordenador para estudiar Stonehenge.",
+     "imagen": [
+      "Stonehenge plan",
+      "Stonehenge diagram",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Defendió que el monumento servía para predecir eclipses de sol y de luna.",
+     "imagen": [
+      "Lunar eclipse",
+      "Solar eclipse",
+      "Stonehenge moon"
+     ]
+    },
+    {
+     "texto": "Su libro tuvo mucho éxito, pero la mayoría de los arqueólogos no estaban de acuerdo.",
+     "imagen": [
+      "Stonehenge night",
+      "Stonehenge moon",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Hoy se acepta la orientación a los solsticios, pero no que fuera una máquina de calcular eclipses.",
+     "imagen": [
+      "Stonehenge solstice alignment",
+      "Stonehenge sunrise",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo sonaba",
+   "frases": [
+    {
+     "texto": "En dos mil veinte, unos investigadores construyeron una maqueta de Stonehenge a escala.",
+     "imagen": [
+      "Stonehenge model",
+      "Stonehenge scale model",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Querían saber cómo sonaba dentro cuando todas las piedras estaban en pie.",
+     "imagen": [
+      "Stonehenge reconstruction",
+      "Stonehenge model",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Descubrieron que el círculo hacía eco y reforzaba la voz y la música.",
+     "imagen": [
+      "Stonehenge interior",
+      "Stonehenge inside",
+      "Stonehenge trilithon"
+     ]
+    },
+    {
+     "texto": "Dentro, un discurso o un canto se oiría mejor que fuera.",
+     "imagen": [
+      "Stonehenge inner circle",
+      "Stonehenge interior",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Un calendario de 365 días?",
+   "frases": [
+    {
+     "texto": "En dos mil veintidós, un arqueólogo propuso una idea muy llamativa.",
+     "imagen": [
+      "Stonehenge sarsen circle",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Según él, el número de sarsens del círculo serviría para contar un año de trescientos sesenta y cinco días.",
+     "imagen": [
+      "Stonehenge sarsens",
+      "Stonehenge lintel",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Otros investigadores la criticaron enseguida, porque creen que los números no encajan.",
+     "imagen": [
+      "Stonehenge stones",
+      "Stonehenge closeup",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "De momento es solo una hipótesis, y no hay pruebas firmes de que funcionara así.",
+     "imagen": [
+      "Stonehenge clouds",
+      "Stonehenge sky",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Durrington Walls",
+   "frases": [
+    {
+     "texto": "A unos tres kilómetros de Stonehenge hay otro lugar clave: Durrington Walls.",
+     "imagen": [
+      "Durrington Walls",
+      "Durrington Walls henge",
+      "Durrington"
+     ]
+    },
+    {
+     "texto": "Es un gran recinto rodeado por un foso, de casi quinientos metros de diámetro.",
+     "imagen": [
+      "Durrington Walls aerial",
+      "Durrington Walls",
+      "Durrington"
+     ]
+    },
+    {
+     "texto": "Allí se han encontrado restos de casas de la misma época en que se levantaron los sarsens.",
+     "imagen": [
+      "Durrington Walls excavation",
+      "Durrington Walls",
+      "Neolithic house reconstruction"
+     ]
+    },
+    {
+     "texto": "Muchos arqueólogos creen que allí vivieron los constructores.",
+     "imagen": [
+      "Neolithic houses Stonehenge",
+      "Neolithic house reconstruction",
+      "Durrington Walls"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las casas",
+   "frases": [
+    {
+     "texto": "Las casas eran pequeñas, cuadradas, con suelo de barro y un fuego en el centro.",
+     "imagen": [
+      "Neolithic house interior",
+      "Neolithic house reconstruction",
+      "Neolithic house"
+     ]
+    },
+    {
+     "texto": "En algunas se ven las marcas de muebles de madera, como camas y armarios.",
+     "imagen": [
+      "Neolithic house Stonehenge",
+      "Neolithic house reconstruction",
+      "Neolithic house"
+     ]
+    },
+    {
+     "texto": "Se parecen mucho a las casas de piedra de Skara Brae, en las islas Orcadas.",
+     "imagen": [
+      "Skara Brae",
+      "Skara Brae Orkney",
+      "Orkney Neolithic"
+     ]
+    },
+    {
+     "texto": "Allí, por estar hechas de piedra, los muebles se conservan enteros.",
+     "imagen": [
+      "Skara Brae dresser",
+      "Skara Brae house",
+      "Skara Brae"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Grandes banquetes",
+   "frases": [
+    {
+     "texto": "En Durrington Walls se han encontrado miles de huesos de animales.",
+     "imagen": [
+      "Pig bones",
+      "Animal bones archaeology",
+      "Durrington Walls"
+     ]
+    },
+    {
+     "texto": "La mayoría son de cerdo, y muchos se sacrificaron a mediados del invierno.",
+     "imagen": [
+      "Pig skull",
+      "Domestic pig",
+      "Durrington Walls"
+     ]
+    },
+    {
+     "texto": "Eso indica grandes banquetes en torno al solsticio de invierno.",
+     "imagen": [
+      "Neolithic pottery",
+      "Grooved Ware",
+      "Durrington Walls"
+     ]
+    },
+    {
+     "texto": "Fiestas que reunían a muchísima gente en un mismo lugar.",
+     "imagen": [
+      "Stonehenge winter solstice",
+      "Stonehenge winter",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cerdos de muy lejos",
+   "frases": [
+    {
+     "texto": "Los análisis de esos huesos han revelado algo más.",
+     "imagen": [
+      "Animal bones archaeology",
+      "Pig bones",
+      "Archaeology bones"
+     ]
+    },
+    {
+     "texto": "Algunos cerdos se criaron muy lejos, en Gales, en el norte de Inglaterra e incluso en Escocia.",
+     "imagen": [
+      "Wales countryside",
+      "Welsh mountains",
+      "Scotland Highlands"
+     ]
+    },
+    {
+     "texto": "La gente viajaba cientos de kilómetros con sus animales para acudir a las fiestas.",
+     "imagen": [
+      "Pigs field",
+      "Domestic pig",
+      "Pig"
+     ]
+    },
+    {
+     "texto": "Stonehenge era un punto de encuentro de toda la isla.",
+     "imagen": [
+      "Stonehenge landscape",
+      "Stonehenge distance",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La Avenida",
+   "frases": [
+    {
+     "texto": "Stonehenge y Durrington Walls estaban unidos por el río Avon.",
+     "imagen": [
+      "River Avon Amesbury",
+      "River Avon Wiltshire",
+      "Amesbury"
+     ]
+    },
+    {
+     "texto": "Desde el río hasta Stonehenge sube un camino ceremonial llamado la Avenida.",
+     "imagen": [
+      "Stonehenge Avenue",
+      "Stonehenge Avenue bank",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Está marcado por dos terraplenes paralelos de casi tres kilómetros.",
+     "imagen": [
+      "Stonehenge Avenue banks",
+      "Stonehenge Avenue",
+      "Stonehenge landscape"
+     ]
+    },
+    {
+     "texto": "Su último tramo sigue justo el eje del solsticio.",
+     "imagen": [
+      "Stonehenge Avenue Heel Stone",
+      "Stonehenge Heel Stone",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Madera y piedra",
+   "frases": [
+    {
+     "texto": "Junto a Durrington Walls hubo también círculos de postes de madera.",
+     "imagen": [
+      "Woodhenge posts",
+      "Woodhenge",
+      "Durrington Walls"
+     ]
+    },
+    {
+     "texto": "Uno de ellos, llamado Woodhenge, se parece mucho a Stonehenge, pero en madera.",
+     "imagen": [
+      "Woodhenge",
+      "Woodhenge Wiltshire",
+      "Woodhenge Durrington"
+     ]
+    },
+    {
+     "texto": "Hoy se marca con bloques de hormigón donde estuvieron los postes.",
+     "imagen": [
+      "Woodhenge concrete",
+      "Woodhenge markers",
+      "Woodhenge"
+     ]
+    },
+    {
+     "texto": "Algunos investigadores piensan que la madera era para los vivos y la piedra para los muertos.",
+     "imagen": [
+      "Stonehenge trilithons",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La tierra de los antepasados",
+   "frases": [
+    {
+     "texto": "Según esta idea, Stonehenge era el lugar de los antepasados.",
+     "imagen": [
+      "Stonehenge mist",
+      "Stonehenge fog",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "La gente vivía y celebraba en Durrington Walls, junto al río.",
+     "imagen": [
+      "Durrington Walls",
+      "River Avon Amesbury",
+      "Durrington"
+     ]
+    },
+    {
+     "texto": "Después bajaba por el río y subía por la Avenida hasta el círculo de piedra.",
+     "imagen": [
+      "River Avon Amesbury",
+      "Stonehenge Avenue",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Es una hipótesis bonita, aunque todavía se debate.",
+     "imagen": [
+      "Stonehenge distance",
+      "Stonehenge landscape",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Más monumentos",
+   "frases": [
+    {
+     "texto": "En el paisaje de Stonehenge hay cientos de lugares arqueológicos.",
+     "imagen": [
+      "Stonehenge landscape",
+      "Stonehenge World Heritage",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Hay túmulos alargados, recintos, círculos y caminos antiguos.",
+     "imagen": [
+      "Stonehenge Cursus",
+      "Long barrow Wiltshire",
+      "Stonehenge landscape"
+     ]
+    },
+    {
+     "texto": "Algunos son más antiguos que el propio Stonehenge.",
+     "imagen": [
+      "Long barrow Wiltshire",
+      "Stonehenge Cursus",
+      "Long barrow"
+     ]
+    },
+    {
+     "texto": "Juntos forman uno de los paisajes prehistóricos más ricos de Europa.",
+     "imagen": [
+      "Stonehenge landscape aerial",
+      "Stonehenge aerial",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los túmulos",
+   "frases": [
+    {
+     "texto": "Alrededor de Stonehenge hay cientos de túmulos, pequeñas colinas que cubren tumbas.",
+     "imagen": [
+      "Stonehenge barrows",
+      "barrow Stonehenge",
+      "Bronze Age barrow"
+     ]
+    },
+    {
+     "texto": "La mayoría son algo más recientes que los sarsens.",
+     "imagen": [
+      "Normanton Down barrows",
+      "Stonehenge barrows",
+      "Bronze Age barrow"
+     ]
+    },
+    {
+     "texto": "En algunos aparecieron objetos de oro, bronce y ámbar.",
+     "imagen": [
+      "Bronze Age gold",
+      "Bronze Age amber",
+      "Bronze Age"
+     ]
+    },
+    {
+     "texto": "Eran tumbas de personas importantes que querían descansar cerca del monumento.",
+     "imagen": [
+      "Winterbourne Stoke barrows",
+      "Stonehenge barrows",
+      "Bronze Age barrow"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El rombo de oro",
+   "frases": [
+    {
+     "texto": "En un túmulo llamado Bush Barrow apareció una pieza de oro con forma de rombo.",
+     "imagen": [
+      "Bush Barrow",
+      "Bush Barrow lozenge",
+      "Bush Barrow gold"
+     ]
+    },
+    {
+     "texto": "Está decorada con líneas finísimas, hechas a mano con una precisión increíble.",
+     "imagen": [
+      "Bush Barrow lozenge",
+      "Bush Barrow gold",
+      "Bush Barrow"
+     ]
+    },
+    {
+     "texto": "Acompañaba a un hombre enterrado con puñales y un cetro.",
+     "imagen": [
+      "Bush Barrow dagger",
+      "Bush Barrow mace",
+      "Bush Barrow"
+     ]
+    },
+    {
+     "texto": "Hoy se guarda en el museo de Wiltshire, en la ciudad de Devizes.",
+     "imagen": [
+      "Wiltshire Museum",
+      "Wiltshire Museum Devizes",
+      "Devizes"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El arquero de Amesbury",
+   "frases": [
+    {
+     "texto": "En dos mil dos, a unos cinco kilómetros de Stonehenge, apareció una tumba muy especial.",
+     "imagen": [
+      "Amesbury Archer",
+      "Amesbury",
+      "Amesbury Archer grave"
+     ]
+    },
+    {
+     "texto": "Era de un hombre enterrado hacia el año dos mil trescientos antes de Cristo.",
+     "imagen": [
+      "Amesbury Archer grave",
+      "Amesbury Archer",
+      "Bell Beaker grave"
+     ]
+    },
+    {
+     "texto": "Le acompañaban puntas de flecha, cuchillos de cobre, vasijas y adornos de oro.",
+     "imagen": [
+      "Amesbury Archer grave goods",
+      "Amesbury Archer",
+      "Amesbury Archer gold"
+     ]
+    },
+    {
+     "texto": "Es una de las tumbas más ricas de esa época encontradas en Gran Bretaña.",
+     "imagen": [
+      "Amesbury Archer gold",
+      "Amesbury Archer",
+      "Bell Beaker gold"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un viajero de los Alpes",
+   "frases": [
+    {
+     "texto": "Lo más curioso es de dónde venía ese hombre.",
+     "imagen": [
+      "Amesbury Archer",
+      "Salisbury Museum",
+      "Amesbury"
+     ]
+    },
+    {
+     "texto": "El análisis de sus dientes indica que creció en Europa central, probablemente en la zona de los Alpes.",
+     "imagen": [
+      "Alps",
+      "Swiss Alps",
+      "Alps panorama"
+     ]
+    },
+    {
+     "texto": "Los periódicos lo llamaron «el rey de Stonehenge».",
+     "imagen": [
+      "Stonehenge 1877",
+      "Stonehenge engraving",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Pero llegó cuando el gran círculo ya llevaba siglos en pie.",
+     "imagen": [
+      "Stonehenge sarsen circle",
+      "Stonehenge",
+      "Stonehenge trilithon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Llegan los metales",
+   "frases": [
+    {
+     "texto": "La época del arquero coincide con un gran cambio.",
+     "imagen": [
+      "Beaker pottery",
+      "Bell Beaker",
+      "Beaker"
+     ]
+    },
+    {
+     "texto": "Llegaron a Gran Bretaña nuevos grupos de personas desde el continente.",
+     "imagen": [
+      "Bell Beaker culture",
+      "Beaker pottery",
+      "Bell Beaker"
+     ]
+    },
+    {
+     "texto": "Traían el cobre, el oro, un tipo de vasijas en forma de campana y nuevas costumbres.",
+     "imagen": [
+      "copper dagger Bronze Age",
+      "Bell Beaker pottery",
+      "Beaker pottery"
+     ]
+    },
+    {
+     "texto": "Los estudios de ADN muestran que, en pocos siglos, la población de la isla cambió mucho.",
+     "imagen": [
+      "Beaker burial",
+      "Bell Beaker",
+      "Beaker pottery"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las piedras se mueven",
+   "frases": [
+    {
+     "texto": "Stonehenge no se construyó de una vez, sino a lo largo de más de mil años.",
+     "imagen": [
+      "Stonehenge phases",
+      "Stonehenge plan",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Las piedras azules se cambiaron de sitio varias veces.",
+     "imagen": [
+      "Stonehenge bluestones",
+      "Stonehenge bluestone",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Primero formaron un doble arco, luego un círculo y después una herradura.",
+     "imagen": [
+      "Stonehenge bluestone horseshoe",
+      "Stonehenge bluestones",
+      "Stonehenge plan"
+     ]
+    },
+    {
+     "texto": "Cada generación lo adaptó a su manera.",
+     "imagen": [
+      "Stonehenge horseshoe",
+      "Stonehenge interior",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El final",
+   "frases": [
+    {
+     "texto": "Hacia el año mil quinientos antes de Cristo, se dejó de trabajar en el monumento.",
+     "imagen": [
+      "Stonehenge evening",
+      "Stonehenge dusk",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Las últimas obras fueron dos anillos de agujeros alrededor, quizá para piedras que nunca llegaron.",
+     "imagen": [
+      "Stonehenge Y and Z holes",
+      "Stonehenge holes",
+      "Stonehenge plan"
+     ]
+    },
+    {
+     "texto": "Poco a poco, Stonehenge dejó de usarse como lo habían usado sus constructores.",
+     "imagen": [
+      "Stonehenge fallen stones",
+      "Stonehenge ruins",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Pero nunca se olvidó del todo.",
+     "imagen": [
+      "Stonehenge fallen stone",
+      "Stonehenge fallen",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Romanos y sajones",
+   "frases": [
+    {
+     "texto": "Cuando llegaron los romanos, el monumento ya tenía más de dos mil años.",
+     "imagen": [
+      "Roman coins Britain",
+      "Roman coins",
+      "Roman coin"
+     ]
+    },
+    {
+     "texto": "Se han encontrado monedas y objetos romanos en el lugar.",
+     "imagen": [
+      "Roman coins",
+      "Roman Britain coins",
+      "Roman coin"
+     ]
+    },
+    {
+     "texto": "Con el tiempo, algunas piedras se cayeron y otras se rompieron.",
+     "imagen": [
+      "Stonehenge fallen lintel",
+      "Stonehenge fallen stones",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Y otras se las llevaron para usarlas en construcciones de la zona.",
+     "imagen": [
+      "Stonehenge broken stone",
+      "Stonehenge fallen",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Avebury",
+   "frases": [
+    {
+     "texto": "A unos treinta kilómetros al norte está Avebury, el círculo de piedras más grande de Gran Bretaña.",
+     "imagen": [
+      "Avebury stone circle",
+      "Avebury",
+      "Avebury stones"
+     ]
+    },
+    {
+     "texto": "Es tan grande que dentro hay un pueblo entero, con casas, una iglesia cercana y un bar.",
+     "imagen": [
+      "Avebury village",
+      "Avebury aerial",
+      "Avebury"
+     ]
+    },
+    {
+     "texto": "Sus piedras son también sarsens, pero no están talladas.",
+     "imagen": [
+      "Avebury stones",
+      "Avebury sarsen",
+      "Avebury"
+     ]
+    },
+    {
+     "texto": "Cerca se alza Silbury Hill, la mayor colina artificial de la prehistoria europea.",
+     "imagen": [
+      "Silbury Hill",
+      "Silbury Hill Wiltshire",
+      "Silbury"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Otros círculos",
+   "frases": [
+    {
+     "texto": "Stonehenge no es único: en Gran Bretaña e Irlanda hay más de mil círculos de piedra.",
+     "imagen": [
+      "stone circle",
+      "stone circle Britain",
+      "Castlerigg stone circle"
+     ]
+    },
+    {
+     "texto": "En las islas Orcadas está el Anillo de Brodgar, rodeado de lagos.",
+     "imagen": [
+      "Ring of Brodgar",
+      "Ring of Brodgar Orkney",
+      "Brodgar"
+     ]
+    },
+    {
+     "texto": "En Irlanda, la tumba de Newgrange tiene una abertura por la que entra el sol en el solsticio de invierno.",
+     "imagen": [
+      "Newgrange",
+      "Newgrange roof box",
+      "Newgrange entrance"
+     ]
+    },
+    {
+     "texto": "Y en Carnac, en Francia, hay miles de piedras puestas en filas.",
+     "imagen": [
+      "Carnac stones",
+      "Carnac alignments",
+      "Carnac"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Más antiguos aún",
+   "frases": [
+    {
+     "texto": "Hay monumentos de piedra todavía más antiguos.",
+     "imagen": [
+      "Gobekli Tepe",
+      "Göbekli Tepe",
+      "Gobekli Tepe pillars"
+     ]
+    },
+    {
+     "texto": "En Turquía, Göbekli Tepe tiene grandes pilares tallados de hace unos once mil años.",
+     "imagen": [
+      "Gobekli Tepe pillar",
+      "Göbekli Tepe pillar",
+      "Gobekli Tepe"
+     ]
+    },
+    {
+     "texto": "Allí los constructores también eran cazadores y recolectores.",
+     "imagen": [
+      "Gobekli Tepe enclosure",
+      "Göbekli Tepe",
+      "Gobekli Tepe"
+     ]
+    },
+    {
+     "texto": "Stonehenge forma parte de una larga tradición humana de levantar piedras para recordar.",
+     "imagen": [
+      "Stonehenge standing stones",
+      "Stonehenge stones",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La leyenda de Merlín",
+   "frases": [
+    {
+     "texto": "En la Edad Media nadie sabía quién había construido Stonehenge.",
+     "imagen": [
+      "Stonehenge medieval manuscript",
+      "Stonehenge manuscript",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Hacia el año mil ciento treinta y seis, el escritor Geoffrey de Monmouth contó una leyenda.",
+     "imagen": [
+      "Geoffrey of Monmouth manuscript",
+      "Historia Regum Britanniae",
+      "Geoffrey of Monmouth"
+     ]
+    },
+    {
+     "texto": "Según él, el mago Merlín trajo las piedras volando desde Irlanda.",
+     "imagen": [
+      "Merlin Stonehenge manuscript",
+      "Merlin Stonehenge",
+      "Merlin manuscript"
+     ]
+    },
+    {
+     "texto": "Es pura fantasía, pero tiene un detalle curioso: las piedras azules sí vinieron del oeste.",
+     "imagen": [
+      "Stonehenge bluestones",
+      "Preseli Hills",
+      "Stonehenge bluestone"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los druidas",
+   "frases": [
+    {
+     "texto": "En los siglos diecisiete y dieciocho, los anticuarios empezaron a estudiarlo.",
+     "imagen": [
+      "Stukeley Stonehenge engraving",
+      "Stukeley Stonehenge",
+      "Stonehenge engraving"
+     ]
+    },
+    {
+     "texto": "John Aubrey y después William Stukeley pensaron que era un templo de los druidas.",
+     "imagen": [
+      "Stukeley Stonehenge",
+      "Stukeley druids",
+      "Stonehenge engraving"
+     ]
+    },
+    {
+     "texto": "La idea se hizo muy popular y todavía hoy se repite.",
+     "imagen": [
+      "Stonehenge druids",
+      "Druids Stonehenge",
+      "Stonehenge engraving"
+     ]
+    },
+    {
+     "texto": "Pero es imposible: Stonehenge es unos dos mil años más antiguo que los druidas.",
+     "imagen": [
+      "Stonehenge engraving",
+      "Stonehenge 1877",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Pintores y poetas",
+   "frases": [
+    {
+     "texto": "En el siglo diecinueve, Stonehenge inspiró a muchos artistas.",
+     "imagen": [
+      "Stonehenge painting",
+      "Stonehenge watercolour",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "John Constable lo pintó bajo un cielo tormentoso con un doble arcoíris.",
+     "imagen": [
+      "Constable Stonehenge",
+      "Constable Stonehenge 1835",
+      "Stonehenge watercolour"
+     ]
+    },
+    {
+     "texto": "William Turner también lo pintó, con rayos y nubes negras.",
+     "imagen": [
+      "Turner Stonehenge",
+      "Stonehenge Turner",
+      "Stonehenge painting"
+     ]
+    },
+    {
+     "texto": "Se convirtió en un símbolo del pasado misterioso de Gran Bretaña.",
+     "imagen": [
+      "Stonehenge storm",
+      "Stonehenge dark clouds",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Comprado en una subasta",
+   "frases": [
+    {
+     "texto": "En mil novecientos quince, Stonehenge salió a subasta.",
+     "imagen": [
+      "Stonehenge 1915",
+      "Stonehenge photograph",
+      "Stonehenge 1877"
+     ]
+    },
+    {
+     "texto": "Lo compró un abogado de la zona, Cecil Chubb, por seis mil seiscientas libras.",
+     "imagen": [
+      "Stonehenge old photograph",
+      "Stonehenge photograph",
+      "Stonehenge 1877"
+     ]
+    },
+    {
+     "texto": "Se dice que lo compró como regalo para su esposa.",
+     "imagen": [
+      "Stonehenge 1900",
+      "Stonehenge photograph",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Tres años después, en mil novecientos dieciocho, lo donó al Estado británico.",
+     "imagen": [
+      "Stonehenge English Heritage",
+      "Stonehenge",
+      "Stonehenge summer"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Restauraciones",
+   "frases": [
+    {
+     "texto": "A lo largo del siglo veinte, varias piedras se enderezaron o se volvieron a colocar.",
+     "imagen": [
+      "Stonehenge restoration",
+      "Stonehenge 1958",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Algunas estaban a punto de caer y otras se habían derrumbado hacía tiempo.",
+     "imagen": [
+      "Stonehenge fallen stones",
+      "Stonehenge 1877",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Por eso, el Stonehenge que vemos hoy es en parte una restauración.",
+     "imagen": [
+      "Stonehenge from the west",
+      "Stonehenge west",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Pero las piedras son las originales y están en sus huecos de siempre.",
+     "imagen": [
+      "Stonehenge sarsen closeup",
+      "Stonehenge closeup",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Excavaciones modernas",
+   "frases": [
+    {
+     "texto": "La arqueología moderna ha cambiado todo lo que sabíamos de Stonehenge.",
+     "imagen": [
+      "Stonehenge excavation",
+      "Stonehenge archaeology",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Las dataciones por radiocarbono permitieron fechar cada fase.",
+     "imagen": [
+      "Radiocarbon dating",
+      "Accelerator mass spectrometer",
+      "Radiocarbon"
+     ]
+    },
+    {
+     "texto": "Los radares y los magnetómetros han revelado estructuras enterradas sin necesidad de cavar.",
+     "imagen": [
+      "Magnetometer survey",
+      "Ground penetrating radar",
+      "Geophysical survey"
+     ]
+    },
+    {
+     "texto": "Y el estudio de huesos y dientes cuenta de dónde venía la gente.",
+     "imagen": [
+      "Amesbury Archer",
+      "Bones archaeology",
+      "Archaeology"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que sabemos",
+   "frases": [
+    {
+     "texto": "Hoy podemos decir muchas cosas con seguridad.",
+     "imagen": [
+      "Stonehenge summer",
+      "Stonehenge blue sky",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Stonehenge lo construyeron agricultores del Neolítico, durante más de mil años.",
+     "imagen": [
+      "Neolithic tools",
+      "Neolithic axe",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Usaron piedras locales y piedras traídas desde Gales y Escocia.",
+     "imagen": [
+      "Preseli Hills",
+      "Stonehenge bluestones",
+      "Stonehenge sarsen"
+     ]
+    },
+    {
+     "texto": "Y lo orientaron con cuidado hacia el sol de los solsticios.",
+     "imagen": [
+      "Stonehenge solstice alignment",
+      "Stonehenge sunrise",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que no sabemos",
+   "frases": [
+    {
+     "texto": "Pero todavía quedan muchas preguntas.",
+     "imagen": [
+      "Stonehenge from the south",
+      "Stonehenge south",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "No sabemos qué palabras decían allí, ni qué creían exactamente.",
+     "imagen": [
+      "Stonehenge night",
+      "Stonehenge stars",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "No sabemos cómo transportaron la Piedra del Altar desde Escocia.",
+     "imagen": [
+      "Stonehenge Altar Stone",
+      "Stonehenge interior",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Y quizá nunca sabremos qué sentían al ver el sol ponerse entre las piedras.",
+     "imagen": [
+      "Stonehenge sunset",
+      "Stonehenge sun",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Mitos modernos",
+   "frases": [
+    {
+     "texto": "Alrededor de Stonehenge también circulan muchas ideas sin pruebas.",
+     "imagen": [
+      "Stonehenge clouds",
+      "Stonehenge sky",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Hay quien dice que lo hicieron extraterrestres, gigantes o una civilización perdida.",
+     "imagen": [
+      "Stonehenge night sky",
+      "Stonehenge stars",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Nada de eso tiene apoyo en las excavaciones.",
+     "imagen": [
+      "Stonehenge excavation",
+      "Stonehenge archaeology",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "La verdad es aún más interesante: lo hicieron personas como nosotros, con sus manos y su ingenio.",
+     "imagen": [
+      "Stonehenge sarsen",
+      "Stonehenge stones",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Por qué nos fascina",
+   "frases": [
+    {
+     "texto": "Quizá Stonehenge nos fascina porque es a la vez sencillo y enorme.",
+     "imagen": [
+      "Stonehenge panorama",
+      "Stonehenge wide",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Son solo piedras en un campo, pero cuesta imaginar el esfuerzo que hay detrás.",
+     "imagen": [
+      "Stonehenge field",
+      "Stonehenge distance",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Detrás de cada piedra hay cientos de personas que trabajaron juntas.",
+     "imagen": [
+      "Stonehenge lintel",
+      "Stonehenge trilithon",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Y hay una idea compartida que duró generaciones.",
+     "imagen": [
+      "Stonehenge sunrise",
+      "Stonehenge dawn",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un jardín de líquenes",
+   "frases": [
+    {
+     "texto": "Las piedras de Stonehenge están cubiertas de manchas amarillas, verdes y grises.",
+     "imagen": [
+      "Stonehenge lichen",
+      "Stonehenge closeup",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "No es suciedad: son líquenes, unos seres formados por un hongo y un alga que viven juntos.",
+     "imagen": [
+      "Lichen rock",
+      "Lichen stone",
+      "Lichen"
+     ]
+    },
+    {
+     "texto": "En las piedras se han contado más de cien especies distintas, algunas muy raras en la zona.",
+     "imagen": [
+      "Stonehenge lichens",
+      "Lichen sarsen",
+      "Stonehenge lichen"
+     ]
+    },
+    {
+     "texto": "Por eso también se protegen: son un pequeño tesoro natural.",
+     "imagen": [
+      "Stonehenge sarsen closeup",
+      "Stonehenge closeup",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Visitarlo hoy",
+   "frases": [
+    {
+     "texto": "Hoy los visitantes recorren un camino alrededor del círculo, a cierta distancia.",
+     "imagen": [
+      "Stonehenge path",
+      "Stonehenge visitors",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Así se protegen las piedras y el suelo, donde todavía quedan muchos restos.",
+     "imagen": [
+      "Stonehenge grass",
+      "Stonehenge field",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Cerca hay un centro de visitantes con objetos de las excavaciones.",
+     "imagen": [
+      "Stonehenge visitor centre",
+      "Stonehenge visitor center",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "También hay reconstrucciones de las casas neolíticas de Durrington Walls.",
+     "imagen": [
+      "Stonehenge Neolithic houses",
+      "Neolithic house reconstruction",
+      "Neolithic house"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una conexión con el pasado",
+   "frases": [
+    {
+     "texto": "Cada solsticio, miles de personas vuelven a mirar al sol desde Stonehenge.",
+     "imagen": [
+      "Stonehenge summer solstice sunrise",
+      "Stonehenge solstice",
+      "Stonehenge sunrise"
+     ]
+    },
+    {
+     "texto": "Lo hacen en la misma dirección que miraban sus constructores hace cinco mil años.",
+     "imagen": [
+      "Stonehenge Avenue",
+      "Stonehenge from the northeast",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Es una manera de sentirse unidos a aquella gente que no conocía la escritura.",
+     "imagen": [
+      "Stonehenge dawn",
+      "Stonehenge sunrise",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Pero que nos dejó un mensaje en piedra.",
+     "imagen": [
+      "Stonehenge trilithon",
+      "Stonehenge sarsen",
+      "Stonehenge"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Resumen",
+   "frases": [
+    {
+     "texto": "Recapitulemos lo que hemos aprendido.",
+     "imagen": [
+      "Stonehenge aerial",
+      "Stonehenge from above",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "El lugar ya era especial hace diez mil años, con sus postes de pino.",
+     "imagen": [
+      "Stonehenge postholes",
+      "Stonehenge car park",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Hacia el tres mil antes de Cristo fue un cementerio circular, y hacia el dos mil quinientos se alzaron los sarsens.",
+     "imagen": [
+      "Stonehenge Aubrey holes",
+      "Stonehenge plan",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Las piedras vinieron de West Woods, de Gales y hasta de Escocia, movidas a fuerza de brazos.",
+     "imagen": [
+      "Stonehenge bluestones",
+      "Preseli Hills",
+      "Stonehenge sarsen"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una obra humana",
+   "frases": [
+    {
+     "texto": "Stonehenge no es un misterio sin solución, sino una obra humana extraordinaria.",
+     "imagen": [
+      "Stonehenge panorama",
+      "Stonehenge wide",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Nos recuerda que, sin metal ni escritura, la gente ya era capaz de grandes cosas.",
+     "imagen": [
+      "Stonehenge sarsen",
+      "Stonehenge stones",
+      "Stonehenge"
+     ]
+    },
+    {
+     "texto": "Bastaban la cooperación, el conocimiento del paisaje y muchas ganas de recordar a sus muertos.",
+     "imagen": [
+      "Stonehenge barrows",
+      "barrow Stonehenge",
+      "Bronze Age barrow"
+     ]
+    },
+    {
+     "texto": "Y quizá también de celebrar que, después del invierno, el sol siempre vuelve.",
+     "imagen": [
+      "Stonehenge winter sunset",
+      "Stonehenge sunset",
+      "Stonehenge"
+     ]
+    }
+   ]
+  }
+ ],
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Gracias por acompañarme. Suscríbete para un nuevo porqué cada semana.",
+ "evitar": [],
+ "escenas": [
+  {
+   "texto": "Hace unos cinco mil años, alguien levantó en una llanura inglesa un círculo de piedras gigantes.",
+   "imagen": [
+    "Stonehenge aerial",
+    "Stonehenge Salisbury Plain",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Algunas pesan tanto como cuatro elefantes juntos.",
+   "imagen": [
+    "Stonehenge sarsen",
+    "sarsen stone",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Otras llegaron desde montañas que están a más de doscientos kilómetros.",
+   "imagen": [
+    "Preseli Hills",
+    "Mynydd Preseli",
+    "Pembrokeshire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y una de ellas viajó desde el norte de Escocia, a más de setecientos kilómetros.",
+   "imagen": [
+    "Stonehenge Altar Stone",
+    "Stonehenge interior",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "¿Quién lo hizo, cómo lo hizo y para qué? Vamos a descubrirlo.",
+   "imagen": [
+    "Stonehenge sunset",
+    "Stonehenge sunrise",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el sur de Inglaterra hay una llanura verde y abierta, barrida por el viento.",
+   "imagen": [
+    "Salisbury Plain",
+    "Salisbury Plain Wiltshire",
+    "Wiltshire landscape"
+   ],
+   "rotulo": "Stonehenge"
+  },
+  {
+   "texto": "En medio de esa llanura se levanta un círculo de piedras enormes.",
+   "imagen": [
+    "Stonehenge panorama",
+    "Stonehenge distance",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Unas están de pie, otras tumbadas, y algunas sostienen encima otras piedras como si fueran puertas.",
+   "imagen": [
+    "Stonehenge trilithon",
+    "Stonehenge lintel",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se llama Stonehenge, y es uno de los monumentos prehistóricos más famosos del mundo.",
+   "imagen": [
+    "Stonehenge summer",
+    "Stonehenge sky",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Durante siglos, la gente se ha hecho las mismas preguntas al verlo.",
+   "imagen": [
+    "Constable Stonehenge",
+    "Turner Stonehenge",
+    "Stonehenge painting"
+   ],
+   "rotulo": "Las preguntas"
+  },
+  {
+   "texto": "¿Quién lo construyó? ¿Cómo movieron piedras tan pesadas sin ruedas ni metal?",
+   "imagen": [
+    "Stonehenge lintel",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "¿Era un templo, un calendario, un cementerio o todo a la vez?",
+   "imagen": [
+    "Stonehenge winter",
+    "Stonehenge snow",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy la arqueología tiene muchas respuestas, y algunas son sorprendentes.",
+   "imagen": [
+    "Stonehenge excavation",
+    "Stonehenge archaeology",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge está en la llanura de Salisbury, en el condado de Wiltshire.",
+   "imagen": [
+    "Stonehenge Wiltshire",
+    "Salisbury Plain",
+    "Stonehenge"
+   ],
+   "rotulo": "Dónde está"
+  },
+  {
+   "texto": "Desde Londres hay unos ciento cuarenta kilómetros hacia el suroeste.",
+   "imagen": [
+    "Stonehenge A303",
+    "Stonehenge road",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Alrededor hay campos de cultivo, ovejas y cientos de túmulos funerarios antiguos.",
+   "imagen": [
+    "Normanton Down Barrows",
+    "Winterbourne Stoke barrows",
+    "Stonehenge barrows"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Porque Stonehenge no está solo: forma parte de todo un paisaje sagrado.",
+   "imagen": [
+    "Stonehenge landscape",
+    "Stonehenge aerial",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La llanura de Salisbury está hecha de creta, una roca blanca y blanda parecida a la tiza.",
+   "imagen": [
+    "Salisbury Plain chalk",
+    "chalk downland",
+    "chalk Wiltshire"
+   ],
+   "rotulo": "Un suelo de tiza"
+  },
+  {
+   "texto": "Bajo una capa fina de hierba, el suelo es blanco.",
+   "imagen": [
+    "chalk soil",
+    "chalk downland",
+    "chalk"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso, cuando se cavaba un foso, el círculo recién hecho brillaba de un blanco intenso.",
+   "imagen": [
+    "Stonehenge ditch",
+    "Stonehenge bank",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Desde lejos debía de verse como un anillo de luz en medio del verde.",
+   "imagen": [
+    "Stonehenge aerial view",
+    "Stonehenge aerial",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En mil novecientos ochenta y seis, la Unesco lo declaró Patrimonio de la Humanidad.",
+   "imagen": [
+    "Stonehenge World Heritage",
+    "Stonehenge sign",
+    "Stonehenge"
+   ],
+   "rotulo": "Patrimonio de la Humanidad"
+  },
+  {
+   "texto": "Lo hizo junto a otro gran círculo de piedras cercano, el de Avebury.",
+   "imagen": [
+    "Avebury stone circle",
+    "Avebury stones",
+    "Avebury"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy lo cuidan English Heritage y el National Trust.",
+   "imagen": [
+    "Stonehenge visitor centre",
+    "Stonehenge visitor center",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cada año lo visitan más de un millón de personas.",
+   "imagen": [
+    "Stonehenge walkway",
+    "Stonehenge path",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La historia de este lugar empieza mucho antes que las piedras.",
+   "imagen": [
+    "Stonehenge dawn",
+    "Stonehenge morning",
+    "Stonehenge"
+   ],
+   "rotulo": "Antes de las piedras"
+  },
+  {
+   "texto": "En los años sesenta, al construir un aparcamiento, aparecieron unos agujeros muy antiguos.",
+   "imagen": [
+    "Stonehenge car park",
+    "Stonehenge postholes",
+    "Stonehenge visitor centre"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Allí hubo grandes postes de madera de pino, plantados hace unos diez mil años.",
+   "imagen": [
+    "Stonehenge postholes",
+    "Scots pine forest",
+    "Scots pine"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los levantaron cazadores y recolectores, mucho antes de que existiera la agricultura en Gran Bretaña.",
+   "imagen": [
+    "Mesolithic flint",
+    "Mesolithic tools",
+    "Mesolithic"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muy cerca, junto a un manantial llamado Blick Mead, hubo también un campamento de cazadores.",
+   "imagen": [
+    "Blick Mead",
+    "River Avon Amesbury",
+    "Amesbury"
+   ],
+   "rotulo": "Blick Mead"
+  },
+  {
+   "texto": "Allí se han encontrado miles de herramientas de sílex y huesos de uro, un toro salvaje ya extinguido.",
+   "imagen": [
+    "Mesolithic flint tools",
+    "aurochs skull",
+    "aurochs"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El manantial nunca se hiela y sus piedras se tiñen de un color rosado por unas algas.",
+   "imagen": [
+    "Hildenbrandia rivularis",
+    "Hildenbrandia",
+    "River Avon Amesbury"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Quizá por eso la gente volvía una y otra vez a este rincón del paisaje.",
+   "imagen": [
+    "River Avon Amesbury",
+    "Amesbury Avon",
+    "Amesbury"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hacia el año tres mil quinientos antes de Cristo apareció otra obra misteriosa.",
+   "imagen": [
+    "Stonehenge Cursus aerial",
+    "Stonehenge Cursus",
+    "Cursus"
+   ],
+   "rotulo": "El Cursus"
+  },
+  {
+   "texto": "Es una larga franja de tierra marcada por dos zanjas paralelas, de casi tres kilómetros.",
+   "imagen": [
+    "Stonehenge Cursus",
+    "Greater Cursus",
+    "Cursus"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los arqueólogos del siglo dieciocho creyeron que era una pista de carreras.",
+   "imagen": [
+    "Stukeley Stonehenge",
+    "Stonehenge engraving",
+    "Stonehenge Cursus"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso la llamaron «cursus», que en latín significa carrera, aunque nadie sabe para qué servía.",
+   "imagen": [
+    "Cursus Barrows",
+    "Stonehenge Cursus",
+    "Cursus"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hacia el año tres mil antes de Cristo, alguien cavó un foso circular en este lugar.",
+   "imagen": [
+    "Stonehenge earthwork",
+    "Stonehenge ditch",
+    "Stonehenge"
+   ],
+   "rotulo": "El primer Stonehenge"
+  },
+  {
+   "texto": "Con la tierra sacada levantaron un terraplén, formando un círculo de unos cien metros.",
+   "imagen": [
+    "Stonehenge bank",
+    "Stonehenge enclosure",
+    "Stonehenge aerial"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para cavar usaron picos hechos con astas de ciervo.",
+   "imagen": [
+    "Neolithic antler pick",
+    "antler pick",
+    "red deer antler"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Algunas de esas astas se dejaron en el fondo del foso, y gracias a ellas hoy podemos fecharlo.",
+   "imagen": [
+    "Stonehenge antler pick",
+    "antler pick",
+    "Stonehenge ditch"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Un pico de asta de ciervo era una herramienta sencilla, pero muy eficaz.",
+   "imagen": [
+    "red deer antler pick",
+    "antler pick",
+    "antler"
+   ],
+   "rotulo": "Picos de asta de ciervo"
+  },
+  {
+   "texto": "Con la punta se rompía la creta, y con omoplatos de vaca se recogían los trozos como con una pala.",
+   "imagen": [
+    "scapula shovel",
+    "cattle scapula",
+    "Neolithic tools"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Al cabo de un tiempo los picos se gastaban y se tiraban.",
+   "imagen": [
+    "Grimes Graves antler",
+    "antler pick",
+    "antler"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Miles de años después, esos picos gastados son un regalo para los arqueólogos.",
+   "imagen": [
+    "antler pick museum",
+    "Salisbury Museum",
+    "antler pick"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las astas de ciervo contienen carbono, y una parte de ese carbono se desintegra con el tiempo a un ritmo conocido.",
+   "imagen": [
+    "red deer antlers",
+    "deer antler",
+    "antler"
+   ],
+   "rotulo": "La datación por radiocarbono"
+  },
+  {
+   "texto": "Midiendo cuánto queda, los científicos calculan cuándo murió el animal.",
+   "imagen": [
+    "radiocarbon laboratory",
+    "mass spectrometer",
+    "radiocarbon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es la técnica del radiocarbono, inventada a mediados del siglo veinte.",
+   "imagen": [
+    "radiocarbon dating",
+    "carbon dating",
+    "radiocarbon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Gracias a ella sabemos que el foso de Stonehenge se cavó hace unos cinco mil años.",
+   "imagen": [
+    "Stonehenge ditch",
+    "Stonehenge earthwork",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Dentro del círculo había cincuenta y seis agujeros, colocados en anillo.",
+   "imagen": [
+    "Stonehenge Aubrey holes",
+    "Aubrey holes",
+    "Stonehenge interior"
+   ],
+   "rotulo": "Los agujeros de Aubrey"
+  },
+  {
+   "texto": "Se llaman agujeros de Aubrey, por John Aubrey, el anticuario que los describió en el siglo diecisiete.",
+   "imagen": [
+    "John Aubrey Stonehenge",
+    "Aubrey hole",
+    "Stonehenge plan"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En muchos de ellos se encontraron restos de personas incineradas.",
+   "imagen": [
+    "Neolithic cremation",
+    "cremation urn",
+    "burial urn"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Así que el primer Stonehenge fue, sobre todo, un gran cementerio.",
+   "imagen": [
+    "Stonehenge interior",
+    "Stonehenge stones",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los análisis de esos huesos quemados han dado una sorpresa.",
+   "imagen": [
+    "Stonehenge cremation",
+    "cremated remains",
+    "cremation urn"
+   ],
+   "rotulo": "Quiénes eran"
+  },
+  {
+   "texto": "Algunas de esas personas no habían pasado su vida cerca de Stonehenge.",
+   "imagen": [
+    "Stonehenge fields",
+    "Stonehenge landscape",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Su química apunta al oeste de Gran Bretaña, probablemente a Gales.",
+   "imagen": [
+    "Pembrokeshire landscape",
+    "Preseli Hills",
+    "Wales"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Justo de donde vienen algunas de las piedras, como veremos después.",
+   "imagen": [
+    "Stonehenge bluestones",
+    "bluestone Stonehenge",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "¿Quién levantó Stonehenge? No fueron los romanos, ni los druidas, ni Merlín.",
+   "imagen": [
+    "Merlin Stonehenge",
+    "Merlin building Stonehenge",
+    "Stonehenge"
+   ],
+   "rotulo": "Los constructores"
+  },
+  {
+   "texto": "Fueron los pueblos del Neolítico, los primeros agricultores de Gran Bretaña.",
+   "imagen": [
+    "Stonehenge Neolithic houses",
+    "Neolithic house reconstruction",
+    "Neolithic house"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Criaban vacas y cerdos, cultivaban trigo y cebada, y hacían cerámica.",
+   "imagen": [
+    "Grooved Ware",
+    "Neolithic pottery",
+    "Neolithic"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "No tenían escritura, ni metal, ni rueda, pero sí una organización asombrosa.",
+   "imagen": [
+    "Neolithic polished axe",
+    "Neolithic axe",
+    "flint axe"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "¿Cómo era un día normal para aquella gente?",
+   "imagen": [
+    "Neolithic house interior",
+    "Neolithic house reconstruction",
+    "Neolithic house"
+   ],
+   "rotulo": "La vida diaria"
+  },
+  {
+   "texto": "Por la mañana había que cuidar los animales, recoger leña y moler el grano a mano.",
+   "imagen": [
+    "Neolithic saddle quern",
+    "saddle quern",
+    "quern"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Comían carne, cereales, avellanas y frutos del bosque, y usaban cuencos de cerámica.",
+   "imagen": [
+    "Neolithic bowl",
+    "Neolithic pottery",
+    "hazelnuts"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y en ciertas épocas del año, muchos dejaban su casa para trabajar en el gran monumento.",
+   "imagen": [
+    "Durrington Walls",
+    "Durrington Walls henge",
+    "Woodhenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge tiene dos tipos de piedras muy distintos.",
+   "imagen": [
+    "Stonehenge bluestone sarsen",
+    "Stonehenge stones",
+    "Stonehenge"
+   ],
+   "rotulo": "Dos tipos de piedras"
+  },
+  {
+   "texto": "Las grandes se llaman sarsens, y son de una arenisca muy dura.",
+   "imagen": [
+    "Stonehenge sarsen",
+    "sarsen stone",
+    "sarsen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las pequeñas se llaman piedras azules, porque recién partidas tienen un tono azulado.",
+   "imagen": [
+    "Stonehenge bluestone",
+    "Preseli bluestone",
+    "bluestone"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y cada tipo vino de un lugar diferente.",
+   "imagen": [
+    "Stonehenge interior",
+    "Stonehenge stones",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Nadie sabe con certeza de dónde viene la palabra sarsen.",
+   "imagen": [
+    "sarsen stones",
+    "sarsen",
+    "Stonehenge sarsen"
+   ],
+   "rotulo": "Por qué se llaman sarsens"
+  },
+  {
+   "texto": "Una idea es que viene de «sarraceno», una forma antigua de llamar a lo extraño o pagano.",
+   "imagen": [
+    "Grey Wethers",
+    "sarsen field",
+    "sarsen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Estas piedras aparecen sueltas por los campos del sur de Inglaterra.",
+   "imagen": [
+    "Fyfield Down",
+    "Fyfield Down sarsen",
+    "sarsen stones"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se formaron hace millones de años, cuando la arena se endureció como un cemento natural.",
+   "imagen": [
+    "sarsen sandstone",
+    "sarsen stone",
+    "sandstone"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los sarsens son los gigantes del monumento.",
+   "imagen": [
+    "Stonehenge sarsen circle",
+    "Stonehenge sarsens",
+    "Stonehenge"
+   ],
+   "rotulo": "Los sarsens"
+  },
+  {
+   "texto": "De media pesan unas veinticinco toneladas, y los mayores superan las treinta.",
+   "imagen": [
+    "Stonehenge stone detail",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Algunos miden más de siete metros, contando la parte enterrada.",
+   "imagen": [
+    "Stonehenge tallest stone",
+    "Stonehenge trilithon",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para colocarlos hacía falta mucha gente, mucha cuerda y mucha paciencia.",
+   "imagen": [
+    "Stonehenge sledge",
+    "Stonehenge replica stone",
+    "Stonehenge visitor centre"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Durante mucho tiempo nadie supo con seguridad de dónde venían los sarsens.",
+   "imagen": [
+    "Stonehenge morning",
+    "Stonehenge mist",
+    "Stonehenge"
+   ],
+   "rotulo": "De dónde salieron"
+  },
+  {
+   "texto": "La respuesta llegó en dos mil veinte, gracias a un trozo de piedra olvidado.",
+   "imagen": [
+    "Stonehenge core",
+    "Stonehenge restoration",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En los años cincuenta, unos obreros sacaron un cilindro de roca de una de las piedras al repararla.",
+   "imagen": [
+    "Stonehenge 1958",
+    "Stonehenge restoration",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Uno de ellos se lo llevó de recuerdo y lo guardó durante más de sesenta años.",
+   "imagen": [
+    "Stonehenge trilithon detail",
+    "Stonehenge trilithon",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Ya anciano, ese hombre devolvió el cilindro para que lo estudiaran.",
+   "imagen": [
+    "Stonehenge core sample",
+    "drill core",
+    "Stonehenge"
+   ],
+   "rotulo": "El cilindro que volvió"
+  },
+  {
+   "texto": "Los geólogos analizaron su química y la compararon con piedras de toda la zona.",
+   "imagen": [
+    "rock core samples",
+    "rock samples",
+    "geology"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Casi todos los sarsens coinciden con un lugar llamado West Woods.",
+   "imagen": [
+    "West Woods Wiltshire",
+    "West Woods",
+    "Marlborough Downs"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Está a unos veinticinco kilómetros al norte de Stonehenge.",
+   "imagen": [
+    "Marlborough Downs",
+    "West Woods Wiltshire",
+    "Wiltshire downs"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Veinticinco kilómetros no parecen mucho, pero con piedras de treinta toneladas es una hazaña.",
+   "imagen": [
+    "Stonehenge sarsen detail",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": "Cómo moverlos"
+  },
+  {
+   "texto": "Lo más probable es que usaran trineos de madera.",
+   "imagen": [
+    "Stonehenge sledge",
+    "wooden sledge",
+    "sledge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los arrastraban sobre raíles o troncos, tirando con cuerdas de fibras vegetales.",
+   "imagen": [
+    "megalith transport experiment",
+    "megalith transport",
+    "Stonehenge sledge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Varios experimentos modernos han demostrado que un grupo bien organizado puede hacerlo.",
+   "imagen": [
+    "Stonehenge experiment",
+    "megalith moving experiment",
+    "megalith transport"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para mover un solo sarsen harían falta decenas o incluso cientos de personas.",
+   "imagen": [
+    "Stonehenge construction",
+    "Stonehenge building",
+    "Stonehenge"
+   ],
+   "rotulo": "Un trabajo de todos"
+  },
+  {
+   "texto": "Además, había que cortar árboles, trenzar cuerdas y dar de comer a todos.",
+   "imagen": [
+    "Neolithic rope",
+    "rope making",
+    "rope"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es un esfuerzo que solo una comunidad grande y bien coordinada podía hacer.",
+   "imagen": [
+    "Durrington Walls aerial",
+    "Durrington Walls",
+    "Stonehenge landscape"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso Stonehenge también nos habla de cómo vivía y se organizaba aquella gente.",
+   "imagen": [
+    "Stonehenge Neolithic houses",
+    "Neolithic house reconstruction",
+    "Stonehenge visitor centre"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las piedras azules son más pequeñas: pesan entre dos y cinco toneladas.",
+   "imagen": [
+    "Stonehenge bluestones",
+    "bluestone Stonehenge",
+    "Stonehenge"
+   ],
+   "rotulo": "Las piedras azules"
+  },
+  {
+   "texto": "Pero su viaje fue mucho más largo.",
+   "imagen": [
+    "Pembrokeshire hills",
+    "Wales hills",
+    "Pembrokeshire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Vienen de las colinas de Preseli, en el oeste de Gales.",
+   "imagen": [
+    "Mynydd Preseli",
+    "Preseli Hills",
+    "Pembrokeshire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Están a unos doscientos cuarenta kilómetros de Stonehenge.",
+   "imagen": [
+    "Foel Cwmcerwyn",
+    "Preseli Hills",
+    "Pembrokeshire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los arqueólogos han encontrado las canteras exactas de donde salieron algunas.",
+   "imagen": [
+    "Carn Goedog",
+    "Preseli quarry",
+    "Preseli Hills"
+   ],
+   "rotulo": "Las canteras de Gales"
+  },
+  {
+   "texto": "Se llaman Carn Goedog y Craig Rhos y Felin.",
+   "imagen": [
+    "Craig Rhos-y-felin",
+    "Carn Goedog",
+    "Preseli Hills"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Allí la roca se parte de forma natural en columnas alargadas.",
+   "imagen": [
+    "Carn Goedog dolerite",
+    "dolerite columns",
+    "Carn Goedog"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los constructores solo tenían que separarlas con cuñas y bajarlas con cuidado.",
+   "imagen": [
+    "Carn Menyn",
+    "Preseli tors",
+    "Preseli Hills"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muchas piedras azules son de una roca volcánica llamada dolerita.",
+   "imagen": [
+    "dolerite rock",
+    "dolerite",
+    "Stonehenge bluestone"
+   ],
+   "rotulo": "Piedras con manchas"
+  },
+  {
+   "texto": "Algunas tienen pequeñas manchas blancas, como si alguien las hubiera salpicado de pintura.",
+   "imagen": [
+    "spotted dolerite",
+    "Preseli bluestone",
+    "Stonehenge bluestone"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Ese dibujo es tan característico que permitió seguirles la pista hasta su cantera.",
+   "imagen": [
+    "Carn Goedog Preseli",
+    "Carn Goedog",
+    "Preseli Hills"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Otras piedras azules son de riolita o de tobas volcánicas, también de Gales.",
+   "imagen": [
+    "rhyolite rock",
+    "rhyolite",
+    "volcanic tuff"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "¿Cómo llegaron hasta Inglaterra? Hay dos ideas principales.",
+   "imagen": [
+    "Stonehenge bluestone circle",
+    "Stonehenge bluestones",
+    "Stonehenge"
+   ],
+   "rotulo": "Por tierra o por mar"
+  },
+  {
+   "texto": "Una dice que las llevaron por mar, bordeando la costa en balsas.",
+   "imagen": [
+    "Pembrokeshire coast",
+    "Bristol Channel",
+    "Wales coast"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La otra, hoy más aceptada, dice que las arrastraron por tierra, siguiendo valles y ríos.",
+   "imagen": [
+    "Towy valley",
+    "Welsh valley",
+    "Wales valley"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En cualquier caso, fue un viaje de meses, o quizá de años.",
+   "imagen": [
+    "bluestone transport",
+    "megalith transport",
+    "Stonehenge bluestone"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Lo más curioso es que en la llanura de Salisbury había piedra de sobra.",
+   "imagen": [
+    "Salisbury Plain",
+    "Salisbury Plain Wiltshire",
+    "Wiltshire"
+   ],
+   "rotulo": "Por qué tan lejos"
+  },
+  {
+   "texto": "Entonces, ¿por qué traer piedras desde tan lejos?",
+   "imagen": [
+    "Stonehenge bluestone",
+    "Stonehenge bluestones",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muchos arqueólogos creen que esas piedras tenían un significado especial.",
+   "imagen": [
+    "Stonehenge sunset silhouette",
+    "Stonehenge silhouette",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Quizá eran sagradas, o recordaban el lugar de origen de los antepasados.",
+   "imagen": [
+    "Stonehenge mist",
+    "Stonehenge fog",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Algunos investigadores proponen una idea aún más llamativa.",
+   "imagen": [
+    "Stonehenge clouds",
+    "Stonehenge sky",
+    "Stonehenge"
+   ],
+   "rotulo": "Un círculo en Gales"
+  },
+  {
+   "texto": "Creen que las piedras azules formaron antes un círculo en Gales, en un lugar llamado Waun Mawn.",
+   "imagen": [
+    "Waun Mawn stone circle",
+    "Waun Mawn",
+    "Preseli Hills"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Según esta hipótesis, al emigrar, la gente se llevó su monumento consigo.",
+   "imagen": [
+    "Preseli Hills panorama",
+    "Preseli Hills",
+    "Pembrokeshire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es una idea discutida y todavía no está demostrada.",
+   "imagen": [
+    "Waun Mawn",
+    "Waun Mawn stones",
+    "Preseli"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el centro de Stonehenge hay una losa tumbada que se llama la Piedra del Altar.",
+   "imagen": [
+    "Stonehenge Altar Stone",
+    "Altar Stone",
+    "Stonehenge interior"
+   ],
+   "rotulo": "La Piedra del Altar"
+  },
+  {
+   "texto": "Pesa unas seis toneladas y está medio enterrada bajo otras piedras caídas.",
+   "imagen": [
+    "Stonehenge fallen stones",
+    "Stonehenge fallen",
+    "Stonehenge interior"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Durante mucho tiempo se pensó que también venía de Gales.",
+   "imagen": [
+    "Brecon Beacons",
+    "Preseli Hills",
+    "Wales"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero en dos mil veinticuatro se descubrió que no era así.",
+   "imagen": [
+    "Altar Stone Stonehenge",
+    "Stonehenge interior",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Unos geólogos estudiaron los diminutos cristales que hay dentro de la piedra.",
+   "imagen": [
+    "zircon crystal",
+    "zircon",
+    "mineral crystals"
+   ],
+   "rotulo": "Desde Escocia"
+  },
+  {
+   "texto": "Esos cristales tienen una especie de reloj químico que indica su origen.",
+   "imagen": [
+    "apatite crystal",
+    "zircon microscope",
+    "zircon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El resultado fue sorprendente: la piedra viene del noreste de Escocia.",
+   "imagen": [
+    "Caithness coast",
+    "Moray Firth",
+    "Scotland coast"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Viajó más de setecientos kilómetros, la distancia más larga conocida para una piedra así en la prehistoria.",
+   "imagen": [
+    "Scottish Highlands",
+    "Cairngorms",
+    "Scotland"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Nadie sabe todavía cómo la llevaron.",
+   "imagen": [
+    "Stonehenge night",
+    "Stonehenge dusk",
+    "Stonehenge"
+   ],
+   "rotulo": "Un viaje enorme"
+  },
+  {
+   "texto": "Por tierra habría que cruzar montañas, ríos y bosques muy densos.",
+   "imagen": [
+    "Caledonian forest",
+    "Scottish Highlands river",
+    "Scottish Highlands"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por mar habría que rodear media isla de Gran Bretaña.",
+   "imagen": [
+    "Aberdeenshire coast",
+    "North Sea Scotland",
+    "Scotland coast"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Sea como sea, demuestra que hace cinco mil años la isla estaba mucho más conectada de lo que pensábamos.",
+   "imagen": [
+    "Ring of Brodgar",
+    "Ring of Brodgar Orkney",
+    "Orkney stone circle"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el borde del círculo hay dos piedras pequeñas, llamadas piedras de estación.",
+   "imagen": [
+    "Stonehenge Station Stone",
+    "Station Stone",
+    "Stonehenge bank"
+   ],
+   "rotulo": "Las piedras de estación"
+  },
+  {
+   "texto": "Originalmente eran cuatro y formaban un rectángulo casi perfecto.",
+   "imagen": [
+    "Stonehenge plan",
+    "Stonehenge ground plan",
+    "Stonehenge aerial"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los lados cortos de ese rectángulo apuntan hacia el sol de los solsticios.",
+   "imagen": [
+    "Stonehenge summer solstice sunrise",
+    "Stonehenge solstice",
+    "Stonehenge sunrise"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y los lados largos, según algunos estudios, hacia ciertas posiciones de la luna.",
+   "imagen": [
+    "Stonehenge moonrise",
+    "Stonehenge moon",
+    "Stonehenge night"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Fuera del círculo, junto a la entrada, hay un gran bloque sin tallar: la Piedra Talón.",
+   "imagen": [
+    "Stonehenge Heel Stone",
+    "Heel Stone",
+    "Stonehenge"
+   ],
+   "rotulo": "La Piedra Talón"
+  },
+  {
+   "texto": "Es un sarsen enorme, de unas treinta toneladas.",
+   "imagen": [
+    "Heel Stone sarsen",
+    "Heel Stone",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Su nombre viene de una leyenda: el diablo lanzó una piedra a un monje y le dio en el talón.",
+   "imagen": [
+    "Friar Heel",
+    "Heel Stone sunrise",
+    "Heel Stone"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cerca de ella hay otra losa caída, la llamada Piedra de la Matanza, aunque nunca se usó para sacrificios.",
+   "imagen": [
+    "Stonehenge Slaughter Stone",
+    "Slaughter Stone",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El gran momento de Stonehenge llegó hacia el año dos mil quinientos antes de Cristo.",
+   "imagen": [
+    "Stonehenge sarsen circle",
+    "Stonehenge sunrise",
+    "Stonehenge"
+   ],
+   "rotulo": "Hacia el año 2500 a. C."
+  },
+  {
+   "texto": "Fue entonces cuando se levantaron los sarsens tal y como hoy los conocemos.",
+   "imagen": [
+    "Stonehenge sarsens",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Formaron un gran círculo exterior, con piedras de pie unidas por dinteles.",
+   "imagen": [
+    "Stonehenge outer circle",
+    "Stonehenge lintels",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y dentro, una herradura de cinco trilitos gigantes.",
+   "imagen": [
+    "Stonehenge horseshoe",
+    "Stonehenge trilithons",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Un trilito son tres piedras: dos de pie y una tumbada encima.",
+   "imagen": [
+    "Stonehenge trilithon",
+    "trilithon",
+    "Stonehenge"
+   ],
+   "rotulo": "Los trilitos"
+  },
+  {
+   "texto": "La palabra viene del griego y significa precisamente «tres piedras».",
+   "imagen": [
+    "trilithon engraving",
+    "Stonehenge engraving",
+    "trilithon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El trilito más alto de Stonehenge superaba los siete metros sobre el suelo.",
+   "imagen": [
+    "Great Trilithon",
+    "Stonehenge Great Trilithon",
+    "Stonehenge trilithon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy solo una de sus dos piedras sigue de pie.",
+   "imagen": [
+    "Stonehenge leaning stone",
+    "Great Trilithon",
+    "Stonehenge trilithon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Lo más asombroso son las uniones entre las piedras.",
+   "imagen": [
+    "Stonehenge mortise",
+    "Stonehenge tenon",
+    "Stonehenge lintel"
+   ],
+   "rotulo": "Carpintería en piedra"
+  },
+  {
+   "texto": "Los constructores usaron técnicas de carpintería, como si trabajaran madera.",
+   "imagen": [
+    "mortise tenon joint",
+    "mortise tenon",
+    "Stonehenge tenon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hicieron salientes en las piedras de pie y agujeros en los dinteles para encajarlos.",
+   "imagen": [
+    "Stonehenge tenon",
+    "Stonehenge mortise",
+    "Stonehenge lintel"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y los dinteles del círculo encajan entre sí, como las piezas de un mueble.",
+   "imagen": [
+    "Stonehenge lintels",
+    "Stonehenge lintel",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hay otro detalle que casi nadie nota a simple vista.",
+   "imagen": [
+    "Stonehenge detail",
+    "Stonehenge close-up",
+    "Stonehenge"
+   ],
+   "rotulo": "Dinteles curvos"
+  },
+  {
+   "texto": "Los dinteles del círculo exterior están ligeramente curvados.",
+   "imagen": [
+    "Stonehenge curved lintel",
+    "Stonehenge lintel",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Así, todos juntos forman un anillo casi perfecto en lo alto.",
+   "imagen": [
+    "Stonehenge lintel ring",
+    "Stonehenge outer circle",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Todo eso, tallado a mano con piedras más duras que la propia arenisca.",
+   "imagen": [
+    "Stonehenge stone surface",
+    "Stonehenge tooling",
+    "Stonehenge sarsen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para dar forma a los sarsens usaron mazas de piedra.",
+   "imagen": [
+    "sarsen maul",
+    "stone maul",
+    "hammerstone"
+   ],
+   "rotulo": "Herramientas de piedra"
+  },
+  {
+   "texto": "Golpe a golpe, iban alisando la superficie y quitando lo que sobraba.",
+   "imagen": [
+    "Stonehenge stone texture",
+    "Stonehenge surface",
+    "Stonehenge sarsen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el suelo de Stonehenge se han encontrado montones de esquirlas de este trabajo.",
+   "imagen": [
+    "Stonehenge debitage",
+    "sarsen debitage",
+    "Stonehenge excavation"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Era una tarea lentísima, que debió de durar años.",
+   "imagen": [
+    "Stonehenge sarsen texture",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para poner de pie un sarsen, primero cavaban un hoyo con un lado inclinado.",
+   "imagen": [
+    "Stonehenge raising stone",
+    "megalith raising",
+    "Stonehenge construction"
+   ],
+   "rotulo": "Cómo los levantaron"
+  },
+  {
+   "texto": "Luego empujaban la piedra hasta que caía dentro y quedaba medio levantada.",
+   "imagen": [
+    "megalith raising experiment",
+    "megalith raising",
+    "Stonehenge construction"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con cuerdas, palancas y mucha gente, la terminaban de enderezar.",
+   "imagen": [
+    "megalith ropes",
+    "Stonehenge replica stone",
+    "Stonehenge visitor centre"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Después rellenaban el hoyo con piedras y tierra para que no se moviera.",
+   "imagen": [
+    "Stonehenge stone base",
+    "Stonehenge upright",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Subir un dintel de varias toneladas a siete metros era otro reto.",
+   "imagen": [
+    "Stonehenge lintel",
+    "Stonehenge lintels",
+    "Stonehenge"
+   ],
+   "rotulo": "Subir los dinteles"
+  },
+  {
+   "texto": "Una idea es que construyeran plataformas de troncos cada vez más altas.",
+   "imagen": [
+    "Stonehenge timber platform",
+    "timber crib",
+    "Stonehenge construction"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con palancas, levantaban la piedra un poco, metían otro tronco debajo y volvían a empezar.",
+   "imagen": [
+    "Stonehenge lintel raising",
+    "Stonehenge construction",
+    "Stonehenge lintel"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Así, poco a poco, el dintel llegaba arriba.",
+   "imagen": [
+    "Stonehenge trilithon lintel",
+    "Stonehenge trilithon",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Ahora vamos a lo más famoso de Stonehenge: su relación con el sol.",
+   "imagen": [
+    "Stonehenge sunburst",
+    "Stonehenge sun",
+    "Stonehenge sunrise"
+   ],
+   "rotulo": "El sol"
+  },
+  {
+   "texto": "El monumento está orientado según un eje muy preciso.",
+   "imagen": [
+    "Stonehenge Avenue",
+    "Stonehenge axis",
+    "Stonehenge aerial"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En un sentido apunta a la salida del sol en el solsticio de verano.",
+   "imagen": [
+    "Stonehenge summer solstice",
+    "Stonehenge solstice sunrise",
+    "Stonehenge solstice"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el sentido contrario, a la puesta del sol en el solsticio de invierno.",
+   "imagen": [
+    "Stonehenge winter solstice sunset",
+    "Stonehenge winter solstice",
+    "Stonehenge sunset"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el solsticio de verano, hacia el veintiuno de junio, el sol sale casi alineado con la entrada.",
+   "imagen": [
+    "Stonehenge summer solstice sunrise",
+    "Stonehenge sunrise",
+    "Stonehenge"
+   ],
+   "rotulo": "Solsticio de verano"
+  },
+  {
+   "texto": "Desde el centro del círculo, aparece cerca de una gran piedra que está fuera, llamada la Piedra Talón.",
+   "imagen": [
+    "Stonehenge Heel Stone",
+    "Heel Stone",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy miles de personas se reúnen allí esa mañana para verlo.",
+   "imagen": [
+    "Stonehenge summer solstice",
+    "Stonehenge solstice",
+    "Stonehenge sunrise"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es una de las pocas ocasiones en que se puede entrar dentro del círculo.",
+   "imagen": [
+    "Stonehenge inside circle",
+    "Stonehenge interior",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La entrada del círculo de sarsens mira hacia el noreste.",
+   "imagen": [
+    "Stonehenge from the northeast",
+    "Stonehenge Heel Stone",
+    "Stonehenge"
+   ],
+   "rotulo": "La entrada"
+  },
+  {
+   "texto": "Por ella se ve el horizonte por donde sale el sol en pleno verano.",
+   "imagen": [
+    "Stonehenge sunrise",
+    "Stonehenge dawn",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las piedras más grandes y mejor talladas están colocadas mirando hacia ese lado.",
+   "imagen": [
+    "Stonehenge trilithon",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los constructores querían que el monumento se viera mejor desde la Avenida.",
+   "imagen": [
+    "Stonehenge Avenue",
+    "Stonehenge from the north",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero muchos arqueólogos creen que el momento más importante era el invierno.",
+   "imagen": [
+    "Stonehenge winter",
+    "Stonehenge snow",
+    "Stonehenge"
+   ],
+   "rotulo": "Solsticio de invierno"
+  },
+  {
+   "texto": "En el solsticio de invierno, hacia el veintiuno de diciembre, el sol se pone en la dirección opuesta.",
+   "imagen": [
+    "Stonehenge winter solstice sunset",
+    "Stonehenge sunset",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es el día más corto del año, la noche más larga.",
+   "imagen": [
+    "Stonehenge winter solstice",
+    "Stonehenge dusk",
+    "Stonehenge night"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "A partir de ahí, los días vuelven a crecer.",
+   "imagen": [
+    "Stonehenge snow",
+    "Stonehenge frost",
+    "Stonehenge winter"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para gente que vivía de la tierra, saber cuándo volvía la luz era muy importante.",
+   "imagen": [
+    "Salisbury Plain",
+    "Salisbury Plain landscape",
+    "Stonehenge landscape"
+   ],
+   "rotulo": "Un calendario"
+  },
+  {
+   "texto": "Marcaba el paso de las estaciones, la siembra y el ciclo de los animales.",
+   "imagen": [
+    "Stonehenge field",
+    "Stonehenge sheep",
+    "Stonehenge landscape"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso Stonehenge pudo servir como una especie de calendario de piedra.",
+   "imagen": [
+    "Stonehenge aerial",
+    "Stonehenge from above",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Aunque no era un reloj exacto, sino más bien un lugar para celebrar el ciclo del año.",
+   "imagen": [
+    "Stonehenge sunset",
+    "Stonehenge evening",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En los años sesenta, un astrónomo llamado Gerald Hawkins usó un ordenador para estudiar Stonehenge.",
+   "imagen": [
+    "Stonehenge plan",
+    "Stonehenge diagram",
+    "Stonehenge"
+   ],
+   "rotulo": "¿Predecía eclipses?"
+  },
+  {
+   "texto": "Defendió que el monumento servía para predecir eclipses de sol y de luna.",
+   "imagen": [
+    "Lunar eclipse",
+    "Solar eclipse",
+    "Stonehenge moon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Su libro tuvo mucho éxito, pero la mayoría de los arqueólogos no estaban de acuerdo.",
+   "imagen": [
+    "Stonehenge night",
+    "Stonehenge moon",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy se acepta la orientación a los solsticios, pero no que fuera una máquina de calcular eclipses.",
+   "imagen": [
+    "Stonehenge solstice alignment",
+    "Stonehenge sunrise",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En dos mil veinte, unos investigadores construyeron una maqueta de Stonehenge a escala.",
+   "imagen": [
+    "Stonehenge model",
+    "Stonehenge scale model",
+    "Stonehenge"
+   ],
+   "rotulo": "Cómo sonaba"
+  },
+  {
+   "texto": "Querían saber cómo sonaba dentro cuando todas las piedras estaban en pie.",
+   "imagen": [
+    "Stonehenge reconstruction",
+    "Stonehenge model",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Descubrieron que el círculo hacía eco y reforzaba la voz y la música.",
+   "imagen": [
+    "Stonehenge interior",
+    "Stonehenge inside",
+    "Stonehenge trilithon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Dentro, un discurso o un canto se oiría mejor que fuera.",
+   "imagen": [
+    "Stonehenge inner circle",
+    "Stonehenge interior",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En dos mil veintidós, un arqueólogo propuso una idea muy llamativa.",
+   "imagen": [
+    "Stonehenge sarsen circle",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": "¿Un calendario de 365 días?"
+  },
+  {
+   "texto": "Según él, el número de sarsens del círculo serviría para contar un año de trescientos sesenta y cinco días.",
+   "imagen": [
+    "Stonehenge sarsens",
+    "Stonehenge lintel",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Otros investigadores la criticaron enseguida, porque creen que los números no encajan.",
+   "imagen": [
+    "Stonehenge stones",
+    "Stonehenge closeup",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "De momento es solo una hipótesis, y no hay pruebas firmes de que funcionara así.",
+   "imagen": [
+    "Stonehenge clouds",
+    "Stonehenge sky",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "A unos tres kilómetros de Stonehenge hay otro lugar clave: Durrington Walls.",
+   "imagen": [
+    "Durrington Walls",
+    "Durrington Walls henge",
+    "Durrington"
+   ],
+   "rotulo": "Durrington Walls"
+  },
+  {
+   "texto": "Es un gran recinto rodeado por un foso, de casi quinientos metros de diámetro.",
+   "imagen": [
+    "Durrington Walls aerial",
+    "Durrington Walls",
+    "Durrington"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Allí se han encontrado restos de casas de la misma época en que se levantaron los sarsens.",
+   "imagen": [
+    "Durrington Walls excavation",
+    "Durrington Walls",
+    "Neolithic house reconstruction"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muchos arqueólogos creen que allí vivieron los constructores.",
+   "imagen": [
+    "Neolithic houses Stonehenge",
+    "Neolithic house reconstruction",
+    "Durrington Walls"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las casas eran pequeñas, cuadradas, con suelo de barro y un fuego en el centro.",
+   "imagen": [
+    "Neolithic house interior",
+    "Neolithic house reconstruction",
+    "Neolithic house"
+   ],
+   "rotulo": "Las casas"
+  },
+  {
+   "texto": "En algunas se ven las marcas de muebles de madera, como camas y armarios.",
+   "imagen": [
+    "Neolithic house Stonehenge",
+    "Neolithic house reconstruction",
+    "Neolithic house"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se parecen mucho a las casas de piedra de Skara Brae, en las islas Orcadas.",
+   "imagen": [
+    "Skara Brae",
+    "Skara Brae Orkney",
+    "Orkney Neolithic"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Allí, por estar hechas de piedra, los muebles se conservan enteros.",
+   "imagen": [
+    "Skara Brae dresser",
+    "Skara Brae house",
+    "Skara Brae"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En Durrington Walls se han encontrado miles de huesos de animales.",
+   "imagen": [
+    "Pig bones",
+    "Animal bones archaeology",
+    "Durrington Walls"
+   ],
+   "rotulo": "Grandes banquetes"
+  },
+  {
+   "texto": "La mayoría son de cerdo, y muchos se sacrificaron a mediados del invierno.",
+   "imagen": [
+    "Pig skull",
+    "Domestic pig",
+    "Durrington Walls"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Eso indica grandes banquetes en torno al solsticio de invierno.",
+   "imagen": [
+    "Neolithic pottery",
+    "Grooved Ware",
+    "Durrington Walls"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Fiestas que reunían a muchísima gente en un mismo lugar.",
+   "imagen": [
+    "Stonehenge winter solstice",
+    "Stonehenge winter",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los análisis de esos huesos han revelado algo más.",
+   "imagen": [
+    "Animal bones archaeology",
+    "Pig bones",
+    "Archaeology bones"
+   ],
+   "rotulo": "Cerdos de muy lejos"
+  },
+  {
+   "texto": "Algunos cerdos se criaron muy lejos, en Gales, en el norte de Inglaterra e incluso en Escocia.",
+   "imagen": [
+    "Wales countryside",
+    "Welsh mountains",
+    "Scotland Highlands"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La gente viajaba cientos de kilómetros con sus animales para acudir a las fiestas.",
+   "imagen": [
+    "Pigs field",
+    "Domestic pig",
+    "Pig"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge era un punto de encuentro de toda la isla.",
+   "imagen": [
+    "Stonehenge landscape",
+    "Stonehenge distance",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge y Durrington Walls estaban unidos por el río Avon.",
+   "imagen": [
+    "River Avon Amesbury",
+    "River Avon Wiltshire",
+    "Amesbury"
+   ],
+   "rotulo": "La Avenida"
+  },
+  {
+   "texto": "Desde el río hasta Stonehenge sube un camino ceremonial llamado la Avenida.",
+   "imagen": [
+    "Stonehenge Avenue",
+    "Stonehenge Avenue bank",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Está marcado por dos terraplenes paralelos de casi tres kilómetros.",
+   "imagen": [
+    "Stonehenge Avenue banks",
+    "Stonehenge Avenue",
+    "Stonehenge landscape"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Su último tramo sigue justo el eje del solsticio.",
+   "imagen": [
+    "Stonehenge Avenue Heel Stone",
+    "Stonehenge Heel Stone",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Junto a Durrington Walls hubo también círculos de postes de madera.",
+   "imagen": [
+    "Woodhenge posts",
+    "Woodhenge",
+    "Durrington Walls"
+   ],
+   "rotulo": "Madera y piedra"
+  },
+  {
+   "texto": "Uno de ellos, llamado Woodhenge, se parece mucho a Stonehenge, pero en madera.",
+   "imagen": [
+    "Woodhenge",
+    "Woodhenge Wiltshire",
+    "Woodhenge Durrington"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy se marca con bloques de hormigón donde estuvieron los postes.",
+   "imagen": [
+    "Woodhenge concrete",
+    "Woodhenge markers",
+    "Woodhenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Algunos investigadores piensan que la madera era para los vivos y la piedra para los muertos.",
+   "imagen": [
+    "Stonehenge trilithons",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Según esta idea, Stonehenge era el lugar de los antepasados.",
+   "imagen": [
+    "Stonehenge mist",
+    "Stonehenge fog",
+    "Stonehenge"
+   ],
+   "rotulo": "La tierra de los antepasados"
+  },
+  {
+   "texto": "La gente vivía y celebraba en Durrington Walls, junto al río.",
+   "imagen": [
+    "Durrington Walls",
+    "River Avon Amesbury",
+    "Durrington"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Después bajaba por el río y subía por la Avenida hasta el círculo de piedra.",
+   "imagen": [
+    "River Avon Amesbury",
+    "Stonehenge Avenue",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es una hipótesis bonita, aunque todavía se debate.",
+   "imagen": [
+    "Stonehenge distance",
+    "Stonehenge landscape",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el paisaje de Stonehenge hay cientos de lugares arqueológicos.",
+   "imagen": [
+    "Stonehenge landscape",
+    "Stonehenge World Heritage",
+    "Stonehenge"
+   ],
+   "rotulo": "Más monumentos"
+  },
+  {
+   "texto": "Hay túmulos alargados, recintos, círculos y caminos antiguos.",
+   "imagen": [
+    "Stonehenge Cursus",
+    "Long barrow Wiltshire",
+    "Stonehenge landscape"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Algunos son más antiguos que el propio Stonehenge.",
+   "imagen": [
+    "Long barrow Wiltshire",
+    "Stonehenge Cursus",
+    "Long barrow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Juntos forman uno de los paisajes prehistóricos más ricos de Europa.",
+   "imagen": [
+    "Stonehenge landscape aerial",
+    "Stonehenge aerial",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Alrededor de Stonehenge hay cientos de túmulos, pequeñas colinas que cubren tumbas.",
+   "imagen": [
+    "Stonehenge barrows",
+    "barrow Stonehenge",
+    "Bronze Age barrow"
+   ],
+   "rotulo": "Los túmulos"
+  },
+  {
+   "texto": "La mayoría son algo más recientes que los sarsens.",
+   "imagen": [
+    "Normanton Down barrows",
+    "Stonehenge barrows",
+    "Bronze Age barrow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En algunos aparecieron objetos de oro, bronce y ámbar.",
+   "imagen": [
+    "Bronze Age gold",
+    "Bronze Age amber",
+    "Bronze Age"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Eran tumbas de personas importantes que querían descansar cerca del monumento.",
+   "imagen": [
+    "Winterbourne Stoke barrows",
+    "Stonehenge barrows",
+    "Bronze Age barrow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En un túmulo llamado Bush Barrow apareció una pieza de oro con forma de rombo.",
+   "imagen": [
+    "Bush Barrow",
+    "Bush Barrow lozenge",
+    "Bush Barrow gold"
+   ],
+   "rotulo": "El rombo de oro"
+  },
+  {
+   "texto": "Está decorada con líneas finísimas, hechas a mano con una precisión increíble.",
+   "imagen": [
+    "Bush Barrow lozenge",
+    "Bush Barrow gold",
+    "Bush Barrow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Acompañaba a un hombre enterrado con puñales y un cetro.",
+   "imagen": [
+    "Bush Barrow dagger",
+    "Bush Barrow mace",
+    "Bush Barrow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy se guarda en el museo de Wiltshire, en la ciudad de Devizes.",
+   "imagen": [
+    "Wiltshire Museum",
+    "Wiltshire Museum Devizes",
+    "Devizes"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En dos mil dos, a unos cinco kilómetros de Stonehenge, apareció una tumba muy especial.",
+   "imagen": [
+    "Amesbury Archer",
+    "Amesbury",
+    "Amesbury Archer grave"
+   ],
+   "rotulo": "El arquero de Amesbury"
+  },
+  {
+   "texto": "Era de un hombre enterrado hacia el año dos mil trescientos antes de Cristo.",
+   "imagen": [
+    "Amesbury Archer grave",
+    "Amesbury Archer",
+    "Bell Beaker grave"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Le acompañaban puntas de flecha, cuchillos de cobre, vasijas y adornos de oro.",
+   "imagen": [
+    "Amesbury Archer grave goods",
+    "Amesbury Archer",
+    "Amesbury Archer gold"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es una de las tumbas más ricas de esa época encontradas en Gran Bretaña.",
+   "imagen": [
+    "Amesbury Archer gold",
+    "Amesbury Archer",
+    "Bell Beaker gold"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Lo más curioso es de dónde venía ese hombre.",
+   "imagen": [
+    "Amesbury Archer",
+    "Salisbury Museum",
+    "Amesbury"
+   ],
+   "rotulo": "Un viajero de los Alpes"
+  },
+  {
+   "texto": "El análisis de sus dientes indica que creció en Europa central, probablemente en la zona de los Alpes.",
+   "imagen": [
+    "Alps",
+    "Swiss Alps",
+    "Alps panorama"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los periódicos lo llamaron «el rey de Stonehenge».",
+   "imagen": [
+    "Stonehenge 1877",
+    "Stonehenge engraving",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero llegó cuando el gran círculo ya llevaba siglos en pie.",
+   "imagen": [
+    "Stonehenge sarsen circle",
+    "Stonehenge",
+    "Stonehenge trilithon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La época del arquero coincide con un gran cambio.",
+   "imagen": [
+    "Beaker pottery",
+    "Bell Beaker",
+    "Beaker"
+   ],
+   "rotulo": "Llegan los metales"
+  },
+  {
+   "texto": "Llegaron a Gran Bretaña nuevos grupos de personas desde el continente.",
+   "imagen": [
+    "Bell Beaker culture",
+    "Beaker pottery",
+    "Bell Beaker"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Traían el cobre, el oro, un tipo de vasijas en forma de campana y nuevas costumbres.",
+   "imagen": [
+    "copper dagger Bronze Age",
+    "Bell Beaker pottery",
+    "Beaker pottery"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los estudios de ADN muestran que, en pocos siglos, la población de la isla cambió mucho.",
+   "imagen": [
+    "Beaker burial",
+    "Bell Beaker",
+    "Beaker pottery"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge no se construyó de una vez, sino a lo largo de más de mil años.",
+   "imagen": [
+    "Stonehenge phases",
+    "Stonehenge plan",
+    "Stonehenge"
+   ],
+   "rotulo": "Las piedras se mueven"
+  },
+  {
+   "texto": "Las piedras azules se cambiaron de sitio varias veces.",
+   "imagen": [
+    "Stonehenge bluestones",
+    "Stonehenge bluestone",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Primero formaron un doble arco, luego un círculo y después una herradura.",
+   "imagen": [
+    "Stonehenge bluestone horseshoe",
+    "Stonehenge bluestones",
+    "Stonehenge plan"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cada generación lo adaptó a su manera.",
+   "imagen": [
+    "Stonehenge horseshoe",
+    "Stonehenge interior",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hacia el año mil quinientos antes de Cristo, se dejó de trabajar en el monumento.",
+   "imagen": [
+    "Stonehenge evening",
+    "Stonehenge dusk",
+    "Stonehenge"
+   ],
+   "rotulo": "El final"
+  },
+  {
+   "texto": "Las últimas obras fueron dos anillos de agujeros alrededor, quizá para piedras que nunca llegaron.",
+   "imagen": [
+    "Stonehenge Y and Z holes",
+    "Stonehenge holes",
+    "Stonehenge plan"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Poco a poco, Stonehenge dejó de usarse como lo habían usado sus constructores.",
+   "imagen": [
+    "Stonehenge fallen stones",
+    "Stonehenge ruins",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero nunca se olvidó del todo.",
+   "imagen": [
+    "Stonehenge fallen stone",
+    "Stonehenge fallen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cuando llegaron los romanos, el monumento ya tenía más de dos mil años.",
+   "imagen": [
+    "Roman coins Britain",
+    "Roman coins",
+    "Roman coin"
+   ],
+   "rotulo": "Romanos y sajones"
+  },
+  {
+   "texto": "Se han encontrado monedas y objetos romanos en el lugar.",
+   "imagen": [
+    "Roman coins",
+    "Roman Britain coins",
+    "Roman coin"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con el tiempo, algunas piedras se cayeron y otras se rompieron.",
+   "imagen": [
+    "Stonehenge fallen lintel",
+    "Stonehenge fallen stones",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y otras se las llevaron para usarlas en construcciones de la zona.",
+   "imagen": [
+    "Stonehenge broken stone",
+    "Stonehenge fallen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "A unos treinta kilómetros al norte está Avebury, el círculo de piedras más grande de Gran Bretaña.",
+   "imagen": [
+    "Avebury stone circle",
+    "Avebury",
+    "Avebury stones"
+   ],
+   "rotulo": "Avebury"
+  },
+  {
+   "texto": "Es tan grande que dentro hay un pueblo entero, con casas, una iglesia cercana y un bar.",
+   "imagen": [
+    "Avebury village",
+    "Avebury aerial",
+    "Avebury"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Sus piedras son también sarsens, pero no están talladas.",
+   "imagen": [
+    "Avebury stones",
+    "Avebury sarsen",
+    "Avebury"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cerca se alza Silbury Hill, la mayor colina artificial de la prehistoria europea.",
+   "imagen": [
+    "Silbury Hill",
+    "Silbury Hill Wiltshire",
+    "Silbury"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge no es único: en Gran Bretaña e Irlanda hay más de mil círculos de piedra.",
+   "imagen": [
+    "stone circle",
+    "stone circle Britain",
+    "Castlerigg stone circle"
+   ],
+   "rotulo": "Otros círculos"
+  },
+  {
+   "texto": "En las islas Orcadas está el Anillo de Brodgar, rodeado de lagos.",
+   "imagen": [
+    "Ring of Brodgar",
+    "Ring of Brodgar Orkney",
+    "Brodgar"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En Irlanda, la tumba de Newgrange tiene una abertura por la que entra el sol en el solsticio de invierno.",
+   "imagen": [
+    "Newgrange",
+    "Newgrange roof box",
+    "Newgrange entrance"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y en Carnac, en Francia, hay miles de piedras puestas en filas.",
+   "imagen": [
+    "Carnac stones",
+    "Carnac alignments",
+    "Carnac"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hay monumentos de piedra todavía más antiguos.",
+   "imagen": [
+    "Gobekli Tepe",
+    "Göbekli Tepe",
+    "Gobekli Tepe pillars"
+   ],
+   "rotulo": "Más antiguos aún"
+  },
+  {
+   "texto": "En Turquía, Göbekli Tepe tiene grandes pilares tallados de hace unos once mil años.",
+   "imagen": [
+    "Gobekli Tepe pillar",
+    "Göbekli Tepe pillar",
+    "Gobekli Tepe"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Allí los constructores también eran cazadores y recolectores.",
+   "imagen": [
+    "Gobekli Tepe enclosure",
+    "Göbekli Tepe",
+    "Gobekli Tepe"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge forma parte de una larga tradición humana de levantar piedras para recordar.",
+   "imagen": [
+    "Stonehenge standing stones",
+    "Stonehenge stones",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En la Edad Media nadie sabía quién había construido Stonehenge.",
+   "imagen": [
+    "Stonehenge medieval manuscript",
+    "Stonehenge manuscript",
+    "Stonehenge"
+   ],
+   "rotulo": "La leyenda de Merlín"
+  },
+  {
+   "texto": "Hacia el año mil ciento treinta y seis, el escritor Geoffrey de Monmouth contó una leyenda.",
+   "imagen": [
+    "Geoffrey of Monmouth manuscript",
+    "Historia Regum Britanniae",
+    "Geoffrey of Monmouth"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Según él, el mago Merlín trajo las piedras volando desde Irlanda.",
+   "imagen": [
+    "Merlin Stonehenge manuscript",
+    "Merlin Stonehenge",
+    "Merlin manuscript"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es pura fantasía, pero tiene un detalle curioso: las piedras azules sí vinieron del oeste.",
+   "imagen": [
+    "Stonehenge bluestones",
+    "Preseli Hills",
+    "Stonehenge bluestone"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En los siglos diecisiete y dieciocho, los anticuarios empezaron a estudiarlo.",
+   "imagen": [
+    "Stukeley Stonehenge engraving",
+    "Stukeley Stonehenge",
+    "Stonehenge engraving"
+   ],
+   "rotulo": "Los druidas"
+  },
+  {
+   "texto": "John Aubrey y después William Stukeley pensaron que era un templo de los druidas.",
+   "imagen": [
+    "Stukeley Stonehenge",
+    "Stukeley druids",
+    "Stonehenge engraving"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La idea se hizo muy popular y todavía hoy se repite.",
+   "imagen": [
+    "Stonehenge druids",
+    "Druids Stonehenge",
+    "Stonehenge engraving"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero es imposible: Stonehenge es unos dos mil años más antiguo que los druidas.",
+   "imagen": [
+    "Stonehenge engraving",
+    "Stonehenge 1877",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En el siglo diecinueve, Stonehenge inspiró a muchos artistas.",
+   "imagen": [
+    "Stonehenge painting",
+    "Stonehenge watercolour",
+    "Stonehenge"
+   ],
+   "rotulo": "Pintores y poetas"
+  },
+  {
+   "texto": "John Constable lo pintó bajo un cielo tormentoso con un doble arcoíris.",
+   "imagen": [
+    "Constable Stonehenge",
+    "Constable Stonehenge 1835",
+    "Stonehenge watercolour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "William Turner también lo pintó, con rayos y nubes negras.",
+   "imagen": [
+    "Turner Stonehenge",
+    "Stonehenge Turner",
+    "Stonehenge painting"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se convirtió en un símbolo del pasado misterioso de Gran Bretaña.",
+   "imagen": [
+    "Stonehenge storm",
+    "Stonehenge dark clouds",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En mil novecientos quince, Stonehenge salió a subasta.",
+   "imagen": [
+    "Stonehenge 1915",
+    "Stonehenge photograph",
+    "Stonehenge 1877"
+   ],
+   "rotulo": "Comprado en una subasta"
+  },
+  {
+   "texto": "Lo compró un abogado de la zona, Cecil Chubb, por seis mil seiscientas libras.",
+   "imagen": [
+    "Stonehenge old photograph",
+    "Stonehenge photograph",
+    "Stonehenge 1877"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se dice que lo compró como regalo para su esposa.",
+   "imagen": [
+    "Stonehenge 1900",
+    "Stonehenge photograph",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Tres años después, en mil novecientos dieciocho, lo donó al Estado británico.",
+   "imagen": [
+    "Stonehenge English Heritage",
+    "Stonehenge",
+    "Stonehenge summer"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "A lo largo del siglo veinte, varias piedras se enderezaron o se volvieron a colocar.",
+   "imagen": [
+    "Stonehenge restoration",
+    "Stonehenge 1958",
+    "Stonehenge"
+   ],
+   "rotulo": "Restauraciones"
+  },
+  {
+   "texto": "Algunas estaban a punto de caer y otras se habían derrumbado hacía tiempo.",
+   "imagen": [
+    "Stonehenge fallen stones",
+    "Stonehenge 1877",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso, el Stonehenge que vemos hoy es en parte una restauración.",
+   "imagen": [
+    "Stonehenge from the west",
+    "Stonehenge west",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero las piedras son las originales y están en sus huecos de siempre.",
+   "imagen": [
+    "Stonehenge sarsen closeup",
+    "Stonehenge closeup",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La arqueología moderna ha cambiado todo lo que sabíamos de Stonehenge.",
+   "imagen": [
+    "Stonehenge excavation",
+    "Stonehenge archaeology",
+    "Stonehenge"
+   ],
+   "rotulo": "Excavaciones modernas"
+  },
+  {
+   "texto": "Las dataciones por radiocarbono permitieron fechar cada fase.",
+   "imagen": [
+    "Radiocarbon dating",
+    "Accelerator mass spectrometer",
+    "Radiocarbon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los radares y los magnetómetros han revelado estructuras enterradas sin necesidad de cavar.",
+   "imagen": [
+    "Magnetometer survey",
+    "Ground penetrating radar",
+    "Geophysical survey"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y el estudio de huesos y dientes cuenta de dónde venía la gente.",
+   "imagen": [
+    "Amesbury Archer",
+    "Bones archaeology",
+    "Archaeology"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy podemos decir muchas cosas con seguridad.",
+   "imagen": [
+    "Stonehenge summer",
+    "Stonehenge blue sky",
+    "Stonehenge"
+   ],
+   "rotulo": "Lo que sabemos"
+  },
+  {
+   "texto": "Stonehenge lo construyeron agricultores del Neolítico, durante más de mil años.",
+   "imagen": [
+    "Neolithic tools",
+    "Neolithic axe",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Usaron piedras locales y piedras traídas desde Gales y Escocia.",
+   "imagen": [
+    "Preseli Hills",
+    "Stonehenge bluestones",
+    "Stonehenge sarsen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y lo orientaron con cuidado hacia el sol de los solsticios.",
+   "imagen": [
+    "Stonehenge solstice alignment",
+    "Stonehenge sunrise",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero todavía quedan muchas preguntas.",
+   "imagen": [
+    "Stonehenge from the south",
+    "Stonehenge south",
+    "Stonehenge"
+   ],
+   "rotulo": "Lo que no sabemos"
+  },
+  {
+   "texto": "No sabemos qué palabras decían allí, ni qué creían exactamente.",
+   "imagen": [
+    "Stonehenge night",
+    "Stonehenge stars",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "No sabemos cómo transportaron la Piedra del Altar desde Escocia.",
+   "imagen": [
+    "Stonehenge Altar Stone",
+    "Stonehenge interior",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y quizá nunca sabremos qué sentían al ver el sol ponerse entre las piedras.",
+   "imagen": [
+    "Stonehenge sunset",
+    "Stonehenge sun",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Alrededor de Stonehenge también circulan muchas ideas sin pruebas.",
+   "imagen": [
+    "Stonehenge clouds",
+    "Stonehenge sky",
+    "Stonehenge"
+   ],
+   "rotulo": "Mitos modernos"
+  },
+  {
+   "texto": "Hay quien dice que lo hicieron extraterrestres, gigantes o una civilización perdida.",
+   "imagen": [
+    "Stonehenge night sky",
+    "Stonehenge stars",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Nada de eso tiene apoyo en las excavaciones.",
+   "imagen": [
+    "Stonehenge excavation",
+    "Stonehenge archaeology",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La verdad es aún más interesante: lo hicieron personas como nosotros, con sus manos y su ingenio.",
+   "imagen": [
+    "Stonehenge sarsen",
+    "Stonehenge stones",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Quizá Stonehenge nos fascina porque es a la vez sencillo y enorme.",
+   "imagen": [
+    "Stonehenge panorama",
+    "Stonehenge wide",
+    "Stonehenge"
+   ],
+   "rotulo": "Por qué nos fascina"
+  },
+  {
+   "texto": "Son solo piedras en un campo, pero cuesta imaginar el esfuerzo que hay detrás.",
+   "imagen": [
+    "Stonehenge field",
+    "Stonehenge distance",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Detrás de cada piedra hay cientos de personas que trabajaron juntas.",
+   "imagen": [
+    "Stonehenge lintel",
+    "Stonehenge trilithon",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y hay una idea compartida que duró generaciones.",
+   "imagen": [
+    "Stonehenge sunrise",
+    "Stonehenge dawn",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las piedras de Stonehenge están cubiertas de manchas amarillas, verdes y grises.",
+   "imagen": [
+    "Stonehenge lichen",
+    "Stonehenge closeup",
+    "Stonehenge"
+   ],
+   "rotulo": "Un jardín de líquenes"
+  },
+  {
+   "texto": "No es suciedad: son líquenes, unos seres formados por un hongo y un alga que viven juntos.",
+   "imagen": [
+    "Lichen rock",
+    "Lichen stone",
+    "Lichen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En las piedras se han contado más de cien especies distintas, algunas muy raras en la zona.",
+   "imagen": [
+    "Stonehenge lichens",
+    "Lichen sarsen",
+    "Stonehenge lichen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso también se protegen: son un pequeño tesoro natural.",
+   "imagen": [
+    "Stonehenge sarsen closeup",
+    "Stonehenge closeup",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy los visitantes recorren un camino alrededor del círculo, a cierta distancia.",
+   "imagen": [
+    "Stonehenge path",
+    "Stonehenge visitors",
+    "Stonehenge"
+   ],
+   "rotulo": "Visitarlo hoy"
+  },
+  {
+   "texto": "Así se protegen las piedras y el suelo, donde todavía quedan muchos restos.",
+   "imagen": [
+    "Stonehenge grass",
+    "Stonehenge field",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cerca hay un centro de visitantes con objetos de las excavaciones.",
+   "imagen": [
+    "Stonehenge visitor centre",
+    "Stonehenge visitor center",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "También hay reconstrucciones de las casas neolíticas de Durrington Walls.",
+   "imagen": [
+    "Stonehenge Neolithic houses",
+    "Neolithic house reconstruction",
+    "Neolithic house"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cada solsticio, miles de personas vuelven a mirar al sol desde Stonehenge.",
+   "imagen": [
+    "Stonehenge summer solstice sunrise",
+    "Stonehenge solstice",
+    "Stonehenge sunrise"
+   ],
+   "rotulo": "Una conexión con el pasado"
+  },
+  {
+   "texto": "Lo hacen en la misma dirección que miraban sus constructores hace cinco mil años.",
+   "imagen": [
+    "Stonehenge Avenue",
+    "Stonehenge from the northeast",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es una manera de sentirse unidos a aquella gente que no conocía la escritura.",
+   "imagen": [
+    "Stonehenge dawn",
+    "Stonehenge sunrise",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero que nos dejó un mensaje en piedra.",
+   "imagen": [
+    "Stonehenge trilithon",
+    "Stonehenge sarsen",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Recapitulemos lo que hemos aprendido.",
+   "imagen": [
+    "Stonehenge aerial",
+    "Stonehenge from above",
+    "Stonehenge"
+   ],
+   "rotulo": "Resumen"
+  },
+  {
+   "texto": "El lugar ya era especial hace diez mil años, con sus postes de pino.",
+   "imagen": [
+    "Stonehenge postholes",
+    "Stonehenge car park",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hacia el tres mil antes de Cristo fue un cementerio circular, y hacia el dos mil quinientos se alzaron los sarsens.",
+   "imagen": [
+    "Stonehenge Aubrey holes",
+    "Stonehenge plan",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las piedras vinieron de West Woods, de Gales y hasta de Escocia, movidas a fuerza de brazos.",
+   "imagen": [
+    "Stonehenge bluestones",
+    "Preseli Hills",
+    "Stonehenge sarsen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Stonehenge no es un misterio sin solución, sino una obra humana extraordinaria.",
+   "imagen": [
+    "Stonehenge panorama",
+    "Stonehenge wide",
+    "Stonehenge"
+   ],
+   "rotulo": "Una obra humana"
+  },
+  {
+   "texto": "Nos recuerda que, sin metal ni escritura, la gente ya era capaz de grandes cosas.",
+   "imagen": [
+    "Stonehenge sarsen",
+    "Stonehenge stones",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Bastaban la cooperación, el conocimiento del paisaje y muchas ganas de recordar a sus muertos.",
+   "imagen": [
+    "Stonehenge barrows",
+    "barrow Stonehenge",
+    "Bronze Age barrow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y quizá también de celebrar que, después del invierno, el sol siempre vuelve.",
+   "imagen": [
+    "Stonehenge winter sunset",
+    "Stonehenge sunset",
+    "Stonehenge"
+   ],
+   "rotulo": null
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 1559.0,
+  "creditos": [
+   "Maryhill Stonehenge wide aerial.jpg — Bill Beers (CC BY 4.0)",
+   "Stonehenge, Sarsen Stones - geograph.org.uk - 4520207.jpg — Alan Hunt (CC BY-SA 2.0)",
+   "Preseli hills (geograph 7177402).jpg — Alan Hughes (CC BY-SA 2.0)",
+   "Stonehenge-Altar-Stone P1110732.jpg — The Stones of Stonehenge (CC BY 4.0)",
+   "John Constable - Stonehenge at Sunset - Google Art Project.jpg — John Constable (Public domain)",
+   "Chlorops serenus female, Salisbury Plain, Nine-mile River.jpg — Sam Thomas (CC BY 2.0)",
+   "Stonehenge panorama.jpg — Derek Jensen (CC BY 2.0)",
+   "Stonehenge trilithons.jpg — TobyEditor (CC BY 4.0)",
+   "Summer Solstice Sunrise over Stonehenge 2005.jpg — Desconocido (CC BY-SA 2.0)",
+   "Constable - Stonehenge, 800-1888.jpg — John Constable (Public domain)",
+   "Birds on Stonehenge lintel.jpg — TobyEditor (CC BY 4.0)",
+   "Stonehenge Winter Solstice 2011.jpg — Ethan Doyle White (CC BY-SA 3.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 09.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 18.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge seen from the A303 - geograph.org.uk - 3824659.jpg — Stuart Logan (CC BY-SA 2.0)",
+   "Normanton Down Barrows - June 2019.jpg — Rachelle Haun (CC BY 2.0)",
+   "Restoring the landscape at Stonehenge - geograph.org.uk - 4307789.jpg — Stephen Craven (CC BY-SA 2.0)",
+   "Countryside on the chalk of the north side of Salisbury Plain - geograph.org.uk - 6860713.jpg — Tim Heaton (CC BY-SA 2.0)",
+   "Chalk Hills Soil 20250326 123530.jpg — AragonChristopherR17Z (CC BY-SA 4.0)",
+   "Stonehenge, ditch and embankment - geograph.org.uk - 3685977.jpg — Mike Faherty (CC BY-SA 2.0)",
+   "Stonehenge from the north.jpg — Sumit Surai (CC BY-SA 4.0)",
+   "Stonehenge - World Heritage Site - geograph.org.uk - 4281262.jpg — Colin Park (CC BY-SA 2.0)",
+   "Avebury Stone Circles.jpg — Rxfelix (CC BY 3.0)",
+   "Stonehenge Visitor Centre - geograph.org.uk - 3685916.jpg — Mike Faherty (CC BY-SA 2.0)",
+   "Walkway to Stonehenge in 1983.jpg — Glenluwin (CC BY-SA 3.0)",
+   "Solstice Dawn at Stonehenge.jpg — Taro Taylor from Sydney, Australia (CC BY 2.0)",
+   "Tumulus south of Stonehenge car park - geograph.org.uk - 7900707.jpg — David Smith (CC BY-SA 2.0)",
+   "Scots Pine - Abernethy Forest - geograph.org.uk - 4809711.jpg — valenta (CC BY-SA 2.0)",
+   "Mesolithic flint borer (FindID 637560).jpg — All rights reserved, Tom Redmayne, 2014-09-19 20:28:52 (CC BY-SA 4.0)",
+   "River Avon at Amesbury - geograph.org.uk - 6910077.jpg — Helen Steed (CC BY-SA 2.0)",
+   "Flint tools, Mesolithic, 10th to 8th millennium BC, AM Varna, Varm01.jpg — Zde (CC BY-SA 4.0)",
+   "Hildenbrandia rivularis 02 by-dpc.jpg — David Perez (CC BY 3.0)",
+   "River Avon at Amesbury - geograph.org.uk - 6953295.jpg — David Martin (CC BY-SA 2.0)",
+   "Stonehenge Cursus.jpg — Psychostevouk (talk) (Public domain)",
+   "The Stonehenge Cursus - geograph.org.uk - 4124240.jpg — David Smith (CC BY-SA 2.0)",
+   "Stonehenge Dessin Stukeley 1722 03547.jpg — G.Garitan (CC BY-SA 3.0)",
+   "Great Cursus barrows near Stonehenge - geograph.org.uk - 6697895.jpg — Sandy Gerrard (CC BY-SA 2.0)",
+   "The inner ditch at Stonehenge - geograph.org.uk - 4307809.jpg — Stephen Craven (CC BY-SA 2.0)",
+   "A Mesolithic antler pick with fragment of the wooden haft. (FindID 531109).jpg — Museum of London, Kate Sumnall, 2013-01-23 12:12:38 (CC BY-SA 4.0)",
+   "The henge or ditch at Stonehenge.jpg — Rachelle Haun (CC BY 2.0)",
+   "Customs house in Antler, North Dakota.jpg — Andrew Filer from Seattle (ex-Minneapolis) (CC BY-SA 2.0)",
+   "20260913 Cattle Scapula Divination Bone.jpg — Windmemories (CC BY-SA 4.0)",
+   "Antler, North Dakota - P5221368.jpg — In memoriam afiler (CC BY-SA 2.0)",
+   "Stonehenge Archer - Salisbury and South Wiltshire Museum.jpg — Pasicles (CC0)",
+   "Shed antlers of a red deer.jpg — Kritzolina (CC BY-SA 4.0)",
+   "Chronosphere Laboratory of Radiocarbon Dating P3097636.jpg — Kestrel (CC BY-SA 4.0)",
+   "Carbon Dating Bore Marks (15089254342).jpg — cogdogblog (CC BY 2.0)",
+   "Stonehenge and Ditch - geograph.org.uk - 8252841.jpg — Bill Nicholls (CC BY-SA 2.0)",
+   "Interior of the Stonehenge Visitor Centre.jpg — Ethan Doyle White (CC BY-SA 4.0)",
+   "Aubrey hole marker.jpg — Rachelle Haun (CC BY 2.0)",
+   "Lee Eun-ju's cremation urn 2.jpg — Leedkmn (CC BY-SA 3.0)",
+   "Maryhill Stonehenge interior pano 02.jpg — Joe Mabel (CC BY-SA 3.0)",
+   "Stonehenge Cremation.jpg — TobyEditor (CC BY 4.0)",
+   "Stonehenge Landscape.jpg — TobyEditor (CC BY 4.0)",
+   "Preseli Hills - geograph.org.uk - 1729208.jpg — Deborah Tilley (CC BY-SA 2.0)",
+   "Bluestone and Sarsen at Stonehenge Visitor Centre - geograph.org.uk - 6697125.jpg — Sandy Gerrard (CC BY-SA 2.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 12.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Neolithic replica houses, Stonehenge Visitor Centre - geograph.org.uk - 6590542.jpg — M J Roscoe (CC BY-SA 2.0)",
+   "Grooved ware sherd (exterior) (FindID 555477).jpg — Royal Institution of Cornwall, Anna Tyacke, 2013-04-16 13:44 (CC BY-SA 4.0)",
+   "Neolithic Polished Axes from Sidcup displayed at Hall Place.jpg — Doyle of London (CC BY-SA 4.0)",
+   "Interior of a replica Neolithic house, Stonehenge Visitor Centre - geograph.org.uk - 4735314.jpg — Rich Tea (CC BY-SA 2.0)",
+   "Neolithic Roller & Saddle Quern (30149003486).jpg — Gary Todd from Xinzheng, China (CC0)",
+   "Neolithic Yangshao Culture Pottery Bowl 01.jpg — Gary Todd (CC0)",
+   "Western wall of Durrington Walls.jpg — Ethan Doyle White (CC BY-SA 4.0)",
+   "Stonehenge tall inner stones and outer stones, with lintels.jpg — Beltanemoon (CC BY-SA 4.0)",
+   "Stonehenge sarsen stones - geograph.org.uk - 4521034.jpg — Alan Hunt (CC BY-SA 2.0)",
+   "Dressed Welsh bluestone World of Stonehenge.jpg — -JvL- (CC BY 2.0)",
+   "Maryhill Stonehenge interior pano 01.jpg — Joe Mabel (CC BY-SA 3.0)",
+   "Fyfield Down NNR sarsen stones.jpg — JimChampion (CC BY-SA 4.0)",
+   "Grey Wethers 14(1).JPG — Myself - Herby talk thyme (CC BY-SA 4.0)",
+   "Fyfield Down, Wiltshire - geograph.org.uk - 6918539.jpg — Rebecca A Wills (CC BY-SA 2.0)",
+   "Sarsen Stone 2 at Max Gate, Dorchester.jpg — Pasicles (CC0)",
+   "Sarsen Circle & Trilithons at Stonehenge.jpg — Jacek Rużyczka (CC BY-SA 4.0)",
+   "Sarsen Stones at Stonehenge - geograph.org.uk - 1627241.jpg — Peter Trimming (CC BY-SA 2.0)",
+   "2 trilithons at Stonehenge.jpg — TobyEditor (CC BY 4.0)",
+   "Megalith at Stonehenge visitor centre.jpg — Rachelle Haun (CC BY 2.0)",
+   "Sunrise at Stonehenge- Red sky in the morning.jpg — Stonehenge Stone Circle (CC BY 2.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 15.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge 1957 (51179180285).jpg — wilford peloquin (CC BY 2.0)",
+   "James Waterhouse - Stonehenge, Trilithon (On the left of altar stone) - B2018.7.51 - Yale Center for British Art.jpg — Desconocido (CC0)",
+   "Loppi drill core archive 2.jpg — kallerna (CC BY-SA 4.0)",
+   "Cornish rock core samples for sale at Camborne Show, Cornwall - July 2026.jpg — Mutney (CC BY 4.0)",
+   "West Woods, Wiltshire - geograph.org.uk - 6506485.jpg — Rebecca A Wills (CC BY-SA 2.0)",
+   "2012 , North over Manton to the Marlborough Downs - geograph.org.uk - 2853716.jpg — Maurice Pullin (CC BY-SA 2.0)",
+   "Sarsen stone at Stonehenge - geograph.org.uk - 6266995.jpg — Mike Pennington (CC BY-SA 2.0)",
+   "Wooden Coffin Bier - Sledge, St. Celynnin Old Church - geograph.org.uk - 7738159.jpg — Brian Deegan (CC BY-SA 2.0)",
+   "Megalith-Transport horitontal, auf Rollen Bougon.jpg — Joachim Jahnke (CC BY-SA 3.0)",
+   "Under Construction- the New \"Visitor Experience\" for Stonehenge - geograph.org.uk - 3427019.jpg — Dr Duncan Pepper (CC BY-SA 2.0)",
+   "EB1911 Rope and Rope-making, 9.jpg — Unknown authorUnknown author (Public domain)",
+   "Durrington Walls National Trust sign.jpg — Simon Burchell (CC BY-SA 4.0)",
+   "Replica of Neolithic houses, Stonehenge Visitor Centres - geograph.org.uk - 4735322.jpg — Rich Tea (CC BY-SA 2.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 13.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Pembrokeshire (15).jpg — Edward Tamkin (CC0)",
+   "Mynydd Preseli - geograph.org.uk - 7863693.jpg — Alan Richards (CC BY-SA 2.0)",
+   "Foel Cwmcerwyn (6157).jpg — Nilfanion (CC BY-SA 4.0)",
+   "Carn Goedog - geograph.org.uk - 7178330.jpg — Alan Hughes (CC BY-SA 2.0)",
+   "Struthiopteris spicant Craig Rhosyfelin Crevice.jpg — Kieran Roy Powell (CC BY 4.0)",
+   "Dolerite Columns (29671767553).jpg — Bernard DUPONT from FRANCE (CC BY-SA 2.0)",
+   "Carn Menyn - geograph.org.uk - 1917437.jpg — Rudi Winter (CC BY-SA 2.0)",
+   "National Rock Garden - Tasmanian Dolerite.jpg — Quasquith (CC BY 4.0)",
+   "National Botanic Garden of Wales, Water feature made using Welsh stone 2, Spotted Dolerite - geograph.org.uk - 6903961.jpg — Michael Garlick (CC BY-SA 2.0)",
+   "Preseli Hills H3a.jpg — Helge Klaus Rieder (CC0)",
+   "Rhyolite tuff of Smith Rock.jpg — Jstuby (CC0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 11.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Llwybr Arfordir Sir Benfro - Pembrokeshire Coast Path - geograph.org.uk - 4303609.jpg — Ian Medcalf (CC BY-SA 2.0)",
+   "The Towy valley - geograph.org.uk - 3460258.jpg — Philip Halling (CC BY-SA 2.0)",
+   "Salisbury Plain - Byway - geograph.org.uk - 1717671.jpg — Chris Talbot (CC BY-SA 2.0)",
+   "Stonehenge2007 07 30.jpg — garethwiscombe (CC BY 2.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 10.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge in a Mist.JPG — Glmike523 (CC BY-SA 3.0)",
+   "Clouds over Stonehenge - geograph.org.uk - 6266962.jpg — Mike Pennington (CC BY-SA 2.0)",
+   "Waun Mawn Standing Stones - geograph.org.uk - 7041436.jpg — Sandy Gerrard (CC BY-SA 2.0)",
+   "Preseli Hills H5a.jpg — Helge Klaus Rieder (CC0)",
+   "Mountain ponies on Waun Mawn - geograph.org.uk - 7054525.jpg — Alan Hughes (CC BY-SA 2.0)",
+   "Maryhill Stonehenge - plaque on altar 01.jpg — Joe Mabel (CC BY-SA 3.0)",
+   "Brecon beacons in the snow arp.jpg — Adrian Pingstone (Arpingstone) (Public domain)",
+   "Stonehenge 2016.jpg — DeFacto (CC BY-SA 4.0)",
+   "Deformed crystal of zircon.jpg — Liza Kovaleva (CC BY-SA 4.0)",
+   "Apatite crystals.jpg — OG59 (Public domain)",
+   "Rock slab on the coast near Milltown, Caithness - geograph.org.uk - 5503023.jpg — Claire Pegrum (CC BY-SA 2.0)",
+   "Trees in fog on the northern side of Loch Tay, Scottish Highlands, Scotland.jpg — Michal Klajban (CC BY-SA 4.0)",
+   "Maryhill Stonehenge at night 05.jpg — Joe Mabel (CC BY-SA 3.0)",
+   "Caledonian Forest near Boat of Garten - panoramio.jpg — David Parker (CC BY 3.0)",
+   "Aberdeenshire Coast - geograph.org.uk - 7865647.jpg — Ralph Greig (CC BY-SA 2.0)",
+   "Ring of Brodgar, Orkney.jpg — Stevekeiretsu (CC BY-SA 3.0)",
+   "The western station stone at Stonehenge - geograph.org.uk - 4123944.jpg — David Smith (CC BY-SA 2.0)",
+   "49 of 'Stonehenge- plans, descriptions and theories' (11133409654).jpg — The British Library (No restrictions)",
+   "Summer Solstice 2005 Sunrise over Stonehenge 01.jpg — Desconocido (CC BY-SA 2.0)",
+   "Maryhill Stonehenge - Daylight Moon.jpg — Photoken (CC BY-SA 4.0)",
+   "Heel Stone and Stonehenge 2025-07-23.jpg — Andy Li (CC0)",
+   "Sun behind the Heel Stone.jpg — Andrew Dunn (CC BY-SA 2.0)",
+   "Stonehenge, taken from inside the circle looking through the standing stones towards the 'Sunrise Stone' or 'Friar's Heel', Salisbury Plain, Wiltshire (O57340).jpg — Godfrey Bingley (Public domain)",
+   "Stone cottages in Lower Slaughter - geograph.org.uk - 6252178.jpg — Steve Daniels (CC BY-SA 2.0)",
+   "Stonehenge sunrise shadows.jpg — Cbuske46 (CC BY-SA 4.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 08.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge showing lintels.jpg — Hadrianus1959 (CC BY-SA 4.0)",
+   "Looking into Stonehenge horseshoe.jpg — TobyEditor (CC BY 4.0)",
+   "Stonehenge trilithon.png — Timothy Darvill (CC BY-SA 4.0)",
+   "Trilithon with 2 Side Stones.jpg — LettieLepidoptera (CC0)",
+   "A Stonehenge trilithon.jpg — TobyEditor (CC BY 4.0)",
+   "Birds on Stonehenge trilithon.jpg — TobyEditor (CC BY 4.0)",
+   "Stonehenge stone with tenon.jpg — TobyEditor (CC BY 4.0)",
+   "A variant of a mortise-and-tenon joint, used in Qutb Minar.jpg — ampersandyslexia (CC BY-SA 2.0)",
+   "Rook sitting on top of a Stonehenge lintel stone.jpg — Beltanemoon (CC BY-SA 4.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 16.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge up close.jpg — Noushin Nabavi (CC BY-SA 4.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 14.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 02.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stone Maul (48723846963).jpg — GlacierNPS (Public domain)",
+   "Stonehenge - gray and great. View from the north west. Wiltshire, UK.jpg — Ввласенко (CC BY-SA 3.0)",
+   "Stonehenge Neolithic construction.jpg — RealGatba (CC0)",
+   "Stonehenge Visitors Centre in 2019.jpg — Rachelle Haun (CC BY 2.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 05.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Stonehenge Total.jpg — Stefan Kühn (CC BY-SA 3.0)",
+   "Dam Timber Crib.jpg — Photographer: Jet Lowe (Public domain)",
+   "Oddly shaped Stonehenge trilithon.jpg — TobyEditor (CC BY 4.0)",
+   "Stonehenge (sun).jpg — by simonwakefield (CC BY 2.0)",
+   "The Avenue, Stonehenge.JPG — Ashley Columbus (CC BY-SA 3.0)",
+   "2024 Summer Solstice at Stonehenge (31).jpg — Doyle of London (CC BY-SA 4.0)",
+   "Stonehenge winter solstice gathering, 22 December 2018.jpg — Moonraker (CC BY-SA 3.0)",
+   "Stonehenge, sunrise June 21 2019.jpg — Callyclan (CC BY-SA 4.0)",
+   "Stonehenge, Heel Stone - geograph.org.uk - 3685933.jpg — Mike Faherty (CC BY-SA 2.0)",
+   "2024 Summer Solstice at Stonehenge (37).jpg — Doyle of London (CC BY-SA 4.0)",
+   "November Sunset from inside Stonehenge Stone Circle.jpg — Simon Banton (CC BY-SA 4.0)",
+   "Stonehenge from the northeast.jpg — Matty781 (Public domain)",
+   "Stonehenge at sunrise or sunset of Shijimi The hills.JPG — Mti (CC BY-SA 3.0)",
+   "Majestic Stonehenge Trilithon.jpg — TobyEditor (CC BY 4.0)",
+   "Stonehenge from The Avenue - geograph.org.uk - 4307773.jpg — Stephen Craven (CC BY-SA 2.0)",
+   "Stonehenge winter solstice 2012 05.jpg — Photograph by Mike Peel (www.mikepeel.net). (CC BY-SA 4.0)",
+   "Stonehenge sunset.jpg — Bkamprath (Public domain)",
+   "Stonehenge winter solstice 2012 21.jpg — Photograph by Mike Peel (www.mikepeel.net). (CC BY-SA 4.0)",
+   "Stonehenge in the Snow - panoramio.jpg — Adrian Farwell (CC BY 3.0)",
+   "Salisbury Plain - Byway - geograph.org.uk - 1717661.jpg — Chris Talbot (CC BY-SA 2.0)",
+   "Sheep near Stonehenge - geograph.org.uk - 4307764.jpg — Stephen Craven (CC BY-SA 2.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 06.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Sunset at Stonehenge (5231460648).jpg — Peter Trimming from Croydon, England (CC BY 2.0)",
+   "Plan of Stonehenge.jpg — Hans Bernhard (Schnobby) (CC BY-SA 3.0)",
+   "May 2022 Lunar Eclipse over Fort Collins, Colorado, USA.jpg — Rcunniff (CC BY-SA 4.0)",
+   "Maryhill Stonehenge at night 08.jpg — Joe Mabel (CC BY-SA 3.0)",
+   "Stonehenge at sunrise or sunset of Hyogo Park City information.JPG — Mti (CC BY-SA 3.0)",
+   "Torquay , Babbacombe Model Village - Stonehenge - geograph.org.uk - 5056935.jpg — Lewis Clarke (CC BY-SA 2.0)",
+   "View of Stonehenge, reconstruction. Wellcome M0015952.jpg — Desconocido (CC BY 4.0)",
+   "Stonehenge Inside Facing NE April 2005.jpg — No machine-readable author provided. Resk assumed (based on  (Public domain)",
+   "Stonehenge inner circle.jpg — Beltanemoon (CC BY-SA 4.0)",
+   "Stonehenge closeup.jpg — Chris Mitchell (CC BY-SA 4.0)",
+   "Stonehenge monuments from a distance.jpg — Noushin Nabavi (CC BY-SA 4.0)",
+   "Stonehenge Closeup July 2018.jpg — Mball93 (CC BY-SA 4.0)",
+   "Stonehenge-under-nimbostratus-clouds-161798.jpg — Pixabay (CC0)",
+   "A lidar view of Durrington Walls and Woodhenge.jpg — Dr John Wells (CC BY 4.0)",
+   "Durrington Walls Landscape View.jpg — Ethan Doyle White (CC BY-SA 4.0)",
+   "Durrington Walls - 33577387561.jpg — Matt Brown (CC BY 2.0)",
+   "Replicas of Neolithic houses, Stonehenge Visitor Centre - geograph.org.uk - 4735309.jpg — Rich Tea (CC BY-SA 2.0)",
+   "Neolithic Village House Model.jpg — Gary Todd (CC0)",
+   "Neolithic house.002 - Stonehenge.jpg — Fernando Losada Rodríguez (CC BY-SA 4.0)",
+   "Skara Brae sections through dwellings.jpg — V. Gordon Childe (Public domain)",
+   "Early house at Skara Brae - geograph.org.uk - 7445679.jpg — Eirian Evans (CC BY-SA 2.0)",
+   "Mawangdui Chicken, Pig, & Fish Bones (10112740185).jpg — Gary Todd from Xinzheng, China (CC0)",
+   "Domestic pig skull (Sus domesticus).jpg — Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva (CC BY-SA 4.0)",
+   "Neolithic pottery from Boeotia, AM of Thebes, 201116.jpg — Zde (CC BY-SA 4.0)",
+   "Stonehenge winter solstice 2012 02.jpg — Photograph by Mike Peel (www.mikepeel.net). (CC BY-SA 4.0)",
+   "Mid-Wales countryside - geograph.org.uk - 3872212.jpg — Philip Halling (CC BY-SA 2.0)",
+   "Pigs in field north of Spring Wood, Ulley - geograph.org.uk - 3228472.jpg — Neil Theasby (CC BY-SA 2.0)",
+   "Stonehenge Landscape - geograph.org.uk - 7062543.jpg — Des Blenkinsopp (CC BY-SA 2.0)",
+   "River Avon at Amesbury - geograph.org.uk - 1808846.jpg — nick macneill (CC BY-SA 2.0)",
+   "A lidar view of Stonehenge and The Avenue.jpg — Dr John Wells (CC BY 4.0)",
+   "The Landscape South of Stonehenge.jpg — Dr John Wells (CC BY 4.0)",
+   "The Heel Stone at Stonehenge - geograph.org.uk - 5477562.jpg — PAUL FARMER (CC BY-SA 2.0)",
+   "Markers for the timber posts of Woodhenge - geograph.org.uk - 7899866.jpg — David Smith (CC BY-SA 2.0)",
+   "Woodhenge in the rain - panoramio.jpg — Adrian Farwell (CC BY 3.0)",
+   "Posthole Markers, Woodhenge - geograph.org.uk - 2910827.jpg — Colin Smith (CC BY-SA 2.0)",
+   "Stonehenge Heel Stone.jpg — DeFacto (CC BY-SA 4.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 17.JPG — Diego Delso (CC BY-SA 4.0)",
+   "Panorama Durrington Walls 3.jpg — Dietrich Krieger (CC BY-SA 3.0)",
+   "Amesbury, Road and footbridges over the River Avon - geograph.org.uk - 6874953.jpg — Michael Garlick (CC BY-SA 2.0)",
+   "Stonehenge, from a distance - geograph.org.uk - 3685964.jpg — Mike Faherty (CC BY-SA 2.0)",
+   "Stonehenge, Condado de Wiltshire, Inglaterra, 2014-08-12, DD 04.JPG — Diego Delso (CC BY-SA 4.0)",
+   "The Stonehenge Cursus - geograph.org.uk - 4307650.jpg — Stephen Craven (CC BY-SA 2.0)",
+   "West Kennet Long Barrow, Wiltshire - geograph.org.uk - 6804945.jpg — Rebecca A Wills (CC BY-SA 2.0)",
+   "Stonehenge - geograph.org.uk - 4003602.jpg — Edmund Shaw (CC BY-SA 2.0)",
+   "Stonehenge, bell barrow - geograph.org.uk - 3685940.jpg — Mike Faherty (CC BY-SA 2.0)",
+   "Early Bronze Age artefacts from a tumulus at Normanton Down (Normanton Down Barrows), England.jpg — Sir Richard Colt Hoare (Public domain)",
+   "Gold jewelry from the early Bronze Age 2.jpg — Ivano Giambattista (CC0)",
+   "Disc Barrows, Winterbourne Stoke.jpg — Ethan Doyle White (CC BY-SA 4.0)",
+   "Bush Barrow Nebra 1.jpg — Ario1234 (CC BY-SA 4.0)",
+   "Comparison of the Bush Barrow Lozenge (c. 1900 BC) and Nebra Sky Disc (c. 1800 BC).png — Ario1234 (CC BY 4.0)",
+   "Bush Barrow dagger handle with gold stud decoration, Early Bronze Age.png — Parkyn, Ernest Albert (Public domain)",
+   "Wiltshire Museum - geograph.org.uk - 4265380.jpg — Neil Owen (CC BY-SA 2.0)",
+   "Amesbury Archer - Salisbury and South Wiltshire Museum.jpg — Pasicles (CC0)",
+   "Amesbury Archer.jpg — TobyEditor (CC BY 4.0)",
+   "The Amesbury Archer.JPG — Richard Avery (CC BY-SA 4.0)",
+   "Salisbury Museum, 'The Amesbury Archer' skeleton from the Late Neolithic period - geograph.org.uk - 7047710.jpg — Michael Garlick (CC BY-SA 2.0)",
+   "Kings House Salisbury Museum.jpg — SalisburyMuseum1 (CC BY-SA 3.0)",
+   "Cumulus cloud above Lechtaler Alps at tannheim, Austria.jpg — Glg (CC BY-SA 2.0 de)",
+   "StonehengeCompare.jpg — Mavratti 2008 and Philip Rupert Acott 1877 (Public domain)",
+   "Stonehenge entrance path - geograph.org.uk - 3283202.jpg — chris whitehouse (CC BY-SA 2.0)",
+   "02023 1202 Bellbeaker culture pottery, Sardinia, A Congiu.jpg — Silar (CC BY-SA 4.0)",
+   "Bell Beaker culture.jpg — Krakkos (CC BY-SA 4.0)",
+   "Bronze Age copper-alloy dagger (FindID 403615).jpg — The British Museum, Ian Richardson, 2017-10-30 14:42:52 (CC BY 2.0)",
+   "Shrewton Beaker Burial.jpg — TobyEditor (CC BY 4.0)",
+   "47 of 'Stonehenge- plans, descriptions and theories' (11135894643).jpg — The British Library (No restrictions)",
+   "Stonehenge, August 2014 02.JPG — Cody Logan (aka clpo13) (CC BY-SA 4.0)",
+   "Stonehenge plan - with numbers in red.png — Drawn by Adamsan (CC BY-SA 3.0)",
+   "Stonehenge (4806621).jpg — Desconocido (Public domain)",
+   "Stonehenge - Evening view with rainbow - geograph.org.uk - 4281281.jpg — Colin Park (CC BY-SA 2.0)",
+   "Chalk-filled holes at Stonehenge, England, summer 1971.jpg — John Atherton (CC BY-SA 2.0)",
+   "Coins from Eastern Roman Empire usually not circulated in Britain, Aquae Sulis, Bath.jpg — SpeakingArch (CC BY-SA 4.0)",
+   "Roman coins and Eastern Roman coins.jpg — Hedda Gabler (CC BY-SA 4.0)",
+   "Avebury Stone Circles, England 15.08.2013.jpg — Bo&amp;Ko (CC BY-SA 2.0)",
+   "Avebury Village - geograph.org.uk - 7186930.jpg — Nigel Thompson (CC BY-SA 2.0)",
+   "20000573-014 infographic by Denis Grant King showing measurements between standing stones at Avebury from the Alexander Keiller Museum.jpg — Medievalfran (CC0)",
+   "Silbury Hill DB.jpg — Dickbauch (Public domain)",
+   "Drombeg Stone Circle West.jpg — Ingo Mehling (CC BY-SA 3.0)",
+   "Ring of Brodgar - Orkney.jpg — Joymary1410 (CC BY-SA 4.0)",
+   "Newgrange Passage Tomb - geograph.org.uk - 2857133.jpg — Graham Hogg (CC BY-SA 2.0)",
+   "The Carnac Stones (29380172948).jpg — Carol (CC BY-SA 2.0)",
+   "Gobekli Tepe 1.jpg — Immanuelle (CC BY-SA 4.0)",
+   "Pillar-gobeklitepe-6.jpg — Pouazity3 (CC BY-SA 4.0)",
+   "Headless man with erect penis, enclosure D, Gobekli Tepe.jpg — Dosseman (CC BY-SA 4.0)",
+   "Stonehenge Standing Stones.jpg — Chrisranthony (CC BY-SA 4.0)",
+   "Historia Regum Britanniae majoris à Bruto primo ipsius Rege, ad Cadualladrum ultimum Regem Britonem, qui anno Incarnationis 688. diem suum Romae obiisse dicitur - authore Galfrido, Monemuthensi. - btv1b10036906r (044 of 198).jpg — Desconocido (Public domain)",
+   "Preseli Hills H6a.jpg — Helge Klaus Rieder (CC0)",
+   "View of Stonehenge and ground plans by Wood, Jones, Smith, and Stukeley - DPLA - a7987bd31e89b5a0e984cf2c7c04bd80.jpg — Camden, William, 1551-1623; Cary, Francis (Public domain)",
+   "Stonehenge Stukeley.jpg — William Stukeley (Public domain)",
+   "Druids celebrating at Stonehenge (0).png — sandyraidy (CC BY-SA 2.0)",
+   "John Constable - Stonehenge - Google Art Project.jpg — John Constable (Public domain)",
+   "William Turner of Oxford (British - Stonehenge - Twilight - Google Art Project).jpg — William Turner (Public domain)",
+   "Stonehenge storm.jpg — Derek Jensen (CC BY 2.0)",
+   "STONEHENGE 08 KSA96.08.jpg — Knight Frank &amp; Rutley (Public domain)",
+   "Penlee at Stonehenge Works (geograph 5781755).jpg — Robin Webster (CC BY-SA 2.0)",
+   "Stonehenge Summer Solstice eve 02.jpg — Desconocido (CC BY-SA 2.0)",
+   "Stonehenge 1958 - geograph.org.uk - 3244004.jpg — Frank Parkes (CC BY-SA 2.0)",
+   "Stonehenge from the west 01.jpg — Caskination (CC BY-SA 4.0)",
+   "Maryhill Stonehenge top view closeup.jpg — Bill Beers (CC BY 4.0)",
+   "1 MV accelerator mass spectrometer.jpg — Desconocido (Public domain)",
+   "US Navy 040822-N-7676W-012 The Geometrics G-882 Magnetometer is one of the main survey tools being used in a high-tech underwater search for the Navy's first submarine the Alligator.jpg — U.S. Navy photo by Chief Journalist John F. Williams (Public domain)",
+   "02024 0844 Archaeology Laboratory Workshop.jpg — Silar (CC BY-SA 4.0)",
+   "2024 Summer Solstice at Stonehenge (38).jpg — Doyle of London (CC BY-SA 4.0)",
+   "Neolithic Yangshao Culture Stone Tools 01.jpg — Gary Todd (CC0)",
+   "Preseli Hills H8a.jpg — Helge Klaus Rieder (CC0)",
+   "Stonehenge Pretend - Sunrise in City Park, New Orleans.jpg — Bart Everson (CC BY 4.0)",
+   "Stonehenge from the south-east - geograph.org.uk - 6267003.jpg — Mike Pennington (CC BY-SA 2.0)",
+   "Maryhill Stonehenge at night 01.jpg — Joe Mabel (CC BY-SA 3.0)",
+   "Stonehenge at sunset 03.jpg — Fanfwah (CC BY-SA 4.0)",
+   "Stonehenge Clouds.jpg — Lachlan Fearnley (CC BY-SA 3.0)",
+   "Colonial ascidian and brittle stars at Stonehenge Reef P4137418.JPG — Peter Southwood (CC BY-SA 3.0)",
+   "Stonehenge predawn panorama.jpg — Desconocido (CC BY-SA 2.0)",
+   "Stonehenge Distance.jpg — Nedarb at English Wikipedia (Public domain)",
+   "Stonehenge at Sunrise.jpg — Stonehenge Stone Circle (CC BY 2.0)",
+   "Lichen in a hole of a stone of Stonehenge, the prehistoric monument in Wiltshire, England.jpg — -JvL- (CC BY 2.0)",
+   "Rock covered with multicolored patches of lichen.jpg — Tomascastelazo (CC BY-SA 4.0)",
+   "Stonehenge Closeup.jpg — Desconocido (Public domain)",
+   "Visitors on new path to Stonehenge - geograph.org.uk - 6590591.jpg — M J Roscoe (CC BY-SA 2.0)",
+   "Grass area and path around Stonehenge - geograph.org.uk - 7446385.jpg — David Gearing (CC BY-SA 2.0)",
+   "Round houses at Stonehenge Visitor Centre, December 2018.jpg — Moonraker (CC BY-SA 3.0)",
+   "Neolithic house.JPG — Prof saxx (talk) (CC BY-SA 3.0)",
+   "2024 Summer Solstice at Stonehenge (30).jpg — Doyle of London (CC BY-SA 4.0)",
+   "Looking northeast from Stonehenge - geograph.org.uk - 2166344.jpg — Christopher Hilton (CC BY-SA 2.0)",
+   "Planet Stonehenge at Dawn (3625250971).jpg — Ann Wuyts (CC BY 2.0)",
+   "The southern edge of Stonehenge car park - geograph.org.uk - 7900709.jpg — David Smith (CC BY-SA 2.0)",
+   "Stonehenge stones plan by Nash et al 2021.png — Copyright: © 2021 Nash et al. (CC BY 4.0)",
+   "Preseli Hills H9a.jpg — Helge Klaus Rieder (CC0)",
+   "Stonehenge Wide Angle.jpg — Desconocido (Public domain)",
+   "Stonehenge Down, bell barrow - geograph.org.uk - 3685397.jpg — Mike Faherty (CC BY-SA 2.0)",
+   "Stonehenge Sunset, Winter 2004, by Vicky Wakefield-Jarrett (2126572537).jpg — Vicky WJ from Brighton, UK (CC BY 2.0)"
+  ],
+  "fecha": "2026-12-13 10:24"
+ }
+}
