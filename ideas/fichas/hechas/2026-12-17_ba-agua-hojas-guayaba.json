@@ -37,8 +37,8 @@
    "rotulo": "Necesitas",
    "texto": "Un puñado de hojas de guayaba, mejor frescas, y un litro de agua.",
    "imagen": [
-    "pixabay:7426160",
-    "green leaves"
+    "pixabay:4639535",
+    "guava leaves"
    ]
   },
   {
@@ -58,10 +58,10 @@
    ]
   },
   {
-   "texto": "El agua se volverá de color marrón oscuro.",
+   "texto": "El agua se volverá de color marrón, como una infusión.",
    "imagen": [
-    "pixabay:1714106",
-    "herbal tea"
+    "pixabay:1887043",
+    "herbal tea bowl"
    ]
   },
   {
@@ -76,8 +76,8 @@
    "rotulo": "Cómo se usa",
    "texto": "Después del champú, échala sobre el cuero cabelludo y el pelo.",
    "imagen": [
-    "pixabay:6881935",
-    "hair washing"
+    "pixabay:3153999",
+    "long dark hair"
    ]
   },
   {
@@ -107,20 +107,20 @@
  "cierre": "Más recetas en el enlace de la descripción. Sígueme para más.",
  "resultado": {
   "video_id": null,
-  "segundos": 46.2,
+  "segundos": 46.4,
   "creditos": [
    "Pixabay 2668927 — phynassuna (Licencia de Pixabay)",
    "Pixabay 5457692 — Aadhithyan (Licencia de Pixabay)",
-   "Pixabay 7426160 — Radfotosonn (Licencia de Pixabay)",
+   "Pixabay 4639535 — iamkhan (Licencia de Pixabay)",
    "Pixabay 6267690 — HeungSoon (Licencia de Pixabay)",
    "Pixabay 4637613 — FlitsArt (Licencia de Pixabay)",
-   "Pixabay 1714106 — congerdesign (Licencia de Pixabay)",
+   "Pixabay 1887043 — TeeFarm (Licencia de Pixabay)",
    "Pixabay 932303 — tookapic (Licencia de Pixabay)",
-   "Pixabay 6881935 — OleksandrPidvalnyi (Licencia de Pixabay)",
+   "Pixabay 3153999 — AlexKlen (Licencia de Pixabay)",
    "Pixabay 6361059 — 22219565 (Licencia de Pixabay)",
    "Pixabay 2001912 — mrganso (Licencia de Pixabay)",
    "Pixabay 592406 — Hans (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-13 16:12"
+  "fecha": "2026-12-13 16:20"
  }
 }
