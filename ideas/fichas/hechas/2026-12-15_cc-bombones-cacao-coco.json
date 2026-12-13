@@ -1,0 +1,126 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "id": "2026-12-15_cc-bombones-cacao-coco",
+ "canal": "CasaClic Oficial",
+ "subir_desde": "2026-12-15",
+ "inspirado_en": "https://youtube.com/shorts/i9SlFyd8m6Q (chocolates caseros con 4 ingredientes, outlier ×62). Versión propia y sencilla.",
+ "titulo": "Bombones caseros de cacao con 3 ingredientes, sin horno 🍫 #Shorts",
+ "descripcion": "Bombones caseros con cacao puro, aceite de coco y miel. Sin horno y listos en la nevera. Comida sana casera.\n\n🎁 Recetario de 120 recetas + menú organizado de 21 días: https://hotm.io/n7G5jK\n\n🔔 Suscríbete a CasaClic para más ideas de cocina sana.",
+ "tags": [
+  "bombones caseros",
+  "chocolate casero",
+  "sin horno",
+  "cacao puro",
+  "receta fácil",
+  "CasaClic"
+ ],
+ "escenas": [
+  {
+   "rotulo": "Sin horno",
+   "texto": "Bombones caseros con solo tres ingredientes y sin encender el horno.",
+   "imagen": [
+    "pixabay:5374568",
+    "homemade chocolate"
+   ]
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Tres cucharadas de cacao puro en polvo.",
+   "imagen": [
+    "pixabay:6636081",
+    "cocoa powder"
+   ]
+  },
+  {
+   "texto": "Tres cucharadas de aceite de coco y una o dos de miel.",
+   "imagen": [
+    "pixabay:2471423",
+    "coconut oil"
+   ]
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Derrite el aceite de coco al baño maría o unos segundos en el microondas.",
+   "imagen": [
+    "pixabay:2471215",
+    "melted coconut oil"
+   ]
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Añade el cacao y la miel, y mezcla hasta que no quede ningún grumo.",
+   "imagen": [
+    "pixabay:4455840",
+    "chocolate mixing"
+   ]
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Reparte la mezcla en moldes pequeños de silicona o en papel de horno.",
+   "imagen": [
+    "pixabay:3957400",
+    "silicone mold"
+   ]
+  },
+  {
+   "texto": "Si quieres, pon encima unas nueces o unas almendras.",
+   "imagen": [
+    "pixabay:3562840",
+    "almonds walnuts"
+   ]
+  },
+  {
+   "rotulo": "Paso 4",
+   "texto": "Mételos en la nevera media hora, o en el congelador quince minutos.",
+   "imagen": [
+    "pixabay:1809344",
+    "refrigerator interior"
+   ]
+  },
+  {
+   "rotulo": "Listo",
+   "texto": "Desmolda y listo. Tienes bombones caseros para el café.",
+   "imagen": [
+    "pixabay:3360818",
+    "chocolate pralines"
+   ]
+  },
+  {
+   "rotulo": "Importante",
+   "texto": "Guárdalos en la nevera: con el calor se ablandan.",
+   "imagen": [
+    "pixabay:16618",
+    "chocolate box"
+   ]
+  },
+  {
+   "texto": "Llevan miel, así que con uno o dos al día es suficiente.",
+   "imagen": [
+    "pixabay:1958464",
+    "honey jar"
+   ]
+  }
+ ],
+ "rotulo_cierre": "Sígueme en CasaClic",
+ "cierre": "¿Con qué fruto seco los harías tú? Guárdalo y sígueme para más recetas.",
+ "resultado": {
+  "video_id": null,
+  "segundos": 49.6,
+  "creditos": [
+   "Pixabay 5374568 — blandinejoannic (Licencia de Pixabay)",
+   "Pixabay 6636081 — angelicavaihel (Licencia de Pixabay)",
+   "Pixabay 2471423 — monicore (Licencia de Pixabay)",
+   "Pixabay 2471215 — monicore (Licencia de Pixabay)",
+   "Pixabay 4455840 — jan_photo (Licencia de Pixabay)",
+   "Pixabay 3957400 — YeeLey (Licencia de Pixabay)",
+   "Pixabay 3562840 — heibergerwork (Licencia de Pixabay)",
+   "Pixabay 1809344 — elHelfer (Licencia de Pixabay)",
+   "Pixabay 3360818 — RitaE (Licencia de Pixabay)",
+   "Pixabay 16618 — Beeki (Licencia de Pixabay)",
+   "Pixabay 1958464 — Daria-Yakovleva (Licencia de Pixabay)"
+  ],
+  "fecha": "2026-12-13 16:15"
+ }
+}
