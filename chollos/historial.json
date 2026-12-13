@@ -1,33 +1,6 @@
 {
  "dias": [
   {
-   "fecha": "2026-11-12",
-   "hora": "01:56",
-   "video": "0XLiGYfIlzc",
-   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
-   "titulo": "Olay Regenerist Crema de Día SPF30 de 29,99 € hoy por 14,99 € #Shorts",
-   "productos": [
-    {
-     "asin": "B08S11XYJW",
-     "nombre": "Olay Regenerist Crema de Día SPF30 (50 ml)",
-     "precio": "14,99 €",
-     "antes": "29,99 €"
-    },
-    {
-     "asin": "B0B3JBYXG8",
-     "nombre": "Braun Series 5 – Afeitadora eléctrica 51-B1000s",
-     "precio": "49,99 €",
-     "antes": "94,90 €"
-    },
-    {
-     "asin": "B0BWNRTRMQ",
-     "nombre": "Oral-B Pro CrossAction – Pack 12 cabezales",
-     "precio": "27,95 €",
-     "antes": "51,99 €"
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-13",
    "hora": "00:46",
    "video": "NCNS8qaYqxM",
@@ -780,6 +753,33 @@
      "nombre": "Sérum medicube PDRN Pink Peptide 30 ml",
      "precio": "12,90 €",
      "antes": "19,00 €"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "08:41",
+   "video": "vBQsKdYKw4Q",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Elizabeth Arden True Love · Eau de 50,00 € hoy por 8,80 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0009OAISQ",
+     "nombre": "Elizabeth Arden True Love · Eau de Toilette 100 ml",
+     "precio": "8,80 €",
+     "antes": "50,00 €"
+    },
+    {
+     "asin": "B0DNNVNLYH",
+     "nombre": "Rimmel Thrill Seeker Lip Latex · labial líquido (tono Sassy 100)",
+     "precio": "4,60 €",
+     "antes": "16,50 €"
+    },
+    {
+     "asin": "B07TXV26WD",
+     "nombre": "Mizon Power Lifting · Crema con colágeno marino 75 ml",
+     "precio": "12,43 €",
+     "antes": "29,99 €"
     }
    ]
   }
