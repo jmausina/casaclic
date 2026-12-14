@@ -147,6 +147,64 @@
      "visto": "03/12"
     }
    ]
+  },
+  {
+   "semana": "domingo-2026-12-13",
+   "fecha": "2026-12-14 02:47",
+   "video": "AZT4Z7bkD5k",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Top 6 chollos de belleza en Amazon de la semana (hasta -82%) · 8 – 14 dic",
+   "miniatura": "puesta",
+   "productos": [
+    {
+     "n": 1,
+     "asin": "B0009OAISQ",
+     "nombre": "Elizabeth Arden True Love · Eau de Toilette 100 ml",
+     "precio": "8,80 €",
+     "antes": "50,00 €",
+     "visto": "08/12"
+    },
+    {
+     "n": 2,
+     "asin": "B07TXV26WD",
+     "nombre": "Mizon Power Lifting · Crema con colágeno marino 75 ml",
+     "precio": "12,43 €",
+     "antes": "29,99 €",
+     "visto": "08/12"
+    },
+    {
+     "n": 3,
+     "asin": "B0GKG8FCQ5",
+     "nombre": "Gel de baño Thader Pharma Atopic Probiotic 750 ml",
+     "precio": "2,79 €",
+     "antes": "6,10 €",
+     "visto": "08/12"
+    },
+    {
+     "n": 4,
+     "asin": "B0D4R2DVLR",
+     "nombre": "DKNY 24/7 Eau de Parfum 30 ml",
+     "precio": "17,90 €",
+     "antes": "29,90 €",
+     "visto": "09/12"
+    },
+    {
+     "n": 5,
+     "asin": "B00STBW4R4",
+     "nombre": "L'Oréal Men Expert Hydra Energetic, pack 3 x 50 ml",
+     "precio": "13,90 €",
+     "antes": "20,85 €",
+     "visto": "09/12"
+    },
+    {
+     "n": 6,
+     "asin": "B0DBF65JYY",
+     "nombre": "Sérum medicube PDRN Pink Peptide 30 ml",
+     "precio": "12,90 €",
+     "antes": "19,00 €",
+     "visto": "08/12"
+    }
+   ]
   }
  ]
 }
