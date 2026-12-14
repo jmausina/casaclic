@@ -1,33 +1,6 @@
 {
  "dias": [
   {
-   "fecha": "2026-11-13",
-   "hora": "00:46",
-   "video": "NCNS8qaYqxM",
-   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
-   "titulo": "FOREO IRIS Parches de ojos de 52,90 € hoy por 18,77 € #Shorts",
-   "productos": [
-    {
-     "asin": "B0C2Q7PBY4",
-     "nombre": "FOREO IRIS Parches de ojos con colágeno (60 uds.)",
-     "precio": "18,77 €",
-     "antes": "52,90 €"
-    },
-    {
-     "asin": "B0DR8X7HCB",
-     "nombre": "Neutrogena Hydro Boost Sérum 10% Niacinamida (30 ml)",
-     "precio": "13,27 €",
-     "antes": "26,50 €"
-    },
-    {
-     "asin": "B0DXLBZF4Q",
-     "nombre": "Philips OneBlade 360 QP2824/31 – Recortadora cara y cuerpo",
-     "precio": "32,99 €",
-     "antes": "59,99 €"
-    }
-   ]
-  },
-  {
    "fecha": "2026-11-14",
    "hora": "00:47",
    "video": "BIRj3sY219Q",
@@ -780,6 +753,33 @@
      "nombre": "Mizon Power Lifting · Crema con colágeno marino 75 ml",
      "precio": "12,43 €",
      "antes": "29,99 €"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "09:08",
+   "video": "HQNzzetMyNE",
+   "canal": "UC-wvAtFM1D_ZSbJAi5ZLqfQ",
+   "titulo": "Revlon Professional ProYou champú de 36,60 € hoy por 15,80 € #Shorts",
+   "productos": [
+    {
+     "asin": "B0F137JTV3",
+     "nombre": "Revlon Professional ProYou champú anticaída · pack 4",
+     "precio": "15,80 €",
+     "antes": "36,60 €"
+    },
+    {
+     "asin": "B0GKG8FCQ5",
+     "nombre": "Gel de baño Thader Pharma Atopic Probiotic 750 ml",
+     "precio": "2,79 €",
+     "antes": "6,10 €"
+    },
+    {
+     "asin": "B001P2IIZG",
+     "nombre": "Revlon ColorStay Overtime · Pintalabios larga duración (Always Sienna)",
+     "precio": "4,70 €",
+     "antes": "9,99 €"
     }
    ]
   }
