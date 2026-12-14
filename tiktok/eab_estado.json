@@ -1,5 +1,5 @@
 {
- "siguiente": 38,
+ "siguiente": 39,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -38,7 +38,8 @@
   "2026-12-10-m": "alargador",
   "2026-12-11-m": "nudos_perlas",
   "2026-12-12-m": "elastico_grosor",
-  "2026-12-13-m": "alambre_grosor"
+  "2026-12-13-m": "alambre_grosor",
+  "2026-12-14-m": "errores_compra"
  },
  "usados": [
   "alambre_grosor",
@@ -59,6 +60,7 @@
   "enhebrar",
   "envolver_regalo",
   "errores",
+  "errores_compra",
   "guardar_viaje",
   "herramientas",
   "hilo_extra",
