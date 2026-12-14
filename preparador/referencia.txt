@@ -98,6 +98,12 @@
 - [Explorador] Si borras un archivo de una memoria USB, ¿va a la Papelera del equipo? → No, se borra directamente. Lo que borras de una memoria USB no pasa por la Papelera: se elimina directamente. Cuidado.
 - [Word] ¿Qué hace Ctrl + Y en Word? → Rehace o repite la última acción. Ctrl + Y rehace lo que deshiciste con Ctrl + Z, o repite la última acción.
 - [Excel] ¿Qué tipo de referencia es A1, sin signos $? → Relativa: cambia al copiar la fórmula. A1 es relativa: al copiar la fórmula hacia abajo pasa a A2, A3…
+- [IA] ¿Qué es un chatbot? → Un programa que conversa con personas por texto o por voz. Un chatbot es un programa que mantiene una conversación con las personas, por escrito o hablando.
+- [IA] ¿Cuál es un uso adecuado de la IA en el trabajo? → Pedirle un borrador de un correo y revisarlo antes de enviarlo. La IA sirve como ayuda: prepara un borrador y tú lo revisas y decides.
+- [IA] Si traduces un texto con IA, ¿qué debes hacer antes de enviarlo? → Revisar la traducción. Las traducciones automáticas pueden tener errores. Siempre se revisan.
+- [IA] En Word de Microsoft 365, ¿qué hace la función Dictar? → Escribe en el documento lo que dices en voz alta. Con Dictar hablas al micrófono y Word escribe tus palabras.
+- [Teams] En Teams, ¿qué estado de presencia silencia las notificaciones? → No molestar. Con «No molestar» no te llegan los avisos, salvo los de los contactos con prioridad.
+- [Teams] En una reunión de Teams, ¿para qué sirve Levantar la mano? → Para pedir el turno de palabra sin interrumpir. Al levantar la mano, el organizador ve que quieres hablar.
 - [Windows 11] ¿Qué hace Windows + K en Windows 11? → Abre las opciones para transmitir a una pantalla inalámbrica (Cast). Windows + K busca pantallas inalámbricas para enviar la imagen (Cast).
 - [Windows 11] ¿Qué hace Windows + 1? → Abre el primer programa anclado en la barra de tareas. Windows + número abre el programa anclado en esa posición de la barra de tareas.
 - [Excel] ¿Qué hace =MAYUSC(A1)? → Pone todo el texto en mayúsculas. MAYUSC convierte todo a mayúsculas y MINUSC a minúsculas.
@@ -198,6 +204,19 @@
 - [IA] ¿Qué es Copilot en Microsoft 365? → Un asistente de inteligencia artificial integrado en Word, Excel, Outlook o Teams. Copilot ayuda a redactar, resumir y analizar dentro de las aplicaciones de Microsoft 365.
 - [IA] ¿Qué es una «alucinación» de la inteligencia artificial? → Una respuesta inventada que parece cierta. La IA puede inventar datos con seguridad. Por eso hay que revisar lo que produce.
 - [IA] ¿Qué es un prompt? → La instrucción o pregunta que se escribe a una IA. El prompt es lo que le pides a la IA. Cuanto más claro, mejor respuesta.
+- [IA] ¿Qué es el aprendizaje automático (machine learning)? → Sistemas que aprenden patrones a partir de datos. El aprendizaje automático permite que un sistema mejore aprendiendo de ejemplos y datos.
+- [IA] ¿Qué es un modelo de lenguaje? → Una IA entrenada con muchos textos para entender y generar texto. Los modelos de lenguaje generan texto a partir de lo que aprendieron de grandes cantidades de textos.
+- [IA] ¿Qué es un sesgo en la inteligencia artificial? → Un resultado injusto o desequilibrado por los datos con los que aprendió. Si los datos tienen desequilibrios, la IA puede repetirlos en sus respuestas.
+- [IA] Para conseguir mejores respuestas de un asistente de IA, conviene… → Dar contexto claro y concreto de lo que necesitas. Cuanto más claro y concreto es el encargo, mejor suele ser la respuesta.
+- [IA] ¿Qué es un deepfake? → Un vídeo, imagen o audio falso creado o manipulado con IA que parece real. Los deepfakes imitan a personas reales. Hay que desconfiar y comprobar el origen.
+- [IA] Una IA te cita una ley que no conoces. ¿Qué haces? → Comprobarla en una fuente oficial, como el BOE. La IA puede inventar normas o artículos. Lo oficial se comprueba en el BOE.
+- [IA] ¿Por qué un asistente de IA puede no conocer una norma muy reciente? → Porque aprendió con datos hasta una fecha y puede no estar al día. Los modelos se entrenan hasta una fecha. Lo reciente hay que comprobarlo.
+- [IA] Antes de pedir a una IA que revise un texto con datos de personas, ¿qué conviene hacer? → Quitar nombres, DNI y datos que identifiquen (anonimizar). Anonimizar protege los datos personales, como pide la normativa de protección de datos.
+- [IA] ¿Qué riesgo tiene pegar información confidencial en una IA externa? → Que esa información quede fuera del control de la organización. Lo que escribes en un servicio externo puede salir del control de tu organización.
+- [IA] Pides a una IA que resuma un documento largo. ¿Qué haces con el resumen? → Comprobar que no deja fuera datos importantes. Los resúmenes pueden omitir o cambiar detalles. Se comparan con el original.
+- [IA] En Word de Microsoft 365, ¿dónde está la opción Traducir? → En la pestaña Revisar. Revisar > Traducir permite traducir una selección o el documento entero.
+- [OneDrive] ¿Qué son los Archivos a petición de OneDrive? → Ver todos tus archivos sin descargarlos hasta que los abres. Con Archivos a petición ves todo en el Explorador y solo se descarga lo que abres.
+- [OneDrive] ¿Qué hace Liberar espacio en un archivo de OneDrive? → Lo deja solo en línea y quita la copia del ordenador. El archivo sigue en OneDrive, pero deja de ocupar sitio en el disco.
 - [Excel] ¿Qué devuelve =NOMPROPIO("ana pérez")? → Ana Pérez. NOMPROPIO pone en mayúscula la primera letra de cada palabra.
 - [Windows 11] ¿Qué combinación abre la pantalla de seguridad desde la que puedes bloquear, cambiar de usuario o abrir el Administrador de tareas? → Ctrl + Alt + Supr. Ctrl + Alt + Supr abre la pantalla de seguridad con varias opciones. Ctrl + Mayús + Esc va directo al Administrador de tareas.
 - [Windows 11] En Windows 11, ¿qué herramienta permite ver cuánto espacio ocupa cada cosa y liberar disco? → Configuración > Sistema > Almacenamiento. En Sistema > Almacenamiento ves qué ocupa espacio y puedes activar el Sensor de almacenamiento.
@@ -298,3 +317,12 @@
 - [Word] ¿Qué hace Ctrl + Mayús + C y luego Ctrl + Mayús + V en Word? → Copia y pega solo el formato. Es el atajo de Copiar formato: primero copias el aspecto y luego lo aplicas.
 - [Excel] ¿Qué hace el atajo Ctrl + Z en Excel tras borrar una hoja? → No recupera la hoja: eliminar una hoja no se puede deshacer. Eliminar una hoja no se puede deshacer con Ctrl + Z. Por eso Excel avisa antes.
 - [Windows 11] ¿Qué ocurre si pulsas Windows + L y otra persona inicia sesión con su usuario? → Tus programas siguen abiertos en tu sesión. Bloquear no cierra nada: al volver a tu usuario, todo sigue como lo dejaste.
+- [IA] Según el Reglamento europeo de IA, ¿cómo se clasifican los sistemas? → Por su nivel de riesgo. El Reglamento (UE) 2024/1689 sigue un enfoque basado en el riesgo: prohibido, alto, limitado y mínimo.
+- [IA] ¿Cuál de estas prácticas está prohibida por el Reglamento europeo de IA? → La puntuación social de las personas. El Reglamento prohíbe, entre otras, la puntuación social de las personas.
+- [IA] Si una persona habla con un chatbot, el Reglamento de IA exige… → Informarle de que está hablando con una IA. Es una obligación de transparencia: la persona debe saber que habla con una máquina.
+- [IA] ¿Qué exige el Reglamento de IA a los sistemas de alto riesgo, entre otras cosas? → Supervisión humana. Los sistemas de alto riesgo deben poder ser vigilados por personas.
+- [IA] Un documento se ha hecho con ayuda de IA. ¿Quién es responsable de su contenido? → La persona que lo firma o lo usa. La IA es una herramienta. La responsabilidad sigue siendo de quien firma o usa el documento.
+- [IA] Una IA responde con mucha seguridad pero sin citar fuentes. ¿Qué significa? → Que no está garantizado que sea cierto. El tono seguro no prueba nada. Hay que comprobar los datos.
+- [IA] Con la IA, los correos falsos (phishing) son más creíbles. ¿Qué haces? → Desconfiar y comprobar el remitente antes de pulsar enlaces. Ante la duda, no se pulsan enlaces y se comprueba el remitente por otra vía.
+- [Teams] En una reunión de Teams, ¿qué permite Grabar? → Guardar el vídeo y el audio de la reunión. La grabación guarda la reunión para verla después. Se avisa a los asistentes.
+- [OneDrive] Al compartir en OneDrive con «Personas específicas», ¿quién puede abrir el archivo? → Solo las personas que indiques. Es la opción más segura: el enlace solo funciona para las personas elegidas.

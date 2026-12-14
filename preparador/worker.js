@@ -21,6 +21,29 @@ const usos = new Map(); // límite sencillo por IP dentro de cada instancia
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname === "/api/opinion") {
+      if (req.method !== "POST") return new Response(JSON.stringify({ error: "Método no permitido" }), { status: 405, headers: CABECERAS });
+      if (!env.OPINIONES) return new Response(JSON.stringify({ error: "El buzón no está disponible ahora." }), { status: 503, headers: CABECERAS });
+      const ip = req.headers.get("cf-connecting-ip") || "x";
+      const k = "op|" + ip + "|" + new Date().toISOString().slice(0, 10);
+      const m = (usos.get(k) || 0) + 1; usos.set(k, m);
+      if (m > 5) return new Response(JSON.stringify({ error: "Gracias, ya hemos recibido tus opiniones de hoy." }), { status: 429, headers: CABECERAS });
+      let d; try { d = await req.json(); } catch { return new Response(JSON.stringify({ error: "Petición no válida" }), { status: 400, headers: CABECERAS }); }
+      const sirve = ["mucho", "algo", "poco"].includes(d.sirve) ? d.sirve : "";
+      const mejora = String(d.mejora || "").slice(0, 600).trim();
+      if (!sirve && !mejora) return new Response(JSON.stringify({ error: "Marca una respuesta o escribe algo." }), { status: 400, headers: CABECERAS });
+      const op = { fecha: new Date().toISOString(), sirve, mejora, citar: !!d.citar, firma: String(d.firma || "").slice(0, 40).trim() };
+      await env.OPINIONES.put("op:" + op.fecha + ":" + Math.random().toString(36).slice(2, 8), JSON.stringify(op));
+      return new Response(JSON.stringify({ ok: true }), { headers: CABECERAS });
+    }
+    if (url.pathname === "/api/opiniones") {
+      const c = req.headers.get("x-clave") || "";
+      if (!env.OPINIONES || !env.OPINIONES_CLAVE || c !== env.OPINIONES_CLAVE) return new Response(JSON.stringify({ error: "No autorizado" }), { status: 401, headers: CABECERAS });
+      const lista = await env.OPINIONES.list({ prefix: "op:" });
+      const out = [];
+      for (const k of lista.keys) { const v = await env.OPINIONES.get(k.name); if (v) out.push(JSON.parse(v)); }
+      return new Response(JSON.stringify(out), { headers: CABECERAS });
+    }
     if (url.pathname === "/api/chat") {
       if (req.method !== "POST") return new Response(JSON.stringify({ error: "Método no permitido" }), { status: 405, headers: CABECERAS });
       const ip = req.headers.get("cf-connecting-ip") || "x";
