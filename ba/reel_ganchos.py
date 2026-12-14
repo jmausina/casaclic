@@ -48,7 +48,9 @@ def buscar_pixabay(consultas, usadas):
     hs.log("Sin imagen:", consultas); return None, None
 
 hs.buscar_imagen_wiki = hs.buscar_imagen
-hs.preparar_voz, hs.hablar, hs.buscar_imagen = preparar_voz, hablar, buscar_pixabay
+# Desde el 14/12/2026 se usa la búsqueda de hacer_short.py: admite "pixabay:NUMERO" (foto fijada tras verla, regla 38)
+# y la lista completa de etiquetas bloqueadas. Nunca Wikimedia (regla 37).
+hs.preparar_voz, hs.hablar, hs.buscar_imagen = preparar_voz, hablar, hs.buscar_pixabay
 
 def hacer(ficha, clave):
     g = next(x for x in ficha["ganchos"] if x["clave"] == clave)

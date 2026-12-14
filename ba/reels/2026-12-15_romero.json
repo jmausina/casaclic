@@ -1,0 +1,82 @@
+{
+ "id": "ba-reel-romero",
+ "canal": "Belleza Ancestral",
+ "fuente": "Recetario de Belleza Ancestral, receta 31 (España y el Mediterráneo), páginas 83-84 (también en la muestra gratis, págs. 8-9)",
+ "nota": "Fotos fijadas por su número tras ver las hojas de contactos (reglas 33 y 38), 14/12/2026.",
+ "ganchos": [
+  {
+   "clave": "A",
+   "rotulo": "Pueblos de España",
+   "texto": "En muchos pueblos de España se lavaban el pelo con agua de romero. Así se hace.",
+   "imagen": ["pixabay:7786187"]
+  },
+  {
+   "clave": "B",
+   "rotulo": "Reina de Hungría",
+   "texto": "En la Edad Media se hizo famosa el agua de la reina de Hungría, hecha con romero.",
+   "imagen": ["pixabay:4886959"]
+  },
+  {
+   "clave": "C",
+   "rotulo": "Pelo sin brillo",
+   "texto": "¿Pelo sin brillo? Prueba esto con dos ramitas de romero.",
+   "imagen": ["pixabay:2309516"]
+  },
+  {
+   "clave": "D",
+   "rotulo": "Guárdalo",
+   "texto": "Guarda esto para tu próximo lavado: un enjuague con una sola planta.",
+   "imagen": ["pixabay:7902103"]
+  }
+ ],
+ "escenas": [
+  {
+   "rotulo": "España",
+   "texto": "El romero crece en casi toda España.",
+   "imagen": ["pixabay:2644421"]
+  },
+  {
+   "rotulo": "Para qué",
+   "texto": "Da brillo y una sensación de frescor en el cuero cabelludo.",
+   "imagen": ["pixabay:7758734"]
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Dos ramitas de romero fresco, o dos cucharadas de romero seco, y medio litro de agua.",
+   "imagen": ["pixabay:674505"]
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Hierve el agua y añade el romero.",
+   "imagen": ["pixabay:4637613"]
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Apaga el fuego, tapa y deja reposar veinte minutos.",
+   "imagen": ["pixabay:6744068"]
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Cuela y deja que se enfríe hasta que esté tibio.",
+   "imagen": ["pixabay:932303"]
+  },
+  {
+   "rotulo": "Paso 4",
+   "texto": "Después del champú, viértelo sobre el pelo y masajea un minuto. No hace falta aclarar.",
+   "imagen": ["pixabay:2309516"]
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Hazlo en el fregadero con una jarra: es más cómodo.",
+   "imagen": ["pixabay:1256127"]
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "No lo uses si tienes alergia al romero. Y evita que entre en los ojos.",
+   "imagen": ["pixabay:5560913"]
+  }
+ ],
+ "cierre": "Guárdalo para tu próximo lavado. Esta y treinta y nueve recetas más están en el recetario. Tienes tres gratis en el perfil.",
+ "rotulo_cierre": "3 recetas gratis",
+ "caption": "Enjuague de romero, como en los pueblos de España 🌿\n\n2 ramitas de romero fresco (o 2 cucharadas de seco) y 500 ml de agua. Hierve el agua, añade el romero, tapa y deja reposar 20 minutos. Cuela, deja que se temple y viértelo sobre el pelo después del champú. Masajea un minuto. No hace falta aclarar.\n\nSe guarda en la nevera, en un bote cerrado, hasta 5 días.\n\nCon cuidado: no lo uses si tienes alergia al romero y evita que entre en los ojos.\n\n📌 Guárdalo para tu próximo lavado.\n🎁 3 recetas gratis del Recetario de Belleza Ancestral: enlace en el perfil."
+}
