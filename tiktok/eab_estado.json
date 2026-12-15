@@ -1,5 +1,5 @@
 {
- "siguiente": 39,
+ "siguiente": 40,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -39,7 +39,8 @@
   "2026-12-11-m": "nudos_perlas",
   "2026-12-12-m": "elastico_grosor",
   "2026-12-13-m": "alambre_grosor",
-  "2026-12-14-m": "errores_compra"
+  "2026-12-14-m": "errores_compra",
+  "2026-12-15-m": "kit_basico"
  },
  "usados": [
   "alambre_grosor",
@@ -65,6 +66,7 @@
   "herramientas",
   "hilo_extra",
   "inicial",
+  "kit_basico",
   "largos_collar",
   "llavero",
   "marcapaginas",
