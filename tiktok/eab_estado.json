@@ -1,5 +1,5 @@
 {
- "siguiente": 40,
+ "siguiente": 41,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -40,7 +40,8 @@
   "2026-12-12-m": "elastico_grosor",
   "2026-12-13-m": "alambre_grosor",
   "2026-12-14-m": "errores_compra",
-  "2026-12-15-m": "kit_basico"
+  "2026-12-15-m": "kit_basico",
+  "2026-12-15-t": "pendientes_cascada"
  },
  "usados": [
   "alambre_grosor",
@@ -76,6 +77,7 @@
   "organizar",
   "pendientes5",
   "pendientes_aro",
+  "pendientes_cascada",
   "pulsera",
   "pulsera_amistad",
   "reparar_pulsera",
