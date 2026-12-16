@@ -1,5 +1,5 @@
 {
- "siguiente": 42,
+ "siguiente": 43,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -42,7 +42,8 @@
   "2026-12-14-m": "errores_compra",
   "2026-12-15-m": "kit_basico",
   "2026-12-15-t": "pendientes_cascada",
-  "2026-12-16-m": "guardar_hilos"
+  "2026-12-16-m": "guardar_hilos",
+  "2026-12-16-t": "fotos_movil"
  },
  "usados": [
   "alambre_grosor",
@@ -64,6 +65,7 @@
   "envolver_regalo",
   "errores",
   "errores_compra",
+  "fotos_movil",
   "guardar_hilos",
   "guardar_viaje",
   "herramientas",
