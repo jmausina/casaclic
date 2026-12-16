@@ -1,5 +1,5 @@
 {
- "siguiente": 43,
+ "siguiente": 44,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -43,7 +43,8 @@
   "2026-12-15-m": "kit_basico",
   "2026-12-15-t": "pendientes_cascada",
   "2026-12-16-m": "guardar_hilos",
-  "2026-12-16-t": "fotos_movil"
+  "2026-12-16-t": "fotos_movil",
+  "2026-12-17-m": "collar_ajustable"
  },
  "usados": [
   "alambre_grosor",
@@ -56,6 +57,7 @@
   "cierres_collar",
   "cierres_pendiente",
   "cinta_extremo",
+  "collar_ajustable",
   "colores",
   "cuantas_cuentas",
   "cuentas_collar",
