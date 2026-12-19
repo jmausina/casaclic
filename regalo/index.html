@@ -322,5 +322,18 @@ footer p{margin:0 0 .5rem}
   try { if (!localStorage.getItem('cookies_ba')) document.getElementById('aviso-cookies').style.display='block'; }
   catch(e){ document.getElementById('aviso-cookies').style.display='block'; }
 </script>
+<script>
+/* Pasa la etiqueta de origen (src o hsrc, que pone Hotmart) a los botones de pago. 19/12/2026 */
+(function(){
+  try{
+    var q=new URLSearchParams(location.search);
+    var o=(q.get('src')||q.get('hsrc')||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,60);
+    try{ if(o) sessionStorage.setItem('origen_ba',o); else o=sessionStorage.getItem('origen_ba')||''; }catch(e){}
+    if(!o) return;
+    var a=document.querySelectorAll('a[href^="https://pay.hotmart.com/"]');
+    for(var i=0;i<a.length;i++){ var u=a[i].getAttribute('href').split('?')[0]; a[i].setAttribute('href',u+'?src='+encodeURIComponent(o)); }
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
