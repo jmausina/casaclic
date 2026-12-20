@@ -15,6 +15,8 @@ FB = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 TOKENS = {'CasaClic Oficial': 'YT_REFRESH_TOKEN', 'Chollos de Belleza': 'YT_CHOLLOS_REFRESH_TOKEN',
           'Belleza Ancestral': 'YT_BELLEZA_REFRESH_TOKEN',
           'Ciencia y Porqués': 'YT_CIENCIA_REFRESH_TOKEN'}
+# 20/12/2026 (orden de Jose Miguel): canales de YouTube en PAUSA. Sus fichas no se fabrican ni se suben.
+PAUSADOS = {'belleza ancestral', 'casaclic oficial', 'estudio arte y bisutería', 'estudio arte y bisuteria', 'chollos de belleza'}
 COLORES = {'CasaClic Oficial': ((15, 107, 92), (255, 122, 89)), 'Chollos de Belleza': ((122, 31, 61), (255, 243, 176)),
            'Belleza Ancestral': ((92, 58, 33), (232, 196, 120)),
            'Ciencia y Porqués': ((20, 52, 94), (255, 214, 102))}
@@ -492,6 +494,8 @@ if __name__ == '__main__':
     hoy = time.strftime('%Y-%m-%d')
     if ficha.get('subir_desde', '') > hoy and os.environ.get('FORZAR') != '1':
         log(f"Ficha {ruta_ficha}: toca el {ficha['subir_desde']}. Hoy no."); sys.exit(0)
+    if ficha.get('canal', '').strip().lower() in PAUSADOS:
+        log(f"CANAL EN PAUSA: «{ficha['canal']}» (20/12/2026). No se fabrica ni se sube la ficha {ruta_ficha}."); sys.exit(0)
     # Regla del 11/12/2026: si ya está en el canal, ni se fabrica ni se sube (ahorra tiempo y cupo).
     if os.environ.get('DRY_RUN') != '1':
         yt0, _ = conectar(ficha)

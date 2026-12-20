@@ -43,7 +43,7 @@ jobs:
         run: |
           git pull -q || true
           HOY=$(TZ=Europe/Madrid date +%F)
-          if [ -z "${{ github.event.inputs.dia }}" ] && grep -q "^$HOY .*SUBIDO" registro.txt; then
+          if [ -z "${{ github.event.inputs.dia }}" ] && grep -qE "^$HOY .*(SUBIDO|TIKTOK: borrador enviado)" registro.txt; then
             echo "Ya hay un vídeo de CasaClic subido hoy ($HOY). No subo otro."
             echo "hecho=1" >> "$GITHUB_OUTPUT"
           fi
@@ -71,7 +71,9 @@ jobs:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
         run: |
           set -o pipefail
-          python casaclic_subir.py "${{ github.event.inputs.dia }}" "${{ github.event.inputs.privacidad }}" | tee salida.txt
+          # 20/12/2026 (orden de Jose Miguel): YouTube de CasaClic en PAUSA. Lo automático solo manda el borrador a TikTok.
+          P="${{ github.event.inputs.privacidad }}"; [ -z "$P" ] && P=solo_tiktok
+          python casaclic_subir.py "${{ github.event.inputs.dia }}" "$P" | tee salida.txt
 
       - name: Vídeo de prueba (no se sube)
         if: github.event.inputs.privacidad == 'prueba'
