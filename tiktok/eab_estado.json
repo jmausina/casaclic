@@ -1,5 +1,5 @@
 {
- "siguiente": 47,
+ "siguiente": 48,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -47,7 +47,8 @@
   "2026-12-17-m": "collar_ajustable",
   "2026-12-17-t": "cuenta_central",
   "2026-12-18-t": "piel_sensible",
-  "2026-12-19-t": "medir_cuentas"
+  "2026-12-19-t": "medir_cuentas",
+  "2026-12-20-t": "pulsera_arcoiris"
  },
  "usados": [
   "alambre_grosor",
@@ -92,6 +93,7 @@
   "piel_sensible",
   "pulsera",
   "pulsera_amistad",
+  "pulsera_arcoiris",
   "reparar_pulsera",
   "set_regalo",
   "tamanos_cuentas",
