@@ -123,7 +123,7 @@ try:
 except Exception as e:
     lineas.append(f'FALLO Reels EAB: {str(e)[:200]}')
 
-hubo_algo = bool(lanzadas) or any('FALLO' in l or 'NO se pudo' in l for l in lineas)
+hubo_algo = bool(lanzadas) or any(x in l for l in lineas for x in ('FALLO', 'NO se pudo', 'publicado', 'AVISO'))
 resumen = f'{AHORA:%d/%m/%Y %H:%M} · Vigilante\n' + '\n'.join(lineas) + f"\nACCION: {'si' if hubo_algo else 'no'}\n"
 os.makedirs('vigilante', exist_ok=True)
 open(f'vigilante/{HOY}.txt', 'w').write(resumen)
