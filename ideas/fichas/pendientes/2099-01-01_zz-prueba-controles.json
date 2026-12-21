@@ -1,0 +1,121 @@
+{
+ "id": "2099-01-01_zz-prueba-controles",
+ "canal": "Ciencia y Porqués",
+ "formato": "largo",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "inspirado_en": "Serie «Tartaria: verdad contra mito», tema 1 (ideas/serie_tartaria.md). Guion propio con datos comprobados en fuentes serias.",
+ "titulo": "¿Una inundación de barro enterró las ciudades? La historia real de las calles levantadas | Tartaria",
+ "miniatura_texto": "¿Ciudades enterradas por el barro?",
+ "descripcion": "Tartaria: verdad contra mito. Capítulo 1.\n\nEn internet circula la idea de que una «inundación de barro» enterró medio mundo en el siglo XIX. Las fotos de ventanas medio enterradas son reales, pero ¿qué las explica? Repasamos casos documentados: Chicago, que levantó sus calles y sus edificios con gatos de tornillo entre 1855 y los años 70 para poder tener alcantarillas; Seattle, que subió su centro tras el gran incendio de 1889 y dejó debajo su famoso «subterráneo»; Sacramento, tras la gran inundación de 1862; Galveston, que levantó la ciudad entera con arena del mar después del huracán de 1900; Roma, que creció hacia arriba durante siglos (San Clemente, el Foro), y los semisótanos de Londres, construidos así a propósito.\n\nVeredicto: mito. Las ventanas existen, pero tienen explicaciones reales y comprobadas.\n\n¿Conoces alguna ciudad con puertas por debajo de la calle? Cuéntanoslo en los comentarios.\n\nFuentes:\n- Raising of Chicago (Wikipedia, con prensa de la época): https://en.wikipedia.org/wiki/Raising_of_Chicago\n- Ellis S. Chesbrough, ASCE: https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough\n- Seattle Underground y Great Seattle Fire: https://en.wikipedia.org/wiki/Seattle_Underground · https://www.historylink.org/file/21099\n- Sacramento, City-Wide Historic Context (Ayuntamiento de Sacramento): https://www.cityofsacramento.gov/content/dam/portal/cdd/Planning/Urban-Design/Preservation/Adopted-Historic-District-Plans/City-Wide-Historic-Context.pdf\n- Galveston Seawall and Grade Raising (ASCE): https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/galveston-seawall-and-grade-raising\n- Galveston & Texas History Center, Rosenberg Library: https://www.galvestonhistorycenter.org/research/general-views\n- Skeptoid, episodio 765 (origen del mito en internet): https://skeptoid.com/episodes/765\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués: documentales nuevos los lunes y jueves.",
+ "tags": [
+  "Tartaria",
+  "mud flood",
+  "inundación de barro",
+  "raising of Chicago",
+  "Seattle Underground",
+  "Galveston",
+  "historia de Chicago",
+  "mitos de internet",
+  "documental de historia",
+  "documental en español"
+ ],
+ "estilo": "documental",
+ "gancho": [
+  {
+   "texto": "Hay fotos de edificios con las ventanas medio enterradas, y puertas que hoy quedan por debajo de la calle.",
+   "imagen": [
+    "File:Below street level - geograph.org.uk - 3705892.jpg"
+   ]
+  },
+  {
+   "texto": "En internet dicen que un barro gigante enterró medio mundo hace menos de doscientos años.",
+   "imagen": [
+    "File:Distribution of Osceola Mudflow, Paradise lahar, and Electron Mudflow.png"
+   ]
+  },
+  {
+   "texto": "Pero en los archivos hay otra historia: ciudades enteras levantadas con tornillos.",
+   "imagen": [
+    "File:Street Raising on Lake Street.jpg"
+   ]
+  },
+  {
+   "texto": "Un hotel que subió con sus huéspedes dentro. Una ciudad que quedó debajo de sí misma.",
+   "imagen": [
+    "File:Tremont House, Chicago - presentation of flag to Light Guards, by Duquesne Greys of Pittsburgh LCCN99614042 (1).jpg"
+   ]
+  },
+  {
+   "texto": "¿Qué pasó de verdad? Hoy lo comprobamos, prueba a prueba.",
+   "imagen": [
+    "File:Seattle Underground 03105.jpg"
+   ]
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "Cómo se fecha el suelo",
+   "frases": [
+    {
+     "texto": "Con esas herramientas se han estudiado miles de excavaciones en todo el mundo.",
+     "imagen": [
+      "Raising Chicago"
+     ]
+    },
+    {
+     "texto": "Si un mismo barro hubiera cubierto muchas ciudades a la vez, aparecería con la misma fecha.",
+     "imagen": [
+      "zzqx nada existe"
+     ]
+    },
+    {
+     "texto": "Esa capa común no ha aparecido.",
+     "imagen": [
+      "File:Sediment-core PS2492-2 hg.jpg"
+     ]
+    },
+    {
+     "texto": "Lo que aparece, ciudad por ciudad, son historias distintas, con fechas distintas.",
+     "imagen": [
+      "File:Map shewing the several routes proposed for the passage of gunboats to the Lakes via- Erie and Oswego Canal; Champlain (Canal); Illinois River and Chicago (Canal); Wisconsin, Green Bay (Canal) LOC gm70004800.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Chicago",
+   "frases": [
+    {
+     "texto": "Empecemos por Chicago, a mediados del siglo diecinueve.",
+     "imagen": [
+      "File:1853 Chicago Bird's Eye view.jpg"
+     ]
+    },
+    {
+     "texto": "Era una ciudad joven, que crecía a una velocidad enorme.",
+     "imagen": [
+      "File:1857 Bird's Eye View of Chicago - LOC.jpg"
+     ]
+    },
+    {
+     "texto": "Estaba construida a orillas del lago Míchigan, sobre un terreno muy llano.",
+     "imagen": [
+      "File:AmCyc Chicago - before the Fire.jpg"
+     ]
+    },
+    {
+     "texto": "Y sobre todo, estaba apenas unos pocos pies por encima del nivel del lago.",
+     "imagen": [
+      "File:1857 Chicago view.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Gracias por acompañarme. Suscríbete para un nuevo porqué cada semana.",
+ "evitar": [],
+ "subir_desde": "2099-01-01"
+}
