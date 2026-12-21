@@ -15,7 +15,7 @@ Aprobada por Jose Miguel el 14/12/2026 («si apruevo»). Va en el documental del
 - Hay que evitar réplicas y homónimos de otros lugares. Todas las hojas de fotos se revisan.
 
 ## Cola de temas (por orden; el primero libre es el siguiente)
-1. **El barro que enterró ciudades.** El mito del «mud flood» frente a la historia real: Chicago levantó sus calles entre los años 1850 y 1860, y en Seattle quedó la ciudad subterránea tras el incendio de 1889. → **lunes 21/12/2026**
+1. **El barro que enterró ciudades.** El mito del «mud flood» frente a la historia real: Chicago levantó sus calles entre los años 1850 y 1860, y en Seattle quedó la ciudad subterránea tras el incendio de 1889. → **HECHO lunes 21/12/2026**
 2. **Las ciudades blancas que desaparecieron.** Las exposiciones universales, como Chicago 1893, se levantaron con edificios temporales de yeso y fibra («staff»).
 3. **Fortalezas con forma de estrella.** La «traza italiana», la defensa contra los cañones. Ejemplos: Pamplona, Bourtange y Palmanova.
 4. **¿Por qué las fotos antiguas salen con las calles vacías?** La exposición larga de las primeras cámaras. Ejemplo: el daguerrotipo del bulevar del Temple, en París, de 1838.
@@ -27,4 +27,4 @@ Aprobada por Jose Miguel el 14/12/2026 («si apruevo»). Va en el documental del
 Al hacer un tema, márcalo aquí con la fecha y el enlace del vídeo.
 
 ## Hechos
-- (ninguno todavía)
+- 21/12/2026 · Tema 1 «El barro que enterró ciudades» (Chicago, Seattle, Sacramento, Galveston, Roma y semisótanos de Londres). Veredicto: mito. Ciencia y Porqués, 20 min 47 s, sale a las 19:00. Enlace: (lo apunta el robot al subir; ver ideas/fichas/hechas/2026-12-21_cp-tartaria-barro-ciudades.json).
