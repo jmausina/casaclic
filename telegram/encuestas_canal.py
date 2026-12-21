@@ -27,7 +27,9 @@ def comprobar():
     if not ch.get('ok'):
         return out + [f"FALLO Telegram: el bot no ve el canal {CANAL} ({ch.get('description')}). Hay que hacerlo administrador."]
     mi = tg('getChatMember', {'chat_id': ch['result']['id'], 'user_id': bot.get('id')})
-    st = mi.get('result', {})
+    st = mi.get('result') or {}
+    if not mi.get('ok'):
+        st = {'status': f"desconocido: {mi.get('description')}"}
     puede = st.get('status') == 'creator' or (st.get('status') == 'administrator' and st.get('can_post_messages'))
     out.append(f"Canal {CANAL}: el bot es «{st.get('status')}»" + ('' if puede else ' y NO puede publicar. Hay que darle permiso de publicar.'))
     return out, puede
