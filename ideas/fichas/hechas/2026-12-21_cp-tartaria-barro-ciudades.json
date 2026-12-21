@@ -1,0 +1,5368 @@
+{
+ "id": "2026-12-21_cp-tartaria-barro-ciudades",
+ "canal": "Ciencia y Porqués",
+ "formato": "largo",
+ "subir_desde": "2026-12-22",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "inspirado_en": "Serie «Tartaria: verdad contra mito», tema 1 (ideas/serie_tartaria.md). Guion propio con datos comprobados en fuentes serias.",
+ "titulo": "¿Una inundación de barro enterró las ciudades? La historia real de las calles levantadas | Tartaria",
+ "miniatura_texto": "¿Ciudades enterradas por el barro?",
+ "descripcion": "Tartaria: verdad contra mito. Capítulo 1.\n\nEn internet circula la idea de que una «inundación de barro» enterró medio mundo en el siglo XIX. Las fotos de ventanas medio enterradas son reales, pero ¿qué las explica? Repasamos casos documentados: Chicago, que levantó sus calles y sus edificios con gatos de tornillo entre 1855 y los años 70 para poder tener alcantarillas; Seattle, que subió su centro tras el gran incendio de 1889 y dejó debajo su famoso «subterráneo»; Sacramento, tras la gran inundación de 1862; Galveston, que levantó la ciudad entera con arena del mar después del huracán de 1900; Roma, que creció hacia arriba durante siglos (San Clemente, el Foro), y los semisótanos de Londres, construidos así a propósito.\n\nVeredicto: mito. Las ventanas existen, pero tienen explicaciones reales y comprobadas.\n\n¿Conoces alguna ciudad con puertas por debajo de la calle? Cuéntanoslo en los comentarios.\n\nFuentes:\n- Raising of Chicago (Wikipedia, con prensa de la época): https://en.wikipedia.org/wiki/Raising_of_Chicago\n- Ellis S. Chesbrough, ASCE: https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/ellis-sylvester-chesbrough\n- Seattle Underground y Great Seattle Fire: https://en.wikipedia.org/wiki/Seattle_Underground · https://www.historylink.org/file/21099\n- Sacramento, City-Wide Historic Context (Ayuntamiento de Sacramento): https://www.cityofsacramento.gov/content/dam/portal/cdd/Planning/Urban-Design/Preservation/Adopted-Historic-District-Plans/City-Wide-Historic-Context.pdf\n- Galveston Seawall and Grade Raising (ASCE): https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/galveston-seawall-and-grade-raising\n- Galveston & Texas History Center, Rosenberg Library: https://www.galvestonhistorycenter.org/research/general-views\n- Skeptoid, episodio 765 (origen del mito en internet): https://skeptoid.com/episodes/765\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués: documentales nuevos los lunes y jueves.",
+ "tags": [
+  "Tartaria",
+  "mud flood",
+  "inundación de barro",
+  "raising of Chicago",
+  "Seattle Underground",
+  "Galveston",
+  "historia de Chicago",
+  "mitos de internet",
+  "documental de historia",
+  "documental en español"
+ ],
+ "estilo": "documental",
+ "gancho": [
+  {
+   "texto": "Hay fotos de edificios con las ventanas medio enterradas, y puertas que hoy quedan por debajo de la calle.",
+   "imagen": [
+    "basement window",
+    "below street level",
+    "sunken building"
+   ]
+  },
+  {
+   "texto": "En internet dicen que un barro gigante enterró medio mundo hace menos de doscientos años.",
+   "imagen": [
+    "mud flood",
+    "mudflow",
+    "debris flow"
+   ]
+  },
+  {
+   "texto": "Pero en los archivos hay otra historia: ciudades enteras levantadas con tornillos.",
+   "imagen": [
+    "Raising Chicago",
+    "Raising of Chicago",
+    "screw jack"
+   ]
+  },
+  {
+   "texto": "Un hotel que subió con sus huéspedes dentro. Una ciudad que quedó debajo de sí misma.",
+   "imagen": [
+    "Tremont House Chicago",
+    "Seattle Underground",
+    "Chicago 1857"
+   ]
+  },
+  {
+   "texto": "¿Qué pasó de verdad? Hoy lo comprobamos, prueba a prueba.",
+   "imagen": [
+    "Old Sacramento",
+    "Galveston grade raising",
+    "Pioneer Square Seattle"
+   ]
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "El mito",
+   "frases": [
+    {
+     "texto": "En internet circula una historia sorprendente sobre las ciudades del siglo diecinueve.",
+     "imagen": [
+      "old city street 1890",
+      "19th century street",
+      "historic downtown"
+     ]
+    },
+    {
+     "texto": "Dice que un enorme río de barro cubrió medio mundo hace menos de doscientos años.",
+     "imagen": [
+      "mud flood",
+      "mudflow",
+      "muddy street"
+     ]
+    },
+    {
+     "texto": "Según esa idea, el barro enterró las plantas bajas de los edificios más bonitos.",
+     "imagen": [
+      "half buried building",
+      "basement windows",
+      "sunken building"
+     ]
+    },
+    {
+     "texto": "Y los supervivientes habrían cavado y ocupado esas ciudades como si fueran suyas.",
+     "imagen": [
+      "excavation old building",
+      "historic excavation",
+      "archaeological excavation"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El mito",
+   "frases": [
+    {
+     "texto": "A esa supuesta catástrofe la llaman la inundación de barro.",
+     "imagen": [
+      "mudslide",
+      "mud flow",
+      "debris flow"
+     ]
+    },
+    {
+     "texto": "Y la relacionan con otro mito: el de un gran imperio perdido llamado Tartaria.",
+     "imagen": [
+      "Tartaria map",
+      "Tartary map",
+      "Grand Tartary"
+     ]
+    },
+    {
+     "texto": "Las pruebas que se comparten son casi siempre fotos de ventanas medio enterradas.",
+     "imagen": [
+      "basement window",
+      "semi basement",
+      "basement windows street"
+     ]
+    },
+    {
+     "texto": "O de puertas que hoy quedan por debajo del nivel de la calle.",
+     "imagen": [
+      "below street level door",
+      "sunken door",
+      "basement entrance"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La pregunta",
+   "frases": [
+    {
+     "texto": "Las fotos son reales, y llaman la atención.",
+     "imagen": [
+      "old building basement",
+      "historic basement",
+      "basement facade"
+     ]
+    },
+    {
+     "texto": "Pero la pregunta importante no es si esas ventanas existen.",
+     "imagen": [
+      "historic facade window",
+      "old window facade",
+      "victorian window"
+     ]
+    },
+    {
+     "texto": "La pregunta es por qué están ahí, y si hace falta un barro mundial para explicarlas.",
+     "imagen": [
+      "historic street",
+      "old town street",
+      "street level"
+     ]
+    },
+    {
+     "texto": "Hoy vamos a buscar la respuesta en los archivos, en la ingeniería y en la geología.",
+     "imagen": [
+      "city archive",
+      "historical archive",
+      "old documents archive"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El recorrido",
+   "frases": [
+    {
+     "texto": "En este documental vamos a viajar a cinco lugares.",
+     "imagen": [
+      "old world map",
+      "vintage world map",
+      "historic map"
+     ]
+    },
+    {
+     "texto": "Chicago, Seattle, Sacramento, Galveston y Roma.",
+     "imagen": [
+      "Chicago 1857",
+      "Seattle Underground",
+      "Old Sacramento"
+     ]
+    },
+    {
+     "texto": "En todos ellos hay edificios con plantas bajas por debajo de la calle.",
+     "imagen": [
+      "basement window",
+      "Seattle Underground",
+      "below street level"
+     ]
+    },
+    {
+     "texto": "Y en todos ellos sabemos, con documentos, por qué pasó.",
+     "imagen": [
+      "old documents",
+      "historical archive",
+      "archive"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo se comprueba",
+   "frases": [
+    {
+     "texto": "Un desastre tan grande dejaría huellas por todas partes.",
+     "imagen": [
+      "sediment layer",
+      "sediment layers",
+      "stratigraphy"
+     ]
+    },
+    {
+     "texto": "Los geólogos encontrarían una capa de barro de la misma época en todo el planeta.",
+     "imagen": [
+      "geology layers",
+      "rock strata",
+      "sediment core"
+     ]
+    },
+    {
+     "texto": "Los periódicos de la época hablarían de ello durante meses.",
+     "imagen": [
+      "old newspaper",
+      "19th century newspaper",
+      "newspaper archive"
+     ]
+    },
+    {
+     "texto": "Y habría fotos, cartas y registros de millones de personas.",
+     "imagen": [
+      "old photographs",
+      "historic photographs",
+      "old letters"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo se comprueba",
+   "frases": [
+    {
+     "texto": "Esa capa mundial no aparece en los estudios de los geólogos.",
+     "imagen": [
+      "sediment core sample",
+      "geologist sediment",
+      "drill core"
+     ]
+    },
+    {
+     "texto": "Lo que sí aparece en los archivos son obras públicas muy concretas.",
+     "imagen": [
+      "civil engineering history",
+      "public works",
+      "engineering drawing"
+     ]
+    },
+    {
+     "texto": "Ciudades que, una a una, decidieron subir el nivel de sus calles.",
+     "imagen": [
+      "street grade",
+      "raised street",
+      "city street 19th century"
+     ]
+    },
+    {
+     "texto": "Y lo hicieron por motivos muy terrenales: el agua, las inundaciones y el fuego.",
+     "imagen": [
+      "flooded street",
+      "flood 19th century",
+      "city fire"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "De dónde sale",
+   "frases": [
+    {
+     "texto": "Esta historia es muy reciente.",
+     "imagen": [
+      "internet forum",
+      "computer screen",
+      "smartphone screen"
+     ]
+    },
+    {
+     "texto": "Según quienes han investigado su origen, empezó a circular en foros rusos hacia el año dos mil dieciséis.",
+     "imagen": [
+      "internet forum",
+      "Russian forum",
+      "online forum"
+     ]
+    },
+    {
+     "texto": "Y se hizo popular en internet en inglés a partir de dos mil dieciocho.",
+     "imagen": [
+      "social media",
+      "smartphone social media",
+      "internet"
+     ]
+    },
+    {
+     "texto": "Antes de eso, casi nadie hablaba de una inundación de barro en el siglo diecinueve.",
+     "imagen": [
+      "old library",
+      "library books",
+      "history books"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "De dónde sale",
+   "frases": [
+    {
+     "texto": "Se difundió sobre todo con vídeos y montajes de fotos.",
+     "imagen": [
+      "video editing",
+      "photo collage",
+      "computer video"
+     ]
+    },
+    {
+     "texto": "Una foto antigua, una ventana medio enterrada, y una pregunta inquietante.",
+     "imagen": [
+      "old photograph",
+      "basement window",
+      "historic photograph"
+     ]
+    },
+    {
+     "texto": "Pero casi nunca se dice dónde está ese edificio ni qué pasó allí.",
+     "imagen": [
+      "historic building",
+      "old building facade",
+      "historic facade"
+     ]
+    },
+    {
+     "texto": "Y ese dato, el dónde, es justo el que permite comprobarlo.",
+     "imagen": [
+      "city map old",
+      "old city map",
+      "historic map"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Por qué convence",
+   "frases": [
+    {
+     "texto": "Es fácil entender por qué esta idea engancha.",
+     "imagen": [
+      "mystery",
+      "old ruins",
+      "abandoned building"
+     ]
+    },
+    {
+     "texto": "Los edificios del siglo diecinueve son grandes, ricos en adornos, y a veces nos parecen imposibles.",
+     "imagen": [
+      "neoclassical building",
+      "Beaux-Arts building",
+      "ornate facade"
+     ]
+    },
+    {
+     "texto": "Y una ventana enterrada despierta la imaginación.",
+     "imagen": [
+      "basement window",
+      "sunken window",
+      "old window"
+     ]
+    },
+    {
+     "texto": "Pero que algo nos sorprenda no significa que no tenga explicación.",
+     "imagen": [
+      "question mark",
+      "magnifying glass",
+      "detective magnifying glass"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un enterramiento real",
+   "frases": [
+    {
+     "texto": "Para comparar, pensemos en ciudades que sí quedaron enterradas de verdad.",
+     "imagen": [
+      "Pompeii",
+      "Herculaneum",
+      "Pompeii ruins"
+     ]
+    },
+    {
+     "texto": "En el año setenta y nueve, el Vesubio sepultó Pompeya y Herculano.",
+     "imagen": [
+      "Vesuvius",
+      "Mount Vesuvius",
+      "Pompeii Vesuvius"
+     ]
+    },
+    {
+     "texto": "Herculano quedó bajo muchos metros de material volcánico.",
+     "imagen": [
+      "Herculaneum",
+      "Herculaneum ruins",
+      "Herculaneum excavation"
+     ]
+    },
+    {
+     "texto": "Y esa catástrofe dejó huellas por todas partes.",
+     "imagen": [
+      "Pompeii excavation",
+      "Pompeii street",
+      "Pompeii ruins"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un enterramiento real",
+   "frases": [
+    {
+     "texto": "Hay capas de ceniza que los geólogos pueden estudiar y fechar.",
+     "imagen": [
+      "volcanic ash layer",
+      "tephra layer",
+      "ash layer"
+     ]
+    },
+    {
+     "texto": "Hay una carta de un testigo, Plinio el Joven, que describió la erupción.",
+     "imagen": [
+      "Vesuvius eruption painting",
+      "Vesuvius eruption",
+      "eruption of Vesuvius"
+     ]
+    },
+    {
+     "texto": "Y hay siglos de excavaciones que han sacado a la luz calles, casas y objetos.",
+     "imagen": [
+      "Pompeii street",
+      "Pompeii house",
+      "Pompeii fresco"
+     ]
+    },
+    {
+     "texto": "Eso es lo que deja un enterramiento real: pruebas que encajan unas con otras.",
+     "imagen": [
+      "Pompeii",
+      "Herculaneum",
+      "Pompeii forum"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un barro de verdad",
+   "frases": [
+    {
+     "texto": "Las avalanchas de barro también existen, y son terribles.",
+     "imagen": [
+      "lahar",
+      "mudflow",
+      "debris flow"
+     ]
+    },
+    {
+     "texto": "En mil novecientos ochenta y cinco, el volcán Nevado del Ruiz, en Colombia, entró en erupción.",
+     "imagen": [
+      "Nevado del Ruiz",
+      "Nevado del Ruiz volcano",
+      "Nevado del Ruiz eruption"
+     ]
+    },
+    {
+     "texto": "El hielo de su cumbre se fundió y formó ríos de barro.",
+     "imagen": [
+      "lahar",
+      "Nevado del Ruiz lahar",
+      "volcanic mudflow"
+     ]
+    },
+    {
+     "texto": "Uno de ellos sepultó la ciudad de Armero.",
+     "imagen": [
+      "Armero",
+      "Armero Colombia",
+      "Armero tragedy"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un barro de verdad",
+   "frases": [
+    {
+     "texto": "Murieron más de veinte mil personas.",
+     "imagen": [
+      "Armero",
+      "Armero memorial",
+      "Armero ruins"
+     ]
+    },
+    {
+     "texto": "Es una tragedia que el mundo entero vio y recuerda.",
+     "imagen": [
+      "Armero",
+      "Armero Colombia",
+      "Nevado del Ruiz"
+     ]
+    },
+    {
+     "texto": "Hay fotos, estudios, informes y testimonios de los supervivientes.",
+     "imagen": [
+      "Armero",
+      "lahar deposit",
+      "volcanic mudflow"
+     ]
+    },
+    {
+     "texto": "Un barro real deja memoria. Un barro inventado, no.",
+     "imagen": [
+      "mudflow",
+      "lahar",
+      "debris flow"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo se fecha el suelo",
+   "frases": [
+    {
+     "texto": "Los geólogos y los arqueólogos tienen herramientas para fechar las capas del suelo.",
+     "imagen": [
+      "sediment core",
+      "soil profile",
+      "soil layers"
+     ]
+    },
+    {
+     "texto": "Una de ellas es el carbono catorce, que sirve para fechar restos orgánicos.",
+     "imagen": [
+      "radiocarbon dating",
+      "carbon dating",
+      "radiocarbon laboratory"
+     ]
+    },
+    {
+     "texto": "Otra es el polen atrapado en cada capa, que cuenta qué plantas había alrededor.",
+     "imagen": [
+      "pollen microscope",
+      "pollen grains",
+      "pollen"
+     ]
+    },
+    {
+     "texto": "Y en las ciudades, los propios objetos enterrados: monedas, cerámica, botellas.",
+     "imagen": [
+      "old coins",
+      "pottery shards",
+      "old glass bottles"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo se fecha el suelo",
+   "frases": [
+    {
+     "texto": "Con esas herramientas se han estudiado miles de excavaciones en todo el mundo.",
+     "imagen": [
+      "archaeological excavation",
+      "excavation site",
+      "archaeology dig"
+     ]
+    },
+    {
+     "texto": "Si un mismo barro hubiera cubierto muchas ciudades a la vez, aparecería con la misma fecha.",
+     "imagen": [
+      "soil layers",
+      "sediment layers",
+      "stratigraphy"
+     ]
+    },
+    {
+     "texto": "Esa capa común no ha aparecido.",
+     "imagen": [
+      "sediment core",
+      "soil profile",
+      "geology layers"
+     ]
+    },
+    {
+     "texto": "Lo que aparece, ciudad por ciudad, son historias distintas, con fechas distintas.",
+     "imagen": [
+      "old city map",
+      "historic map",
+      "city maps"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Chicago",
+   "frases": [
+    {
+     "texto": "Empecemos por Chicago, a mediados del siglo diecinueve.",
+     "imagen": [
+      "Chicago 1850s",
+      "Chicago 1858",
+      "Chicago 1860s"
+     ]
+    },
+    {
+     "texto": "Era una ciudad joven, que crecía a una velocidad enorme.",
+     "imagen": [
+      "Chicago 1853",
+      "Chicago bird's eye view",
+      "Chicago 1857"
+     ]
+    },
+    {
+     "texto": "Estaba construida a orillas del lago Míchigan, sobre un terreno muy llano.",
+     "imagen": [
+      "Lake Michigan shore",
+      "Lake Michigan Chicago",
+      "Chicago lakefront"
+     ]
+    },
+    {
+     "texto": "Y sobre todo, estaba apenas unos pocos pies por encima del nivel del lago.",
+     "imagen": [
+      "Lake Michigan",
+      "Chicago lakeshore",
+      "Lake Michigan water"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Chicago",
+   "frases": [
+    {
+     "texto": "Eso tenía un problema: el agua de lluvia no tenía adónde ir.",
+     "imagen": [
+      "muddy street",
+      "mud road",
+      "rain puddle street"
+     ]
+    },
+    {
+     "texto": "Las calles se convertían en barrizales casi todo el año.",
+     "imagen": [
+      "muddy road",
+      "mud street",
+      "unpaved street"
+     ]
+    },
+    {
+     "texto": "Se intentó cubrirlas con tablones de madera, pero no bastó.",
+     "imagen": [
+      "plank road",
+      "wooden plank road",
+      "plank street"
+     ]
+    },
+    {
+     "texto": "El barro, literalmente, se tragaba los carros.",
+     "imagen": [
+      "wagon mud",
+      "horse wagon mud",
+      "stuck wagon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un problema de salud",
+   "frases": [
+    {
+     "texto": "El problema no era solo la incomodidad.",
+     "imagen": [
+      "Chicago 1850s street",
+      "Chicago street 1858",
+      "Chicago 1850s"
+     ]
+    },
+    {
+     "texto": "Sin desagües, las aguas sucias se quedaban en las calles y en los pozos.",
+     "imagen": [
+      "open sewer",
+      "sewage ditch",
+      "drainage ditch"
+     ]
+    },
+    {
+     "texto": "La ciudad sufrió brotes de cólera y de tifus.",
+     "imagen": [
+      "cholera bacteria",
+      "Vibrio cholerae",
+      "cholera"
+     ]
+    },
+    {
+     "texto": "Y muchos vecinos murieron por enfermedades que venían del agua contaminada.",
+     "imagen": [
+      "contaminated water",
+      "polluted water",
+      "dirty water well"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La solución",
+   "frases": [
+    {
+     "texto": "En mil ochocientos cincuenta y cinco, la ciudad creó una comisión para sus alcantarillas.",
+     "imagen": [
+      "sewer construction",
+      "sewer pipe",
+      "brick sewer"
+     ]
+    },
+    {
+     "texto": "Contrató a un ingeniero que había trabajado en el agua de Boston.",
+     "imagen": [
+      "Boston water works",
+      "Boston waterworks",
+      "Cochituate Aqueduct"
+     ]
+    },
+    {
+     "texto": "Se llamaba Ellis Chesbrough.",
+     "imagen": [
+      "Chicago sewer system",
+      "Chicago sewer",
+      "Chesbrough"
+     ]
+    },
+    {
+     "texto": "Y su plan fue el primer sistema completo de alcantarillado de Estados Unidos.",
+     "imagen": [
+      "sewer system plan",
+      "sewer map",
+      "Chicago sewer plan"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La solución",
+   "frases": [
+    {
+     "texto": "Las alcantarillas necesitan pendiente para que el agua baje sola.",
+     "imagen": [
+      "sewer pipe slope",
+      "gravity sewer",
+      "sewer pipes"
+     ]
+    },
+    {
+     "texto": "Pero en un terreno tan plano, no había pendiente posible.",
+     "imagen": [
+      "flat prairie",
+      "Illinois prairie",
+      "flat land"
+     ]
+    },
+    {
+     "texto": "La idea fue atrevida: poner las tuberías encima de las calles.",
+     "imagen": [
+      "sewer pipe street",
+      "pipes on street",
+      "sewer pipes"
+     ]
+    },
+    {
+     "texto": "Y después taparlas con tierra, hasta formar unas calles nuevas mucho más altas.",
+     "imagen": [
+      "landfill soil",
+      "fill dirt",
+      "earth fill"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Calles más altas",
+   "frases": [
+    {
+     "texto": "Entre mil ochocientos cincuenta y cinco y mil ochocientos cincuenta y seis, la ciudad aprobó varias normas.",
+     "imagen": [
+      "Chicago City Hall 1850s",
+      "Chicago courthouse 1850s",
+      "Chicago 1856"
+     ]
+    },
+    {
+     "texto": "Ordenaban subir el nivel de las calles entre unos cuatro y catorce pies.",
+     "imagen": [
+      "Raising Chicago",
+      "Chicago 1857",
+      "Chicago Lake Street"
+     ]
+    },
+    {
+     "texto": "Es decir, entre algo más de un metro y más de cuatro metros.",
+     "imagen": [
+      "Raising Chicago",
+      "Chicago 1857",
+      "Chicago Lake Street"
+     ]
+    },
+    {
+     "texto": "De pronto, muchas casas quedaron por debajo de la calle nueva.",
+     "imagen": [
+      "house below street",
+      "sunken house",
+      "house below grade"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Escaleras hacia abajo",
+   "frases": [
+    {
+     "texto": "Durante un tiempo, Chicago fue una ciudad muy extraña.",
+     "imagen": [
+      "Chicago 1857",
+      "Chicago 1858",
+      "Chicago 1860"
+     ]
+    },
+    {
+     "texto": "Las calzadas estaban arriba, y muchas aceras y puertas seguían abajo.",
+     "imagen": [
+      "sidewalk stairs",
+      "street stairs",
+      "sidewalk steps"
+     ]
+    },
+    {
+     "texto": "Muchos vecinos pusieron escaleras para bajar desde la calle hasta su puerta.",
+     "imagen": [
+      "stairs down to door",
+      "front steps",
+      "stairway house"
+     ]
+    },
+    {
+     "texto": "Otros hicieron algo más sencillo: convertir su segundo piso en la nueva planta baja.",
+     "imagen": [
+      "second floor entrance",
+      "house bridge entrance",
+      "raised entrance"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Levantar edificios",
+   "frases": [
+    {
+     "texto": "Pero los dueños de los edificios grandes no querían quedarse en un agujero.",
+     "imagen": [
+      "Raising Chicago",
+      "Chicago 1857",
+      "Chicago Lake Street"
+     ]
+    },
+    {
+     "texto": "Así que decidieron levantar sus edificios hasta el nivel de la calle nueva.",
+     "imagen": [
+      "building raising",
+      "house raising",
+      "raising building"
+     ]
+    },
+    {
+     "texto": "Sí: levantar edificios enteros, con sus paredes de ladrillo y de piedra.",
+     "imagen": [
+      "brick building",
+      "Chicago brick building",
+      "brick facade"
+     ]
+    },
+    {
+     "texto": "Y la herramienta principal para hacerlo fue el gato de tornillo.",
+     "imagen": [
+      "screw jack",
+      "jackscrew",
+      "house jack"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Levantar edificios",
+   "frases": [
+    {
+     "texto": "Un gato de tornillo es como un gran tornillo de hierro que empuja hacia arriba.",
+     "imagen": [
+      "screw jack",
+      "jack screw",
+      "jackscrew"
+     ]
+    },
+    {
+     "texto": "Debajo de un edificio se colocaban cientos de ellos.",
+     "imagen": [
+      "building jacks",
+      "house jacks",
+      "jacks building"
+     ]
+    },
+    {
+     "texto": "Los obreros giraban todos a la vez, poco a poco, siguiendo una señal.",
+     "imagen": [
+      "construction workers 1850s",
+      "workers jacks",
+      "screw jack"
+     ]
+    },
+    {
+     "texto": "Así el edificio subía de forma pareja, sin agrietarse.",
+     "imagen": [
+      "building raising",
+      "raising house",
+      "house lifting"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Levantar edificios",
+   "frases": [
+    {
+     "texto": "Cuando el edificio estaba arriba, se construían cimientos nuevos debajo.",
+     "imagen": [
+      "new foundation",
+      "building foundation",
+      "stone foundation"
+     ]
+    },
+    {
+     "texto": "Luego se retiraban los gatos.",
+     "imagen": [
+      "screw jack",
+      "jacks",
+      "house jack"
+     ]
+    },
+    {
+     "texto": "Y el edificio quedaba a la altura de la calle nueva, como si siempre hubiera estado allí.",
+     "imagen": [
+      "Raising Chicago",
+      "Chicago 1857",
+      "Chicago Lake Street"
+     ]
+    },
+    {
+     "texto": "Lo más sorprendente es que muchos negocios siguieron abiertos durante la obra.",
+     "imagen": [
+      "Chicago store 1850s",
+      "store front 1850s",
+      "Chicago shops"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lake Street",
+   "frases": [
+    {
+     "texto": "Una de las obras más famosas fue en la calle Lake Street.",
+     "imagen": [
+      "Chicago Lake Street",
+      "Lake Street Chicago",
+      "Lake Street 1857"
+     ]
+    },
+    {
+     "texto": "Allí se levantó de una vez una manzana entera de edificios de ladrillo y piedra.",
+     "imagen": [
+      "Raising Lake Street",
+      "Chicago Lake Street",
+      "Lake Street block"
+     ]
+    },
+    {
+     "texto": "Era una fila continua de tiendas y oficinas de cuatro y cinco plantas.",
+     "imagen": [
+      "Lake Street Chicago 1860",
+      "Chicago Lake Street",
+      "Chicago storefronts"
+     ]
+    },
+    {
+     "texto": "Medía unos noventa y ocho metros de largo.",
+     "imagen": [
+      "Chicago Lake Street",
+      "Lake Street",
+      "Chicago 1860"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lake Street",
+   "frases": [
+    {
+     "texto": "Existe un grabado de aquella obra, publicado en la época.",
+     "imagen": [
+      "Raising of Chicago",
+      "Raising block Lake Street",
+      "Chicago 1857"
+     ]
+    },
+    {
+     "texto": "En él se ven los edificios sobre gatos, con la calle todavía a medio hacer.",
+     "imagen": [
+      "Raising of Chicago",
+      "Raising Chicago",
+      "Lake Street 1857"
+     ]
+    },
+    {
+     "texto": "Es una prueba gráfica de algo que hoy parece imposible.",
+     "imagen": [
+      "engraving Chicago",
+      "Chicago engraving",
+      "Chicago 1857"
+     ]
+    },
+    {
+     "texto": "Y es la explicación de muchas puertas y ventanas que quedaron bajo tierra.",
+     "imagen": [
+      "basement window",
+      "below street level",
+      "sunken window"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Grandes hoteles",
+   "frases": [
+    {
+     "texto": "Incluso los hoteles más grandes de la ciudad se levantaron así.",
+     "imagen": [
+      "Tremont House Chicago",
+      "Chicago hotel 1860",
+      "Briggs House Chicago"
+     ]
+    },
+    {
+     "texto": "Uno de ellos, el Tremont House, era un edificio de ladrillo de varias plantas.",
+     "imagen": [
+      "Tremont House Chicago",
+      "Tremont House",
+      "Chicago 1860"
+     ]
+    },
+    {
+     "texto": "Según las crónicas, los huéspedes siguieron alojados mientras el hotel subía.",
+     "imagen": [
+      "hotel lobby 19th century",
+      "Victorian hotel",
+      "Chicago hotel"
+     ]
+    },
+    {
+     "texto": "Algunos dijeron que no se dieron cuenta de nada.",
+     "imagen": [
+      "Tremont House Chicago",
+      "Chicago 1860s",
+      "hotel 1860s"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Casas que viajan",
+   "frases": [
+    {
+     "texto": "Los edificios de madera más viejos no merecían tanto esfuerzo.",
+     "imagen": [
+      "wooden house",
+      "frame house",
+      "wooden building"
+     ]
+    },
+    {
+     "texto": "Muchos propietarios prefirieron derribarlos.",
+     "imagen": [
+      "demolition old house",
+      "house demolition",
+      "demolished house"
+     ]
+    },
+    {
+     "texto": "Otros los subieron sobre rodillos y los llevaron a las afueras de la ciudad.",
+     "imagen": [
+      "house moving",
+      "moving house",
+      "house on rollers"
+     ]
+    },
+    {
+     "texto": "Era habitual ver casas de madera paseando despacio por las calles.",
+     "imagen": [
+      "house moving",
+      "moved house",
+      "house moving street"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Veinte años de obras",
+   "frases": [
+    {
+     "texto": "La subida de Chicago no fue un trabajo de un día.",
+     "imagen": [
+      "Chicago 1860s",
+      "Chicago 1866",
+      "Chicago 1868"
+     ]
+    },
+    {
+     "texto": "Se hizo poco a poco, calle a calle, durante unos veinte años.",
+     "imagen": [
+      "Chicago street 1860s",
+      "Chicago 1865",
+      "Chicago 1870"
+     ]
+    },
+    {
+     "texto": "Lo pagaron en parte los propios dueños y en parte la ciudad.",
+     "imagen": [
+      "Chicago City Hall",
+      "Chicago courthouse",
+      "Chicago 1860s"
+     ]
+    },
+    {
+     "texto": "Y quedó documentado en periódicos, contratos y grabados.",
+     "imagen": [
+      "Chicago Tribune 1858",
+      "old newspaper",
+      "newspaper archive"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que quedó",
+   "frases": [
+    {
+     "texto": "Al final, Chicago tuvo uno de los sistemas de alcantarillado más modernos de su tiempo.",
+     "imagen": [
+      "Chicago sewer",
+      "sewer system",
+      "brick sewer tunnel"
+     ]
+    },
+    {
+     "texto": "Y la salud pública mejoró mucho.",
+     "imagen": [
+      "Chicago 1870",
+      "Chicago water tower",
+      "Chicago Water Tower"
+     ]
+    },
+    {
+     "texto": "Pero quedaron huellas que todavía se ven hoy.",
+     "imagen": [
+      "Pilsen Chicago",
+      "Pilsen house",
+      "Chicago Pilsen"
+     ]
+    },
+    {
+     "texto": "En barrios como Pilsen hay casas cuya planta baja está por debajo de la acera.",
+     "imagen": [
+      "Pilsen Chicago house",
+      "Pilsen",
+      "Chicago workers cottage"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que quedó",
+   "frases": [
+    {
+     "texto": "Muchas tienen una pequeña escalera o un puente hasta el piso de arriba.",
+     "imagen": [
+      "front stairs house",
+      "Chicago stairs",
+      "house stairs"
+     ]
+    },
+    {
+     "texto": "Son las casas cuyos dueños no pagaron por levantarlas.",
+     "imagen": [
+      "Chicago cottage",
+      "workers cottage",
+      "Chicago house"
+     ]
+    },
+    {
+     "texto": "Si alguien las fotografía sin contexto, parecen casas enterradas por el barro.",
+     "imagen": [
+      "sunken house",
+      "house below street",
+      "basement house"
+     ]
+    },
+    {
+     "texto": "Pero la historia real está escrita en los archivos de la ciudad.",
+     "imagen": [
+      "city archive",
+      "archives",
+      "historical documents"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Otro golpe",
+   "frases": [
+    {
+     "texto": "Pocos años después, en octubre de mil ochocientos setenta y uno, llegó otra desgracia.",
+     "imagen": [
+      "Great Chicago Fire",
+      "Chicago fire 1871",
+      "Chicago 1871"
+     ]
+    },
+    {
+     "texto": "El gran incendio de Chicago destruyó buena parte del centro de la ciudad.",
+     "imagen": [
+      "Great Chicago Fire",
+      "Chicago 1871 ruins",
+      "Chicago fire ruins"
+     ]
+    },
+    {
+     "texto": "Muchos de los edificios que se habían levantado con tanto esfuerzo ardieron.",
+     "imagen": [
+      "Chicago 1871 ruins",
+      "Chicago ruins 1871",
+      "Great Chicago Fire ruins"
+     ]
+    },
+    {
+     "texto": "Y la ciudad se volvió a construir, esta vez ya sobre sus calles altas.",
+     "imagen": [
+      "Chicago 1872",
+      "Chicago rebuilding",
+      "Chicago 1870s"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Y el río",
+   "frases": [
+    {
+     "texto": "Chicago siguió luchando con el agua durante décadas.",
+     "imagen": [
+      "Chicago River 1860s",
+      "Chicago River",
+      "Chicago 1860s"
+     ]
+    },
+    {
+     "texto": "Años después, incluso invirtió el sentido de su río para alejar las aguas sucias del lago.",
+     "imagen": [
+      "Chicago Sanitary and Ship Canal",
+      "Chicago River",
+      "Chicago Ship Canal"
+     ]
+    },
+    {
+     "texto": "Fue otra obra enorme, muy bien documentada.",
+     "imagen": [
+      "Sanitary and Ship Canal",
+      "Chicago canal",
+      "Chicago River locks"
+     ]
+    },
+    {
+     "texto": "Pero esa es otra historia.",
+     "imagen": [
+      "Chicago River 1860s",
+      "Chicago River",
+      "Chicago 1860s"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Seattle",
+   "frases": [
+    {
+     "texto": "Ahora viajemos al otro lado de Estados Unidos, a Seattle.",
+     "imagen": [
+      "Seattle 1880s",
+      "Seattle 1878",
+      "Elliott Bay"
+     ]
+    },
+    {
+     "texto": "En los años ochenta del siglo diecinueve era una ciudad portuaria pequeña.",
+     "imagen": [
+      "Seattle 1880s",
+      "Seattle waterfront 1880s",
+      "Seattle 1884"
+     ]
+    },
+    {
+     "texto": "Gran parte de su centro estaba construido sobre terrenos ganados al mar.",
+     "imagen": [
+      "tideflats Seattle",
+      "tidelands",
+      "Seattle tideflats"
+     ]
+    },
+    {
+     "texto": "Y cuando subía la marea, algunas calles se inundaban.",
+     "imagen": [
+      "high tide street",
+      "tidal flooding",
+      "flooded street"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Seattle",
+   "frases": [
+    {
+     "texto": "Casi todos los edificios eran de madera.",
+     "imagen": [
+      "Seattle 1880s",
+      "wooden buildings 1880s",
+      "Seattle Front Street"
+     ]
+    },
+    {
+     "texto": "Incluso muchas tuberías del agua estaban hechas con troncos huecos.",
+     "imagen": [
+      "wooden water pipe",
+      "log water pipe",
+      "wooden pipe"
+     ]
+    },
+    {
+     "texto": "Las calles eran empinadas y, con la lluvia, se llenaban de barro.",
+     "imagen": [
+      "Seattle muddy street",
+      "muddy street",
+      "mud street"
+     ]
+    },
+    {
+     "texto": "Era, en resumen, una ciudad preparada para el desastre.",
+     "imagen": [
+      "Great Seattle Fire",
+      "Seattle fire 1889",
+      "Seattle 1889"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El incendio",
+   "frases": [
+    {
+     "texto": "El seis de junio de mil ochocientos ochenta y nueve, a primera hora de la tarde, empezó un fuego.",
+     "imagen": [
+      "Great Seattle Fire",
+      "Seattle fire 1889",
+      "Seattle 1889"
+     ]
+    },
+    {
+     "texto": "Comenzó en una carpintería, cuando se volcó un bote de cola encima de una llama.",
+     "imagen": [
+      "Great Seattle Fire",
+      "Seattle fire",
+      "fire 1889"
+     ]
+    },
+    {
+     "texto": "En pocas horas, el fuego se extendió por todo el centro.",
+     "imagen": [
+      "Great Seattle Fire 1889",
+      "Seattle fire",
+      "Seattle burning"
+     ]
+    },
+    {
+     "texto": "Ardió durante la tarde y la noche.",
+     "imagen": [
+      "Great Seattle Fire",
+      "fire night",
+      "Seattle fire 1889"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El incendio",
+   "frases": [
+    {
+     "texto": "A la mañana siguiente, el corazón de Seattle eran cenizas.",
+     "imagen": [
+      "Seattle after fire 1889",
+      "Seattle ruins 1889",
+      "Seattle fire ruins"
+     ]
+    },
+    {
+     "texto": "Se habían quemado unas veinticinco manzanas del centro comercial y del puerto.",
+     "imagen": [
+      "Seattle fire ruins",
+      "Seattle 1889 ruins",
+      "Great Seattle Fire aftermath"
+     ]
+    },
+    {
+     "texto": "Las fotografías de aquellos días se conservan en los archivos.",
+     "imagen": [
+      "Seattle 1889",
+      "Seattle ruins",
+      "Seattle after fire"
+     ]
+    },
+    {
+     "texto": "Y lo que pasó después explica uno de los «subterráneos» más famosos del mundo.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Reconstruir",
+   "frases": [
+    {
+     "texto": "Seattle decidió reconstruir su centro, pero de otra manera.",
+     "imagen": [
+      "Seattle rebuilding 1889",
+      "Seattle 1890",
+      "Pioneer Square"
+     ]
+    },
+    {
+     "texto": "Los edificios nuevos tendrían que ser de ladrillo o de piedra.",
+     "imagen": [
+      "Pioneer Building Seattle",
+      "Pioneer Square building",
+      "Seattle brick building"
+     ]
+    },
+    {
+     "texto": "Y las calles se subirían, para que dejaran de inundarse y tuvieran buena pendiente.",
+     "imagen": [
+      "Seattle regrade",
+      "Seattle street",
+      "Pioneer Square street"
+     ]
+    },
+    {
+     "texto": "En algunos tramos, una planta. En otros, hasta dos.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Muros y calles",
+   "frases": [
+    {
+     "texto": "Para subir las calles, se levantaron muros de contención a los lados.",
+     "imagen": [
+      "retaining wall",
+      "Seattle retaining wall",
+      "stone retaining wall"
+     ]
+    },
+    {
+     "texto": "El hueco entre los muros se rellenó de tierra, y encima se hizo la calzada nueva.",
+     "imagen": [
+      "fill dirt",
+      "street fill",
+      "earth fill"
+     ]
+    },
+    {
+     "texto": "Pero los comerciantes ya estaban construyendo sus edificios nuevos.",
+     "imagen": [
+      "Pioneer Square",
+      "Pioneer Square Seattle",
+      "Pioneer Building"
+     ]
+    },
+    {
+     "texto": "Y los hicieron con la puerta a la altura de la calle vieja.",
+     "imagen": [
+      "Seattle Underground storefront",
+      "Seattle Underground",
+      "underground storefront"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una ciudad en dos pisos",
+   "frases": [
+    {
+     "texto": "Durante unos años, Seattle tuvo una calle arriba y unas aceras abajo.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    },
+    {
+     "texto": "Para ir de una a otra, la gente subía y bajaba escaleras de mano.",
+     "imagen": [
+      "ladder street",
+      "wooden ladder",
+      "Seattle Underground"
+     ]
+    },
+    {
+     "texto": "Al final, se construyeron aceras nuevas a la altura de la calle alta.",
+     "imagen": [
+      "Pioneer Square sidewalk",
+      "Seattle sidewalk",
+      "sidewalk Pioneer Square"
+     ]
+    },
+    {
+     "texto": "Esas aceras nuevas cubrieron las viejas, que quedaron debajo, como pasillos.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Luz desde arriba",
+   "frases": [
+    {
+     "texto": "Para que entrara algo de luz a esos pasillos, se pusieron cristales en el suelo de las aceras.",
+     "imagen": [
+      "vault lights",
+      "sidewalk prism",
+      "prism glass sidewalk"
+     ]
+    },
+    {
+     "texto": "Son pequeños cristales encajados en el pavimento.",
+     "imagen": [
+      "vault lights Seattle",
+      "sidewalk vault lights",
+      "prism lights"
+     ]
+    },
+    {
+     "texto": "Con los años, muchos de ellos tomaron un color violeta.",
+     "imagen": [
+      "purple glass sidewalk",
+      "amethyst vault lights",
+      "vault lights Seattle"
+     ]
+    },
+    {
+     "texto": "Todavía hoy se pueden ver al caminar por el barrio de Pioneer Square.",
+     "imagen": [
+      "Pioneer Square",
+      "Pioneer Square Seattle",
+      "Seattle Pioneer Square"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El subterráneo",
+   "frases": [
+    {
+     "texto": "Las plantas bajas que quedaron por debajo de la acera nueva se fueron abandonando.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    },
+    {
+     "texto": "Se usaron como almacenes, y con el tiempo se olvidaron.",
+     "imagen": [
+      "Seattle Underground",
+      "underground passage",
+      "Seattle underground tour"
+     ]
+    },
+    {
+     "texto": "Hoy forman lo que se conoce como el Seattle subterráneo.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    },
+    {
+     "texto": "Desde los años sesenta del siglo veinte se puede visitar con guías.",
+     "imagen": [
+      "Seattle underground tour",
+      "Seattle Underground",
+      "Pioneer Square underground"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que enseña Seattle",
+   "frases": [
+    {
+     "texto": "Seattle es un buen ejemplo de cómo nace un malentendido.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    },
+    {
+     "texto": "Las fachadas de abajo son reales, y algunas tienen sus puertas y escaparates originales.",
+     "imagen": [
+      "Seattle Underground storefront",
+      "Seattle Underground",
+      "underground storefront"
+     ]
+    },
+    {
+     "texto": "Pero entre ellas y la calle de arriba hay muros, rellenos y aceras construidas por la ciudad.",
+     "imagen": [
+      "retaining wall",
+      "Seattle Underground",
+      "Pioneer Square"
+     ]
+    },
+    {
+     "texto": "Es decir, hay obra humana, y no un barro caído del cielo.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que no es",
+   "frases": [
+    {
+     "texto": "Si alguien ve esas fachadas bajo la acera, puede pensar en una ciudad enterrada.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    },
+    {
+     "texto": "Y es verdad que quedó por debajo, pero no por un barro misterioso.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square",
+      "Seattle 1890"
+     ]
+    },
+    {
+     "texto": "Fue una decisión tomada por la propia ciudad, tras un incendio documentado al detalle.",
+     "imagen": [
+      "Great Seattle Fire",
+      "Seattle fire 1889",
+      "Seattle 1889"
+     ]
+    },
+    {
+     "texto": "Con fecha, hora, mapas y fotografías.",
+     "imagen": [
+      "Seattle fire map 1889",
+      "Seattle 1889 map",
+      "Great Seattle Fire"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Sacramento",
+   "frases": [
+    {
+     "texto": "Seattle no fue la única ciudad del oeste en subir sus calles.",
+     "imagen": [
+      "Sacramento 1860s",
+      "Old Sacramento",
+      "Sacramento"
+     ]
+    },
+    {
+     "texto": "Sacramento, en California, nació junto a dos ríos.",
+     "imagen": [
+      "Sacramento River",
+      "American River Sacramento",
+      "Sacramento River Old Sacramento"
+     ]
+    },
+    {
+     "texto": "Creció muy deprisa con la fiebre del oro, a partir de mil ochocientos cuarenta y nueve.",
+     "imagen": [
+      "California Gold Rush",
+      "Sacramento 1849",
+      "Sacramento 1850"
+     ]
+    },
+    {
+     "texto": "Y desde el principio sufrió inundaciones.",
+     "imagen": [
+      "Sacramento flood",
+      "Sacramento flood 1850",
+      "Sacramento 1862 flood"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Sacramento",
+   "frases": [
+    {
+     "texto": "Durante años se construyeron diques, pero no bastaron.",
+     "imagen": [
+      "levee Sacramento",
+      "Sacramento levee",
+      "levee"
+     ]
+    },
+    {
+     "texto": "En el invierno de mil ochocientos sesenta y uno a mil ochocientos sesenta y dos llegó una gran inundación.",
+     "imagen": [
+      "Sacramento 1862 flood",
+      "Great Flood of 1862",
+      "Sacramento flood 1862"
+     ]
+    },
+    {
+     "texto": "Las calles del centro quedaron convertidas en canales.",
+     "imagen": [
+      "Sacramento 1862",
+      "flooded Sacramento",
+      "Sacramento flood"
+     ]
+    },
+    {
+     "texto": "Y la ciudad tomó la misma decisión que Chicago: subir.",
+     "imagen": [
+      "Old Sacramento",
+      "Sacramento 1862 flood",
+      "Old Sacramento underground"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Sacramento",
+   "frases": [
+    {
+     "texto": "No era la primera vez que lo intentaban.",
+     "imagen": [
+      "Sacramento 1850",
+      "Sacramento flood 1850",
+      "Sacramento 1853"
+     ]
+    },
+    {
+     "texto": "Ya después de las inundaciones de mil ochocientos cincuenta y dos y mil ochocientos cincuenta y tres se subieron algunas calles.",
+     "imagen": [
+      "Sacramento 1853",
+      "Sacramento 1852",
+      "Sacramento 1850s"
+     ]
+    },
+    {
+     "texto": "Pero la gran subida llegó tras la riada de los años sesenta.",
+     "imagen": [
+      "Sacramento 1862 flood",
+      "Sacramento 1862",
+      "Sacramento flood"
+     ]
+    },
+    {
+     "texto": "Y esta vez se hizo de forma ordenada, calle a calle.",
+     "imagen": [
+      "Old Sacramento",
+      "Sacramento 1862 flood",
+      "Old Sacramento underground"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Sacramento",
+   "frases": [
+    {
+     "texto": "El centro de Sacramento se elevó, en algunos puntos, hasta unos cuatro metros y medio.",
+     "imagen": [
+      "Old Sacramento",
+      "Sacramento 1862 flood",
+      "Old Sacramento underground"
+     ]
+    },
+    {
+     "texto": "Fue un trabajo caro y largo, que duró unas dos décadas.",
+     "imagen": [
+      "Old Sacramento",
+      "Old Sacramento buildings",
+      "Sacramento K Street"
+     ]
+    },
+    {
+     "texto": "Como en Chicago, unos edificios se levantaron y otros quedaron con la planta baja enterrada.",
+     "imagen": [
+      "Old Sacramento",
+      "Sacramento 1862 flood",
+      "Old Sacramento underground"
+     ]
+    },
+    {
+     "texto": "Hoy, en el barrio de Old Sacramento, se hacen visitas a esos espacios bajo las aceras.",
+     "imagen": [
+      "Old Sacramento underground",
+      "Old Sacramento",
+      "Old Sacramento State Historic Park"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Galveston",
+   "frases": [
+    {
+     "texto": "El caso más espectacular quizá sea el de Galveston, en Texas.",
+     "imagen": [
+      "Galveston 1900",
+      "Galveston",
+      "Galveston Texas"
+     ]
+    },
+    {
+     "texto": "Es una ciudad construida sobre una isla baja frente a la costa.",
+     "imagen": [
+      "Galveston Island",
+      "Galveston beach",
+      "Galveston Texas"
+     ]
+    },
+    {
+     "texto": "En mil novecientos la arrasó un huracán.",
+     "imagen": [
+      "Galveston hurricane 1900",
+      "Galveston 1900 storm",
+      "1900 Galveston hurricane"
+     ]
+    },
+    {
+     "texto": "Fue el peor desastre natural de la historia de Estados Unidos.",
+     "imagen": [
+      "Galveston 1900 storm",
+      "Galveston hurricane damage",
+      "Galveston 1900"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Galveston",
+   "frases": [
+    {
+     "texto": "Antes del huracán, el punto más alto de la isla estaba a solo unos dos metros y medio sobre el mar.",
+     "imagen": [
+      "Galveston Island",
+      "Galveston 1900",
+      "Galveston"
+     ]
+    },
+    {
+     "texto": "Para que no volviera a pasar, la ciudad construyó un gran muro frente al mar.",
+     "imagen": [
+      "Galveston seawall",
+      "Galveston Seawall construction",
+      "seawall Galveston"
+     ]
+    },
+    {
+     "texto": "Y además decidió algo increíble: subir el nivel de toda la ciudad.",
+     "imagen": [
+      "Galveston grade raising",
+      "Galveston 1900 storm",
+      "Galveston seawall"
+     ]
+    },
+    {
+     "texto": "Desde el muro hacia el interior, el suelo debía tener una pendiente suave.",
+     "imagen": [
+      "Galveston grade raising",
+      "Galveston grade",
+      "Galveston 1905"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Arena del mar",
+   "frases": [
+    {
+     "texto": "Para rellenar, se usó arena dragada del fondo del mar.",
+     "imagen": [
+      "dredge",
+      "Galveston dredge",
+      "dredging"
+     ]
+    },
+    {
+     "texto": "Se mezclaba con agua y se bombeaba por tuberías hasta las calles.",
+     "imagen": [
+      "dredge pipe",
+      "Galveston grade raising",
+      "sand slurry"
+     ]
+    },
+    {
+     "texto": "Mientras tanto, las casas se levantaban sobre gatos.",
+     "imagen": [
+      "Galveston house raising",
+      "Galveston grade raising",
+      "house raising"
+     ]
+    },
+    {
+     "texto": "Y los vecinos caminaban por pasarelas de madera sobre la arena mojada.",
+     "imagen": [
+      "boardwalk",
+      "wooden walkway",
+      "Galveston grade raising"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Arena del mar",
+   "frases": [
+    {
+     "texto": "Se levantaron unos tres mil edificios: casas, escuelas e iglesias.",
+     "imagen": [
+      "Galveston grade raising",
+      "Galveston 1900 storm",
+      "Galveston seawall"
+     ]
+    },
+    {
+     "texto": "El más pesado fue la iglesia de San Patricio, de unas tres mil toneladas.",
+     "imagen": [
+      "St Patrick Galveston",
+      "St. Patrick's Church Galveston",
+      "Galveston church"
+     ]
+    },
+    {
+     "texto": "Para subirla metro y medio hicieron falta setecientos gatos.",
+     "imagen": [
+      "St Patrick Galveston",
+      "church raising",
+      "Galveston grade raising"
+     ]
+    },
+    {
+     "texto": "Las obras se hicieron, más o menos, entre mil novecientos tres y mil novecientos once.",
+     "imagen": [
+      "Galveston grade raising",
+      "Galveston 1900 storm",
+      "Galveston seawall"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Arena del mar",
+   "frases": [
+    {
+     "texto": "Las calles, las aceras y muchos jardines antiguos quedaron enterrados bajo la arena.",
+     "imagen": [
+      "Galveston grade raising",
+      "Galveston 1900 storm",
+      "Galveston seawall"
+     ]
+    },
+    {
+     "texto": "Hoy es un monumento histórico de la ingeniería civil en Estados Unidos.",
+     "imagen": [
+      "Galveston seawall",
+      "Galveston Seawall",
+      "Galveston seawall monument"
+     ]
+    },
+    {
+     "texto": "Y la biblioteca de la ciudad conserva cientos de fotos de aquellos trabajos.",
+     "imagen": [
+      "Rosenberg Library",
+      "Rosenberg Library Galveston",
+      "Galveston library"
+     ]
+    },
+    {
+     "texto": "Otra vez, nada de barro misterioso: arena, tuberías y mucho trabajo.",
+     "imagen": [
+      "Galveston grade raising",
+      "Galveston 1900 storm",
+      "Galveston seawall"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Roma",
+   "frases": [
+    {
+     "texto": "Pero hay ciudades donde el suelo subió sin que nadie lo decidiera.",
+     "imagen": [
+      "Roman Forum",
+      "Forum Romanum",
+      "Campo Vaccino"
+     ]
+    },
+    {
+     "texto": "El mejor ejemplo es Roma.",
+     "imagen": [
+      "Rome",
+      "Rome skyline",
+      "Roma"
+     ]
+    },
+    {
+     "texto": "Durante siglos, la ciudad fue acumulando escombros, tierra de las riadas y restos de edificios caídos.",
+     "imagen": [
+      "Tiber flood",
+      "Roman ruins",
+      "Rome ruins"
+     ]
+    },
+    {
+     "texto": "Cada generación construía un poco más arriba que la anterior.",
+     "imagen": [
+      "Roman ruins layers",
+      "Rome excavation",
+      "Roman excavation"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Roma",
+   "frases": [
+    {
+     "texto": "El antiguo Foro Romano llegó a quedar enterrado bajo varios metros de tierra.",
+     "imagen": [
+      "Roman Forum",
+      "Forum Romanum",
+      "Campo Vaccino"
+     ]
+    },
+    {
+     "texto": "Durante siglos se usó como pasto para el ganado.",
+     "imagen": [
+      "Campo Vaccino",
+      "Campo Vaccino Rome",
+      "Forum Romanum engraving"
+     ]
+    },
+    {
+     "texto": "Por eso los romanos lo llamaban el Campo Vaccino, el campo de las vacas.",
+     "imagen": [
+      "Campo Vaccino",
+      "Campo Vaccino painting",
+      "Campo Vaccino Rome"
+     ]
+    },
+    {
+     "texto": "Las excavaciones de los siglos diecinueve y veinte lo devolvieron a la luz.",
+     "imagen": [
+      "Roman Forum excavation",
+      "Forum Romanum",
+      "Roman Forum"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Clemente",
+   "frases": [
+    {
+     "texto": "En Roma hay una iglesia que lo explica mejor que ningún libro: San Clemente.",
+     "imagen": [
+      "Basilica San Clemente",
+      "San Clemente Rome",
+      "Mithraeum San Clemente"
+     ]
+    },
+    {
+     "texto": "Arriba está la basílica actual, del siglo doce.",
+     "imagen": [
+      "Basilica San Clemente",
+      "San Clemente Rome nave",
+      "San Clemente apse"
+     ]
+    },
+    {
+     "texto": "Debajo hay otra iglesia más antigua, del siglo cuarto.",
+     "imagen": [
+      "San Clemente lower basilica",
+      "San Clemente Rome fresco",
+      "San Clemente Rome"
+     ]
+    },
+    {
+     "texto": "Y más abajo todavía, construcciones romanas del siglo primero.",
+     "imagen": [
+      "Mithraeum San Clemente",
+      "San Clemente Mithraeum",
+      "San Clemente Rome"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Clemente",
+   "frases": [
+    {
+     "texto": "Bajando por sus escaleras, se baja también en el tiempo.",
+     "imagen": [
+      "Basilica San Clemente",
+      "San Clemente Rome",
+      "Mithraeum San Clemente"
+     ]
+    },
+    {
+     "texto": "Nadie diría que un barro mundial enterró esas iglesias.",
+     "imagen": [
+      "Basilica San Clemente",
+      "San Clemente Rome",
+      "Mithraeum San Clemente"
+     ]
+    },
+    {
+     "texto": "Es el suelo de una ciudad viva, que ha ido creciendo hacia arriba durante dos mil años.",
+     "imagen": [
+      "Rome",
+      "Roman ruins",
+      "Rome old town"
+     ]
+    },
+    {
+     "texto": "Los arqueólogos lo llaman estratigrafía: capas que se leen como las páginas de un libro.",
+     "imagen": [
+      "stratigraphy",
+      "archaeological stratigraphy",
+      "excavation layers"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Ventanas a ras de suelo",
+   "frases": [
+    {
+     "texto": "Queda una última pista: las ventanas que asoman a ras de acera.",
+     "imagen": [
+      "basement window",
+      "semi basement window",
+      "basement windows street"
+     ]
+    },
+    {
+     "texto": "En muchas ciudades europeas, eso se hacía a propósito.",
+     "imagen": [
+      "London terrace basement",
+      "Georgian terrace",
+      "London basement"
+     ]
+    },
+    {
+     "texto": "En Londres, por ejemplo, las casas de los siglos dieciocho y diecinueve tenían un semisótano.",
+     "imagen": [
+      "Georgian terrace London",
+      "London terrace",
+      "London basement area"
+     ]
+    },
+    {
+     "texto": "Se abría a un pequeño patio por debajo de la calle, protegido por una verja.",
+     "imagen": [
+      "London area railings",
+      "basement area railings",
+      "area steps London"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Ventanas a ras de suelo",
+   "frases": [
+    {
+     "texto": "Allí solían estar la cocina y las habitaciones del servicio.",
+     "imagen": [
+      "Victorian kitchen",
+      "basement kitchen",
+      "servants kitchen"
+     ]
+    },
+    {
+     "texto": "La luz entraba por ese patio, al que en Londres llamaban simplemente el área.",
+     "imagen": [
+      "London area railings",
+      "basement area",
+      "area railings"
+     ]
+    },
+    {
+     "texto": "No estaban enterradas: se construyeron así desde el primer día.",
+     "imagen": [
+      "Georgian terrace",
+      "London terrace houses",
+      "terrace houses"
+     ]
+    },
+    {
+     "texto": "Y aparecen dibujadas en los planos originales de los arquitectos.",
+     "imagen": [
+      "architectural drawing",
+      "building plan",
+      "architectural plan 19th century"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Compruébalo tú",
+   "frases": [
+    {
+     "texto": "Si ves una de estas fotos, puedes hacer tu propia investigación.",
+     "imagen": [
+      "magnifying glass",
+      "detective magnifying glass",
+      "magnifying glass map"
+     ]
+    },
+    {
+     "texto": "Lo primero es averiguar en qué ciudad y en qué calle está el edificio.",
+     "imagen": [
+      "street sign",
+      "old street sign",
+      "city street sign"
+     ]
+    },
+    {
+     "texto": "Después, busca el nombre de la ciudad junto a palabras como calles elevadas o subida del nivel de la calle.",
+     "imagen": [
+      "library research",
+      "computer research",
+      "old books"
+     ]
+    },
+    {
+     "texto": "Muchas veces aparece enseguida una obra pública con nombre y fecha.",
+     "imagen": [
+      "public works",
+      "civil engineering",
+      "engineering drawing"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Compruébalo tú",
+   "frases": [
+    {
+     "texto": "También ayudan los mapas antiguos, que muestran la altura de las calles.",
+     "imagen": [
+      "old city map",
+      "historic map",
+      "Sanborn map"
+     ]
+    },
+    {
+     "texto": "Y las fotos de archivo, que enseñan cómo era el edificio cuando se construyó.",
+     "imagen": [
+      "old photographs",
+      "historic photograph",
+      "photo archive"
+     ]
+    },
+    {
+     "texto": "Fíjate además en el diseño: muchas ventanas bajas tienen su patio y su verja desde el principio.",
+     "imagen": [
+      "area railings",
+      "basement area railings",
+      "London area railings"
+     ]
+    },
+    {
+     "texto": "Con estos tres pasos se resuelven casi todas las fotos que circulan.",
+     "imagen": [
+      "old building facade",
+      "historic building",
+      "basement window"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Qué tenemos",
+   "frases": [
+    {
+     "texto": "Repasemos lo que hemos visto.",
+     "imagen": [
+      "Chicago 1857",
+      "Seattle Underground",
+      "Galveston grade raising"
+     ]
+    },
+    {
+     "texto": "Chicago subió sus calles para poder tener alcantarillas.",
+     "imagen": [
+      "Raising Chicago",
+      "Chicago 1857",
+      "Chicago Lake Street"
+     ]
+    },
+    {
+     "texto": "Seattle las subió después de un gran incendio.",
+     "imagen": [
+      "Seattle Underground",
+      "Pioneer Square Seattle",
+      "Seattle underground tour"
+     ]
+    },
+    {
+     "texto": "Sacramento y Galveston lo hicieron para defenderse del agua.",
+     "imagen": [
+      "Old Sacramento",
+      "Galveston seawall",
+      "Galveston grade raising"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Qué tenemos",
+   "frases": [
+    {
+     "texto": "Roma creció hacia arriba poco a poco, durante siglos.",
+     "imagen": [
+      "Roman Forum",
+      "Forum Romanum",
+      "Campo Vaccino"
+     ]
+    },
+    {
+     "texto": "Y muchas ventanas bajas se diseñaron así desde el principio.",
+     "imagen": [
+      "basement window",
+      "London basement area",
+      "semi basement"
+     ]
+    },
+    {
+     "texto": "Todo eso tiene fechas, planos, fotos, periódicos y facturas.",
+     "imagen": [
+      "old documents",
+      "historical archive",
+      "old newspaper"
+     ]
+    },
+    {
+     "texto": "Es decir, deja huellas que se pueden comprobar.",
+     "imagen": [
+      "archive",
+      "city archive",
+      "historical documents"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Qué falta",
+   "frases": [
+    {
+     "texto": "De la gran inundación de barro, en cambio, no hay nada de eso.",
+     "imagen": [
+      "mud flood",
+      "mudflow",
+      "debris flow"
+     ]
+    },
+    {
+     "texto": "No hay una capa de barro de esa época que encuentren los geólogos en todo el mundo.",
+     "imagen": [
+      "sediment layer",
+      "rock strata",
+      "geology layers"
+     ]
+    },
+    {
+     "texto": "No hay periódicos que la cuenten, ni testigos que la recuerden.",
+     "imagen": [
+      "old newspaper",
+      "newspaper archive",
+      "19th century newspaper"
+     ]
+    },
+    {
+     "texto": "Y el siglo diecinueve es uno de los periodos mejor documentados de la historia.",
+     "imagen": [
+      "19th century photograph",
+      "historic photographs",
+      "daguerreotype"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Veredicto",
+   "frases": [
+    {
+     "texto": "Así que nuestro veredicto es claro: es un mito.",
+     "imagen": [
+      "Chicago 1857",
+      "Seattle Underground",
+      "Old Sacramento"
+     ]
+    },
+    {
+     "texto": "Las ventanas enterradas existen, pero tienen explicaciones reales y comprobadas.",
+     "imagen": [
+      "basement window",
+      "Seattle Underground",
+      "Raising Chicago"
+     ]
+    },
+    {
+     "texto": "Y esas explicaciones son, en muchos casos, más sorprendentes que el propio mito.",
+     "imagen": [
+      "Raising of Chicago",
+      "Galveston grade raising",
+      "Seattle Underground"
+     ]
+    },
+    {
+     "texto": "Levantar una manzana entera con tornillos a mano no es algo que se vea todos los días.",
+     "imagen": [
+      "screw jack",
+      "Raising Chicago",
+      "Lake Street 1857"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una lección",
+   "frases": [
+    {
+     "texto": "Hay una lección que vale para muchos otros mitos.",
+     "imagen": [
+      "old library",
+      "library",
+      "books"
+     ]
+    },
+    {
+     "texto": "Una foto sin contexto puede contar cualquier historia.",
+     "imagen": [
+      "old photograph",
+      "historic photograph",
+      "photograph"
+     ]
+    },
+    {
+     "texto": "El contexto, el dónde y el cuándo, es lo que nos acerca a la verdad.",
+     "imagen": [
+      "old city map",
+      "historic map",
+      "calendar"
+     ]
+    },
+    {
+     "texto": "Y casi siempre, la verdad está guardada en algún archivo, esperando a que alguien la busque.",
+     "imagen": [
+      "archive",
+      "historical archive",
+      "archive shelves"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La serie",
+   "frases": [
+    {
+     "texto": "Este es el primer capítulo de nuestra serie sobre Tartaria: verdad contra mito.",
+     "imagen": [
+      "Tartaria map",
+      "Tartary map",
+      "Grand Tartary"
+     ]
+    },
+    {
+     "texto": "Cada lunes tomamos una afirmación del mito y buscamos la historia real.",
+     "imagen": [
+      "old world map",
+      "historic map",
+      "vintage map"
+     ]
+    },
+    {
+     "texto": "El próximo capítulo será sobre las ciudades blancas de las exposiciones universales.",
+     "imagen": [
+      "World's Columbian Exposition",
+      "White City Chicago 1893",
+      "Court of Honor 1893"
+     ]
+    },
+    {
+     "texto": "Unos palacios enormes que desaparecieron en pocos años, y que también tienen explicación.",
+     "imagen": [
+      "World's Columbian Exposition",
+      "Chicago 1893",
+      "White City 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Tu turno",
+   "frases": [
+    {
+     "texto": "Ahora te toca a ti.",
+     "imagen": [
+      "city street",
+      "old town street",
+      "historic street"
+     ]
+    },
+    {
+     "texto": "¿Conoces alguna ciudad con puertas o ventanas por debajo de la calle?",
+     "imagen": [
+      "basement window",
+      "below street level",
+      "sunken door"
+     ]
+    },
+    {
+     "texto": "¿Sabes por qué están así?",
+     "imagen": [
+      "historic facade",
+      "old building",
+      "historic building"
+     ]
+    },
+    {
+     "texto": "Cuéntanoslo en los comentarios. Puede ser el tema de un próximo documental.",
+     "imagen": [
+      "Chicago 1857",
+      "Seattle Underground",
+      "Old Sacramento"
+     ]
+    }
+   ]
+  }
+ ],
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Gracias por acompañarme. Suscríbete para un nuevo porqué cada semana.",
+ "evitar": [],
+ "escenas": [
+  {
+   "texto": "Hay fotos de edificios con las ventanas medio enterradas, y puertas que hoy quedan por debajo de la calle.",
+   "imagen": [
+    "basement window",
+    "below street level",
+    "sunken building"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En internet dicen que un barro gigante enterró medio mundo hace menos de doscientos años.",
+   "imagen": [
+    "mud flood",
+    "mudflow",
+    "debris flow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero en los archivos hay otra historia: ciudades enteras levantadas con tornillos.",
+   "imagen": [
+    "Raising Chicago",
+    "Raising of Chicago",
+    "screw jack"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Un hotel que subió con sus huéspedes dentro. Una ciudad que quedó debajo de sí misma.",
+   "imagen": [
+    "Tremont House Chicago",
+    "Seattle Underground",
+    "Chicago 1857"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "¿Qué pasó de verdad? Hoy lo comprobamos, prueba a prueba.",
+   "imagen": [
+    "Old Sacramento",
+    "Galveston grade raising",
+    "Pioneer Square Seattle"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En internet circula una historia sorprendente sobre las ciudades del siglo diecinueve.",
+   "imagen": [
+    "old city street 1890",
+    "19th century street",
+    "historic downtown"
+   ],
+   "rotulo": "El mito"
+  },
+  {
+   "texto": "Dice que un enorme río de barro cubrió medio mundo hace menos de doscientos años.",
+   "imagen": [
+    "mud flood",
+    "mudflow",
+    "muddy street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Según esa idea, el barro enterró las plantas bajas de los edificios más bonitos.",
+   "imagen": [
+    "half buried building",
+    "basement windows",
+    "sunken building"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y los supervivientes habrían cavado y ocupado esas ciudades como si fueran suyas.",
+   "imagen": [
+    "excavation old building",
+    "historic excavation",
+    "archaeological excavation"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "A esa supuesta catástrofe la llaman la inundación de barro.",
+   "imagen": [
+    "mudslide",
+    "mud flow",
+    "debris flow"
+   ],
+   "rotulo": "El mito"
+  },
+  {
+   "texto": "Y la relacionan con otro mito: el de un gran imperio perdido llamado Tartaria.",
+   "imagen": [
+    "Tartaria map",
+    "Tartary map",
+    "Grand Tartary"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las pruebas que se comparten son casi siempre fotos de ventanas medio enterradas.",
+   "imagen": [
+    "basement window",
+    "semi basement",
+    "basement windows street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "O de puertas que hoy quedan por debajo del nivel de la calle.",
+   "imagen": [
+    "below street level door",
+    "sunken door",
+    "basement entrance"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las fotos son reales, y llaman la atención.",
+   "imagen": [
+    "old building basement",
+    "historic basement",
+    "basement facade"
+   ],
+   "rotulo": "La pregunta"
+  },
+  {
+   "texto": "Pero la pregunta importante no es si esas ventanas existen.",
+   "imagen": [
+    "historic facade window",
+    "old window facade",
+    "victorian window"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La pregunta es por qué están ahí, y si hace falta un barro mundial para explicarlas.",
+   "imagen": [
+    "historic street",
+    "old town street",
+    "street level"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy vamos a buscar la respuesta en los archivos, en la ingeniería y en la geología.",
+   "imagen": [
+    "city archive",
+    "historical archive",
+    "old documents archive"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En este documental vamos a viajar a cinco lugares.",
+   "imagen": [
+    "old world map",
+    "vintage world map",
+    "historic map"
+   ],
+   "rotulo": "El recorrido"
+  },
+  {
+   "texto": "Chicago, Seattle, Sacramento, Galveston y Roma.",
+   "imagen": [
+    "Chicago 1857",
+    "Seattle Underground",
+    "Old Sacramento"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En todos ellos hay edificios con plantas bajas por debajo de la calle.",
+   "imagen": [
+    "basement window",
+    "Seattle Underground",
+    "below street level"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y en todos ellos sabemos, con documentos, por qué pasó.",
+   "imagen": [
+    "old documents",
+    "historical archive",
+    "archive"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Un desastre tan grande dejaría huellas por todas partes.",
+   "imagen": [
+    "sediment layer",
+    "sediment layers",
+    "stratigraphy"
+   ],
+   "rotulo": "Cómo se comprueba"
+  },
+  {
+   "texto": "Los geólogos encontrarían una capa de barro de la misma época en todo el planeta.",
+   "imagen": [
+    "geology layers",
+    "rock strata",
+    "sediment core"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los periódicos de la época hablarían de ello durante meses.",
+   "imagen": [
+    "old newspaper",
+    "19th century newspaper",
+    "newspaper archive"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y habría fotos, cartas y registros de millones de personas.",
+   "imagen": [
+    "old photographs",
+    "historic photographs",
+    "old letters"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Esa capa mundial no aparece en los estudios de los geólogos.",
+   "imagen": [
+    "sediment core sample",
+    "geologist sediment",
+    "drill core"
+   ],
+   "rotulo": "Cómo se comprueba"
+  },
+  {
+   "texto": "Lo que sí aparece en los archivos son obras públicas muy concretas.",
+   "imagen": [
+    "civil engineering history",
+    "public works",
+    "engineering drawing"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Ciudades que, una a una, decidieron subir el nivel de sus calles.",
+   "imagen": [
+    "street grade",
+    "raised street",
+    "city street 19th century"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y lo hicieron por motivos muy terrenales: el agua, las inundaciones y el fuego.",
+   "imagen": [
+    "flooded street",
+    "flood 19th century",
+    "city fire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Esta historia es muy reciente.",
+   "imagen": [
+    "internet forum",
+    "computer screen",
+    "smartphone screen"
+   ],
+   "rotulo": "De dónde sale"
+  },
+  {
+   "texto": "Según quienes han investigado su origen, empezó a circular en foros rusos hacia el año dos mil dieciséis.",
+   "imagen": [
+    "internet forum",
+    "Russian forum",
+    "online forum"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y se hizo popular en internet en inglés a partir de dos mil dieciocho.",
+   "imagen": [
+    "social media",
+    "smartphone social media",
+    "internet"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Antes de eso, casi nadie hablaba de una inundación de barro en el siglo diecinueve.",
+   "imagen": [
+    "old library",
+    "library books",
+    "history books"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se difundió sobre todo con vídeos y montajes de fotos.",
+   "imagen": [
+    "video editing",
+    "photo collage",
+    "computer video"
+   ],
+   "rotulo": "De dónde sale"
+  },
+  {
+   "texto": "Una foto antigua, una ventana medio enterrada, y una pregunta inquietante.",
+   "imagen": [
+    "old photograph",
+    "basement window",
+    "historic photograph"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero casi nunca se dice dónde está ese edificio ni qué pasó allí.",
+   "imagen": [
+    "historic building",
+    "old building facade",
+    "historic facade"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y ese dato, el dónde, es justo el que permite comprobarlo.",
+   "imagen": [
+    "city map old",
+    "old city map",
+    "historic map"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es fácil entender por qué esta idea engancha.",
+   "imagen": [
+    "mystery",
+    "old ruins",
+    "abandoned building"
+   ],
+   "rotulo": "Por qué convence"
+  },
+  {
+   "texto": "Los edificios del siglo diecinueve son grandes, ricos en adornos, y a veces nos parecen imposibles.",
+   "imagen": [
+    "neoclassical building",
+    "Beaux-Arts building",
+    "ornate facade"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y una ventana enterrada despierta la imaginación.",
+   "imagen": [
+    "basement window",
+    "sunken window",
+    "old window"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero que algo nos sorprenda no significa que no tenga explicación.",
+   "imagen": [
+    "question mark",
+    "magnifying glass",
+    "detective magnifying glass"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para comparar, pensemos en ciudades que sí quedaron enterradas de verdad.",
+   "imagen": [
+    "Pompeii",
+    "Herculaneum",
+    "Pompeii ruins"
+   ],
+   "rotulo": "Un enterramiento real"
+  },
+  {
+   "texto": "En el año setenta y nueve, el Vesubio sepultó Pompeya y Herculano.",
+   "imagen": [
+    "Vesuvius",
+    "Mount Vesuvius",
+    "Pompeii Vesuvius"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Herculano quedó bajo muchos metros de material volcánico.",
+   "imagen": [
+    "Herculaneum",
+    "Herculaneum ruins",
+    "Herculaneum excavation"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y esa catástrofe dejó huellas por todas partes.",
+   "imagen": [
+    "Pompeii excavation",
+    "Pompeii street",
+    "Pompeii ruins"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hay capas de ceniza que los geólogos pueden estudiar y fechar.",
+   "imagen": [
+    "volcanic ash layer",
+    "tephra layer",
+    "ash layer"
+   ],
+   "rotulo": "Un enterramiento real"
+  },
+  {
+   "texto": "Hay una carta de un testigo, Plinio el Joven, que describió la erupción.",
+   "imagen": [
+    "Vesuvius eruption painting",
+    "Vesuvius eruption",
+    "eruption of Vesuvius"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y hay siglos de excavaciones que han sacado a la luz calles, casas y objetos.",
+   "imagen": [
+    "Pompeii street",
+    "Pompeii house",
+    "Pompeii fresco"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Eso es lo que deja un enterramiento real: pruebas que encajan unas con otras.",
+   "imagen": [
+    "Pompeii",
+    "Herculaneum",
+    "Pompeii forum"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las avalanchas de barro también existen, y son terribles.",
+   "imagen": [
+    "lahar",
+    "mudflow",
+    "debris flow"
+   ],
+   "rotulo": "Un barro de verdad"
+  },
+  {
+   "texto": "En mil novecientos ochenta y cinco, el volcán Nevado del Ruiz, en Colombia, entró en erupción.",
+   "imagen": [
+    "Nevado del Ruiz",
+    "Nevado del Ruiz volcano",
+    "Nevado del Ruiz eruption"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El hielo de su cumbre se fundió y formó ríos de barro.",
+   "imagen": [
+    "lahar",
+    "Nevado del Ruiz lahar",
+    "volcanic mudflow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Uno de ellos sepultó la ciudad de Armero.",
+   "imagen": [
+    "Armero",
+    "Armero Colombia",
+    "Armero tragedy"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Murieron más de veinte mil personas.",
+   "imagen": [
+    "Armero",
+    "Armero memorial",
+    "Armero ruins"
+   ],
+   "rotulo": "Un barro de verdad"
+  },
+  {
+   "texto": "Es una tragedia que el mundo entero vio y recuerda.",
+   "imagen": [
+    "Armero",
+    "Armero Colombia",
+    "Nevado del Ruiz"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hay fotos, estudios, informes y testimonios de los supervivientes.",
+   "imagen": [
+    "Armero",
+    "lahar deposit",
+    "volcanic mudflow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Un barro real deja memoria. Un barro inventado, no.",
+   "imagen": [
+    "mudflow",
+    "lahar",
+    "debris flow"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los geólogos y los arqueólogos tienen herramientas para fechar las capas del suelo.",
+   "imagen": [
+    "sediment core",
+    "soil profile",
+    "soil layers"
+   ],
+   "rotulo": "Cómo se fecha el suelo"
+  },
+  {
+   "texto": "Una de ellas es el carbono catorce, que sirve para fechar restos orgánicos.",
+   "imagen": [
+    "radiocarbon dating",
+    "carbon dating",
+    "radiocarbon laboratory"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Otra es el polen atrapado en cada capa, que cuenta qué plantas había alrededor.",
+   "imagen": [
+    "pollen microscope",
+    "pollen grains",
+    "pollen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y en las ciudades, los propios objetos enterrados: monedas, cerámica, botellas.",
+   "imagen": [
+    "old coins",
+    "pottery shards",
+    "old glass bottles"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con esas herramientas se han estudiado miles de excavaciones en todo el mundo.",
+   "imagen": [
+    "archaeological excavation",
+    "excavation site",
+    "archaeology dig"
+   ],
+   "rotulo": "Cómo se fecha el suelo"
+  },
+  {
+   "texto": "Si un mismo barro hubiera cubierto muchas ciudades a la vez, aparecería con la misma fecha.",
+   "imagen": [
+    "soil layers",
+    "sediment layers",
+    "stratigraphy"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Esa capa común no ha aparecido.",
+   "imagen": [
+    "sediment core",
+    "soil profile",
+    "geology layers"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Lo que aparece, ciudad por ciudad, son historias distintas, con fechas distintas.",
+   "imagen": [
+    "old city map",
+    "historic map",
+    "city maps"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Empecemos por Chicago, a mediados del siglo diecinueve.",
+   "imagen": [
+    "Chicago 1850s",
+    "Chicago 1858",
+    "Chicago 1860s"
+   ],
+   "rotulo": "Chicago"
+  },
+  {
+   "texto": "Era una ciudad joven, que crecía a una velocidad enorme.",
+   "imagen": [
+    "Chicago 1853",
+    "Chicago bird's eye view",
+    "Chicago 1857"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Estaba construida a orillas del lago Míchigan, sobre un terreno muy llano.",
+   "imagen": [
+    "Lake Michigan shore",
+    "Lake Michigan Chicago",
+    "Chicago lakefront"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y sobre todo, estaba apenas unos pocos pies por encima del nivel del lago.",
+   "imagen": [
+    "Lake Michigan",
+    "Chicago lakeshore",
+    "Lake Michigan water"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Eso tenía un problema: el agua de lluvia no tenía adónde ir.",
+   "imagen": [
+    "muddy street",
+    "mud road",
+    "rain puddle street"
+   ],
+   "rotulo": "Chicago"
+  },
+  {
+   "texto": "Las calles se convertían en barrizales casi todo el año.",
+   "imagen": [
+    "muddy road",
+    "mud street",
+    "unpaved street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se intentó cubrirlas con tablones de madera, pero no bastó.",
+   "imagen": [
+    "plank road",
+    "wooden plank road",
+    "plank street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El barro, literalmente, se tragaba los carros.",
+   "imagen": [
+    "wagon mud",
+    "horse wagon mud",
+    "stuck wagon"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El problema no era solo la incomodidad.",
+   "imagen": [
+    "Chicago 1850s street",
+    "Chicago street 1858",
+    "Chicago 1850s"
+   ],
+   "rotulo": "Un problema de salud"
+  },
+  {
+   "texto": "Sin desagües, las aguas sucias se quedaban en las calles y en los pozos.",
+   "imagen": [
+    "open sewer",
+    "sewage ditch",
+    "drainage ditch"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La ciudad sufrió brotes de cólera y de tifus.",
+   "imagen": [
+    "cholera bacteria",
+    "Vibrio cholerae",
+    "cholera"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y muchos vecinos murieron por enfermedades que venían del agua contaminada.",
+   "imagen": [
+    "contaminated water",
+    "polluted water",
+    "dirty water well"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En mil ochocientos cincuenta y cinco, la ciudad creó una comisión para sus alcantarillas.",
+   "imagen": [
+    "sewer construction",
+    "sewer pipe",
+    "brick sewer"
+   ],
+   "rotulo": "La solución"
+  },
+  {
+   "texto": "Contrató a un ingeniero que había trabajado en el agua de Boston.",
+   "imagen": [
+    "Boston water works",
+    "Boston waterworks",
+    "Cochituate Aqueduct"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se llamaba Ellis Chesbrough.",
+   "imagen": [
+    "Chicago sewer system",
+    "Chicago sewer",
+    "Chesbrough"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y su plan fue el primer sistema completo de alcantarillado de Estados Unidos.",
+   "imagen": [
+    "sewer system plan",
+    "sewer map",
+    "Chicago sewer plan"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las alcantarillas necesitan pendiente para que el agua baje sola.",
+   "imagen": [
+    "sewer pipe slope",
+    "gravity sewer",
+    "sewer pipes"
+   ],
+   "rotulo": "La solución"
+  },
+  {
+   "texto": "Pero en un terreno tan plano, no había pendiente posible.",
+   "imagen": [
+    "flat prairie",
+    "Illinois prairie",
+    "flat land"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La idea fue atrevida: poner las tuberías encima de las calles.",
+   "imagen": [
+    "sewer pipe street",
+    "pipes on street",
+    "sewer pipes"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y después taparlas con tierra, hasta formar unas calles nuevas mucho más altas.",
+   "imagen": [
+    "landfill soil",
+    "fill dirt",
+    "earth fill"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Entre mil ochocientos cincuenta y cinco y mil ochocientos cincuenta y seis, la ciudad aprobó varias normas.",
+   "imagen": [
+    "Chicago City Hall 1850s",
+    "Chicago courthouse 1850s",
+    "Chicago 1856"
+   ],
+   "rotulo": "Calles más altas"
+  },
+  {
+   "texto": "Ordenaban subir el nivel de las calles entre unos cuatro y catorce pies.",
+   "imagen": [
+    "Raising Chicago",
+    "Chicago 1857",
+    "Chicago Lake Street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es decir, entre algo más de un metro y más de cuatro metros.",
+   "imagen": [
+    "Raising Chicago",
+    "Chicago 1857",
+    "Chicago Lake Street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "De pronto, muchas casas quedaron por debajo de la calle nueva.",
+   "imagen": [
+    "house below street",
+    "sunken house",
+    "house below grade"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Durante un tiempo, Chicago fue una ciudad muy extraña.",
+   "imagen": [
+    "Chicago 1857",
+    "Chicago 1858",
+    "Chicago 1860"
+   ],
+   "rotulo": "Escaleras hacia abajo"
+  },
+  {
+   "texto": "Las calzadas estaban arriba, y muchas aceras y puertas seguían abajo.",
+   "imagen": [
+    "sidewalk stairs",
+    "street stairs",
+    "sidewalk steps"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muchos vecinos pusieron escaleras para bajar desde la calle hasta su puerta.",
+   "imagen": [
+    "stairs down to door",
+    "front steps",
+    "stairway house"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Otros hicieron algo más sencillo: convertir su segundo piso en la nueva planta baja.",
+   "imagen": [
+    "second floor entrance",
+    "house bridge entrance",
+    "raised entrance"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero los dueños de los edificios grandes no querían quedarse en un agujero.",
+   "imagen": [
+    "Raising Chicago",
+    "Chicago 1857",
+    "Chicago Lake Street"
+   ],
+   "rotulo": "Levantar edificios"
+  },
+  {
+   "texto": "Así que decidieron levantar sus edificios hasta el nivel de la calle nueva.",
+   "imagen": [
+    "building raising",
+    "house raising",
+    "raising building"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Sí: levantar edificios enteros, con sus paredes de ladrillo y de piedra.",
+   "imagen": [
+    "brick building",
+    "Chicago brick building",
+    "brick facade"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y la herramienta principal para hacerlo fue el gato de tornillo.",
+   "imagen": [
+    "screw jack",
+    "jackscrew",
+    "house jack"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Un gato de tornillo es como un gran tornillo de hierro que empuja hacia arriba.",
+   "imagen": [
+    "screw jack",
+    "jack screw",
+    "jackscrew"
+   ],
+   "rotulo": "Levantar edificios"
+  },
+  {
+   "texto": "Debajo de un edificio se colocaban cientos de ellos.",
+   "imagen": [
+    "building jacks",
+    "house jacks",
+    "jacks building"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los obreros giraban todos a la vez, poco a poco, siguiendo una señal.",
+   "imagen": [
+    "construction workers 1850s",
+    "workers jacks",
+    "screw jack"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Así el edificio subía de forma pareja, sin agrietarse.",
+   "imagen": [
+    "building raising",
+    "raising house",
+    "house lifting"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cuando el edificio estaba arriba, se construían cimientos nuevos debajo.",
+   "imagen": [
+    "new foundation",
+    "building foundation",
+    "stone foundation"
+   ],
+   "rotulo": "Levantar edificios"
+  },
+  {
+   "texto": "Luego se retiraban los gatos.",
+   "imagen": [
+    "screw jack",
+    "jacks",
+    "house jack"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y el edificio quedaba a la altura de la calle nueva, como si siempre hubiera estado allí.",
+   "imagen": [
+    "Raising Chicago",
+    "Chicago 1857",
+    "Chicago Lake Street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Lo más sorprendente es que muchos negocios siguieron abiertos durante la obra.",
+   "imagen": [
+    "Chicago store 1850s",
+    "store front 1850s",
+    "Chicago shops"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Una de las obras más famosas fue en la calle Lake Street.",
+   "imagen": [
+    "Chicago Lake Street",
+    "Lake Street Chicago",
+    "Lake Street 1857"
+   ],
+   "rotulo": "Lake Street"
+  },
+  {
+   "texto": "Allí se levantó de una vez una manzana entera de edificios de ladrillo y piedra.",
+   "imagen": [
+    "Raising Lake Street",
+    "Chicago Lake Street",
+    "Lake Street block"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Era una fila continua de tiendas y oficinas de cuatro y cinco plantas.",
+   "imagen": [
+    "Lake Street Chicago 1860",
+    "Chicago Lake Street",
+    "Chicago storefronts"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Medía unos noventa y ocho metros de largo.",
+   "imagen": [
+    "Chicago Lake Street",
+    "Lake Street",
+    "Chicago 1860"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Existe un grabado de aquella obra, publicado en la época.",
+   "imagen": [
+    "Raising of Chicago",
+    "Raising block Lake Street",
+    "Chicago 1857"
+   ],
+   "rotulo": "Lake Street"
+  },
+  {
+   "texto": "En él se ven los edificios sobre gatos, con la calle todavía a medio hacer.",
+   "imagen": [
+    "Raising of Chicago",
+    "Raising Chicago",
+    "Lake Street 1857"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es una prueba gráfica de algo que hoy parece imposible.",
+   "imagen": [
+    "engraving Chicago",
+    "Chicago engraving",
+    "Chicago 1857"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y es la explicación de muchas puertas y ventanas que quedaron bajo tierra.",
+   "imagen": [
+    "basement window",
+    "below street level",
+    "sunken window"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Incluso los hoteles más grandes de la ciudad se levantaron así.",
+   "imagen": [
+    "Tremont House Chicago",
+    "Chicago hotel 1860",
+    "Briggs House Chicago"
+   ],
+   "rotulo": "Grandes hoteles"
+  },
+  {
+   "texto": "Uno de ellos, el Tremont House, era un edificio de ladrillo de varias plantas.",
+   "imagen": [
+    "Tremont House Chicago",
+    "Tremont House",
+    "Chicago 1860"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Según las crónicas, los huéspedes siguieron alojados mientras el hotel subía.",
+   "imagen": [
+    "hotel lobby 19th century",
+    "Victorian hotel",
+    "Chicago hotel"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Algunos dijeron que no se dieron cuenta de nada.",
+   "imagen": [
+    "Tremont House Chicago",
+    "Chicago 1860s",
+    "hotel 1860s"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los edificios de madera más viejos no merecían tanto esfuerzo.",
+   "imagen": [
+    "wooden house",
+    "frame house",
+    "wooden building"
+   ],
+   "rotulo": "Casas que viajan"
+  },
+  {
+   "texto": "Muchos propietarios prefirieron derribarlos.",
+   "imagen": [
+    "demolition old house",
+    "house demolition",
+    "demolished house"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Otros los subieron sobre rodillos y los llevaron a las afueras de la ciudad.",
+   "imagen": [
+    "house moving",
+    "moving house",
+    "house on rollers"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Era habitual ver casas de madera paseando despacio por las calles.",
+   "imagen": [
+    "house moving",
+    "moved house",
+    "house moving street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "La subida de Chicago no fue un trabajo de un día.",
+   "imagen": [
+    "Chicago 1860s",
+    "Chicago 1866",
+    "Chicago 1868"
+   ],
+   "rotulo": "Veinte años de obras"
+  },
+  {
+   "texto": "Se hizo poco a poco, calle a calle, durante unos veinte años.",
+   "imagen": [
+    "Chicago street 1860s",
+    "Chicago 1865",
+    "Chicago 1870"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Lo pagaron en parte los propios dueños y en parte la ciudad.",
+   "imagen": [
+    "Chicago City Hall",
+    "Chicago courthouse",
+    "Chicago 1860s"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y quedó documentado en periódicos, contratos y grabados.",
+   "imagen": [
+    "Chicago Tribune 1858",
+    "old newspaper",
+    "newspaper archive"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Al final, Chicago tuvo uno de los sistemas de alcantarillado más modernos de su tiempo.",
+   "imagen": [
+    "Chicago sewer",
+    "sewer system",
+    "brick sewer tunnel"
+   ],
+   "rotulo": "Lo que quedó"
+  },
+  {
+   "texto": "Y la salud pública mejoró mucho.",
+   "imagen": [
+    "Chicago 1870",
+    "Chicago water tower",
+    "Chicago Water Tower"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero quedaron huellas que todavía se ven hoy.",
+   "imagen": [
+    "Pilsen Chicago",
+    "Pilsen house",
+    "Chicago Pilsen"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En barrios como Pilsen hay casas cuya planta baja está por debajo de la acera.",
+   "imagen": [
+    "Pilsen Chicago house",
+    "Pilsen",
+    "Chicago workers cottage"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muchas tienen una pequeña escalera o un puente hasta el piso de arriba.",
+   "imagen": [
+    "front stairs house",
+    "Chicago stairs",
+    "house stairs"
+   ],
+   "rotulo": "Lo que quedó"
+  },
+  {
+   "texto": "Son las casas cuyos dueños no pagaron por levantarlas.",
+   "imagen": [
+    "Chicago cottage",
+    "workers cottage",
+    "Chicago house"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Si alguien las fotografía sin contexto, parecen casas enterradas por el barro.",
+   "imagen": [
+    "sunken house",
+    "house below street",
+    "basement house"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero la historia real está escrita en los archivos de la ciudad.",
+   "imagen": [
+    "city archive",
+    "archives",
+    "historical documents"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pocos años después, en octubre de mil ochocientos setenta y uno, llegó otra desgracia.",
+   "imagen": [
+    "Great Chicago Fire",
+    "Chicago fire 1871",
+    "Chicago 1871"
+   ],
+   "rotulo": "Otro golpe"
+  },
+  {
+   "texto": "El gran incendio de Chicago destruyó buena parte del centro de la ciudad.",
+   "imagen": [
+    "Great Chicago Fire",
+    "Chicago 1871 ruins",
+    "Chicago fire ruins"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muchos de los edificios que se habían levantado con tanto esfuerzo ardieron.",
+   "imagen": [
+    "Chicago 1871 ruins",
+    "Chicago ruins 1871",
+    "Great Chicago Fire ruins"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y la ciudad se volvió a construir, esta vez ya sobre sus calles altas.",
+   "imagen": [
+    "Chicago 1872",
+    "Chicago rebuilding",
+    "Chicago 1870s"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Chicago siguió luchando con el agua durante décadas.",
+   "imagen": [
+    "Chicago River 1860s",
+    "Chicago River",
+    "Chicago 1860s"
+   ],
+   "rotulo": "Y el río"
+  },
+  {
+   "texto": "Años después, incluso invirtió el sentido de su río para alejar las aguas sucias del lago.",
+   "imagen": [
+    "Chicago Sanitary and Ship Canal",
+    "Chicago River",
+    "Chicago Ship Canal"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Fue otra obra enorme, muy bien documentada.",
+   "imagen": [
+    "Sanitary and Ship Canal",
+    "Chicago canal",
+    "Chicago River locks"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero esa es otra historia.",
+   "imagen": [
+    "Chicago River 1860s",
+    "Chicago River",
+    "Chicago 1860s"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Ahora viajemos al otro lado de Estados Unidos, a Seattle.",
+   "imagen": [
+    "Seattle 1880s",
+    "Seattle 1878",
+    "Elliott Bay"
+   ],
+   "rotulo": "Seattle"
+  },
+  {
+   "texto": "En los años ochenta del siglo diecinueve era una ciudad portuaria pequeña.",
+   "imagen": [
+    "Seattle 1880s",
+    "Seattle waterfront 1880s",
+    "Seattle 1884"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Gran parte de su centro estaba construido sobre terrenos ganados al mar.",
+   "imagen": [
+    "tideflats Seattle",
+    "tidelands",
+    "Seattle tideflats"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y cuando subía la marea, algunas calles se inundaban.",
+   "imagen": [
+    "high tide street",
+    "tidal flooding",
+    "flooded street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Casi todos los edificios eran de madera.",
+   "imagen": [
+    "Seattle 1880s",
+    "wooden buildings 1880s",
+    "Seattle Front Street"
+   ],
+   "rotulo": "Seattle"
+  },
+  {
+   "texto": "Incluso muchas tuberías del agua estaban hechas con troncos huecos.",
+   "imagen": [
+    "wooden water pipe",
+    "log water pipe",
+    "wooden pipe"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las calles eran empinadas y, con la lluvia, se llenaban de barro.",
+   "imagen": [
+    "Seattle muddy street",
+    "muddy street",
+    "mud street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Era, en resumen, una ciudad preparada para el desastre.",
+   "imagen": [
+    "Great Seattle Fire",
+    "Seattle fire 1889",
+    "Seattle 1889"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El seis de junio de mil ochocientos ochenta y nueve, a primera hora de la tarde, empezó un fuego.",
+   "imagen": [
+    "Great Seattle Fire",
+    "Seattle fire 1889",
+    "Seattle 1889"
+   ],
+   "rotulo": "El incendio"
+  },
+  {
+   "texto": "Comenzó en una carpintería, cuando se volcó un bote de cola encima de una llama.",
+   "imagen": [
+    "Great Seattle Fire",
+    "Seattle fire",
+    "fire 1889"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En pocas horas, el fuego se extendió por todo el centro.",
+   "imagen": [
+    "Great Seattle Fire 1889",
+    "Seattle fire",
+    "Seattle burning"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Ardió durante la tarde y la noche.",
+   "imagen": [
+    "Great Seattle Fire",
+    "fire night",
+    "Seattle fire 1889"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "A la mañana siguiente, el corazón de Seattle eran cenizas.",
+   "imagen": [
+    "Seattle after fire 1889",
+    "Seattle ruins 1889",
+    "Seattle fire ruins"
+   ],
+   "rotulo": "El incendio"
+  },
+  {
+   "texto": "Se habían quemado unas veinticinco manzanas del centro comercial y del puerto.",
+   "imagen": [
+    "Seattle fire ruins",
+    "Seattle 1889 ruins",
+    "Great Seattle Fire aftermath"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las fotografías de aquellos días se conservan en los archivos.",
+   "imagen": [
+    "Seattle 1889",
+    "Seattle ruins",
+    "Seattle after fire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y lo que pasó después explica uno de los «subterráneos» más famosos del mundo.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Seattle decidió reconstruir su centro, pero de otra manera.",
+   "imagen": [
+    "Seattle rebuilding 1889",
+    "Seattle 1890",
+    "Pioneer Square"
+   ],
+   "rotulo": "Reconstruir"
+  },
+  {
+   "texto": "Los edificios nuevos tendrían que ser de ladrillo o de piedra.",
+   "imagen": [
+    "Pioneer Building Seattle",
+    "Pioneer Square building",
+    "Seattle brick building"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y las calles se subirían, para que dejaran de inundarse y tuvieran buena pendiente.",
+   "imagen": [
+    "Seattle regrade",
+    "Seattle street",
+    "Pioneer Square street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En algunos tramos, una planta. En otros, hasta dos.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para subir las calles, se levantaron muros de contención a los lados.",
+   "imagen": [
+    "retaining wall",
+    "Seattle retaining wall",
+    "stone retaining wall"
+   ],
+   "rotulo": "Muros y calles"
+  },
+  {
+   "texto": "El hueco entre los muros se rellenó de tierra, y encima se hizo la calzada nueva.",
+   "imagen": [
+    "fill dirt",
+    "street fill",
+    "earth fill"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero los comerciantes ya estaban construyendo sus edificios nuevos.",
+   "imagen": [
+    "Pioneer Square",
+    "Pioneer Square Seattle",
+    "Pioneer Building"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y los hicieron con la puerta a la altura de la calle vieja.",
+   "imagen": [
+    "Seattle Underground storefront",
+    "Seattle Underground",
+    "underground storefront"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Durante unos años, Seattle tuvo una calle arriba y unas aceras abajo.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": "Una ciudad en dos pisos"
+  },
+  {
+   "texto": "Para ir de una a otra, la gente subía y bajaba escaleras de mano.",
+   "imagen": [
+    "ladder street",
+    "wooden ladder",
+    "Seattle Underground"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Al final, se construyeron aceras nuevas a la altura de la calle alta.",
+   "imagen": [
+    "Pioneer Square sidewalk",
+    "Seattle sidewalk",
+    "sidewalk Pioneer Square"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Esas aceras nuevas cubrieron las viejas, que quedaron debajo, como pasillos.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para que entrara algo de luz a esos pasillos, se pusieron cristales en el suelo de las aceras.",
+   "imagen": [
+    "vault lights",
+    "sidewalk prism",
+    "prism glass sidewalk"
+   ],
+   "rotulo": "Luz desde arriba"
+  },
+  {
+   "texto": "Son pequeños cristales encajados en el pavimento.",
+   "imagen": [
+    "vault lights Seattle",
+    "sidewalk vault lights",
+    "prism lights"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con los años, muchos de ellos tomaron un color violeta.",
+   "imagen": [
+    "purple glass sidewalk",
+    "amethyst vault lights",
+    "vault lights Seattle"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Todavía hoy se pueden ver al caminar por el barrio de Pioneer Square.",
+   "imagen": [
+    "Pioneer Square",
+    "Pioneer Square Seattle",
+    "Seattle Pioneer Square"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las plantas bajas que quedaron por debajo de la acera nueva se fueron abandonando.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": "El subterráneo"
+  },
+  {
+   "texto": "Se usaron como almacenes, y con el tiempo se olvidaron.",
+   "imagen": [
+    "Seattle Underground",
+    "underground passage",
+    "Seattle underground tour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy forman lo que se conoce como el Seattle subterráneo.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Desde los años sesenta del siglo veinte se puede visitar con guías.",
+   "imagen": [
+    "Seattle underground tour",
+    "Seattle Underground",
+    "Pioneer Square underground"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Seattle es un buen ejemplo de cómo nace un malentendido.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": "Lo que enseña Seattle"
+  },
+  {
+   "texto": "Las fachadas de abajo son reales, y algunas tienen sus puertas y escaparates originales.",
+   "imagen": [
+    "Seattle Underground storefront",
+    "Seattle Underground",
+    "underground storefront"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero entre ellas y la calle de arriba hay muros, rellenos y aceras construidas por la ciudad.",
+   "imagen": [
+    "retaining wall",
+    "Seattle Underground",
+    "Pioneer Square"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es decir, hay obra humana, y no un barro caído del cielo.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Si alguien ve esas fachadas bajo la acera, puede pensar en una ciudad enterrada.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": "Lo que no es"
+  },
+  {
+   "texto": "Y es verdad que quedó por debajo, pero no por un barro misterioso.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square",
+    "Seattle 1890"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Fue una decisión tomada por la propia ciudad, tras un incendio documentado al detalle.",
+   "imagen": [
+    "Great Seattle Fire",
+    "Seattle fire 1889",
+    "Seattle 1889"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con fecha, hora, mapas y fotografías.",
+   "imagen": [
+    "Seattle fire map 1889",
+    "Seattle 1889 map",
+    "Great Seattle Fire"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Seattle no fue la única ciudad del oeste en subir sus calles.",
+   "imagen": [
+    "Sacramento 1860s",
+    "Old Sacramento",
+    "Sacramento"
+   ],
+   "rotulo": "Sacramento"
+  },
+  {
+   "texto": "Sacramento, en California, nació junto a dos ríos.",
+   "imagen": [
+    "Sacramento River",
+    "American River Sacramento",
+    "Sacramento River Old Sacramento"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Creció muy deprisa con la fiebre del oro, a partir de mil ochocientos cuarenta y nueve.",
+   "imagen": [
+    "California Gold Rush",
+    "Sacramento 1849",
+    "Sacramento 1850"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y desde el principio sufrió inundaciones.",
+   "imagen": [
+    "Sacramento flood",
+    "Sacramento flood 1850",
+    "Sacramento 1862 flood"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Durante años se construyeron diques, pero no bastaron.",
+   "imagen": [
+    "levee Sacramento",
+    "Sacramento levee",
+    "levee"
+   ],
+   "rotulo": "Sacramento"
+  },
+  {
+   "texto": "En el invierno de mil ochocientos sesenta y uno a mil ochocientos sesenta y dos llegó una gran inundación.",
+   "imagen": [
+    "Sacramento 1862 flood",
+    "Great Flood of 1862",
+    "Sacramento flood 1862"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las calles del centro quedaron convertidas en canales.",
+   "imagen": [
+    "Sacramento 1862",
+    "flooded Sacramento",
+    "Sacramento flood"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y la ciudad tomó la misma decisión que Chicago: subir.",
+   "imagen": [
+    "Old Sacramento",
+    "Sacramento 1862 flood",
+    "Old Sacramento underground"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "No era la primera vez que lo intentaban.",
+   "imagen": [
+    "Sacramento 1850",
+    "Sacramento flood 1850",
+    "Sacramento 1853"
+   ],
+   "rotulo": "Sacramento"
+  },
+  {
+   "texto": "Ya después de las inundaciones de mil ochocientos cincuenta y dos y mil ochocientos cincuenta y tres se subieron algunas calles.",
+   "imagen": [
+    "Sacramento 1853",
+    "Sacramento 1852",
+    "Sacramento 1850s"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero la gran subida llegó tras la riada de los años sesenta.",
+   "imagen": [
+    "Sacramento 1862 flood",
+    "Sacramento 1862",
+    "Sacramento flood"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y esta vez se hizo de forma ordenada, calle a calle.",
+   "imagen": [
+    "Old Sacramento",
+    "Sacramento 1862 flood",
+    "Old Sacramento underground"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El centro de Sacramento se elevó, en algunos puntos, hasta unos cuatro metros y medio.",
+   "imagen": [
+    "Old Sacramento",
+    "Sacramento 1862 flood",
+    "Old Sacramento underground"
+   ],
+   "rotulo": "Sacramento"
+  },
+  {
+   "texto": "Fue un trabajo caro y largo, que duró unas dos décadas.",
+   "imagen": [
+    "Old Sacramento",
+    "Old Sacramento buildings",
+    "Sacramento K Street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Como en Chicago, unos edificios se levantaron y otros quedaron con la planta baja enterrada.",
+   "imagen": [
+    "Old Sacramento",
+    "Sacramento 1862 flood",
+    "Old Sacramento underground"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hoy, en el barrio de Old Sacramento, se hacen visitas a esos espacios bajo las aceras.",
+   "imagen": [
+    "Old Sacramento underground",
+    "Old Sacramento",
+    "Old Sacramento State Historic Park"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El caso más espectacular quizá sea el de Galveston, en Texas.",
+   "imagen": [
+    "Galveston 1900",
+    "Galveston",
+    "Galveston Texas"
+   ],
+   "rotulo": "Galveston"
+  },
+  {
+   "texto": "Es una ciudad construida sobre una isla baja frente a la costa.",
+   "imagen": [
+    "Galveston Island",
+    "Galveston beach",
+    "Galveston Texas"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En mil novecientos la arrasó un huracán.",
+   "imagen": [
+    "Galveston hurricane 1900",
+    "Galveston 1900 storm",
+    "1900 Galveston hurricane"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Fue el peor desastre natural de la historia de Estados Unidos.",
+   "imagen": [
+    "Galveston 1900 storm",
+    "Galveston hurricane damage",
+    "Galveston 1900"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Antes del huracán, el punto más alto de la isla estaba a solo unos dos metros y medio sobre el mar.",
+   "imagen": [
+    "Galveston Island",
+    "Galveston 1900",
+    "Galveston"
+   ],
+   "rotulo": "Galveston"
+  },
+  {
+   "texto": "Para que no volviera a pasar, la ciudad construyó un gran muro frente al mar.",
+   "imagen": [
+    "Galveston seawall",
+    "Galveston Seawall construction",
+    "seawall Galveston"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y además decidió algo increíble: subir el nivel de toda la ciudad.",
+   "imagen": [
+    "Galveston grade raising",
+    "Galveston 1900 storm",
+    "Galveston seawall"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Desde el muro hacia el interior, el suelo debía tener una pendiente suave.",
+   "imagen": [
+    "Galveston grade raising",
+    "Galveston grade",
+    "Galveston 1905"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para rellenar, se usó arena dragada del fondo del mar.",
+   "imagen": [
+    "dredge",
+    "Galveston dredge",
+    "dredging"
+   ],
+   "rotulo": "Arena del mar"
+  },
+  {
+   "texto": "Se mezclaba con agua y se bombeaba por tuberías hasta las calles.",
+   "imagen": [
+    "dredge pipe",
+    "Galveston grade raising",
+    "sand slurry"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Mientras tanto, las casas se levantaban sobre gatos.",
+   "imagen": [
+    "Galveston house raising",
+    "Galveston grade raising",
+    "house raising"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y los vecinos caminaban por pasarelas de madera sobre la arena mojada.",
+   "imagen": [
+    "boardwalk",
+    "wooden walkway",
+    "Galveston grade raising"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se levantaron unos tres mil edificios: casas, escuelas e iglesias.",
+   "imagen": [
+    "Galveston grade raising",
+    "Galveston 1900 storm",
+    "Galveston seawall"
+   ],
+   "rotulo": "Arena del mar"
+  },
+  {
+   "texto": "El más pesado fue la iglesia de San Patricio, de unas tres mil toneladas.",
+   "imagen": [
+    "St Patrick Galveston",
+    "St. Patrick's Church Galveston",
+    "Galveston church"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Para subirla metro y medio hicieron falta setecientos gatos.",
+   "imagen": [
+    "St Patrick Galveston",
+    "church raising",
+    "Galveston grade raising"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las obras se hicieron, más o menos, entre mil novecientos tres y mil novecientos once.",
+   "imagen": [
+    "Galveston grade raising",
+    "Galveston 1900 storm",
+    "Galveston seawall"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las calles, las aceras y muchos jardines antiguos quedaron enterrados bajo la arena.",
+   "imagen": [
+    "Galveston grade raising",
+    "Galveston 1900 storm",
+    "Galveston seawall"
+   ],
+   "rotulo": "Arena del mar"
+  },
+  {
+   "texto": "Hoy es un monumento histórico de la ingeniería civil en Estados Unidos.",
+   "imagen": [
+    "Galveston seawall",
+    "Galveston Seawall",
+    "Galveston seawall monument"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y la biblioteca de la ciudad conserva cientos de fotos de aquellos trabajos.",
+   "imagen": [
+    "Rosenberg Library",
+    "Rosenberg Library Galveston",
+    "Galveston library"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Otra vez, nada de barro misterioso: arena, tuberías y mucho trabajo.",
+   "imagen": [
+    "Galveston grade raising",
+    "Galveston 1900 storm",
+    "Galveston seawall"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Pero hay ciudades donde el suelo subió sin que nadie lo decidiera.",
+   "imagen": [
+    "Roman Forum",
+    "Forum Romanum",
+    "Campo Vaccino"
+   ],
+   "rotulo": "Roma"
+  },
+  {
+   "texto": "El mejor ejemplo es Roma.",
+   "imagen": [
+    "Rome",
+    "Rome skyline",
+    "Roma"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Durante siglos, la ciudad fue acumulando escombros, tierra de las riadas y restos de edificios caídos.",
+   "imagen": [
+    "Tiber flood",
+    "Roman ruins",
+    "Rome ruins"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cada generación construía un poco más arriba que la anterior.",
+   "imagen": [
+    "Roman ruins layers",
+    "Rome excavation",
+    "Roman excavation"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El antiguo Foro Romano llegó a quedar enterrado bajo varios metros de tierra.",
+   "imagen": [
+    "Roman Forum",
+    "Forum Romanum",
+    "Campo Vaccino"
+   ],
+   "rotulo": "Roma"
+  },
+  {
+   "texto": "Durante siglos se usó como pasto para el ganado.",
+   "imagen": [
+    "Campo Vaccino",
+    "Campo Vaccino Rome",
+    "Forum Romanum engraving"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Por eso los romanos lo llamaban el Campo Vaccino, el campo de las vacas.",
+   "imagen": [
+    "Campo Vaccino",
+    "Campo Vaccino painting",
+    "Campo Vaccino Rome"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Las excavaciones de los siglos diecinueve y veinte lo devolvieron a la luz.",
+   "imagen": [
+    "Roman Forum excavation",
+    "Forum Romanum",
+    "Roman Forum"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En Roma hay una iglesia que lo explica mejor que ningún libro: San Clemente.",
+   "imagen": [
+    "Basilica San Clemente",
+    "San Clemente Rome",
+    "Mithraeum San Clemente"
+   ],
+   "rotulo": "San Clemente"
+  },
+  {
+   "texto": "Arriba está la basílica actual, del siglo doce.",
+   "imagen": [
+    "Basilica San Clemente",
+    "San Clemente Rome nave",
+    "San Clemente apse"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Debajo hay otra iglesia más antigua, del siglo cuarto.",
+   "imagen": [
+    "San Clemente lower basilica",
+    "San Clemente Rome fresco",
+    "San Clemente Rome"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y más abajo todavía, construcciones romanas del siglo primero.",
+   "imagen": [
+    "Mithraeum San Clemente",
+    "San Clemente Mithraeum",
+    "San Clemente Rome"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Bajando por sus escaleras, se baja también en el tiempo.",
+   "imagen": [
+    "Basilica San Clemente",
+    "San Clemente Rome",
+    "Mithraeum San Clemente"
+   ],
+   "rotulo": "San Clemente"
+  },
+  {
+   "texto": "Nadie diría que un barro mundial enterró esas iglesias.",
+   "imagen": [
+    "Basilica San Clemente",
+    "San Clemente Rome",
+    "Mithraeum San Clemente"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es el suelo de una ciudad viva, que ha ido creciendo hacia arriba durante dos mil años.",
+   "imagen": [
+    "Rome",
+    "Roman ruins",
+    "Rome old town"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Los arqueólogos lo llaman estratigrafía: capas que se leen como las páginas de un libro.",
+   "imagen": [
+    "stratigraphy",
+    "archaeological stratigraphy",
+    "excavation layers"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Queda una última pista: las ventanas que asoman a ras de acera.",
+   "imagen": [
+    "basement window",
+    "semi basement window",
+    "basement windows street"
+   ],
+   "rotulo": "Ventanas a ras de suelo"
+  },
+  {
+   "texto": "En muchas ciudades europeas, eso se hacía a propósito.",
+   "imagen": [
+    "London terrace basement",
+    "Georgian terrace",
+    "London basement"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "En Londres, por ejemplo, las casas de los siglos dieciocho y diecinueve tenían un semisótano.",
+   "imagen": [
+    "Georgian terrace London",
+    "London terrace",
+    "London basement area"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Se abría a un pequeño patio por debajo de la calle, protegido por una verja.",
+   "imagen": [
+    "London area railings",
+    "basement area railings",
+    "area steps London"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Allí solían estar la cocina y las habitaciones del servicio.",
+   "imagen": [
+    "Victorian kitchen",
+    "basement kitchen",
+    "servants kitchen"
+   ],
+   "rotulo": "Ventanas a ras de suelo"
+  },
+  {
+   "texto": "La luz entraba por ese patio, al que en Londres llamaban simplemente el área.",
+   "imagen": [
+    "London area railings",
+    "basement area",
+    "area railings"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "No estaban enterradas: se construyeron así desde el primer día.",
+   "imagen": [
+    "Georgian terrace",
+    "London terrace houses",
+    "terrace houses"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y aparecen dibujadas en los planos originales de los arquitectos.",
+   "imagen": [
+    "architectural drawing",
+    "building plan",
+    "architectural plan 19th century"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Si ves una de estas fotos, puedes hacer tu propia investigación.",
+   "imagen": [
+    "magnifying glass",
+    "detective magnifying glass",
+    "magnifying glass map"
+   ],
+   "rotulo": "Compruébalo tú"
+  },
+  {
+   "texto": "Lo primero es averiguar en qué ciudad y en qué calle está el edificio.",
+   "imagen": [
+    "street sign",
+    "old street sign",
+    "city street sign"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Después, busca el nombre de la ciudad junto a palabras como calles elevadas o subida del nivel de la calle.",
+   "imagen": [
+    "library research",
+    "computer research",
+    "old books"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Muchas veces aparece enseguida una obra pública con nombre y fecha.",
+   "imagen": [
+    "public works",
+    "civil engineering",
+    "engineering drawing"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "También ayudan los mapas antiguos, que muestran la altura de las calles.",
+   "imagen": [
+    "old city map",
+    "historic map",
+    "Sanborn map"
+   ],
+   "rotulo": "Compruébalo tú"
+  },
+  {
+   "texto": "Y las fotos de archivo, que enseñan cómo era el edificio cuando se construyó.",
+   "imagen": [
+    "old photographs",
+    "historic photograph",
+    "photo archive"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Fíjate además en el diseño: muchas ventanas bajas tienen su patio y su verja desde el principio.",
+   "imagen": [
+    "area railings",
+    "basement area railings",
+    "London area railings"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Con estos tres pasos se resuelven casi todas las fotos que circulan.",
+   "imagen": [
+    "old building facade",
+    "historic building",
+    "basement window"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Repasemos lo que hemos visto.",
+   "imagen": [
+    "Chicago 1857",
+    "Seattle Underground",
+    "Galveston grade raising"
+   ],
+   "rotulo": "Qué tenemos"
+  },
+  {
+   "texto": "Chicago subió sus calles para poder tener alcantarillas.",
+   "imagen": [
+    "Raising Chicago",
+    "Chicago 1857",
+    "Chicago Lake Street"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Seattle las subió después de un gran incendio.",
+   "imagen": [
+    "Seattle Underground",
+    "Pioneer Square Seattle",
+    "Seattle underground tour"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Sacramento y Galveston lo hicieron para defenderse del agua.",
+   "imagen": [
+    "Old Sacramento",
+    "Galveston seawall",
+    "Galveston grade raising"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Roma creció hacia arriba poco a poco, durante siglos.",
+   "imagen": [
+    "Roman Forum",
+    "Forum Romanum",
+    "Campo Vaccino"
+   ],
+   "rotulo": "Qué tenemos"
+  },
+  {
+   "texto": "Y muchas ventanas bajas se diseñaron así desde el principio.",
+   "imagen": [
+    "basement window",
+    "London basement area",
+    "semi basement"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Todo eso tiene fechas, planos, fotos, periódicos y facturas.",
+   "imagen": [
+    "old documents",
+    "historical archive",
+    "old newspaper"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Es decir, deja huellas que se pueden comprobar.",
+   "imagen": [
+    "archive",
+    "city archive",
+    "historical documents"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "De la gran inundación de barro, en cambio, no hay nada de eso.",
+   "imagen": [
+    "mud flood",
+    "mudflow",
+    "debris flow"
+   ],
+   "rotulo": "Qué falta"
+  },
+  {
+   "texto": "No hay una capa de barro de esa época que encuentren los geólogos en todo el mundo.",
+   "imagen": [
+    "sediment layer",
+    "rock strata",
+    "geology layers"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "No hay periódicos que la cuenten, ni testigos que la recuerden.",
+   "imagen": [
+    "old newspaper",
+    "newspaper archive",
+    "19th century newspaper"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y el siglo diecinueve es uno de los periodos mejor documentados de la historia.",
+   "imagen": [
+    "19th century photograph",
+    "historic photographs",
+    "daguerreotype"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Así que nuestro veredicto es claro: es un mito.",
+   "imagen": [
+    "Chicago 1857",
+    "Seattle Underground",
+    "Old Sacramento"
+   ],
+   "rotulo": "Veredicto"
+  },
+  {
+   "texto": "Las ventanas enterradas existen, pero tienen explicaciones reales y comprobadas.",
+   "imagen": [
+    "basement window",
+    "Seattle Underground",
+    "Raising Chicago"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y esas explicaciones son, en muchos casos, más sorprendentes que el propio mito.",
+   "imagen": [
+    "Raising of Chicago",
+    "Galveston grade raising",
+    "Seattle Underground"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Levantar una manzana entera con tornillos a mano no es algo que se vea todos los días.",
+   "imagen": [
+    "screw jack",
+    "Raising Chicago",
+    "Lake Street 1857"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Hay una lección que vale para muchos otros mitos.",
+   "imagen": [
+    "old library",
+    "library",
+    "books"
+   ],
+   "rotulo": "Una lección"
+  },
+  {
+   "texto": "Una foto sin contexto puede contar cualquier historia.",
+   "imagen": [
+    "old photograph",
+    "historic photograph",
+    "photograph"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El contexto, el dónde y el cuándo, es lo que nos acerca a la verdad.",
+   "imagen": [
+    "old city map",
+    "historic map",
+    "calendar"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Y casi siempre, la verdad está guardada en algún archivo, esperando a que alguien la busque.",
+   "imagen": [
+    "archive",
+    "historical archive",
+    "archive shelves"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Este es el primer capítulo de nuestra serie sobre Tartaria: verdad contra mito.",
+   "imagen": [
+    "Tartaria map",
+    "Tartary map",
+    "Grand Tartary"
+   ],
+   "rotulo": "La serie"
+  },
+  {
+   "texto": "Cada lunes tomamos una afirmación del mito y buscamos la historia real.",
+   "imagen": [
+    "old world map",
+    "historic map",
+    "vintage map"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "El próximo capítulo será sobre las ciudades blancas de las exposiciones universales.",
+   "imagen": [
+    "World's Columbian Exposition",
+    "White City Chicago 1893",
+    "Court of Honor 1893"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Unos palacios enormes que desaparecieron en pocos años, y que también tienen explicación.",
+   "imagen": [
+    "World's Columbian Exposition",
+    "Chicago 1893",
+    "White City 1893"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Ahora te toca a ti.",
+   "imagen": [
+    "city street",
+    "old town street",
+    "historic street"
+   ],
+   "rotulo": "Tu turno"
+  },
+  {
+   "texto": "¿Conoces alguna ciudad con puertas o ventanas por debajo de la calle?",
+   "imagen": [
+    "basement window",
+    "below street level",
+    "sunken door"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "¿Sabes por qué están así?",
+   "imagen": [
+    "historic facade",
+    "old building",
+    "historic building"
+   ],
+   "rotulo": null
+  },
+  {
+   "texto": "Cuéntanoslo en los comentarios. Puede ser el tema de un próximo documental.",
+   "imagen": [
+    "Chicago 1857",
+    "Seattle Underground",
+    "Old Sacramento"
+   ],
+   "rotulo": null
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 1245.9,
+  "creditos": [
+   "Below street level - geograph.org.uk - 3705892.jpg — Neil Owen (CC BY-SA 2.0)",
+   "Distribution of Osceola Mudflow, Paradise lahar, and Electron Mudflow.png — U.S. Geological Survey (Public domain)",
+   "North Clark Street and Waveland Avenue, Wrigleyville, Lakeview, Chicago, IL - Raising Canes, November 2021 - 1.jpg — Warren LeMay (CC BY-SA 2.0)",
+   "Seattle Underground 03105.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Kingsville Downtown Historic District Wiki.jpg — Renelibrary (CC BY-SA 4.0)",
+   "-CALIFORNIA-L-0006- Mud Creek flood (50391081962).jpg — WaterArchives.org from Las Cruces, New Mexico, United States (CC BY-SA 2.0)",
+   "-43 semi basement.jpg — Park taeho (CC BY-SA 4.0)",
+   "Addition basement - Lawnfield - Garfield House Historic Site (30475236630).jpg — Tim Evanson from Cleveland Heights, Ohio, USA (CC BY-SA 2.0)",
+   "Old stone facade with gate and windows, Amsterdam old city - free photo, Fons Heijnsbroek.jpg — Fons Heijnsbroek (CC0)",
+   "City Archive 03.jpg — Sonia Budini (CC BY-SA 4.0)",
+   "Seattle Underground 03122.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle Underground 03121.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Old Documents-1-Govt.museum-salem-India.jpg — Yercaud-elango (CC BY 4.0)",
+   "Rock strata in Glen Nevis - geograph.org.uk - 5563382.jpg — Bill Kasman (CC BY-SA 2.0)",
+   "Newspaper unit of Arewa house archive.jpg — Inyor4mr (CC BY-SA 4.0)",
+   "Frances Benedict Viewing Engineering Drawing of Civil War Monitor \"Chimo\" - DPLA - b72fa0e6102d7d580ca1686926b1faa8.jpg — General Services Administration. National Archives and Recor (Public domain)",
+   "Smartphone display screen.jpg — Skitterphoto (CC0)",
+   "Stockholm Internet Forum 2023 - 1.jpg — EmpAhmadK (CC BY-SA 4.0)",
+   "Iot, Internet of Things Colorful Typography 01.png — Chiplanay (CC BY-SA 4.0)",
+   "History Books.jpg — Useendk (CC BY-SA 4.0)",
+   "Linear video editing console.jpg — Photo taken by grm_wnr on day of uploading. (CC BY-SA 3.0)",
+   "Basement-window hg.jpg — Hannes Grobe (CC BY-SA 4.0)",
+   "Historic building near Ely Cathedral - geograph.org.uk - 6941239.jpg — Jeff Buck (CC BY-SA 2.0)",
+   "Old Turkestan ruins 03.jpg — Davide Mauro (CC BY-SA 4.0)",
+   "The ornate facade of the Westin Hotel - geograph.org.uk - 1740626.jpg — Eric Jones (CC BY-SA 2.0)",
+   "Basement window - Arlington, MA - 01.jpg — Daderot (CC0)",
+   "Question mark butterfly (21459).jpg — Rhododendrites (CC BY-SA 4.0)",
+   "Aerial image of Pompeii and Mount Vesuvius (view from the southeast).jpg — Carsten Steger (CC BY-SA 4.0)",
+   "Herculaneum 20230625 28.jpg — Argo Navis (CC BY-SA 4.0)",
+   "Ash Layer Roadcut 1.jpg — Ian Conger (CC BY 4.0)",
+   "'Eruption of the Vesuvius', oil on canvas painting by Carlo Bonavia, 1758, Museu de Évora, Portugal.JPG — Carlo Bonavia (Public domain)",
+   "City of Herculaneum municipal police car, Herculaneum.jpg — Philip Mallis (CC BY-SA 2.0)",
+   "MSH82 lahar from march 82 eruption 03-21-82.jpg — Tom Casadevall, USGS (Public domain)",
+   "Footprints in the Lahar of Mt. Pinatubo.jpg — Chancharanchan (CC BY-SA 4.0)",
+   "Nov2023. Passing through Armero, Tolima Department, Colombia 05.jpg — Ridiculopathy (CC0)",
+   "Nov2023. Centro de Visitantes de Armero, Tolima Department, Colombia 03.jpg — Ridiculopathy (CC0)",
+   "Nov2023. Passing through Armero, Tolima Department, Colombia 01.jpg — Ridiculopathy (CC0)",
+   "Nov2023. Passing through Armero, Tolima Department, Colombia 04.jpg — Ridiculopathy (CC0)",
+   "Osceola Mudflow deposit along the White River.jpg — David John, U.S. Geological Survey (Public domain)",
+   "Sediment-core-description hg.jpg — Hannes Grobe/AWI (CC BY 3.0)",
+   "Old coins of the Philippines 08.jpg — RamaGaspar (CC BY-SA 4.0)",
+   "Excavation Site - geograph.org.uk - 5350961.jpg — Andrew Wood (CC BY-SA 2.0)",
+   "Checking soil layers on Bweeng Little.jpg — Tim Sheerman-Chase (CC BY 2.0)",
+   "Sediment-core PS2492-2 hg.jpg — Hannes Grobe/AWI (CC BY 3.0)",
+   "Chicago lit.jpg — Original uploader was user:Darwinek at en.wikipedia (Public domain)",
+   "1853 Chicago Bird's Eye view.jpg — unattributed (Public domain)",
+   "After rain in the evening, wet cobblestone street Steinweg Marburg (Germany) with bicycle and stars in a puddle 2017-01-04.jpg — LudwigSebastianMicheler (CC BY-SA 4.0)",
+   "El Rocío - Unpaved street with a horserider.jpg — Benjamin Smith (CC BY-SA 4.0)",
+   "Truck through the Plank Street, Petersburg, Alaska.jpg — born1945 from Hillsboro, Oregon, USA (CC BY 2.0)",
+   "Old Buckshot Stagecoach Mud Wagon.jpg — U. S. National Park Service (Public domain)",
+   "Children and open sewer in Kibera.jpg — hris1johnson (CC BY 2.0)",
+   "Cholera bacteria SEM.jpg — Desconocido (Copyrighted free use)",
+   "Water testing contaminated water from lake.jpg — Environment Protection Authority Victoria (CC BY 4.0)",
+   "Sewer pipe on Old Bridge in Freshford.jpg — A.-K. D. (CC0)",
+   "Cochituate Aqueduct P1160758.jpg — NewtonCourt (CC BY-SA 4.0)",
+   "Vacuum Sewers compared to gravity.png — Srstevens3 (CC BY-SA 4.0)",
+   "Fixing a broken sewer pipe in Cannon Street - geograph.org.uk - 3518042.jpg — John Baker (CC BY-SA 2.0)",
+   "Dam 20 (Getting Dirt for Fill) - DPLA - 7f6a5e8c904ac070125ed76a7da2aec8.jpg — Department of the Interior. Bureau of Indian Affairs. Pine R (Public domain)",
+   "Chicago Pride Parade 2012 Raising Hands (14355463901).jpg — nathanmac87 (CC BY 2.0)",
+   "Flags - Flag Raisings - Flag raising at Chicago, Milwaukee and St. Paul R.R. shops, Milwaukee, Wisconsin - NARA - 31480454.jpg — Unknown authorUnknown author or not provided (Public domain)",
+   "Sunken garden at Skaill House - geograph.org.uk - 7445771.jpg — Eirian Evans (CC BY-SA 2.0)",
+   "River front steps - geograph.org.uk - 2824713.jpg — Philip Halling (CC BY-SA 2.0)",
+   "Entrance of second basement floor of The Landmark Nagoya Sakae.jpg — Kyu3a (CC BY-SA 4.0)",
+   "North Clark Street and Waveland Avenue, Wrigleyville, Lakeview, Chicago, IL - Raising Canes, November 2021 - 3.jpg — Warren LeMay (CC BY-SA 2.0)",
+   "Beam raising ceremony of a Building in Taichung 06.jpg — 臺中市政府新聞局 (Attribution)",
+   "Chicago Northern Germany stacked brick style 182 West lake trustees building (30101578207).jpg — stephen boisvert from Chicago, United States (CC BY 2.0)",
+   "US Navy 030717-N-1485H-002 Builder Constructionman Oliver Forrester sets screw jack placements for extra support on a roof that will soon have concrete place on top of it.jpg — U.S. Navy photo by Photographer's Mate Airman Lamel J. Hinto (Public domain)",
+   "Jackscrew.jpg — User Interiot on en.wikipedia (Public domain)",
+   "Beam raising ceremony of a Building in Taichung 04.jpg — 臺中市政府新聞局 (Attribution)",
+   "Building Foundation Site Sand Filling.jpg — Johnnybam (CC BY-SA 4.0)",
+   "Screw Jack - DPLA - 057d2eacd2f65bd5ef2636963c2d2e13 (page 3).jpg — Ewing, H. L (Public domain)",
+   "North Clark Street and Waveland Avenue, Wrigleyville, Lakeview, Chicago, IL - Raising Canes, November 2021 - 2.jpg — Warren LeMay (CC BY-SA 2.0)",
+   "Street Raising on Lake Street.jpg — Edward Mendel (Public domain)",
+   "Lake Street Bridge in Chicago with \"L\" train crossing in 2010.jpg — vxla from Chicago, US (CC BY 2.0)",
+   "El tracks above Lake Street, Chicago (3801193972).jpg — JohnPickenPhoto from Chicago, USA (CC BY 2.0)",
+   "Sky-scrapers of steel and stone, Randolph Street, Chicago. Eastward Lake Street, by Underwood & Underwood.jpg — Underwood &amp; Underwood -- Photographer (Public domain)",
+   "Follower of Rembrandt Harmenszoon van Rijn - The Raising of Lazarus - 1970.1010 - Art Institute of Chicago.jpg — Follower of Rembrandt (Public domain)",
+   "The Haymarket, Chicago. Half-tone engraving by Grand Rapids Engraving Company.jpg — Grand Rapids Engraving Company (Public domain)",
+   "Basement Window in Sebnitz - Picture impression of a street photographer - Image oo1.jpg — Lupus in Saxonia (CC BY-SA 4.0)",
+   "Tremont House, Chicago - presentation of flag to Light Guards, by Duquesne Greys of Pittsburgh LCCN99614042 (1).jpg — Miscellaneous Items in High Demand, PPOC, Library of Congres (Public domain)",
+   "Tremont House, Chicago - presentation of flag to Light Guards, by Duquesne Greys of Pittsburgh LCCN99614042.jpg — Miscellaneous Items in High Demand, PPOC, Library of Congres (Public domain)",
+   "Chicago Fire of 1871, Tremont House (NBY 1547).jpg — Clark, C. R. (Charles R.) (Public domain)",
+   "Rollers near Luddick House - geograph.org.uk - 7675597.jpg — DS Pugh (CC BY-SA 2.0)",
+   "AmCyc Chicago - before the Fire.jpg — Unknown authorUnknown author (Public domain)",
+   "Grave of M. Edward Fawcett (1865–1935) at Graceland Cemetery, Chicago 1.jpg — Nick Number (CC BY 4.0)",
+   "US 1860s Chicago IL Dec 25 to West Andover OH Cover.jpeg — Desconocido (Public domain)",
+   "RIAN archive 140640 Pravda newspaper printing.jpg — Vladimir Rodionov / Владимир Родионов (CC BY-SA 3.0)",
+   "Historic Chicago Water Tower and Water Tower Place on a rainy night (52039872491).jpg — Chris Rycroft from Cambridge, Massachusetts, United States (CC BY 2.0)",
+   "Architecture in Pilsen Neighborhood - Chicago - Illinois - USA - 01.jpg — Adam Jones, Ph.D. (CC BY-SA 3.0)",
+   "Pilsen beer crates-0107.jpg — Isiwal (CC BY-SA 4.0)",
+   "Flickr - …trialsanderrors - Lobby stairs to waiting room and concourses, Chicago ^ North Western Railway, Chicago, Illinois, ca. 1912.jpg — …trialsanderrors (CC BY 2.0)",
+   "The Sunken Lawn, Upton House - geograph.org.uk - 6563012.jpg — Stephen McKay (CC BY-SA 2.0)",
+   "City Archive 06.jpg — Sonia Budini (CC BY-SA 4.0)",
+   "Postcard Chicago 1871 Fire Aftermath (Front).png — J. L. Le Beau (Public domain)",
+   "Enterprising Young Merchant Disposing of Relics Opposite the Ruins of the Sherman House; from E. J. Goodspeed, History of Great Fires in Chicago and the West, 1871 (ichi-63818).jpg — Unknown authorUnknown author (Public domain)",
+   "Map shewing the several routes proposed for the passage of gunboats to the Lakes via- Erie and Oswego Canal; Champlain (Canal); Illinois River and Chicago (Canal); Wisconsin, Green Bay (Canal) LOC gm70004800.jpg — Sweet, S. H. (Sylvanus Howe); C. Van Benthuysen &amp; Co.; S (Public domain)",
+   "Chicago Sanitary and Ship Canal.JPG — Canoe Communications (CC BY-SA 3.0)",
+   "Tourist's guide to the Mississippi River - giving all the railroad and steamboat routes diverging from Chicago, Milwaukee, and Dubuque, toward St. Paul, and the falls of St. Anthony; also, railroad (14758162922).jpg — Internet Archive Book Images (No restrictions)",
+   "Seattle (WA, USA), Pocket Beach, Blick auf Elliott Bay -- 2022 -- 1710.jpg — Dietmar Rabich (CC BY-SA 4.0)",
+   "Seattle, Lake Shore and Eastern Railway Company share certificate, 1880s (14890249251).jpg — Seattle, Lake Shore and Eastern Railway (Public domain)",
+   "Seattle tideflats, circa 1898.jpg — Seattle Municipal Archives from Seattle, WA (Public domain)",
+   "High tide at Church Street, Isleworth - geograph.org.uk - 2123342.jpg — Marathon (CC BY-SA 2.0)",
+   "Stereoview of Seattle, Washington waterfront. c1885 (4213841897).jpg — William Creswell from Bremerton, Washington, USA (CC BY 2.0)",
+   "Wooden tobacco pipe 1940s.JPG — RenseNBM (CC BY-SA 4.0)",
+   "Boylston Street bridge over the Muddy River, 1890s.jpg — Detroit Publishing Company (Public domain)",
+   "Southwest corner of First Avenue and Madison, Great Seattle Fire, June 6, 1889.jpg — Unknown authorUnknown author (Public domain)",
+   "Coal bunker ship docked at the waterfront after the great Seattle fire, June 6, 1889 (SEATTLE 2555).jpg — Unknown authorUnknown author (Public domain)",
+   "Great seattle fire.jpg — Desconocido (Public domain)",
+   "The start of the Great Seattle Fire, June 6, 1889 (MOHAI 9297).jpg — Smith, A. J. (Public domain)",
+   "Great Seattle Fire burning at waterfront, June 6, 1889 (MOHAI 9536).jpg — Smith and Bart (Public domain)",
+   "Ruins of Dexter Horton Bank after Seattle fire of June 6, 1889 (CURTIS 2103).jpeg — Unknown authorUnknown author (Public domain)",
+   "Aftermath of the Seattle fire of June 6, 1889 showing ruins on Yesler Way (SEATTLE 3076).jpg — Unknown authorUnknown author (Public domain)",
+   "Seattle Underground 03115.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle - Pioneer Building 12.jpg — Joe Mabel (CC BY-SA 4.0)",
+   "Seattle - 7th and Lenora during Denny Regrade east of Fifth Avenue, 1930 (51497541199).jpg — Seattle Municipal Archives from Seattle, WA (CC BY 2.0)",
+   "Seattle Underground 03101.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle - failing retaining wall in 800 block of 30th.jpg — Joe Mabel (CC BY-SA 4.0)",
+   "BLUE PLAINS SEWAGE TREATMENT PLANT, DIRT MIXED WITH TREATED SEWAGE IS EXCAVATED FOR USE AS FILL - NARA - 547254.jpg — Neubauer, John, Photographer (NARA record: 8464460) (Public domain)",
+   "Seattle, WA - Pioneer Square-Skid Road District - Pioneer Place.jpg — Jrozwado (CC BY-SA 4.0)",
+   "Seattle Underground 03100.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle Underground 03102.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle Underground 03079.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle Underground 03087.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Vault lights at 11 High Street.jpg — A.-K. D. (CC0)",
+   "Seattle - Pioneer Square Station July 2009.jpg — Steve Morgan (CC BY-SA 4.0)",
+   "Seattle Underground 03082.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle Underground (3726665129).jpg — Rennett Stowe from USA (CC BY 2.0)",
+   "Seattle Underground - Sidewalks from underneath current street level.JPG — Mark Hursh (CC BY-SA 3.0)",
+   "Underground Seattle Tour.jpg — Visitor7 (CC BY-SA 3.0)",
+   "Seattle Underground - Skylights from underneath current street level.JPG — Mark Hursh (CC BY-SA 3.0)",
+   "Seattle Underground 03080.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Retaining wall, Everton reservoir 1.jpg — Rodhullandemu (CC BY-SA 4.0)",
+   "Seattle Underground 03091.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle Underground 03085.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Seattle Underground 03093.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Great Seattle Fire at 1st and Union, June 6, 1889 (MOHAI 9284).jpg — Unknown authorUnknown author (Public domain)",
+   "Birds Eye View of Seattle And Environs King County, Wash, 1891 Eighteen Months after the Great Fire (MAPS 68).jpg — Hughes Litho. Co (Public domain)",
+   "Sacramento Skyline (cropped).jpg — J.smith (CC BY-SA 3.0)",
+   "Mining on the American River near Sacramento, circa 1852.jpg — George H. Johnson (Public domain)",
+   "View of Sacramento, California, 1849.png — L. Le Breton (Public domain)",
+   "Abandoned pipe complicates Sacramento levee fix (16511238889).jpg — U.S. Army Corps of Engineers from USA (Public domain)",
+   "Sacramento ca 1855.jpg — Charles Parsons (Public domain)",
+   "-CALIFORNIA-L-0027- North Sacramento Flood (50007528432).jpg — WaterArchives.org from Las Cruces, New Mexico, United States (CC BY-SA 2.0)",
+   "Big Four Building, Old Sacramento-4064.jpg — Frank Schulenburg (CC BY-SA 4.0)",
+   "Signage, Old Sacramento-4074.jpg — Frank Schulenburg (CC BY-SA 4.0)",
+   "Sacramento old town 12-25-10 (16) Wiki.jpg — Steve Rouhotas (CC BY-SA 3.0)",
+   "1900 Galveston hurricane path.png — Flux55 (Public domain)",
+   "Galveston 1900 Storm Memorial.jpg — Heather Charron (CC BY-SA 4.0)",
+   "1900 Galveston hurricane weather map 9-4-1900 (290758).jpg — NOAA Library (Public domain)",
+   "Galveston March 2022 36 (Galveston Seawall monuments).jpg — Michael Barera (CC BY-SA 4.0)",
+   "2025-09-13 12 07 45 View southwest down the Galveston sea wall toward the 1900 Storm Memorial in Galveston, Galveston County, Texas.jpg — Famartin (CC BY-SA 4.0)",
+   "Postcard of Galveston, Texas, grade raising district (10001293).jpg — Ferd. Ohlendorf (Public domain)",
+   "Harbour Dredge Auckland.jpg — GPS 56 (CC BY 2.0)",
+   "Galveston, Texas. Galveston Grade raising Pumping in the filling. (6838566304).jpg — SMU Central University Libraries (No restrictions)",
+   "St Patrick's Galveston - Flickr - pinemikey.jpg — Michael Martin from Cypress, Texas (CC BY-SA 2.0)",
+   "St Patrick's Galveston - Flickr - pinemikey (1).jpg — Michael Martin from Cypress, Texas (CC BY-SA 2.0)",
+   "Bird Eye Grade Raising Canal, Galveston. (6798248966).jpg — SMU Central University Libraries (No restrictions)",
+   "Grade Raising Canal, Galveston, Texas (6944331683).jpg — SMU Central University Libraries (No restrictions)",
+   "Postcard of Galveston, Texas, seawall and beach (10001292).jpg — Unknown authorUnknown author (Public domain)",
+   "The Rosenberg Library -- Galveston.jpg — i_am_jim (CC BY-SA 3.0)",
+   "Dredge Boat Holm, dredging the Galveston Grade Raising Canal. (6984673013).jpg — SMU Central University Libraries (No restrictions)",
+   "Tiber in flood 2.jpg — Agricmarketing (talk) (Public domain)",
+   "Carsulae Roman bath excavation 2016.jpg — MaxCardillo (CC BY-SA 4.0)",
+   "Forum romanum 6k (5760x2097).jpg — BeBo86 (CC BY-SA 3.0)",
+   "2007-2008 excavations of a Roman harbour (dating to 160-210 AD) at the ancient site of Aurelium Cananefatium Forum Hadriani (modern Voorburg), Germania Inferior, Netherlands (9548818094).jpg — Carole Raddato from FRANKFURT, Germany (CC BY-SA 2.0)",
+   "Roma - Basilica di San Clemente al Laterano - 2024-09-18 15-08-06 001.JPG — BeshevI (CC BY-SA 4.0)",
+   "Basilica di San Clemente al Laterano - interno.jpg — Ninfamania (CC BY 4.0)",
+   "San Clemente lower Basilica.jpg — Ulrich Mayring (CC BY-SA 3.0)",
+   "San Clemente Mithraeum.jpg — kevingessner (CC BY 2.0)",
+   "Roma - Basilica di San Clemente al Laterano - 2024-09-18 15-07-44 001.JPG — BeshevI (CC BY-SA 4.0)",
+   "Roma - Visita alla Basilica di San Clemente al Laterano parte 3.jpg — Tinus70 (CC BY-SA 4.0)",
+   "Basement window in an old industrial building which is now an art gallery.jpg — maggie jones. (Public domain)",
+   "James Purnell at the LCF21 digital Graduate Exhibition at Victoria House Basement 2021, London Photograph Ana Blumenkron.jpg — University of the Arts London (CC BY-SA 4.0)",
+   "Georgian terrace on Lambeth Road, London - geograph.org.uk - 2283471.jpg — Anthony O'Neil (CC BY-SA 2.0)",
+   "London Borough of Tower Hamlets - Number 43 And Area Railings - 20230927160349.jpg — Hjamesberglen (CC BY-SA 4.0)",
+   "London Borough of Tower Hamlets - Number 41 And Area Railings - 20230928114824.jpg — Hjamesberglen (CC BY-SA 4.0)",
+   "Georgian Terrace Hotel floor plans.png — Architect: William Lee Stoddart (Public domain)",
+   "Pudding Lane street sign City of London England.jpg — Acabashi (CC BY-SA 4.0)",
+   "Xing Xie - Computer scientist at Microsoft Research Asia.jpg — Rickinasia (CC0)",
+   "Truck, Minneapolis Public Works, ca. 1917.jpg — City of Minneapolis Archives (CC BY 2.0)",
+   "Sleddall House And Area Railings, Kirkby Stephen.jpg — Smb1001 (CC BY-SA 4.0)",
+   "Historic building on Manchester Road - geograph.org.uk - 7856692.jpg — Kevin Waterhouse (CC BY-SA 2.0)",
+   "Seattle Underground 03076.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Sky-scrapers of steel and stone, Randolph Street, Chicago. Eastward Lake Street, by Underwood & Underwood 2.jpg — Underwood &amp; Underwood -- Photographer (Public domain)",
+   "Seattle Underground 03120.jpg — Ronincmc (CC BY-SA 4.0)",
+   "Sacramento old town 12-25-10 (24) Wiki.jpg — Steve Rouhotas (CC BY-SA 3.0)",
+   "Forum Romanum (14).jpg — Krzysztof Golik (CC BY-SA 4.0)",
+   "Henry at the basement window - Flickr - Muffet.jpg — liz west from Boxborough, MA, USA (CC BY 2.0)",
+   "Old Documents-2-Govt.museum-salem-India.jpg — Yercaud-elango (CC BY 4.0)",
+   "City Archive 01.jpg — Sonia Budini (CC BY-SA 4.0)",
+   "-CALIFORNIA-L-0001- Mud Creek flood (50391087667).jpg — WaterArchives.org from Las Cruces, New Mexico, United States (CC BY-SA 2.0)",
+   "Strata along Saddle Rock Trail, Scotts Bluff National Monument, 2009.jpg — DimiTalen (CC0)",
+   "RIAN archive 859265 Newspaper \"Communist\" issued on 26 March, 1919.jpg — RIA Novosti / РИА Новости (Public domain)",
+   "1857 Chicago view.jpg — In Chicago Magazine, The West As It Is, 1:5 [Chicago:, J. Ga (Public domain)",
+   "Basement window, St. Anne museum, Tiradentes, Brazil.jpg — Py4nf (CC BY-SA 4.0)",
+   "Grade Raising, showing Dredge, Galveston, Texas (6838558382).jpg — SMU Central University Libraries (No restrictions)",
+   "Screw Jack - DPLA - 057d2eacd2f65bd5ef2636963c2d2e13 (page 4).jpg — Ewing, H. L (Public domain)",
+   "Inside the Ponce Municipal Historical Archives.jpg — Caballero1967 (CC BY-SA 4.0)",
+   "Chicago World's Columbian Exposition 1893.jpg — \"Unidentified photographer\" (Public domain)",
+   "Entrance To The German Village, On The Midway — Official Views Of The World's Columbian Exposition — 99.jpg — C. D. Arnold (1844-1927); H. D. Higinbotham (Public domain)",
+   "Aro Street Historic Area.jpg — Tom Ackroyd (CC BY-SA 4.0)",
+   "Former Holbeck Public Library - Basement window detail with typical notched joints of terracotta construction - geograph.org.uk - 5741462.jpg — Alan Murray-Rust (CC BY-SA 2.0)",
+   "Historic Sappington Memorial Building.jpg — RuralResurrection (CC BY 4.0)",
+   "1857 Bird's Eye View of Chicago - LOC.jpg — Lithograph by Christian Inger, based on a drawing by I. T. P (Public domain)"
+  ],
+  "fecha": "2026-12-21 08:52"
+ }
+}
