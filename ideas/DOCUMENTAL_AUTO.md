@@ -4,6 +4,7 @@ Proceso aprobado por Jose Miguel el 21/12/2026. Lo hace cada lunes la tarea prog
 Sirve para la serie «Tartaria: verdad contra mito» (ideas/serie_tartaria.md) y, si se pide, para otras series.
 
 ## Pasos
+0. **No repetir.** Si en `ideas/fichas/pendientes/` ya hay una ficha de «Ciencia y Porqués» con `subir_desde` igual a hoy (la puede dejar la tarea del domingo), NO escribas otra ni cojas otro tema: revisa esa (pasos 4 a 7). Mira también `ideas/fichas/hechas/` por si ya se subió hoy.
 1. **Tema.** Coge el primer tema sin «HECHO» de la cola de `ideas/serie_tartaria.md`. Si no queda ninguno, para y avisa.
 2. **Datos.** Comprueba cada dato en fuentes serias (universidades, archivos oficiales, museos, Wikipedia con sus fuentes). Nada inventado. Sin nombrar a personas que defienden el mito.
 3. **Guion.** Ficha en `ideas/fichas/pendientes/AAAA-MM-DD_cp-<tema>.json` con el mismo formato que `ideas/fichas/hechas/2026-12-21_cp-tartaria-barro-ciudades.json`:
