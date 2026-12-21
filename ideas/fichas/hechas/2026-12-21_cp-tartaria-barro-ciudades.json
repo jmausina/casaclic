@@ -2,7 +2,6 @@
  "id": "2026-12-21_cp-tartaria-barro-ciudades",
  "canal": "Ciencia y Porqués",
  "formato": "largo",
- "subir_desde": "2026-12-22",
  "privacidad": "public",
  "hora_publicacion": "19:00",
  "categoria": "27",
@@ -2009,7 +2008,7 @@
      ]
     },
     {
-     "texto": "Cada lunes tomamos una afirmación del mito y buscamos la historia real.",
+     "texto": "En cada capítulo tomamos una afirmación del mito y buscamos la historia real.",
      "imagen": [
       "File:Birds Eye View of Seattle And Environs King County, Wash, 1891 Eighteen Months after the Great Fire (MAPS 68).jpg"
      ]
@@ -3981,7 +3980,7 @@
    "rotulo": "La serie"
   },
   {
-   "texto": "Cada lunes tomamos una afirmación del mito y buscamos la historia real.",
+   "texto": "En cada capítulo tomamos una afirmación del mito y buscamos la historia real.",
    "imagen": [
     "File:Birds Eye View of Seattle And Environs King County, Wash, 1891 Eighteen Months after the Great Fire (MAPS 68).jpg"
    ],
@@ -4031,8 +4030,8 @@
   }
  ],
  "resultado": {
-  "video_id": null,
-  "segundos": 1245.6,
+  "video_id": "kjKmaO01JSE",
+  "segundos": 1246.3,
   "creditos": [
    "Below street level - geograph.org.uk - 3705892.jpg — Neil Owen (CC BY-SA 2.0)",
    "Distribution of Osceola Mudflow, Paradise lahar, and Electron Mudflow.png — U.S. Geological Survey (Public domain)",
@@ -4316,6 +4315,6 @@
    "The ornate facade of the Westin Hotel - geograph.org.uk - 1740626.jpg — Eric Jones (CC BY-SA 2.0)",
    "Galveston, Texas. Galveston Grade raising Pumping in the filling. (6838566304).jpg — SMU Central University Libraries (No restrictions)"
   ],
-  "fecha": "2026-12-21 09:21"
+  "fecha": "2026-12-21 09:55"
  }
 }
