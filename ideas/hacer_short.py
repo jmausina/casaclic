@@ -23,6 +23,25 @@ COLORES = {'CasaClic Oficial': ((15, 107, 92), (255, 122, 89)), 'Chollos de Bell
 VOZ_URL = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx'
 UA = {'User-Agent': 'IdeasShortsBot/1.0 (https://github.com/jmausina/casaclic; contacto por GitHub)'}
 TMP = os.environ.get('OUT_DIR', '/tmp/ideas_short')
+PAGINA_CREDITOS = 'https://jmausina.github.io/casaclic/creditos/'
+CONTROL = dict(caras=[], elegidas={})  # 21/12/2026: datos para los controles automáticos antes de subir
+
+
+def hay_cara(img_bytes):
+    """Detector de caras gratuito (OpenCV + modelo YuNet). True si ve una cara clara (regla 37).
+    Probado el 21/12/2026: 0 falsos avisos en 281 fotos buenas; ve las caras claras, pero no las muy pequeñas
+    ni las de espaldas, así que la revisión de las hojas de fotos sigue haciendo falta."""
+    try:
+        import cv2, numpy as np
+        im = cv2.imdecode(np.frombuffer(img_bytes, np.uint8), cv2.IMREAD_COLOR)
+        if im is None: return False
+        h, w = im.shape[:2]; k = min(1.0, 1280 / max(w, h))
+        if k < 1: im = cv2.resize(im, (int(w * k), int(h * k))); h, w = im.shape[:2]
+        det = cv2.FaceDetectorYN.create(os.environ.get('YUNET', '/tmp/yunet.onnx'), '', (w, h), 0.6, 0.3, 5000)
+        _, caras = det.detect(im)
+        return caras is not None and any(c[2] >= w * 0.02 for c in caras)
+    except Exception as e:
+        log('AVISO detector de caras:', repr(e)[:120]); CONTROL['detector_roto'] = True; return False
 
 
 def log(*a):
@@ -399,7 +418,13 @@ def fabricar(ficha):
             if cred: creditos.append(cred)
             if img: ultima_img = img
             if img and not PRIMERA_IMG: PRIMERA_IMG.append(img)
-            if doc: fotos.append((i, img, (cred or 'SIN FOTO: ' + e['imagen'][0]).split(' — ')[0]))
+            if doc:
+                titulo = (cred or 'SIN FOTO: ' + e['imagen'][0]).split(' — ')[0]
+                fijada = all(str(q).startswith('File:') for q in e['imagen'])
+                cara = bool(img) and hay_cara(img)
+                if img: CONTROL['elegidas'][i] = 'File:' + titulo
+                if cara: CONTROL['caras'].append((i, titulo, fijada))
+                fotos.append((i, img, ('¿CARA? ' if cara else '') + titulo))
         if doc:
             fondo, capa, mp4 = f'{TMP}/b{i}.png', f'{TMP}/c{i}.png', f'{TMP}/p{i}.mp4'
             fondo_doc(img or ultima_img, fondo, color); capa_doc(e.get('rotulo'), e['texto'], canal, capa, color)
@@ -424,7 +449,72 @@ def fabricar(ficha):
         for r in hoja_fotos(fotos, final[:-4]): log('Hoja de fotos:', r)
         sin = [f for f in fotos if not f[1]]
         log(f'Fotos: {len(fotos) - len(sin)} encontradas, {len(sin)} sin foto (repiten la anterior): ' + ', '.join(str(f[0]) for f in sin))
+        CONTROL['sin'] = [f[0] for f in sin]
+    CONTROL['segundos'] = total
     return final, total, creditos
+
+
+def fijar_fotos(ficha, ruta_ficha):
+    """Prueba en seco de un documental: deja en la ficha el nombre exacto de cada foto encontrada (regla 38),
+    para que la subida use esas mismas fotos. Las frases sin foto conservan sus búsquedas."""
+    i = 0; cambios = 0
+    for g in ficha.get('gancho', []):
+        if i in CONTROL['elegidas']: g['imagen'] = [CONTROL['elegidas'][i]]; cambios += 1
+        i += 1
+    for sec in ficha['secciones']:
+        for fr in sec['frases']:
+            if isinstance(fr, dict) and i in CONTROL['elegidas']: fr['imagen'] = [CONTROL['elegidas'][i]]; cambios += 1
+            i += 1
+    limpia = {k: v for k, v in ficha.items() if k not in ('escenas', 'resultado')}
+    json.dump(limpia, open(ruta_ficha, 'w'), ensure_ascii=False, indent=1)
+    log(f'Fotos fijadas en la ficha: {cambios}')
+
+
+def controles(ficha, desc):
+    """Controles antes de subir (21/12/2026). Devuelve la lista de problemas; si hay alguno, NO se sube."""
+    p = []
+    doc = ficha.get('formato') == 'largo' and ficha.get('estilo') == 'documental'
+    if doc and CONTROL.get('sin'):
+        p.append(f"{len(CONTROL['sin'])} frases sin foto: " + ', '.join(map(str, CONTROL['sin'][:40])))
+    if CONTROL.get('detector_roto'):
+        p.append('el detector de caras no ha funcionado: no se puede comprobar la regla 37')
+    nuevas = [c for c in CONTROL['caras'] if not c[2]]  # las fotos fijadas a mano ya se revisaron
+    if nuevas:
+        p.append('posible cara en fotos sin revisar: ' + '; '.join(f'{n}: {t[:50]}' for n, t, _ in nuevas[:20]))
+    if doc:
+        mn, mx = ficha.get('duracion_seg', [600, 2400])
+        if not mn <= CONTROL.get('segundos', 0) <= mx:
+            p.append(f"duración {CONTROL.get('segundos', 0):.0f} s fuera de {mn}-{mx} s")
+    if len(desc) > 5000:
+        p.append(f'descripción de {len(desc)} caracteres (máximo 5.000)')
+    return p
+
+
+def credito_corto(c):
+    return c.replace('.jpg', '').replace('.JPG', '').replace('.png', '').replace('.jpeg', '')
+
+
+def descripcion(ficha, creditos):
+    """Descripción de YouTube. Créditos sin repetir y en una sola línea (regla 36). Si no caben en 5.000
+    caracteres, van en una página propia con todos los autores y licencias, y la descripción lleva el enlace."""
+    unicos = list(dict.fromkeys(creditos))
+    pixa = sum(c.startswith('Pixabay') for c in unicos); wiki = len(unicos) - pixa
+    origen = 'Pixabay' if not wiki else ('Wikimedia Commons' if not pixa else 'Pixabay y Wikimedia Commons')
+    base = yt_extra.primera_frase(ficha['titulo'], ficha['descripcion'])
+    cola = '\n\nVoz generada por ordenador. Música original.' + ('' if ficha.get('formato') == 'largo' else '\n\n#Shorts')
+    linea = f'\n\nImágenes de {origen}: ' + ' · '.join(credito_corto(c) for c in unicos)
+    if len(base + linea + cola) <= 4900:
+        return base + linea + cola, None
+    url = PAGINA_CREDITOS + ficha.get('id', 'video') + '.html'
+    html = ('<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Créditos de las imágenes</title>'
+            '<body style="font-family:sans-serif;max-width:900px;margin:auto"><h1>Créditos de las imágenes</h1>'
+            f'<p>Vídeo: {ficha["titulo"]} ({ficha["canal"]})</p><ol>' +
+            ''.join('<li><a href="https://commons.wikimedia.org/wiki/File:' + urllib.parse.quote(c.split(' — ')[0].replace(' ', '_')) +
+                    '">' + c.split(' — ')[0] + '</a> — ' + ' — '.join(c.split(' — ')[1:]) + '</li>' if not c.startswith('Pixabay') else f'<li>{c}</li>'
+                    for c in unicos) + '</ol></body></html>')
+    os.makedirs('creditos', exist_ok=True); open(f"creditos/{ficha.get('id', 'video')}.html", 'w').write(html)
+    base = base.replace('(créditos abajo)', '(créditos en el enlace de abajo)')
+    return base + f'\n\nImágenes de {origen}, con autor y licencia de cada una: {url}' + cola, url
 
 
 # ---------- Subida (en PRIVADO) ----------
@@ -452,13 +542,10 @@ def subir(ruta, ficha, creditos):
     repetido = yt_extra.ya_en_canal(yt, ficha['titulo'])
     if repetido:
         log(f"NO SE SUBE: ya está en el canal (https://youtu.be/{repetido})."); return None
-    pixa = sum(c.startswith('Pixabay') for c in creditos); wiki = len(creditos) - pixa
-    origen = 'Pixabay' if not wiki else ('Wikimedia Commons' if not pixa else 'Pixabay y Wikimedia Commons')
-    desc = yt_extra.primera_frase(ficha['titulo'], ficha['descripcion']) + f'\n\nImágenes de {origen}:\n' + '\n'.join('• ' + c for c in creditos) + \
-        '\n\nVoz generada por ordenador. Música original.\n\n#Shorts'
+    desc, _ = descripcion(ficha, creditos)
     if ficha['canal'].strip().lower() == 'belleza ancestral':
         desc = yt_extra.con_telegram_ba(desc)
-    body = {'snippet': {'title': ficha['titulo'][:100], 'description': desc[:4900], 'tags': ficha.get('tags', [])[:15],
+    body = {'snippet': {'title': ficha['titulo'][:100], 'description': desc[:5000], 'tags': ficha.get('tags', [])[:15],
                         'categoryId': ficha.get('categoria', '26'), 'defaultLanguage': 'es', 'defaultAudioLanguage': 'es'},
             'status': {'privacyStatus': ficha.get('privacidad', 'private'), 'selfDeclaredMadeForKids': False, **yt_extra.SINTETICO}}
     hora = ficha.get('hora_publicacion')  # p. ej. "19:00" (hora de España): se sube en privado y YouTube lo publica solo a esa hora
@@ -510,6 +597,18 @@ if __name__ == '__main__':
             if gs: open(gs, 'a').write(f"### {ficha['titulo']}\n\nNo subido: ya está en el canal (https://youtu.be/{repetido}).\n\n")
             sys.exit(0)
     video, secs, cred = fabricar(ficha)
+    desc_prueba, _ = descripcion(ficha, cred)
+    problemas = controles(ficha, desc_prueba)
+    gs = os.environ.get('GITHUB_STEP_SUMMARY')
+    open(video[:-4] + '_control.txt', 'w').write('\n'.join(problemas) or 'Todo bien: sin problemas.')
+    for x in problemas: log('CONTROL:', x)
+    if not problemas: log('CONTROL: todo bien.')
+    doc_ficha = ficha.get('formato') == 'largo' and ficha.get('estilo') == 'documental'
+    if os.environ.get('DRY_RUN') == '1' and doc_ficha:
+        fijar_fotos(ficha, ruta_ficha)
+    if problemas and os.environ.get('DRY_RUN') != '1':
+        if gs: open(gs, 'a').write(f"### NO SUBIDO: {ficha['titulo']}\n\n" + '\n'.join('- ' + x for x in problemas) + '\n\n')
+        log('NO SE SUBE por los controles. La ficha se queda en pendientes.'); sys.exit(1)
     vid = None if os.environ.get('DRY_RUN') == '1' else subir(video, ficha, cred)
     # TikTok: los Shorts de CasaClic también van como borrador a @casaclic_oficial (Jose Miguel pulsa «Publicar»).
     # Si TikTok falla, YouTube ya está subido y no se toca.
