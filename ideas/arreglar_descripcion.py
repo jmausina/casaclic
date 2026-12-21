@@ -10,6 +10,8 @@ TOKENS = {"ciencia": ("YT_CIENCIA_REFRESH_TOKEN", "Ciencia y Porqués"), "ba": (
 var, nombre = TOKENS[os.environ["CANAL"]]
 ficha = json.load(open(os.environ["FICHA"]))
 desc, url = h.descripcion(ficha, ficha["resultado"]["creditos"])
+if os.environ["CANAL"] == "ba":  # igual que en la subida: línea del canal de Telegram de Belleza Ancestral
+    desc = h.yt_extra.con_telegram_ba(desc)
 print("Descripción nueva:", len(desc), "caracteres. Página de créditos:", url)
 cr = Credentials(None, refresh_token=os.environ[var], token_uri="https://oauth2.googleapis.com/token",
                  client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"])
