@@ -3,6 +3,7 @@
 # 1) Fichas pendientes de la fábrica (ideas-short.yml) que ya tocan → las lanza (máx. 2).
 # 2) Robot CasaClic (casaclic-youtube.yml, ahora solo borrador a TikTok) → si hoy no ha salido, lo lanza una vez.
 # 3) Espera a lo lanzado (máx. 25 min) y apunta enlaces y el texto para TikTok.
+# 4) Publica los Reels de Estudio Arte y Bisutería en Facebook e Instagram (tiktok/eab_reels.py).
 import os, re, io, json, glob, time, zipfile, datetime as dt, urllib.request
 from zoneinfo import ZoneInfo
 
@@ -114,6 +115,13 @@ if any('borrador enviado' in l for l in lineas) or hoy_reg:
     lineas.append('TikTok: cambia a la cuenta casaclic_oficial («JoseM») para ver el borrador. Textos: https://jmausina.github.io/casaclic/textos.html')
 if texto_tt:
     lineas.append(f'Texto para pegar: {texto_tt}')
+
+# 4) Reels de Estudio Arte y Bisutería en Facebook e Instagram (antes, tarea nocturna de Claude)
+try:
+    import sys as _s; _s.path.insert(0, 'tiktok'); import eab_reels
+    lineas += eab_reels.publicar()
+except Exception as e:
+    lineas.append(f'FALLO Reels EAB: {str(e)[:200]}')
 
 hubo_algo = bool(lanzadas) or any('FALLO' in l or 'NO se pudo' in l for l in lineas)
 resumen = f'{AHORA:%d/%m/%Y %H:%M} · Vigilante\n' + '\n'.join(lineas) + f"\nACCION: {'si' if hubo_algo else 'no'}\n"

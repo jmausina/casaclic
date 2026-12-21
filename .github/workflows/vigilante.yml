@@ -25,6 +25,7 @@ jobs:
       - name: Vigilar
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMPOSIO_CONSUMER_KEY: ${{ secrets.COMPOSIO_CONSUMER_KEY }}
         run: python3 vigilante/vigilante.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Guardar el resumen
         if: always()
