@@ -1,0 +1,36 @@
+name: Vigilante de vídeos
+
+# Lo lanza cada día la tarea programada de Claude (GitHub retrasa mucho sus horarios propios).
+# Comprueba la fábrica de vídeos y el robot de CasaClic, lanza lo que falte y deja el resumen en vigilante/AAAA-MM-DD.txt.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: vigilante
+  cancel-in-progress: false
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Vigilar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 vigilante/vigilante.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar el resumen
+        if: always()
+        run: |
+          git config user.name "vigilante-bot"; git config user.email "vigilante-bot@users.noreply.github.com"
+          git add -A vigilante; git diff --cached --quiet && exit 0
+          git commit -m "Vigilante: resumen $(TZ=Europe/Madrid date +%F) [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
