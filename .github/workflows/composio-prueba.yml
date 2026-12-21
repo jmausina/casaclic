@@ -18,3 +18,8 @@ jobs:
         env:
           COMPOSIO_CONSUMER_KEY: ${{ secrets.COMPOSIO_CONSUMER_KEY }}
         run: python3 composio/prueba.py
+      - name: Reels EAB en modo prueba (no publica nada)
+        env:
+          COMPOSIO_CONSUMER_KEY: ${{ secrets.COMPOSIO_CONSUMER_KEY }}
+          EAB_REELS_PRUEBA: '1'
+        run: python3 tiktok/eab_reels.py
