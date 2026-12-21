@@ -1,0 +1,36 @@
+name: Telegram - encuesta del canal (a mano)
+
+# Normalmente la publica el vigilante cada día. Esto sirve para comprobar el bot o publicar a mano.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'comprobar (solo mira) o publicar'
+        required: true
+        default: 'comprobar'
+
+permissions:
+  contents: write
+
+jobs:
+  encuesta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Encuesta
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.modo }}" = "publicar" ]; then python3 telegram/encuestas_canal.py; else python3 telegram/encuestas_canal.py comprobar; fi | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar el estado
+        if: github.event.inputs.modo == 'publicar'
+        run: |
+          git config user.name "telegram-bot"; git config user.email "telegram-bot@users.noreply.github.com"
+          git add telegram/encuestas_canal_estado.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Telegram: encuesta del canal $(TZ=Europe/Madrid date +%F) [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1

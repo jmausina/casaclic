@@ -3,6 +3,7 @@
 # 1) Fichas pendientes de la fábrica (ideas-short.yml) que ya tocan → las lanza (máx. 2).
 # 2) Robot CasaClic (casaclic-youtube.yml, ahora solo borrador a TikTok) → si hoy no ha salido, lo lanza una vez.
 # 3) Espera a lo lanzado (máx. 25 min) y apunta enlaces y el texto para TikTok.
+# 5) Publica la encuesta diaria del canal de Telegram (telegram/encuestas_canal.py).
 # 4) Publica los Reels de Estudio Arte y Bisutería en Facebook e Instagram (tiktok/eab_reels.py).
 import os, re, io, json, glob, time, zipfile, datetime as dt, urllib.request
 from zoneinfo import ZoneInfo
@@ -118,10 +119,17 @@ if texto_tt:
 
 # 4) Reels de Estudio Arte y Bisutería en Facebook e Instagram (antes, tarea nocturna de Claude)
 try:
-    import sys as _s; _s.path.insert(0, 'tiktok'); import eab_reels
+    import sys as _s; _s.path.insert(0, 'tiktok'); _s.path.insert(0, 'telegram'); import eab_reels
     lineas += eab_reels.publicar()
 except Exception as e:
     lineas.append(f'FALLO Reels EAB: {str(e)[:200]}')
+
+# 5) Encuesta diaria del canal de Telegram @InformaticaAuxiliarAGE (telegram/encuestas_canal.py)
+try:
+    import encuestas_canal
+    lineas += encuestas_canal.publicar()
+except Exception as e:
+    lineas.append(f'FALLO Telegram canal: {str(e)[:200]}')
 
 hubo_algo = bool(lanzadas) or any(x in l for l in lineas for x in ('FALLO', 'NO se pudo', 'publicado', 'AVISO'))
 resumen = f'{AHORA:%d/%m/%Y %H:%M} · Vigilante\n' + '\n'.join(lineas) + f"\nACCION: {'si' if hubo_algo else 'no'}\n"

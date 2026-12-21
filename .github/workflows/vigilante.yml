@@ -26,12 +26,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COMPOSIO_CONSUMER_KEY: ${{ secrets.COMPOSIO_CONSUMER_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python3 vigilante/vigilante.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Guardar el resumen
         if: always()
         run: |
           git config user.name "vigilante-bot"; git config user.email "vigilante-bot@users.noreply.github.com"
-          git add -A vigilante; git diff --cached --quiet && exit 0
+          git add -A vigilante telegram/encuestas_canal_estado.json 2>/dev/null || git add -A vigilante; git diff --cached --quiet && exit 0
           git commit -m "Vigilante: resumen $(TZ=Europe/Madrid date +%F) [skip ci]"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
           exit 1
