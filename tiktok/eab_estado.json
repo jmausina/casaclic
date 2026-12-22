@@ -1,5 +1,5 @@
 {
- "siguiente": 50,
+ "siguiente": 51,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -50,7 +50,8 @@
   "2026-12-19-t": "medir_cuentas",
   "2026-12-20-t": "pulsera_arcoiris",
   "2026-12-21-t": "separadores",
-  "2026-12-22-m": "un_metal"
+  "2026-12-22-m": "un_metal",
+  "2026-12-22-t": "tobillera"
  },
  "usados": [
   "alambre_grosor",
@@ -101,6 +102,7 @@
   "set_regalo",
   "tamanos_cuentas",
   "tipos_hilo",
+  "tobillera",
   "un_metal"
  ]
 }
