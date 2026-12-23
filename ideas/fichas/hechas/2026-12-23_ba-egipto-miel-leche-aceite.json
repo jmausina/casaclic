@@ -1,0 +1,1348 @@
+{
+ "id": "2026-12-23_ba-egipto-miel-leche-aceite",
+ "canal": "Belleza Ancestral",
+ "formato": "largo",
+ "estilo": "documental",
+ "voz_propia": true,
+ "afinacion": 432,
+ "cabecera": "belleza",
+ "subir_desde": "2099-01-01",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "duracion_seg": [
+  420,
+  900
+ ],
+ "titulo": "Belleza en el antiguo Egipto: lo que usaban de verdad (y el mito de Cleopatra)",
+ "miniatura_texto": "El mito de Cleopatra",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nViajamos al antiguo Egipto para descubrir qué usaban de verdad para cuidar la piel: la miel, los aceites de ricino y moringa, las recetas del papiro Ebers y el famoso kohl de sus ojos. Separamos lo que dice la ciencia de lo que es leyenda, como el baño de leche de Cleopatra. Y al final, una mascarilla sencilla de miel, yogur y aceite, paso a paso.\n\nEsto es tradición y cultura, no un tratamiento. Si tienes la piel sensible, alguna alergia o algún problema en la piel, consulta antes con tu médico o tu farmacéutico.\n\nFuentes:\n- World History Encyclopedia, «Cosmetics, Perfume & Hygiene in Ancient Egypt» (2017)\n- Journal of the Society of Cosmetic Chemists, «The Cosmetic Arts in Ancient Egypt», vol. 10, n.º 3\n- Tapsoba, Amatore, Walter y otros, Analytical Chemistry (2010), maquillaje egipcio del Louvre\n- Revista Thersites, el mito de Cleopatra y la leche de burra · Plinio el Viejo, Historia natural",
+ "tags": [
+  "belleza ancestral",
+  "antiguo Egipto",
+  "Cleopatra",
+  "mascarilla de miel",
+  "cosmética natural",
+  "kohl",
+  "papiro Ebers",
+  "recetas de belleza"
+ ],
+ "gancho": [
+  {
+   "texto": "Hace más de tres mil años, en las orillas del Nilo, una mujer egipcia pudo preparar una mezcla muy sencilla: miel, leche y un poco de aceite.",
+   "imagen": [
+    "File:FELUCCA NILE TRIP (2).jpg"
+   ],
+   "audio": "ba/voz/egipto/planos/p001.m4a"
+  },
+  {
+   "texto": "No tenía cremas caras ni frascos de colores. Tenía lo que le daba la tierra… y lo que había aprendido de su madre y de su abuela.",
+   "imagen": [
+    "Egyptian alabaster jar",
+    "Egyptian unguent jar",
+    "Egyptian cosmetic jar"
+   ],
+   "audio": "ba/voz/egipto/planos/p002.m4a"
+  },
+  {
+   "texto": "Hoy vamos a viajar a ese Egipto antiguo. Vas a descubrir qué usaban de verdad, qué dicen los estudios de hoy…",
+   "imagen": [
+    "Giza pyramids",
+    "Karnak temple",
+    "Luxor temple"
+   ],
+   "audio": "ba/voz/egipto/planos/p003.m4a"
+  },
+  {
+   "texto": "y qué parte es solo leyenda. Y al final del vídeo te enseñaré a preparar una receta inspirada en ellas, en tu propia cocina, con ingredientes que seguramente ya tienes en casa.",
+   "imagen": [
+    "honey jar",
+    "honey dipper",
+    "honey spoon"
+   ],
+   "audio": "ba/voz/egipto/planos/p004.m4a"
+  },
+  {
+   "texto": "Antes de empezar, un aviso con cariño: esto es tradición y cultura, no un tratamiento.",
+   "imagen": [
+    "File:Lotus flower (978659).jpg"
+   ],
+   "audio": "ba/voz/egipto/planos/p005.m4a"
+  },
+  {
+   "texto": "Si tienes la piel sensible, consulta siempre a un profesional. ¿Me acompañas? Bienvenida a Belleza Ancestral.",
+   "imagen": [
+    "hieroglyphs Karnak",
+    "hieroglyphs temple",
+    "hieroglyphs Luxor"
+   ],
+   "audio": "ba/voz/egipto/planos/p006.m4a"
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "Un pueblo que se cuidaba",
+   "frases": [
+    {
+     "texto": "Empecemos por algo que sorprende a casi todo el mundo. En el antiguo Egipto, cuidarse la piel no era un capricho de reinas.",
+     "imagen": [
+      "Egyptian cosmetic spoon",
+      "Egyptian cosmetic box",
+      "Egyptian toilet spoon"
+     ],
+     "audio": "ba/voz/egipto/planos/p007.m4a"
+    },
+    {
+     "texto": "Lo hacían hombres y mujeres, ricos y pobres. Y durante miles de años: desde mucho antes de las pirámides hasta la época de los romanos.",
+     "imagen": [
+      "File:Pyramid of Djoser 2010.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p008.m4a"
+    },
+    {
+     "texto": "Tiene sentido. Piensa en aquel clima: un sol que quema, un viento seco cargado de arena del desierto…",
+     "imagen": [
+      "Egypt desert dunes",
+      "White Desert Egypt",
+      "Sahara dunes"
+     ],
+     "audio": "ba/voz/egipto/planos/p009.m4a"
+    },
+    {
+     "texto": "La piel sufría cada día. Por eso, para ellos, los aceites y los ungüentos no eran un lujo.",
+     "imagen": [
+      "Egyptian ointment jar",
+      "Egyptian oil jar",
+      "Egyptian unguent vessel"
+     ],
+     "audio": "ba/voz/egipto/planos/p010.m4a"
+    },
+    {
+     "texto": "Eran tan necesarios como el pan. Y hay otro detalle precioso: en sus tumbas, junto a los muertos, se dejaban tarros de aceites, cajitas de maquillaje y espejos de bronce. Querían seguir cuidándose también en la otra vida.",
+     "imagen": [
+      "Egyptian bronze mirror",
+      "Egyptian mirror",
+      "Egyptian tomb objects"
+     ],
+     "audio": "ba/voz/egipto/planos/p011.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Las recetas escritas en un papiro",
+   "frases": [
+    {
+     "texto": "Lo mejor de todo es que no tenemos que imaginar sus recetas. Muchas quedaron escritas. El documento más famoso es el papiro Ebers.",
+     "imagen": [
+      "File:Universitätsbibliothek Leipzig - Papyrussammlung.JPG"
+     ],
+     "audio": "ba/voz/egipto/planos/p012.m4a"
+    },
+    {
+     "texto": "Tiene unos tres mil quinientos años y es uno de los libros de medicina más antiguos que se conservan.",
+     "imagen": [
+      "File:Larry the cat attacking a papyrus plant (IMG 20211111 210507).jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p013.m4a"
+    },
+    {
+     "texto": "Entre cientos de remedios, aparecen recetas de belleza. Por ejemplo, una para embellecer el cuerpo: polvo de alabastro, natrón, que es una sal natural, sal…",
+     "imagen": [
+      "File:Natron deposits, Trou au Natron, Chad.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p014.m4a"
+    },
+    {
+     "texto": "y miel. Todo mezclado con la miel y frotado sobre la piel. Hoy lo llamaríamos un exfoliante.",
+     "imagen": [
+      "File:Halite-rock-salt-inowroclaw-poland.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p015.m4a"
+    },
+    {
+     "texto": "La sal y el polvo de piedra arrastran la piel muerta, y la miel lo une todo.",
+     "imagen": [
+      "File:Honey comb with capped honey.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p016.m4a"
+    },
+    {
+     "texto": "Y hay otra receta que dice ser «contra las arrugas de la cara»: resina de incienso, cera de abeja y aceite fresco.",
+     "imagen": [
+      "frankincense resin",
+      "Boswellia sacra",
+      "frankincense"
+     ],
+     "audio": "ba/voz/egipto/planos/p017.m4a"
+    },
+    {
+     "texto": "Y termina con una frase que parece sacada de un anuncio de hoy: «Hazlo y verás».",
+     "imagen": [
+      "beeswax block",
+      "beeswax",
+      "bees wax"
+     ],
+     "audio": "ba/voz/egipto/planos/p018.m4a"
+    },
+    {
+     "texto": "Tres mil quinientos años después, seguimos buscando lo mismo.",
+     "imagen": [
+      "Egyptian cosmetic palette",
+      "cosmetic palette",
+      "Egyptian palette"
+     ],
+     "audio": "ba/voz/egipto/planos/p019.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Los aceites: del ricino a la moringa",
+   "frases": [
+    {
+     "texto": "Si la miel era importante, los aceites lo eran todavía más. Y aquí viene otra sorpresa: en el antiguo Egipto casi no había aceite de oliva.",
+     "imagen": [
+      "File:Koroneiki-Olive-Tree-Sitia-Lasithi-Crete-Greece.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p020.m4a"
+    },
+    {
+     "texto": "Usaban otros que hoy nos suenan menos. El más humilde era el de ricino.",
+     "imagen": [
+      "File:Castor beans.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p021.m4a"
+    },
+    {
+     "texto": "La planta crecía por todas partes, así que era el aceite de la gente sencilla.",
+     "imagen": [
+      "File:Castor bean plant 01.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p022.m4a"
+    },
+    {
+     "texto": "Hoy se sigue usando, sobre todo para el pelo y las pestañas. También tenían aceite de sésamo, de linaza…",
+     "imagen": [
+      "sesame seeds",
+      "flax seeds",
+      "linseed"
+     ],
+     "audio": "ba/voz/egipto/planos/p023.m4a"
+    },
+    {
+     "texto": "y uno muy especial: el aceite de moringa, de un árbol que crecía en Egipto.",
+     "imagen": [
+      "File:Moringa oleifera flower.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p024.m4a"
+    },
+    {
+     "texto": "Es un aceite suave, que apenas huele y que se conserva bien. Por eso era perfecto para mezclarlo con flores y resinas y hacer perfumes.",
+     "imagen": [
+      "File:Moringa oleifera (seeds) 07.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p025.m4a"
+    },
+    {
+     "texto": "Y es que en Egipto oler bien era casi sagrado. Se perfumaban con mirra, con incienso, con lirios…",
+     "imagen": [
+      "File:Commiphora myrrha.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p026.m4a"
+    },
+    {
+     "texto": "Un buen perfume era también una forma de acercarse a los dioses.",
+     "imagen": [
+      "Egyptian glass vessel",
+      "core-formed glass",
+      "Egyptian glass bottle"
+     ],
+     "audio": "ba/voz/egipto/planos/p027.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "El kohl: el secreto de sus ojos",
+   "frases": [
+    {
+     "texto": "Ahora, piensa en la imagen más famosa de Egipto: esos ojos pintados de negro, alargados, como los de Nefertiti.",
+     "imagen": [
+      "File:Double wooden kohl tube, Egypt (?), 100B CE-400 CE Wellcome L0065475.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p028.m4a"
+    },
+    {
+     "texto": "Ese maquillaje se llama kohl. Y tiene una historia increíble.",
+     "imagen": [
+      "kohl pot",
+      "kohl jar",
+      "kohl tube"
+     ],
+     "audio": "ba/voz/egipto/planos/p029.m4a"
+    },
+    {
+     "texto": "En el año dos mil diez, un equipo de científicos franceses, junto al Museo del Louvre, analizó restos de maquillaje de cincuenta y dos tarritos egipcios.",
+     "imagen": [
+      "Louvre pyramid",
+      "Louvre museum",
+      "Louvre courtyard"
+     ],
+     "audio": "ba/voz/egipto/planos/p030.m4a"
+    },
+    {
+     "texto": "Encontraron cuatro compuestos de plomo. Dos de ellos no existen en la naturaleza: los egipcios los fabricaban a propósito, con un trabajo que podía durar semanas.",
+     "imagen": [
+      "File:1945 homemade galena crystal radio.JPG"
+     ],
+     "audio": "ba/voz/egipto/planos/p031.m4a"
+    },
+    {
+     "texto": "¿Para qué? Los investigadores probaron esos compuestos en células de piel humana en el laboratorio…",
+     "imagen": [
+      "laboratory microscope",
+      "microscope",
+      "petri dish"
+     ],
+     "audio": "ba/voz/egipto/planos/p032.m4a"
+    },
+    {
+     "texto": "y vieron que activaban una de las defensas del cuerpo contra las bacterias. En las orillas del Nilo, con las crecidas del río, las infecciones de ojos eran muy frecuentes.",
+     "imagen": [
+      "Nile flood",
+      "Nile delta",
+      "Nile Luxor"
+     ],
+     "audio": "ba/voz/egipto/planos/p033.m4a"
+    },
+    {
+     "texto": "Así que aquel maquillaje pudo servir para protegerse, además de para estar guapas.",
+     "imagen": [
+      "File:Fragment of a Wedjat Eye Ring MET 11.215.95.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p034.m4a"
+    },
+    {
+     "texto": "Pero, ojo, y esto es muy importante: el plomo es tóxico.",
+     "imagen": [
+      "lead ore",
+      "lead ingot",
+      "lead metal"
+     ],
+     "audio": "ba/voz/egipto/planos/p035.m4a"
+    },
+    {
+     "texto": "Lo que sirvió hace miles de años no se debe copiar hoy. Nunca uses kohl casero ni de origen dudoso.",
+     "imagen": [
+      "File:Eye liner pencil.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p036.m4a"
+    },
+    {
+     "texto": "Si te gusta ese estilo de mirada, usa un lápiz de ojos de farmacia o de una marca con garantías.",
+     "imagen": [
+      "File:Coffee shop and pharmacy - geograph.org.uk - 7749115.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p037.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "El baño de leche de Cleopatra: ¿verdad o leyenda?",
+   "frases": [
+    {
+     "texto": "Y ahora, la historia que todas hemos oído alguna vez: Cleopatra se bañaba cada día en leche de burra para tener la piel perfecta.",
+     "imagen": [
+      "donkey milk",
+      "donkeys",
+      "donkey foal"
+     ],
+     "audio": "ba/voz/egipto/planos/p038.m4a"
+    },
+    {
+     "texto": "Pues bien… no hay ni un solo texto antiguo que lo diga. Los historiadores lo han buscado y no aparece.",
+     "imagen": [
+      "File:Pliny the Elder, Natural History, Florence, Plut. 82.4.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p039.m4a"
+    },
+    {
+     "texto": "Quien sí aparece es otra mujer: Popea, la esposa del emperador romano Nerón.",
+     "imagen": [
+      "File:Oplontis (also known as Villa Poppaea and Oplontis Villa A), Italy - 48725872307.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p040.m4a"
+    },
+    {
+     "texto": "El escritor romano Plinio cuenta que se bañaba en leche de burra, y que la seguían rebaños enteros de burras en sus viajes.",
+     "imagen": [
+      "herd donkeys",
+      "donkeys field",
+      "donkeys"
+     ],
+     "audio": "ba/voz/egipto/planos/p041.m4a"
+    },
+    {
+     "texto": "Popea vivió unos ochenta años después de Cleopatra. Con el tiempo, y sobre todo gracias al cine del siglo veinte, las dos historias se mezclaron…",
+     "imagen": [
+      "File:Panorama of an IMAX 15 70 mm Film Projector 2.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p042.m4a"
+    },
+    {
+     "texto": "y la leyenda se quedó con Cleopatra. Así que ya lo sabes: el baño de leche existió, pero en Roma.",
+     "imagen": [
+      "Roman Baths Bath",
+      "Roman bath",
+      "thermae"
+     ],
+     "audio": "ba/voz/egipto/planos/p043.m4a"
+    },
+    {
+     "texto": "Y la reina de Egipto se lo llevó de regalo.",
+     "imagen": [
+      "Dendera temple",
+      "Philae temple",
+      "Temple of Dendera"
+     ],
+     "audio": "ba/voz/egipto/planos/p044.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Qué dice la ciencia hoy",
+   "frases": [
+    {
+     "texto": "Bien. Ahora separemos lo que es tradición de lo que confirma la ciencia.",
+     "imagen": [
+      "File:A bowl of frozen yogurt.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p045.m4a"
+    },
+    {
+     "texto": "La miel: hoy se usa en cosmética porque es humectante. Eso quiere decir que atrae el agua y ayuda a que la piel no se reseque.",
+     "imagen": [
+      "File:Antique Glass Honey Jar With Rusted Metal Cap (31009798197).jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p046.m4a"
+    },
+    {
+     "texto": "Los egipcios no conocían esa palabra, pero vieron el efecto. La leche: tiene ácido láctico.",
+     "imagen": [
+      "glass of milk",
+      "milk glass",
+      "milk jug"
+     ],
+     "audio": "ba/voz/egipto/planos/p047.m4a"
+    },
+    {
+     "texto": "Es un ácido suave que ayuda a soltar las células muertas de la superficie de la piel.",
+     "imagen": [
+      "File:Abbotts Glass Milk Bottles 1920s-1960s.jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p048.m4a"
+    },
+    {
+     "texto": "Es el mismo tipo de ácido que llevan muchas cremas exfoliantes de hoy. Los aceites vegetales: suavizan la piel y la protegen del aire seco.",
+     "imagen": [
+      "almond oil",
+      "almonds",
+      "olive oil"
+     ],
+     "audio": "ba/voz/egipto/planos/p049.m4a"
+    },
+    {
+     "texto": "Y ahora, lo que no está demostrado: que estas mezclas quiten arrugas, curen problemas de piel o te rejuvenezcan.",
+     "imagen": [
+      "File:Eight jars of body cream from company Rituals on sale shelf in German shop (2023).jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p050.m4a"
+    },
+    {
+     "texto": "Eso no. Mi veredicto: los egipcios acertaron en lo básico.",
+     "imagen": [
+      "Abu Simbel",
+      "Philae",
+      "Kom Ombo"
+     ],
+     "audio": "ba/voz/egipto/planos/p051.m4a"
+    },
+    {
+     "texto": "Hidratar, limpiar con suavidad y proteger la piel del sol y del viento.",
+     "imagen": [
+      "palm trees Nile",
+      "Nile sunset",
+      "date palms Egypt"
+     ],
+     "audio": "ba/voz/egipto/planos/p052.m4a"
+    },
+    {
+     "texto": "Lo demás era ilusión… y un poco de magia.",
+     "imagen": [
+      "Egyptian scarab amulet",
+      "scarab amulet",
+      "scarab"
+     ],
+     "audio": "ba/voz/egipto/planos/p053.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "La receta paso a paso",
+   "frases": [
+    {
+     "texto": "Y ahora, lo prometido. Una mascarilla inspirada en el Egipto antiguo.",
+     "imagen": [
+      "ceramic bowl",
+      "wooden bowl",
+      "small bowl"
+     ],
+     "audio": "ba/voz/egipto/planos/p054.m4a"
+    },
+    {
+     "texto": "Necesitas tres cosas: Una cucharada de miel. Una cucharada de yogur natural, sin azúcar. Es nuestra leche, pero más fácil de aplicar.",
+     "imagen": [
+      "tablespoon honey",
+      "honey spoon",
+      "spoon honey"
+     ],
+     "audio": "ba/voz/egipto/planos/p055.m4a"
+    },
+    {
+     "texto": "Y media cucharadita de aceite. Puede ser de almendras o de oliva, el que tengas.",
+     "imagen": [
+      "File:Bowl of Cashews and Almonds (48140118636).jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p056.m4a"
+    },
+    {
+     "texto": "Primero, mézclalo todo en un cuenco pequeño, hasta que quede una crema suave.",
+     "imagen": [
+      "mixing bowl",
+      "whisk bowl",
+      "bowl whisk"
+     ],
+     "audio": "ba/voz/egipto/planos/p057.m4a"
+    },
+    {
+     "texto": "Segundo, y esto es muy importante: haz una prueba. Ponte un poco en la parte de dentro del brazo y espera un día.",
+     "imagen": [
+      "hourglass",
+      "sand timer",
+      "alarm clock"
+     ],
+     "audio": "ba/voz/egipto/planos/p058.m4a"
+    },
+    {
+     "texto": "Si te pica o se pone roja la piel, no la uses. Tercero, con la cara limpia, extiende una capa fina.",
+     "imagen": [
+      "File:Makeup weapons Brushes .jpg"
+     ],
+     "audio": "ba/voz/egipto/planos/p059.m4a"
+    },
+    {
+     "texto": "Evita los ojos y los labios. Cuarto, relájate diez o quince minutos.",
+     "imagen": [
+      "wall clock",
+      "clock face",
+      "pocket watch"
+     ],
+     "audio": "ba/voz/egipto/planos/p060.m4a"
+    },
+    {
+     "texto": "Y quinto, aclárate con agua templada y sécate con suavidad, dando toquecitos.",
+     "imagen": [
+      "bath towel",
+      "towels",
+      "water tap"
+     ],
+     "audio": "ba/voz/egipto/planos/p061.m4a"
+    },
+    {
+     "texto": "Úsala una vez a la semana como mucho. Y si tienes la piel muy sensible, alguna alergia o algún problema en la piel, consulta antes con tu médico o con tu farmacéutico.",
+     "imagen": [
+      "calendar",
+      "wall calendar",
+      "desk calendar"
+     ],
+     "audio": "ba/voz/egipto/planos/p062.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Para terminar",
+   "frases": [
+    {
+     "texto": "Ya ves que, en el fondo, aquellas mujeres del Nilo no eran tan distintas de nosotras.",
+     "imagen": [
+      "felucca Nile",
+      "Nile Aswan sunset",
+      "Nile boats"
+     ],
+     "audio": "ba/voz/egipto/planos/p063.m4a"
+    },
+    {
+     "texto": "Querían cuidarse, sentirse bien… y usaban lo que tenían más cerca. Ahora me gustaría saber de ti.",
+     "imagen": [
+      "mortar and pestle",
+      "herbs mortar",
+      "dried herbs"
+     ],
+     "audio": "ba/voz/egipto/planos/p064.m4a"
+    },
+    {
+     "texto": "¿Te habían contado la historia del baño de leche de Cleopatra? ¿Y tú, usas algún remedio que aprendiste de tu madre o de tu abuela?",
+     "imagen": [
+      "old cookbook",
+      "recipe book",
+      "handwritten recipe"
+     ],
+     "audio": "ba/voz/egipto/planos/p065.m4a"
+    },
+    {
+     "texto": "Cuéntamelo en los comentarios. Me encanta leer esas historias. Si te ha gustado este viaje, suscríbete.",
+     "imagen": [
+      "quill pen",
+      "letters envelope",
+      "handwritten letter"
+     ],
+     "audio": "ba/voz/egipto/planos/p066.m4a"
+    },
+    {
+     "texto": "En el próximo vídeo viajaremos a otro rincón del mundo y a otra receta con su historia.",
+     "imagen": [
+      "antique globe",
+      "old world map",
+      "globe"
+     ],
+     "audio": "ba/voz/egipto/planos/p067.m4a"
+    },
+    {
+     "texto": "Gracias por quedarte hasta el final. Nos vemos muy pronto en Belleza Ancestral.",
+     "imagen": [
+      "pyramids sunset",
+      "Giza sunset",
+      "Nile sunset Luxor"
+     ],
+     "audio": "ba/voz/egipto/planos/p068.m4a"
+    }
+   ]
+  }
+ ],
+ "cierre": "",
+ "escenas": [
+  {
+   "texto": "Hace más de tres mil años, en las orillas del Nilo, una mujer egipcia pudo preparar una mezcla muy sencilla: miel, leche y un poco de aceite.",
+   "imagen": [
+    "Nile river sunset",
+    "Nile felucca",
+    "Nile Aswan"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p001.m4a"
+  },
+  {
+   "texto": "No tenía cremas caras ni frascos de colores. Tenía lo que le daba la tierra… y lo que había aprendido de su madre y de su abuela.",
+   "imagen": [
+    "Egyptian alabaster jar",
+    "Egyptian unguent jar",
+    "Egyptian cosmetic jar"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p002.m4a"
+  },
+  {
+   "texto": "Hoy vamos a viajar a ese Egipto antiguo. Vas a descubrir qué usaban de verdad, qué dicen los estudios de hoy…",
+   "imagen": [
+    "Giza pyramids",
+    "Karnak temple",
+    "Luxor temple"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p003.m4a"
+  },
+  {
+   "texto": "y qué parte es solo leyenda. Y al final del vídeo te enseñaré a preparar una receta inspirada en ellas, en tu propia cocina, con ingredientes que seguramente ya tienes en casa.",
+   "imagen": [
+    "honey jar",
+    "honey dipper",
+    "honey spoon"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p004.m4a"
+  },
+  {
+   "texto": "Antes de empezar, un aviso con cariño: esto es tradición y cultura, no un tratamiento.",
+   "imagen": [
+    "Nymphaea caerulea",
+    "blue lotus flower",
+    "lotus flower"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p005.m4a"
+  },
+  {
+   "texto": "Si tienes la piel sensible, consulta siempre a un profesional. ¿Me acompañas? Bienvenida a Belleza Ancestral.",
+   "imagen": [
+    "hieroglyphs Karnak",
+    "hieroglyphs temple",
+    "hieroglyphs Luxor"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p006.m4a"
+  },
+  {
+   "texto": "Empecemos por algo que sorprende a casi todo el mundo. En el antiguo Egipto, cuidarse la piel no era un capricho de reinas.",
+   "imagen": [
+    "Egyptian cosmetic spoon",
+    "Egyptian cosmetic box",
+    "Egyptian toilet spoon"
+   ],
+   "rotulo": "Un pueblo que se cuidaba",
+   "audio": "ba/voz/egipto/planos/p007.m4a"
+  },
+  {
+   "texto": "Lo hacían hombres y mujeres, ricos y pobres. Y durante miles de años: desde mucho antes de las pirámides hasta la época de los romanos.",
+   "imagen": [
+    "Djoser pyramid",
+    "step pyramid Saqqara",
+    "pyramid Saqqara"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p008.m4a"
+  },
+  {
+   "texto": "Tiene sentido. Piensa en aquel clima: un sol que quema, un viento seco cargado de arena del desierto…",
+   "imagen": [
+    "Egypt desert dunes",
+    "White Desert Egypt",
+    "Sahara dunes"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p009.m4a"
+  },
+  {
+   "texto": "La piel sufría cada día. Por eso, para ellos, los aceites y los ungüentos no eran un lujo.",
+   "imagen": [
+    "Egyptian ointment jar",
+    "Egyptian oil jar",
+    "Egyptian unguent vessel"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p010.m4a"
+  },
+  {
+   "texto": "Eran tan necesarios como el pan. Y hay otro detalle precioso: en sus tumbas, junto a los muertos, se dejaban tarros de aceites, cajitas de maquillaje y espejos de bronce. Querían seguir cuidándose también en la otra vida.",
+   "imagen": [
+    "Egyptian bronze mirror",
+    "Egyptian mirror",
+    "Egyptian tomb objects"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p011.m4a"
+  },
+  {
+   "texto": "Lo mejor de todo es que no tenemos que imaginar sus recetas. Muchas quedaron escritas. El documento más famoso es el papiro Ebers.",
+   "imagen": [
+    "Papyrus Ebers",
+    "Ebers papyrus",
+    "papyrus Leipzig"
+   ],
+   "rotulo": "Las recetas escritas en un papiro",
+   "audio": "ba/voz/egipto/planos/p012.m4a"
+  },
+  {
+   "texto": "Tiene unos tres mil quinientos años y es uno de los libros de medicina más antiguos que se conservan.",
+   "imagen": [
+    "Cyperus papyrus",
+    "papyrus plant",
+    "papyrus scroll"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p013.m4a"
+  },
+  {
+   "texto": "Entre cientos de remedios, aparecen recetas de belleza. Por ejemplo, una para embellecer el cuerpo: polvo de alabastro, natrón, que es una sal natural, sal…",
+   "imagen": [
+    "Egyptian alabaster vessel",
+    "alabaster vase",
+    "natron"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p014.m4a"
+  },
+  {
+   "texto": "y miel. Todo mezclado con la miel y frotado sobre la piel. Hoy lo llamaríamos un exfoliante.",
+   "imagen": [
+    "salt crystals",
+    "rock salt",
+    "sea salt"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p015.m4a"
+  },
+  {
+   "texto": "La sal y el polvo de piedra arrastran la piel muerta, y la miel lo une todo.",
+   "imagen": [
+    "honeycomb",
+    "honey comb",
+    "beeswax"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p016.m4a"
+  },
+  {
+   "texto": "Y hay otra receta que dice ser «contra las arrugas de la cara»: resina de incienso, cera de abeja y aceite fresco.",
+   "imagen": [
+    "frankincense resin",
+    "Boswellia sacra",
+    "frankincense"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p017.m4a"
+  },
+  {
+   "texto": "Y termina con una frase que parece sacada de un anuncio de hoy: «Hazlo y verás».",
+   "imagen": [
+    "beeswax block",
+    "beeswax",
+    "bees wax"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p018.m4a"
+  },
+  {
+   "texto": "Tres mil quinientos años después, seguimos buscando lo mismo.",
+   "imagen": [
+    "Egyptian cosmetic palette",
+    "cosmetic palette",
+    "Egyptian palette"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p019.m4a"
+  },
+  {
+   "texto": "Si la miel era importante, los aceites lo eran todavía más. Y aquí viene otra sorpresa: en el antiguo Egipto casi no había aceite de oliva.",
+   "imagen": [
+    "olive tree",
+    "olive branch",
+    "olives"
+   ],
+   "rotulo": "Los aceites: del ricino a la moringa",
+   "audio": "ba/voz/egipto/planos/p020.m4a"
+  },
+  {
+   "texto": "Usaban otros que hoy nos suenan menos. El más humilde era el de ricino.",
+   "imagen": [
+    "Ricinus communis",
+    "castor oil plant",
+    "castor beans"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p021.m4a"
+  },
+  {
+   "texto": "La planta crecía por todas partes, así que era el aceite de la gente sencilla.",
+   "imagen": [
+    "Ricinus communis seeds",
+    "castor bean plant",
+    "Ricinus plant"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p022.m4a"
+  },
+  {
+   "texto": "Hoy se sigue usando, sobre todo para el pelo y las pestañas. También tenían aceite de sésamo, de linaza…",
+   "imagen": [
+    "sesame seeds",
+    "flax seeds",
+    "linseed"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p023.m4a"
+  },
+  {
+   "texto": "y uno muy especial: el aceite de moringa, de un árbol que crecía en Egipto.",
+   "imagen": [
+    "Moringa oleifera",
+    "Moringa tree",
+    "moringa leaves"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p024.m4a"
+  },
+  {
+   "texto": "Es un aceite suave, que apenas huele y que se conserva bien. Por eso era perfecto para mezclarlo con flores y resinas y hacer perfumes.",
+   "imagen": [
+    "moringa seeds",
+    "moringa pods",
+    "ben oil"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p025.m4a"
+  },
+  {
+   "texto": "Y es que en Egipto oler bien era casi sagrado. Se perfumaban con mirra, con incienso, con lirios…",
+   "imagen": [
+    "myrrh resin",
+    "Commiphora myrrha",
+    "myrrh"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p026.m4a"
+  },
+  {
+   "texto": "Un buen perfume era también una forma de acercarse a los dioses.",
+   "imagen": [
+    "Egyptian glass vessel",
+    "core-formed glass",
+    "Egyptian glass bottle"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p027.m4a"
+  },
+  {
+   "texto": "Ahora, piensa en la imagen más famosa de Egipto: esos ojos pintados de negro, alargados, como los de Nefertiti.",
+   "imagen": [
+    "kohl tube Egypt",
+    "Egyptian kohl",
+    "kohl container"
+   ],
+   "rotulo": "El kohl: el secreto de sus ojos",
+   "audio": "ba/voz/egipto/planos/p028.m4a"
+  },
+  {
+   "texto": "Ese maquillaje se llama kohl. Y tiene una historia increíble.",
+   "imagen": [
+    "kohl pot",
+    "kohl jar",
+    "kohl tube"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p029.m4a"
+  },
+  {
+   "texto": "En el año dos mil diez, un equipo de científicos franceses, junto al Museo del Louvre, analizó restos de maquillaje de cincuenta y dos tarritos egipcios.",
+   "imagen": [
+    "Louvre pyramid",
+    "Louvre museum",
+    "Louvre courtyard"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p030.m4a"
+  },
+  {
+   "texto": "Encontraron cuatro compuestos de plomo. Dos de ellos no existen en la naturaleza: los egipcios los fabricaban a propósito, con un trabajo que podía durar semanas.",
+   "imagen": [
+    "galena crystal",
+    "galena",
+    "cerussite"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p031.m4a"
+  },
+  {
+   "texto": "¿Para qué? Los investigadores probaron esos compuestos en células de piel humana en el laboratorio…",
+   "imagen": [
+    "laboratory microscope",
+    "microscope",
+    "petri dish"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p032.m4a"
+  },
+  {
+   "texto": "y vieron que activaban una de las defensas del cuerpo contra las bacterias. En las orillas del Nilo, con las crecidas del río, las infecciones de ojos eran muy frecuentes.",
+   "imagen": [
+    "Nile flood",
+    "Nile delta",
+    "Nile Luxor"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p033.m4a"
+  },
+  {
+   "texto": "Así que aquel maquillaje pudo servir para protegerse, además de para estar guapas.",
+   "imagen": [
+    "eye of Horus amulet",
+    "Wedjat amulet",
+    "Wedjat eye"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p034.m4a"
+  },
+  {
+   "texto": "Pero, ojo, y esto es muy importante: el plomo es tóxico.",
+   "imagen": [
+    "lead ore",
+    "lead ingot",
+    "lead metal"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p035.m4a"
+  },
+  {
+   "texto": "Lo que sirvió hace miles de años no se debe copiar hoy. Nunca uses kohl casero ni de origen dudoso.",
+   "imagen": [
+    "eyeliner pencil",
+    "eye pencil",
+    "makeup pencils"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p036.m4a"
+  },
+  {
+   "texto": "Si te gusta ese estilo de mirada, usa un lápiz de ojos de farmacia o de una marca con garantías.",
+   "imagen": [
+    "pharmacy sign",
+    "pharmacy cross",
+    "pharmacy shop"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p037.m4a"
+  },
+  {
+   "texto": "Y ahora, la historia que todas hemos oído alguna vez: Cleopatra se bañaba cada día en leche de burra para tener la piel perfecta.",
+   "imagen": [
+    "donkey milk",
+    "donkeys",
+    "donkey foal"
+   ],
+   "rotulo": "El baño de leche de Cleopatra: ¿verdad o leyenda?",
+   "audio": "ba/voz/egipto/planos/p038.m4a"
+  },
+  {
+   "texto": "Pues bien… no hay ni un solo texto antiguo que lo diga. Los historiadores lo han buscado y no aparece.",
+   "imagen": [
+    "Naturalis Historia",
+    "Pliny Natural History",
+    "Historia naturalis"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p039.m4a"
+  },
+  {
+   "texto": "Quien sí aparece es otra mujer: Popea, la esposa del emperador romano Nerón.",
+   "imagen": [
+    "Villa Poppaea Oplontis",
+    "Oplontis villa",
+    "Oplontis"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p040.m4a"
+  },
+  {
+   "texto": "El escritor romano Plinio cuenta que se bañaba en leche de burra, y que la seguían rebaños enteros de burras en sus viajes.",
+   "imagen": [
+    "herd donkeys",
+    "donkeys field",
+    "donkeys"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p041.m4a"
+  },
+  {
+   "texto": "Popea vivió unos ochenta años después de Cleopatra. Con el tiempo, y sobre todo gracias al cine del siglo veinte, las dos historias se mezclaron…",
+   "imagen": [
+    "film projector",
+    "cinema projector",
+    "film reel"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p042.m4a"
+  },
+  {
+   "texto": "y la leyenda se quedó con Cleopatra. Así que ya lo sabes: el baño de leche existió, pero en Roma.",
+   "imagen": [
+    "Roman Baths Bath",
+    "Roman bath",
+    "thermae"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p043.m4a"
+  },
+  {
+   "texto": "Y la reina de Egipto se lo llevó de regalo.",
+   "imagen": [
+    "Dendera temple",
+    "Philae temple",
+    "Temple of Dendera"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p044.m4a"
+  },
+  {
+   "texto": "Bien. Ahora separemos lo que es tradición de lo que confirma la ciencia.",
+   "imagen": [
+    "honey yogurt",
+    "honey bowl",
+    "yogurt bowl"
+   ],
+   "rotulo": "Qué dice la ciencia hoy",
+   "audio": "ba/voz/egipto/planos/p045.m4a"
+  },
+  {
+   "texto": "La miel: hoy se usa en cosmética porque es humectante. Eso quiere decir que atrae el agua y ayuda a que la piel no se reseque.",
+   "imagen": [
+    "honey pouring",
+    "honey drop",
+    "honey glass jar"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p046.m4a"
+  },
+  {
+   "texto": "Los egipcios no conocían esa palabra, pero vieron el efecto. La leche: tiene ácido láctico.",
+   "imagen": [
+    "glass of milk",
+    "milk glass",
+    "milk jug"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p047.m4a"
+  },
+  {
+   "texto": "Es un ácido suave que ayuda a soltar las células muertas de la superficie de la piel.",
+   "imagen": [
+    "milk bottle",
+    "milk bottles",
+    "dairy milk"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p048.m4a"
+  },
+  {
+   "texto": "Es el mismo tipo de ácido que llevan muchas cremas exfoliantes de hoy. Los aceites vegetales: suavizan la piel y la protegen del aire seco.",
+   "imagen": [
+    "almond oil",
+    "almonds",
+    "olive oil"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p049.m4a"
+  },
+  {
+   "texto": "Y ahora, lo que no está demostrado: que estas mezclas quiten arrugas, curen problemas de piel o te rejuvenezcan.",
+   "imagen": [
+    "cosmetic cream",
+    "skin cream",
+    "cream jar"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p050.m4a"
+  },
+  {
+   "texto": "Eso no. Mi veredicto: los egipcios acertaron en lo básico.",
+   "imagen": [
+    "Abu Simbel",
+    "Philae",
+    "Kom Ombo"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p051.m4a"
+  },
+  {
+   "texto": "Hidratar, limpiar con suavidad y proteger la piel del sol y del viento.",
+   "imagen": [
+    "palm trees Nile",
+    "Nile sunset",
+    "date palms Egypt"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p052.m4a"
+  },
+  {
+   "texto": "Lo demás era ilusión… y un poco de magia.",
+   "imagen": [
+    "Egyptian scarab amulet",
+    "scarab amulet",
+    "scarab"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p053.m4a"
+  },
+  {
+   "texto": "Y ahora, lo prometido. Una mascarilla inspirada en el Egipto antiguo.",
+   "imagen": [
+    "ceramic bowl",
+    "wooden bowl",
+    "small bowl"
+   ],
+   "rotulo": "La receta paso a paso",
+   "audio": "ba/voz/egipto/planos/p054.m4a"
+  },
+  {
+   "texto": "Necesitas tres cosas: Una cucharada de miel. Una cucharada de yogur natural, sin azúcar. Es nuestra leche, pero más fácil de aplicar.",
+   "imagen": [
+    "tablespoon honey",
+    "honey spoon",
+    "spoon honey"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p055.m4a"
+  },
+  {
+   "texto": "Y media cucharadita de aceite. Puede ser de almendras o de oliva, el que tengas.",
+   "imagen": [
+    "almond oil bottle",
+    "almonds bowl",
+    "olive oil bottle"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p056.m4a"
+  },
+  {
+   "texto": "Primero, mézclalo todo en un cuenco pequeño, hasta que quede una crema suave.",
+   "imagen": [
+    "mixing bowl",
+    "whisk bowl",
+    "bowl whisk"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p057.m4a"
+  },
+  {
+   "texto": "Segundo, y esto es muy importante: haz una prueba. Ponte un poco en la parte de dentro del brazo y espera un día.",
+   "imagen": [
+    "hourglass",
+    "sand timer",
+    "alarm clock"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p058.m4a"
+  },
+  {
+   "texto": "Si te pica o se pone roja la piel, no la uses. Tercero, con la cara limpia, extiende una capa fina.",
+   "imagen": [
+    "makeup brush",
+    "cosmetic brush",
+    "face brush"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p059.m4a"
+  },
+  {
+   "texto": "Evita los ojos y los labios. Cuarto, relájate diez o quince minutos.",
+   "imagen": [
+    "wall clock",
+    "clock face",
+    "pocket watch"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p060.m4a"
+  },
+  {
+   "texto": "Y quinto, aclárate con agua templada y sécate con suavidad, dando toquecitos.",
+   "imagen": [
+    "bath towel",
+    "towels",
+    "water tap"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p061.m4a"
+  },
+  {
+   "texto": "Úsala una vez a la semana como mucho. Y si tienes la piel muy sensible, alguna alergia o algún problema en la piel, consulta antes con tu médico o con tu farmacéutico.",
+   "imagen": [
+    "calendar",
+    "wall calendar",
+    "desk calendar"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p062.m4a"
+  },
+  {
+   "texto": "Ya ves que, en el fondo, aquellas mujeres del Nilo no eran tan distintas de nosotras.",
+   "imagen": [
+    "felucca Nile",
+    "Nile Aswan sunset",
+    "Nile boats"
+   ],
+   "rotulo": "Para terminar",
+   "audio": "ba/voz/egipto/planos/p063.m4a"
+  },
+  {
+   "texto": "Querían cuidarse, sentirse bien… y usaban lo que tenían más cerca. Ahora me gustaría saber de ti.",
+   "imagen": [
+    "mortar and pestle",
+    "herbs mortar",
+    "dried herbs"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p064.m4a"
+  },
+  {
+   "texto": "¿Te habían contado la historia del baño de leche de Cleopatra? ¿Y tú, usas algún remedio que aprendiste de tu madre o de tu abuela?",
+   "imagen": [
+    "old cookbook",
+    "recipe book",
+    "handwritten recipe"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p065.m4a"
+  },
+  {
+   "texto": "Cuéntamelo en los comentarios. Me encanta leer esas historias. Si te ha gustado este viaje, suscríbete.",
+   "imagen": [
+    "quill pen",
+    "letters envelope",
+    "handwritten letter"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p066.m4a"
+  },
+  {
+   "texto": "En el próximo vídeo viajaremos a otro rincón del mundo y a otra receta con su historia.",
+   "imagen": [
+    "antique globe",
+    "old world map",
+    "globe"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p067.m4a"
+  },
+  {
+   "texto": "Gracias por quedarte hasta el final. Nos vemos muy pronto en Belleza Ancestral.",
+   "imagen": [
+    "pyramids sunset",
+    "Giza sunset",
+    "Nile sunset Luxor"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/egipto/planos/p068.m4a"
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 544.2,
+  "creditos": [
+   "FELUCCA NILE TRIP (2).jpg — Myousry6666 (CC BY-SA 4.0)",
+   "Lotus flower (978659).jpg — Hong Zhang (jennyzhh2008) (CC0)",
+   "Pyramid of Djoser 2010.jpg — Wknight94 talk (CC BY-SA 3.0)",
+   "Universitätsbibliothek Leipzig - Papyrussammlung.JPG — made by Uploader (CC BY 3.0)",
+   "Larry the cat attacking a papyrus plant (IMG 20211111 210507).jpg — Trougnouf (CC BY-SA 4.0)",
+   "Natron deposits, Trou au Natron, Chad.jpg — Alexios Niarchos (CC BY-SA 4.0)",
+   "Halite-rock-salt-inowroclaw-poland.jpg — Zbynek Burival (CC BY-SA 4.0)",
+   "Honey comb with capped honey.jpg — Einebillion (CC BY 4.0)",
+   "Koroneiki-Olive-Tree-Sitia-Lasithi-Crete-Greece.jpg — Petro Stelte (CC BY-SA 4.0)",
+   "Castor beans.jpg — Unknown authorUnknown author (Public domain)",
+   "Castor bean plant 01.jpg — Gannu03 (CC BY-SA 4.0)",
+   "Moringa oleifera flower.jpg — Muhammad Mahdi Karim (GFDL)",
+   "Moringa oleifera (seeds) 07.jpg — Zarate123 (CC BY-SA 4.0)",
+   "Commiphora myrrha.jpg — W. C. Burger (CC0)",
+   "Double wooden kohl tube, Egypt (?), 100B CE-400 CE Wellcome L0065475.jpg — Desconocido (CC BY 4.0)",
+   "1945 homemade galena crystal radio.JPG — Badseed (CC BY-SA 3.0)",
+   "Fragment of a Wedjat Eye Ring MET 11.215.95.jpg — Desconocido (CC0)",
+   "Eye liner pencil.jpg — Santhosh annakili (CC0)",
+   "Coffee shop and pharmacy - geograph.org.uk - 7749115.jpg — Richard Sutcliffe (CC BY-SA 2.0)",
+   "Pliny the Elder, Natural History, Florence, Plut. 82.4.jpg — Pliny the Elder (Public domain)",
+   "Oplontis (also known as Villa Poppaea and Oplontis Villa A), Italy - 48725872307.jpg — Carole Raddato (CC BY-SA 2.0)",
+   "Panorama of an IMAX 15 70 mm Film Projector 2.jpg — DiscoA340 (CC0)",
+   "A bowl of frozen yogurt.jpg — JacquesDemien (CC0)",
+   "Antique Glass Honey Jar With Rusted Metal Cap (31009798197).jpg — Cindy Shebley (CC BY 2.0)",
+   "Abbotts Glass Milk Bottles 1920s-1960s.jpg — Bruce C. Cooper (image) (CC BY-SA 4.0)",
+   "Eight jars of body cream from company Rituals on sale shelf in German shop (2023).jpg — Pittigrilli (CC BY-SA 4.0)",
+   "Bowl of Cashews and Almonds (48140118636).jpg — NIAID (CC BY 2.0)",
+   "Makeup weapons Brushes .jpg — Makeupweapons (CC BY-SA 4.0)"
+  ],
+  "fecha": "2026-12-23 20:10"
+ }
+}
