@@ -228,7 +228,9 @@
     {
      "texto": "Un buen perfume era también una forma de acercarse a los dioses.",
      "imagen": [
-      "pixabay:2142817"
+      "essential oil bottle",
+      "oil dropper bottle",
+      "aromatherapy oil"
      ],
      "audio": "ba/voz/egipto/planos/p027.m4a"
     }
@@ -247,7 +249,9 @@
     {
      "texto": "Ese maquillaje se llama kohl. Y tiene una historia increíble.",
      "imagen": [
-      "pixabay:600238"
+      "eyeshadow palette",
+      "eye shadow",
+      "makeup palette"
      ],
      "audio": "ba/voz/egipto/planos/p029.m4a"
     },
@@ -343,7 +347,9 @@
     {
      "texto": "Popea vivió unos ochenta años después de Cleopatra. Con el tiempo, y sobre todo gracias al cine del siglo veinte, las dos historias se mezclaron…",
      "imagen": [
-      "pixabay:5069314"
+      "film reel",
+      "film strip",
+      "movie reel"
      ],
      "audio": "ba/voz/egipto/planos/p042.m4a"
     },
@@ -437,7 +443,9 @@
     {
      "texto": "Y ahora, lo prometido. Una mascarilla inspirada en el Egipto antiguo.",
      "imagen": [
-      "pixabay:2402449"
+      "honey bowl",
+      "wooden bowl",
+      "clay bowl"
      ],
      "audio": "ba/voz/egipto/planos/p054.m4a"
     },
@@ -519,14 +527,18 @@
     {
      "texto": "¿Te habían contado la historia del baño de leche de Cleopatra? ¿Y tú, usas algún remedio que aprendiste de tu madre o de tu abuela?",
      "imagen": [
-      "pixabay:944495"
+      "notebook",
+      "open notebook",
+      "diary"
      ],
      "audio": "ba/voz/egipto/planos/p065.m4a"
     },
     {
      "texto": "Cuéntamelo en los comentarios. Me encanta leer esas historias. Si te ha gustado este viaje, suscríbete.",
      "imagen": [
-      "pixabay:5128742"
+      "speech bubbles",
+      "chat bubbles",
+      "speech bubble"
      ],
      "audio": "ba/voz/egipto/planos/p066.m4a"
     },
