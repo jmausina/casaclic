@@ -1,6 +1,8 @@
 # Buscador de ideas virales (versión propia de Jose Miguel)
 
 ## Cómo funciona
+> **23/12/2026 (Jose Miguel):** Belleza Ancestral ya NO lleva Shorts ni vídeo largo hechos por esta tarea. Sus vídeos se hacen con la voz de Jose Miguel desde el chat (fichas con "voz_propia": true). No escribas fichas de Belleza Ancestral aquí. CasaClic y EAB siguen en pausa en YouTube.
+
 1. **Domingo, 07:10 (Madrid):** el flujo `ideas-buscar.yml` busca en YouTube con los filtros de `ideas/config.json` y guarda `ideas/resultados/AAAA-MM-DD_ideas.{json,csv,md}`. Usa ~1.200 unidades del cupo de CasaClic (el que sobra antes de que se reinicie a las 9:00).
 2. **Domingo, 10:37:** tarea programada de Claude. Lee los resultados, los pasa a una hoja de Google, elige **4 ideas** y escribe 4 fichas en `ideas/fichas/pendientes/`: 2 sin fecha (se suben el domingo) y 2 con `"subir_desde": "<fecha del miércoles>"` (el flujo se lanza **todos los días a las 11:20** y sube lo que toque ese día).
    **Objetivo: 4 Shorts a la semana, de 1 minuto cada uno, + 1 vídeo largo a la semana para Belleza Ancestral.**
