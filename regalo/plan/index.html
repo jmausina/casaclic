@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu plan de 4 semanas · Recetario de Belleza Ancestral</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--fondo:#faf5ee;--tinta:#3b2a1d;--suave:#7a6352;--oro:#b8863b;--marron:#5c3a21;--linea:#e6d9c6;--hecho:#e9f1e4;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 Georgia,"Times New Roman",serif}
+  .envoltura{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+  header{text-align:center;margin-bottom:26px}
+  .sello{font:600 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--oro)}
+  h1{font-size:34px;line-height:1.2;margin:10px 0 8px;color:var(--marron)}
+  .entrada{color:var(--suave);margin:0 auto;max-width:560px}
+  .progreso{margin:22px 0 8px;background:#efe4d3;border-radius:99px;height:14px;overflow:hidden}
+  .progreso span{display:block;height:100%;width:0;background:var(--oro);transition:width .4s}
+  .cuenta{font:15px system-ui,sans-serif;color:var(--suave);text-align:center}
+  section{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:20px 22px;margin:18px 0}
+  h2{margin:0 0 4px;font-size:24px;color:var(--marron)}
+  .objetivo{margin:0 0 12px;color:var(--suave);font-size:16px}
+  label.receta{display:flex;gap:14px;align-items:flex-start;padding:12px;border-radius:10px;border:1px solid var(--linea);margin:8px 0;cursor:pointer}
+  label.receta.hecha{background:var(--hecho);border-color:#c9dbbd}
+  label.receta input{width:26px;height:26px;margin-top:2px;accent-color:var(--marron);flex:none}
+  .nombre{font-weight:bold}
+  .detalle{display:block;font:15px system-ui,sans-serif;color:var(--suave)}
+  textarea{width:100%;min-height:70px;margin-top:10px;font:16px system-ui,sans-serif;padding:10px;border:1px solid var(--linea);border-radius:10px;background:#fffdf9}
+  .aviso{font:15px/1.5 system-ui,sans-serif;color:var(--suave);background:#fff;border-left:4px solid var(--oro);padding:12px 16px;border-radius:8px}
+  button{font:600 15px system-ui,sans-serif;background:none;border:1px solid var(--suave);color:var(--suave);border-radius:99px;padding:8px 16px;cursor:pointer}
+  .pie{text-align:center;margin-top:24px}
+  @media (max-width:520px){h1{font-size:28px}body{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="envoltura">
+  <header>
+    <div class="sello">Regalo del Recetario de Belleza Ancestral</div>
+    <h1>Tu plan de 4 semanas para el pelo y la piel</h1>
+    <p class="entrada">Un pequeño ritual cada semana para tu pelo y tu piel. Marca cada receta cuando la hagas y apunta cómo te ha ido. El número de página te lleva a la receta completa en tu recetario.</p>
+    <div class="progreso" aria-hidden="true"><span id="barra"></span></div>
+    <div class="cuenta" id="cuenta">0 de 12 rituales hechos</div>
+  </header>
+
+  <p class="aviso">Antes de cada receta nueva, haz la <strong>prueba de piel</strong> de la página 5: un poco en el interior del codo y espera 24 horas. Son cuidados tradicionales, no tratamientos.</p>
+
+  <div id="semanas"></div>
+
+  <div class="pie"><button id="borrar" type="button">Empezar de nuevo</button></div>
+</div>
+<script>
+var PLAN = [
+  {t:'Semana 1 · Empezar con calma', o:'Dos cuidados sencillos para el pelo y uno para la piel.', r:[
+    {n:'Aceite de coco antes del lavado', c:'India', p:35},
+    {n:'Enjuague de romero', c:'España y el Mediterráneo', p:83},
+    {n:'Mascarilla de miel', c:'Egipto', p:11}]},
+  {t:'Semana 2 · Mimar el cuero cabelludo', o:'Un masaje con aceite y un enjuague de té, y algo para tu piel.', r:[
+    {n:'Masaje de cuero cabelludo con aceite de sésamo', c:'India', p:37},
+    {n:'Enjuague de té negro', c:'China y Japón', p:49},
+    {n:'Mascarilla de aceite de oliva y miel', c:'Grecia y Roma', p:23}]},
+  {t:'Semana 3 · Recetas de cocina para el pelo', o:'Arroz y plátano, como en Asia y en América.', r:[
+    {n:'Agua de arroz fermentada', c:'China y Japón', p:47},
+    {n:'Mascarilla de plátano para el pelo', c:'América', p:73},
+    {n:'Mascarilla de avena y yogur', c:'Oriente Medio y al-Ándalus', p:63}]},
+  {t:'Semana 4 · Brillo y descanso', o:'Un aclarado de la abuela, una mascarilla y un ritual para dormir.', r:[
+    {n:'Aclarado de vinagre de manzana', c:'Europa', p:95},
+    {n:'Mascarilla de huevo y yogur', c:'Europa', p:97},
+    {n:'Saquito de lavanda para la almohada', c:'Europa', p:103}]}
+];
+var CLAVE = 'plan4_ba_v1', estado = {};
+function leer(){ try{ estado = JSON.parse(localStorage.getItem(CLAVE)) || {}; }catch(e){ estado = {}; } }
+function guardar(){ try{ localStorage.setItem(CLAVE, JSON.stringify(estado)); }catch(e){} }
+function pintar(){
+  var cont = document.getElementById('semanas'); cont.innerHTML = ''; var hechos = 0, total = 0;
+  PLAN.forEach(function(s, i){
+    var sec = document.createElement('section');
+    sec.innerHTML = '<h2>' + s.t + '</h2><p class="objetivo">' + s.o + '</p>';
+    s.r.forEach(function(r, j){
+      var id = i + '-' + j, ok = !!estado[id]; total++; if(ok) hechos++;
+      var l = document.createElement('label'); l.className = 'receta' + (ok ? ' hecha' : '');
+      l.innerHTML = '<input type="checkbox"' + (ok ? ' checked' : '') + '><span><span class="nombre">' + r.n +
+        '</span><span class="detalle">' + r.c + ' · página ' + r.p + ' del recetario</span></span>';
+      l.querySelector('input').addEventListener('change', function(e){ estado[id] = e.target.checked; guardar(); pintar(); });
+      sec.appendChild(l);
+    });
+    var ta = document.createElement('textarea'); ta.placeholder = '¿Cómo te ha ido esta semana? (solo lo ves tú, se guarda en este dispositivo)';
+    ta.value = estado['nota' + i] || '';
+    ta.addEventListener('input', function(){ estado['nota' + i] = ta.value; guardar(); });
+    sec.appendChild(ta); cont.appendChild(sec);
+  });
+  document.getElementById('barra').style.width = (100 * hechos / total) + '%';
+  document.getElementById('cuenta').textContent = hechos + ' de ' + total + ' rituales hechos' + (hechos === total ? ' · ¡Enhorabuena!' : '');
+}
+document.getElementById('borrar').addEventListener('click', function(){ estado = {}; guardar(); pintar(); });
+leer(); pintar();
+</script>
+</body>
+</html>
