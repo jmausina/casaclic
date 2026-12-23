@@ -165,7 +165,9 @@ def buscar_imagen_wiki(consultas, usadas):
     """Busca en Wikimedia Commons. Solo acepta fotos cuyo título contenga las palabras clave (evita fotos sin relación).
     `consultas` puede ser un texto o una lista de alternativas (en inglés suele haber más fotos)."""
     for q in ([consultas] if isinstance(consultas, str) else consultas):
-        if q.startswith('File:'):  # foto concreta elegida a mano en la revisión (se puede repetir)
+        if q.startswith('File:'):  # foto concreta elegida a mano en la revisión
+            if DOC['activo'] and q.replace('_', ' ') in usadas:  # 23/12/2026: en documentales ninguna foto se repite (regla 47)
+                log('Foto ya usada, se salta:', q[:60]); continue
             p = dict(action='query', format='json', titles=q, prop='imageinfo', iiprop='url|extmetadata|size|mime', iiurlwidth=1280)
             d = json.loads(get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(p), False)); time.sleep(1.5)
             for pg in d.get('query', {}).get('pages', {}).values():
@@ -174,6 +176,7 @@ def buscar_imagen_wiki(consultas, usadas):
                     em = ii.get('extmetadata', {}); lic = em.get('LicenseShortName', {}).get('value', '')
                     autor = re.sub(r'<[^>]+>', '', em.get('Artist', {}).get('value', 'Desconocido')).strip()[:60]
                     log('Imagen:', q[:60], '→', pg['title'])
+                    usadas.add(pg['title'].replace('_', ' '))
                     return get(ii['thumburl']), f"{pg['title'].replace('File:', '')} — {autor} ({lic})"
             log('Sin imagen clara para:', q[:60]); continue
         claves = [w for w in re.findall(r'[a-záéíóúñ]+', q.lower()) if len(w) >= 3 and w not in VACIAS]
@@ -476,6 +479,12 @@ def controles(ficha, desc):
     doc = ficha.get('formato') == 'largo' and ficha.get('estilo') == 'documental'
     if doc and CONTROL.get('sin'):
         p.append(f"{len(CONTROL['sin'])} frases sin foto: " + ', '.join(map(str, CONTROL['sin'][:40])))
+    if doc:  # 23/12/2026: regla 47, ninguna foto repetida en un documental
+        vistas = {}
+        for n, t in CONTROL['elegidas'].items(): vistas.setdefault(t, []).append(n)
+        rep = {t: ns for t, ns in vistas.items() if len(ns) > 1}
+        if rep:
+            p.append(f'{len(rep)} fotos repetidas: ' + '; '.join(f"{t[5:45]} ({','.join(map(str, ns))})" for t, ns in list(rep.items())[:15]))
     if CONTROL.get('detector_roto'):
         p.append('el detector de caras no ha funcionado: no se puede comprobar la regla 37')
     nuevas = [c for c in CONTROL['caras'] if not c[2]]  # las fotos fijadas a mano ya se revisaron
