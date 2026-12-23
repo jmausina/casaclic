@@ -151,10 +151,13 @@ def buscar_pixabay(consultas, usadas):
 def buscar_imagen(consultas, usadas):
     """Shorts y vídeos de recetas: SOLO Pixabay (regla 37: en Wikimedia salieron un chimpancé y un desnudo).
     Documentales (Ciencia y Porqués): Wikimedia, como antes."""
-    if DOC['activo']:
+    if DOC['activo'] and not DOC.get('mixto'):
         return buscar_imagen_wiki(consultas, usadas)
+    # 23/12/2026: "fotos": "mixto" (Belleza Ancestral documental): File: = Wikimedia revisada; lo demás, Pixabay.
     # «File:...» = foto concreta de Wikimedia ya revisada a mano (objetos de museo, lugares). No es una búsqueda.
     for q in ([consultas] if isinstance(consultas, str) else consultas):
+        if q.startswith('pixabay:') and q in usadas and DOC['activo']:
+            log('Foto ya usada, se salta:', q); continue
         img, cred = (buscar_imagen_wiki([q], usadas) if q.startswith('File:') else buscar_pixabay([q], usadas))
         if img:
             return img, cred
@@ -398,7 +401,7 @@ def fabricar(ficha):
     os.makedirs(TMP, exist_ok=True)
     largo = ficha.get('formato') == 'largo'
     W, H = (1280, 720) if largo else (720, 1280)
-    doc = largo and ficha.get('estilo') == 'documental'; DOC['activo'] = doc
+    doc = largo and ficha.get('estilo') == 'documental'; DOC['activo'] = doc; DOC['mixto'] = ficha.get('fotos') == 'mixto'
     PIXA['orient'] = 'horizontal' if largo else 'vertical'
     if doc:  # documental: una foto por frase (cada frase trae su búsqueda) y un gancho al principio
         ficha['escenas'] = [dict(texto=g['texto'], imagen=g.get('imagen'), rotulo=None, audio=g.get('audio')) for g in ficha.get('gancho', [])]
@@ -433,9 +436,9 @@ def fabricar(ficha):
             if img and not PRIMERA_IMG: PRIMERA_IMG.append(img)
             if doc:
                 titulo = (cred or 'SIN FOTO: ' + e['imagen'][0]).split(' — ')[0]
-                fijada = all(str(q).startswith('File:') for q in e['imagen'])
+                fijada = all(str(q).startswith(('File:', 'pixabay:')) for q in e['imagen'])
                 cara = bool(img) and hay_cara(img)
-                if img: CONTROL['elegidas'][i] = 'File:' + titulo
+                if img: CONTROL['elegidas'][i] = ('pixabay:' + titulo.split()[1]) if titulo.startswith('Pixabay ') else 'File:' + titulo
                 if cara: CONTROL['caras'].append((i, titulo, fijada))
                 fotos.append((i, img, ('¿CARA? ' if cara else '') + titulo))
         if doc:
