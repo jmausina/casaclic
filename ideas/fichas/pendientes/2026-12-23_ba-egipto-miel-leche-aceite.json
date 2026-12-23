@@ -6,7 +6,7 @@
  "voz_propia": true,
  "afinacion": 432,
  "cabecera": "belleza",
- "subir_desde": "2099-01-01",
+ "subir_desde": "2026-12-26",
  "privacidad": "public",
  "hora_publicacion": "19:00",
  "categoria": "26",
@@ -548,5 +548,6 @@
   }
  ],
  "cierre": "",
- "fotos": "mixto"
+ "fotos": "mixto",
+ "aprobado": true
 }
