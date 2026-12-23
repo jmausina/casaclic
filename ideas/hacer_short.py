@@ -335,11 +335,11 @@ def hoja_fotos(fotos, ruta_base):
 
 
 # ---------- Música propia (sintetizada, sin derechos) ----------
-def musica(ruta, secs, sr=44100, semilla=3):
+def musica(ruta, secs, sr=44100, semilla=3, la=440):
     import numpy as np
     n = int(secs * sr); buf = np.zeros(n + sr * 4); beat = 60 / 96
     prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]
-    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    hz = lambda m: la * 2 ** ((m - 69) / 12)
     def add(t0, dur, fr, amp, dec):
         t = np.arange(int(dur * sr)) / sr; s0 = int(t0 * sr)
         buf[s0:s0 + len(t)] += amp * np.exp(-t * dec) * np.minimum(1, t * 150) * np.sin(2 * np.pi * fr * t)
@@ -401,24 +401,30 @@ def fabricar(ficha):
     doc = largo and ficha.get('estilo') == 'documental'; DOC['activo'] = doc
     PIXA['orient'] = 'horizontal' if largo else 'vertical'
     if doc:  # documental: una foto por frase (cada frase trae su búsqueda) y un gancho al principio
-        ficha['escenas'] = [dict(texto=g['texto'], imagen=g.get('imagen'), rotulo=None) for g in ficha.get('gancho', [])]
+        ficha['escenas'] = [dict(texto=g['texto'], imagen=g.get('imagen'), rotulo=None, audio=g.get('audio')) for g in ficha.get('gancho', [])]
         for sec in ficha['secciones']:
             for j, fr in enumerate(sec['frases']):
                 fr = fr if isinstance(fr, dict) else dict(texto=fr, imagen=sec.get('imagen') if j == 0 else None)
-                ficha['escenas'].append(dict(texto=fr['texto'], imagen=fr.get('imagen'), rotulo=sec.get('rotulo') if j == 0 else None))
+                ficha['escenas'].append(dict(texto=fr['texto'], imagen=fr.get('imagen'), rotulo=sec.get('rotulo') if j == 0 else None, audio=fr.get('audio')))
     elif 'secciones' in ficha:  # vídeo largo: una foto por sección, una frase por plano
         ficha['escenas'] = [dict(texto=fr, rotulo=sec.get('rotulo') if j == 0 else None, imagen=sec.get('imagen') if j == 0 else None)
                             for sec in ficha['secciones'] for j, fr in enumerate(sec['frases'])]
     canal = ficha['canal']; color = COLORES.get(canal, ((40, 40, 40), (255, 220, 120)))
-    voz = preparar_voz(); usadas = set(ficha.get('evitar', [])); creditos = []; partes = []; fotos = []; previo = None
-    escenas = ficha['escenas'] + [dict(texto=ficha['cierre'], rotulo=ficha.get('rotulo_cierre', 'Suscríbete'), imagen=None)]
+    voz = None if ficha.get('voz_propia') else preparar_voz(); usadas = set(ficha.get('evitar', [])); creditos = []; partes = []; fotos = []; previo = None
+    escenas = ficha['escenas'] + ([dict(texto=ficha['cierre'], rotulo=ficha.get('rotulo_cierre', 'Suscríbete'), imagen=None)] if ficha.get('cierre') else [])
     ultima_img = None
     cab = cabecera(ficha) if largo else None  # 23/12/2026: cabecera de 4 s después del gancho (solo vídeos largos)
     pos_cab = len(ficha.get('gancho', [])) if doc else 1
     for i, e in enumerate(escenas):
         if cab and i == pos_cab:
             partes.append((cab, 4.0)); previo = None; log('Cabecera:', cab)
-        wav = f'{TMP}/v{i}.wav'; dur = hablar(voz, e['texto'], wav) + 0.35
+        wav = f'{TMP}/v{i}.wav'
+        if e.get('audio'):  # 23/12/2026: voz grabada por Jose Miguel (un trozo por plano)
+            raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(raiz, e['audio']), '-ac', '1', '-ar', '44100', wav], check=True)
+            with wave.open(wav) as wf: dur = wf.getnframes() / wf.getframerate() + 0.15
+        else:
+            dur = hablar(voz, e['texto'], wav) + 0.35
         img = None
         if e.get('imagen'):
             img, cred = buscar_imagen(e['imagen'], usadas)
@@ -446,7 +452,7 @@ def fabricar(ficha):
                         '-c:a', 'aac', '-b:a', '128k', '-ac', '1', mp4], check=True)
         partes.append((mp4, dur))
     lst = f'{TMP}/lista.txt'; open(lst, 'w').write(''.join(f"file '{p}'\n" for p, _ in partes))
-    total = sum(d for _, d in partes); mus = f'{TMP}/m.wav'; musica(mus, total + 1)
+    total = sum(d for _, d in partes); mus = f'{TMP}/m.wav'; musica(mus, total + 1, la=ficha.get('afinacion', 440))
     os.makedirs(f'{TMP}/final', exist_ok=True); final = f"{TMP}/final/{ficha.get('id', 'short')}.mp4"
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mus, '-filter_complex',
                     f'[1:a]volume={0.08 if largo else 0.13}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]',
@@ -527,7 +533,7 @@ def descripcion(ficha, creditos):
     pixa = sum(c.startswith('Pixabay') for c in unicos); wiki = len(unicos) - pixa
     origen = 'Pixabay' if not wiki else ('Wikimedia Commons' if not pixa else 'Pixabay y Wikimedia Commons')
     base = yt_extra.primera_frase(ficha['titulo'], ficha['descripcion'])
-    cola = '\n\nVoz generada por ordenador. Música original.' + ('' if ficha.get('formato') == 'largo' else '\n\n#Shorts')
+    cola = ('\n\nNarración: Jose Miguel. Música original.' if ficha.get('voz_propia') else '\n\nVoz generada por ordenador. Música original.') + ('' if ficha.get('formato') == 'largo' else '\n\n#Shorts')
     linea = f'\n\nImágenes de {origen}: ' + ' · '.join(credito_corto(c) for c in unicos)
     if len(base + linea + cola) <= 4900:
         return base + linea + cola, None
@@ -607,7 +613,8 @@ if __name__ == '__main__':
     hoy = time.strftime('%Y-%m-%d')
     if ficha.get('subir_desde', '') > hoy and os.environ.get('FORZAR') != '1':
         log(f"Ficha {ruta_ficha}: toca el {ficha['subir_desde']}. Hoy no."); sys.exit(0)
-    if ficha.get('canal', '').strip().lower() in PAUSADOS:
+    libre = ficha.get('voz_propia') and (os.environ.get('DRY_RUN') == '1' or ficha.get('aprobado') is True)  # 23/12/2026
+    if ficha.get('canal', '').strip().lower() in PAUSADOS and not libre:
         log(f"CANAL EN PAUSA: «{ficha['canal']}» (20/12/2026). No se fabrica ni se sube la ficha {ruta_ficha}."); sys.exit(0)
     # Regla del 11/12/2026: si ya está en el canal, ni se fabrica ni se sube (ahorra tiempo y cupo).
     if os.environ.get('DRY_RUN') != '1':
