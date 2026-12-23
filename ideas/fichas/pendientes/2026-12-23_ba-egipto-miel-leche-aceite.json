@@ -444,7 +444,9 @@
     {
      "texto": "Necesitas tres cosas: Una cucharada de miel. Una cucharada de yogur natural, sin azúcar. Es nuestra leche, pero más fácil de aplicar.",
      "imagen": [
-      "pixabay:1006972"
+      "honey dipper",
+      "honey drip",
+      "honey"
      ],
      "audio": "ba/voz/egipto/planos/p055.m4a"
     },
@@ -486,7 +488,9 @@
     {
      "texto": "Y quinto, aclárate con agua templada y sécate con suavidad, dando toquecitos.",
      "imagen": [
-      "pixabay:1612308"
+      "towels",
+      "bath towels",
+      "spa towels"
      ],
      "audio": "ba/voz/egipto/planos/p061.m4a"
     },
