@@ -64,7 +64,7 @@ en_marcha = [r for r in ejecuciones('ideas-short.yml') if r['status'] in ('queue
 tocan = []
 for p in sorted(glob.glob('ideas/fichas/pendientes/*.json')):
     f = json.load(open(p))
-    if f.get('subir_desde', '') <= HOY and f.get('canal', '').strip().lower() not in PAUSADOS:
+    if f.get('subir_desde', '') <= HOY and (f.get('canal', '').strip().lower() not in PAUSADOS or (f.get('voz_propia') and f.get('aprobado') is True)):
         tocan.append(os.path.basename(p)[:-5])
 if tocan and en_marcha:
     lineas.append(f'Fábrica: ya había una ejecución en marcha; no lanzo nada ({", ".join(tocan)}).')
