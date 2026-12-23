@@ -413,7 +413,11 @@ def fabricar(ficha):
     voz = preparar_voz(); usadas = set(ficha.get('evitar', [])); creditos = []; partes = []; fotos = []; previo = None
     escenas = ficha['escenas'] + [dict(texto=ficha['cierre'], rotulo=ficha.get('rotulo_cierre', 'Suscríbete'), imagen=None)]
     ultima_img = None
+    cab = cabecera(ficha) if largo else None  # 23/12/2026: cabecera de 4 s después del gancho (solo vídeos largos)
+    pos_cab = len(ficha.get('gancho', [])) if doc else 1
     for i, e in enumerate(escenas):
+        if cab and i == pos_cab:
+            partes.append((cab, 4.0)); previo = None; log('Cabecera:', cab)
         wav = f'{TMP}/v{i}.wav'; dur = hablar(voz, e['texto'], wav) + 0.35
         img = None
         if e.get('imagen'):
@@ -455,6 +459,19 @@ def fabricar(ficha):
         CONTROL['sin'] = [f[0] for f in sin]
     CONTROL['segundos'] = total
     return final, total, creditos
+
+
+def cabecera(ficha):
+    """Cabecera de la serie (ideas/cabeceras/<clave>.mp4, hechas con herramientas/cabeceras.py).
+    La ficha puede decir "cabecera": "tartaria"; si no, se deduce del canal y del id."""
+    clave = ficha.get('cabecera')
+    if not clave:
+        id_ = ficha.get('id', '').lower(); canal = ficha.get('canal', '')
+        clave = ('tartaria' if 'tartaria' in id_ else 'bulo' if 'bulo' in id_ else
+                 {'Ciencia y Porqués': 'ciencia', 'Belleza Ancestral': 'belleza', 'CasaClic Oficial': 'casaclic',
+                  'Archivo Desclasificado': 'archivo'}.get(canal))
+    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cabeceras', f'{clave}.mp4') if clave else None
+    return ruta if ruta and os.path.exists(ruta) else None
 
 
 def fijar_fotos(ficha, ruta_ficha):
