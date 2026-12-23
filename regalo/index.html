@@ -142,8 +142,8 @@ footer p{margin:0 0 .5rem}
 <header class="portada">
   <div class="envoltura">
     <div>
-      <h1>Belleza natural como la de antes</h1>
-      <p class="entrada">40 recetas caseras con miel, aceite de oliva, arroz o avena. Para cuidar tu pelo, tu piel y tu calma con lo que ya tienes en la cocina, como se hacía en 8 culturas del mundo.</p>
+      <h1>Hazte en casa tus propios cuidados naturales para el pelo y la piel</h1>
+      <p class="entrada">40 recetas sencillas, como las de antes, con miel, aceite de oliva, arroz o avena. Paso a paso y con lo que ya tienes en la cocina, como se hacía en 8 culturas del mundo.</p>
       <div class="precio"><strong>9,97&nbsp;€</strong><span>pago único</span></div>
       <a class="boton" href="https://pay.hotmart.com/M108343227O" rel="noopener">Quiero el recetario</a>
       <p class="nota-pago">Pago seguro en Hotmart. Te llega al correo en cuanto pagas.</p>
@@ -327,9 +327,11 @@ footer p{margin:0 0 .5rem}
 (function(){
   try{
     var q=new URLSearchParams(location.search);
-    var o=(q.get('src')||q.get('hsrc')||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,60);
+    var o=(q.get('src')||q.get('hsrc')||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,50);
     try{ if(o) sessionStorage.setItem('origen_ba',o); else o=sessionStorage.getItem('origen_ba')||''; }catch(e){}
-    if(!o) return;
+    /* Prueba de titulares (23/12/2026): B del 23/12 al 6/01, A del 7/01 al 21/01. La versión va en la etiqueta src. */
+    var V='b'; o=(o?o+'-':'pagina-')+V;
+    try{ document.querySelectorAll('a[href$="muestra.pdf"]').forEach(function(m){ m.addEventListener('click',function(){ if(window.gtag) gtag('event','descarga_muestra',{version:V}); }); }); }catch(e){}
     var a=document.querySelectorAll('a[href^="https://pay.hotmart.com/"]');
     for(var i=0;i<a.length;i++){ var u=a[i].getAttribute('href').split('?')[0]; a[i].setAttribute('href',u+'?src='+encodeURIComponent(o)); }
   }catch(e){}
