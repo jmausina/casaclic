@@ -458,7 +458,7 @@ def fabricar(ficha):
     total = sum(d for _, d in partes); mus = f'{TMP}/m.wav'; musica(mus, total + 1, la=ficha.get('afinacion', 440))
     os.makedirs(f'{TMP}/final', exist_ok=True); final = f"{TMP}/final/{ficha.get('id', 'short')}.mp4"
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mus, '-filter_complex',
-                    f'[1:a]volume={0.08 if largo else 0.13}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0[a]',
+                    f'[1:a]volume={0.08 if largo else 0.13}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0' + (',loudnorm=I=-16:TP=-1.5:LRA=11' if ficha.get('voz_propia') else '') + '[a]',
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', final], check=True)
     log(f'Vídeo: {final} · {total:.1f} s · {os.path.getsize(final)//1024} KB')
     if doc:
