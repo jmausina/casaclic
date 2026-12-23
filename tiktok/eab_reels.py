@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'composio'))
 from mcp import Composio
 
+CURSO_FB = '\n\n👉 Aprende a hacerlas paso a paso: https://go.hotmart.com/O101670451Q'
 PAGINA = '1472755462580748'; CTA_FB = 'facebook_task-roamer'; CTA_IG = 'estudioarteybisuteria'
 BASE = 'https://jmausina.github.io/casaclic/eab/videos/eab_{}.mp4'
 MAX_FB, MAX_IG = 2, 2
@@ -59,12 +60,12 @@ def publicar():
         hechos_fb = 0
         for dia, vid, texto in recientes:
             if hechos_fb >= MAX_FB: break
-            if limpio(texto) in publicados: continue
+            if limpio(texto) in publicados or limpio(texto + CURSO_FB) in publicados: continue
             url = BASE.format(vid)
             if not existe(url): out.append(f'Facebook: el vídeo {vid} no está en la web; lo salto.'); continue
             if PRUEBA:
                 out.append(f'PRUEBA Facebook: publicaría {vid} «{texto[:50]}»'); hechos_fb += 1; continue
-            r = datos(c.ejecutar('FACEBOOK_PUBLISH_PAGE_REEL', {'page_id': PAGINA, 'file_url': url, 'description': texto,
+            r = datos(c.ejecutar('FACEBOOK_PUBLISH_PAGE_REEL', {'page_id': PAGINA, 'file_url': url, 'description': texto + CURSO_FB,
                                                                  'video_state': 'PUBLISHED'}, CTA_FB))
             rid = str(r.get('video_id') or r.get('id') or '')
             enlace = ''
