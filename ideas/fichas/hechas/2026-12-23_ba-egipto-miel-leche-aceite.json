@@ -444,7 +444,7 @@
     {
      "texto": "Necesitas tres cosas: Una cucharada de miel. Una cucharada de yogur natural, sin azúcar. Es nuestra leche, pero más fácil de aplicar.",
      "imagen": [
-      "pixabay:1006972"
+      "pixabay:823614"
      ],
      "audio": "ba/voz/egipto/planos/p055.m4a"
     },
@@ -486,7 +486,7 @@
     {
      "texto": "Y quinto, aclárate con agua templada y sécate con suavidad, dando toquecitos.",
      "imagen": [
-      "pixabay:1612308"
+      "pixabay:4537954"
      ],
      "audio": "ba/voz/egipto/planos/p061.m4a"
     },
@@ -761,9 +761,7 @@
   {
    "texto": "Un buen perfume era también una forma de acercarse a los dioses.",
    "imagen": [
-    "essential oil bottle",
-    "oil dropper bottle",
-    "aromatherapy oil"
+    "pixabay:1612308"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p027.m4a"
@@ -779,9 +777,7 @@
   {
    "texto": "Ese maquillaje se llama kohl. Y tiene una historia increíble.",
    "imagen": [
-    "eyeshadow palette",
-    "eye shadow",
-    "makeup palette"
+    "pixabay:3445376"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p029.m4a"
@@ -885,9 +881,7 @@
   {
    "texto": "Popea vivió unos ochenta años después de Cleopatra. Con el tiempo, y sobre todo gracias al cine del siglo veinte, las dos historias se mezclaron…",
    "imagen": [
-    "film reel",
-    "film strip",
-    "movie reel"
+    "pixabay:102681"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p042.m4a"
@@ -983,9 +977,7 @@
   {
    "texto": "Y ahora, lo prometido. Una mascarilla inspirada en el Egipto antiguo.",
    "imagen": [
-    "honey bowl",
-    "wooden bowl",
-    "clay bowl"
+    "pixabay:1006972"
    ],
    "rotulo": "La receta paso a paso",
    "audio": "ba/voz/egipto/planos/p054.m4a"
@@ -993,7 +985,9 @@
   {
    "texto": "Necesitas tres cosas: Una cucharada de miel. Una cucharada de yogur natural, sin azúcar. Es nuestra leche, pero más fácil de aplicar.",
    "imagen": [
-    "pixabay:1006972"
+    "honey dipper",
+    "honey drip",
+    "honey"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p055.m4a"
@@ -1041,7 +1035,9 @@
   {
    "texto": "Y quinto, aclárate con agua templada y sécate con suavidad, dando toquecitos.",
    "imagen": [
-    "pixabay:1612308"
+    "towels",
+    "bath towels",
+    "spa towels"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p061.m4a"
@@ -1073,9 +1069,7 @@
   {
    "texto": "¿Te habían contado la historia del baño de leche de Cleopatra? ¿Y tú, usas algún remedio que aprendiste de tu madre o de tu abuela?",
    "imagen": [
-    "notebook",
-    "open notebook",
-    "diary"
+    "pixabay:1851096"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p065.m4a"
@@ -1083,9 +1077,7 @@
   {
    "texto": "Cuéntamelo en los comentarios. Me encanta leer esas historias. Si te ha gustado este viaje, suscríbete.",
    "imagen": [
-    "speech bubbles",
-    "chat bubbles",
-    "speech bubble"
+    "pixabay:1014406"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p066.m4a"
@@ -1165,11 +1157,13 @@
    "Pixabay 3619180 — vanni_mc (Licencia de Pixabay)",
    "Pixabay 8137606 — rfotostock (Licencia de Pixabay)",
    "Pixabay 1006972 — stevepb (Licencia de Pixabay)",
+   "Pixabay 823614 — fancycrave1 (Licencia de Pixabay)",
    "Bowl of Cashews and Almonds (48140118636).jpg — NIAID (CC BY 2.0)",
    "Pixabay 7471627 — Rambling_Roy (Licencia de Pixabay)",
    "Pixabay 620397 — Nile (Licencia de Pixabay)",
    "Makeup weapons Brushes .jpg — Makeupweapons (CC BY-SA 4.0)",
    "Pixabay 650753 — obpia30 (Licencia de Pixabay)",
+   "Pixabay 4537954 — Positive_Images (Licencia de Pixabay)",
    "Pixabay 10045176 — Ralf1403 (Licencia de Pixabay)",
    "Pixabay 7259940 — Peggychoucair (Licencia de Pixabay)",
    "Pixabay 436885 — stevepb (Licencia de Pixabay)",
@@ -1178,6 +1172,6 @@
    "Pixabay 2254769 — TheDigitalArtist (Licencia de Pixabay)",
    "Pixabay 3753769 — 8moments (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-23 20:35"
+  "fecha": "2026-12-23 20:57"
  }
 }
