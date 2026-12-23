@@ -1,5 +1,5 @@
 {
- "siguiente": 52,
+ "siguiente": 53,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -52,7 +52,8 @@
   "2026-12-21-t": "separadores",
   "2026-12-22-m": "un_metal",
   "2026-12-22-t": "tobillera",
-  "2026-12-23-m": "pulsera_cordon"
+  "2026-12-23-m": "pulsera_cordon",
+  "2026-12-23-t": "pendientes_largos"
  },
  "usados": [
   "alambre_grosor",
@@ -94,6 +95,7 @@
   "pendientes5",
   "pendientes_aro",
   "pendientes_cascada",
+  "pendientes_largos",
   "piel_sensible",
   "pulsera",
   "pulsera_amistad",
