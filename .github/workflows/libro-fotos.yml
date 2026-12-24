@@ -1,0 +1,25 @@
+name: Libro BA - fotos
+# Solo a mano. Hojas de candidatas (sin ELEGIDAS) o descarga de las elegidas. No publica nada.
+on:
+  workflow_dispatch:
+    inputs:
+      elegidas:
+        description: 'clave:id,clave:id (vacío = hojas de candidatas)'
+        required: false
+        default: ''
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq fonts-dejavu-core && pip install -q pillow requests
+      - env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          ELEGIDAS: ${{ github.event.inputs.elegidas }}
+        run: python3 herramientas/libro_fotos.py | tee /tmp/libro_fotos/lista.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: libro-fotos
+          path: /tmp/libro_fotos/
+          retention-days: 7
