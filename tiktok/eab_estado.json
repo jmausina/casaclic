@@ -1,5 +1,5 @@
 {
- "siguiente": 55,
+ "siguiente": 56,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -55,7 +55,8 @@
   "2026-12-23-m": "pulsera_cordon",
   "2026-12-23-t": "pendientes_largos",
   "2026-12-24-m": "pegamento_bien",
-  "2026-12-24-t": "anillas_tamano"
+  "2026-12-24-t": "anillas_tamano",
+  "2026-12-25-m": "pendientes_fiesta"
  },
  "usados": [
   "alambre_grosor",
@@ -99,6 +100,7 @@
   "pendientes5",
   "pendientes_aro",
   "pendientes_cascada",
+  "pendientes_fiesta",
   "pendientes_largos",
   "piel_sensible",
   "pulsera",
