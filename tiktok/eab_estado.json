@@ -1,5 +1,5 @@
 {
- "siguiente": 54,
+ "siguiente": 55,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -54,12 +54,14 @@
   "2026-12-22-t": "tobillera",
   "2026-12-23-m": "pulsera_cordon",
   "2026-12-23-t": "pendientes_largos",
-  "2026-12-24-m": "pegamento_bien"
+  "2026-12-24-m": "pegamento_bien",
+  "2026-12-24-t": "anillas_tamano"
  },
  "usados": [
   "alambre_grosor",
   "alargador",
   "anillas",
+  "anillas_tamano",
   "anillo_elastico",
   "argolla_perfecta",
   "chafas",
