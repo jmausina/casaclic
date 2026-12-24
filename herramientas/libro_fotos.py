@@ -16,7 +16,7 @@ if eleg:
         cred[k] = f"Pixabay {h['id']} — {h['user']}"; print(k, h['id'], h['tags'])
     json.dump(cred, open(f'{out}/creditos.json', 'w'), ensure_ascii=False, indent=1)
 else:
-    q = json.load(open('libro/fotos.json')); claves = list(q)
+    q = json.load(open(os.environ.get('FOTOS') or 'libro/fotos.json')); claves = list(q)
     tw, th = 260, 175
     for n in range(0, len(claves), 4):
         grupo = claves[n:n + 4]; hoja = Image.new('RGB', (tw * 6, (th + 48) * len(grupo)), 'white'); d = ImageDraw.Draw(hoja)
