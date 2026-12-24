@@ -17,7 +17,7 @@ jobs:
       - env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           ELEGIDAS: ${{ github.event.inputs.elegidas }}
-        run: python3 herramientas/libro_fotos.py | tee /tmp/libro_fotos/lista.txt
+        run: mkdir -p /tmp/libro_fotos && python3 herramientas/libro_fotos.py | tee /tmp/libro_fotos/lista.txt
       - uses: actions/upload-artifact@v4
         with:
           name: libro-fotos
