@@ -1,5 +1,5 @@
 {
- "siguiente": 57,
+ "siguiente": 58,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -57,7 +57,8 @@
   "2026-12-24-m": "pegamento_bien",
   "2026-12-24-t": "anillas_tamano",
   "2026-12-25-m": "pendientes_fiesta",
-  "2026-12-25-t": "pulsera_doce_deseos"
+  "2026-12-25-t": "pulsera_doce_deseos",
+  "2026-12-26-m": "un_protagonista"
  },
  "usados": [
   "alambre_grosor",
@@ -115,6 +116,7 @@
   "tamanos_cuentas",
   "tipos_hilo",
   "tobillera",
-  "un_metal"
+  "un_metal",
+  "un_protagonista"
  ]
 }
