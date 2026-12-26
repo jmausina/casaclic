@@ -6,7 +6,7 @@
  "voz_propia": true,
  "afinacion": 432,
  "cabecera": "belleza",
- "subir_desde": "2099-01-01",
+ "subir_desde": "2026-12-26",
  "privacidad": "public",
  "hora_publicacion": "19:00",
  "categoria": "26",
@@ -549,6 +549,7 @@
  ],
  "cierre": "",
  "fotos": "mixto",
+ "aprobado": true,
  "escenas": [
   {
    "texto": "Hace más de tres mil años, en las orillas del Nilo, una mujer egipcia pudo preparar una mezcla muy sencilla: miel, leche y un poco de aceite.",
@@ -985,9 +986,7 @@
   {
    "texto": "Necesitas tres cosas: Una cucharada de miel. Una cucharada de yogur natural, sin azúcar. Es nuestra leche, pero más fácil de aplicar.",
    "imagen": [
-    "honey dipper",
-    "honey drip",
-    "honey"
+    "pixabay:823614"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p055.m4a"
@@ -1035,9 +1034,7 @@
   {
    "texto": "Y quinto, aclárate con agua templada y sécate con suavidad, dando toquecitos.",
    "imagen": [
-    "towels",
-    "bath towels",
-    "spa towels"
+    "pixabay:4537954"
    ],
    "rotulo": null,
    "audio": "ba/voz/egipto/planos/p061.m4a"
@@ -1100,7 +1097,7 @@
   }
  ],
  "resultado": {
-  "video_id": null,
+  "video_id": "NV-MD7W1auk",
   "segundos": 544.2,
   "creditos": [
    "FELUCCA NILE TRIP (2).jpg — Myousry6666 (CC BY-SA 4.0)",
@@ -1172,6 +1169,6 @@
    "Pixabay 2254769 — TheDigitalArtist (Licencia de Pixabay)",
    "Pixabay 3753769 — 8moments (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-23 20:57"
+  "fecha": "2026-12-26 10:49"
  }
 }
