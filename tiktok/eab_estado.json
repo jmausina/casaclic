@@ -1,5 +1,5 @@
 {
- "siguiente": 58,
+ "siguiente": 59,
  "hechos": {
   "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
@@ -58,7 +58,8 @@
   "2026-12-24-t": "anillas_tamano",
   "2026-12-25-m": "pendientes_fiesta",
   "2026-12-25-t": "pulsera_doce_deseos",
-  "2026-12-26-m": "un_protagonista"
+  "2026-12-26-m": "un_protagonista",
+  "2026-12-26-t": "colores_invierno"
  },
  "usados": [
   "alambre_grosor",
@@ -74,6 +75,7 @@
   "cinta_extremo",
   "collar_ajustable",
   "colores",
+  "colores_invierno",
   "cuantas_cuentas",
   "cuenta_central",
   "cuentas_collar",
