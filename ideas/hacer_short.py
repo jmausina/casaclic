@@ -19,7 +19,8 @@ TOKENS = {'CasaClic Oficial': 'YT_REFRESH_TOKEN', 'Chollos de Belleza': 'YT_CHOL
 PAUSADOS = {'belleza ancestral', 'casaclic oficial', 'estudio arte y bisutería', 'estudio arte y bisuteria', 'chollos de belleza'}
 COLORES = {'CasaClic Oficial': ((15, 107, 92), (255, 122, 89)), 'Chollos de Belleza': ((122, 31, 61), (255, 243, 176)),
            'Belleza Ancestral': ((92, 58, 33), (232, 196, 120)),
-           'Ciencia y Porqués': ((20, 52, 94), (255, 214, 102))}
+           'Ciencia y Porqués': ((20, 52, 94), (255, 214, 102)),
+           'Archivo Desclasificado': ((18, 20, 28), (226, 184, 92))}
 VOZ_URL = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx'
 UA = {'User-Agent': 'IdeasShortsBot/1.0 (https://github.com/jmausina/casaclic; contacto por GitHub)'}
 TMP = os.environ.get('OUT_DIR', '/tmp/ideas_short')
@@ -158,7 +159,10 @@ def buscar_imagen(consultas, usadas):
     for q in ([consultas] if isinstance(consultas, str) else consultas):
         if q.startswith('pixabay:') and q in usadas and DOC['activo']:
             log('Foto ya usada, se salta:', q); continue
-        img, cred = (buscar_imagen_wiki([q], usadas) if q.startswith('File:') else buscar_pixabay([q], usadas))
+        if q.startswith('wiki:'):  # 26/12/2026: búsqueda en Wikimedia (documentos oficiales, aviones, barcos); se fija tras verla
+            img, cred = buscar_imagen_wiki([q[5:]], usadas)
+        else:
+            img, cred = (buscar_imagen_wiki([q], usadas) if q.startswith('File:') else buscar_pixabay([q], usadas))
         if img:
             return img, cred
     return None, None
@@ -359,6 +363,50 @@ def musica(ruta, secs, sr=44100, semilla=3, la=440):
         w.writeframes((buf * env * 0.6 * 32767).astype('<i2').tobytes())
 
 
+def musica_misterio(ruta, secs, sr=22050, semilla=7, la=440):
+    """26/12/2026: música de misterio e intriga (sintetizada, sin derechos): re menor lento, colchón oscuro,
+    nota grave de fondo, campanitas sueltas con eco, latido suave y viento. Para "musica": "misterio"."""
+    import numpy as np
+    rng = np.random.default_rng(semilla); n = int(secs * sr); buf = np.zeros(n + sr * 12, dtype=np.float32)
+    hz = lambda m: la * 2 ** ((m - 69) / 12); beat = 60 / 56; compas = beat * 4; seg = compas * 2
+    acordes = [[50, 53, 57], [46, 50, 53], [43, 46, 50], [45, 49, 52], [50, 53, 57], [51, 55, 58], [43, 46, 50], [45, 48, 52]]
+    def pon(t0, x):
+        i0 = int(t0 * sr); j = min(len(buf), i0 + len(x)); buf[i0:j] += x[:j - i0]
+    t, k = 0.0, 0
+    while t < secs:  # colchón: cada acorde dura 2 compases, con entrada y salida suaves que se solapan
+        dur = seg + 3; tt = np.arange(int(dur * sr), dtype=np.float32) / sr
+        env = np.minimum(1, tt / 2.5) * np.minimum(1, (dur - tt) / 3).clip(0)
+        x = np.zeros_like(tt)
+        for m in acordes[k % len(acordes)]:
+            for d in (-0.12, 0, 0.12):
+                f = hz(m + d) * (1 + 0.002 * np.sin(2 * np.pi * 0.2 * tt))
+                x += np.sin(2 * np.pi * f * tt) + 0.25 * np.sin(4 * np.pi * f * tt)
+        pon(t, 0.05 * env * x)
+        # latido grave al principio de cada compás
+        for b in (0, compas):
+            tk = np.arange(int(0.6 * sr), dtype=np.float32) / sr
+            pon(t + b, 0.35 * np.minimum(1, tk * 150) * np.exp(-tk * 9) * np.sin(2 * np.pi * (45 + 30 * np.exp(-tk * 20)) * tk))
+        t += seg; k += 1
+    tt = np.arange(n, dtype=np.float32) / sr  # nota grave continua (re) con un temblor lento
+    buf[:n] += 0.12 * (0.7 + 0.3 * np.sin(2 * np.pi * 0.07 * tt)) * np.sin(2 * np.pi * hz(38) * tt)
+    escala = [62, 63, 65, 69, 70, 74, 75, 77]  # re menor con la segunda menor (mi bemol) para dar tensión
+    t = 4.0
+    while t < secs:  # campanitas sueltas con eco
+        if rng.random() < 0.4:
+            f = hz(int(rng.choice(escala))); tk = np.arange(int(3 * sr), dtype=np.float32) / sr
+            c = np.minimum(1, tk * 200) * np.exp(-tk * 1.6) * (np.sin(2 * np.pi * f * tk) + 0.3 * np.sin(2 * np.pi * 2.76 * f * tk) * np.exp(-tk * 4))
+            for retraso, a in ((0, 0.09), (beat * 0.75, 0.035), (beat * 1.5, 0.015)): pon(t + retraso, a * c)
+        t += beat * 2
+    ruido = rng.standard_normal(n).astype(np.float32)  # viento: ruido muy filtrado que sube y baja
+    for _ in range(3): ruido = np.convolve(ruido, np.ones(40, dtype=np.float32) / 40, mode='same')
+    buf[:n] += 0.25 * ruido * (0.5 + 0.5 * np.sin(2 * np.pi * 0.03 * tt + 1))
+    buf = buf[:n]; buf /= max(1e-6, float(np.abs(buf).max()))
+    i = np.arange(n); env = np.minimum(1, np.minimum(i / (2 * sr), (n - i) / (4 * sr)))
+    with wave.open(ruta, 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((buf * env * 0.7 * 32767).astype('<i2').tobytes())
+
+
 PRIMERA_IMG = []  # primera foto del vídeo (para la miniatura de los largos)
 LISTAS = {('Belleza Ancestral', 'short'): 'Recetas de belleza natural en 1 minuto',
           ('Belleza Ancestral', 'largo'): 'La vuelta al mundo de la belleza ancestral',
@@ -455,10 +503,10 @@ def fabricar(ficha):
                         '-c:a', 'aac', '-b:a', '128k', '-ac', '1', mp4], check=True)
         partes.append((mp4, dur))
     lst = f'{TMP}/lista.txt'; open(lst, 'w').write(''.join(f"file '{p}'\n" for p, _ in partes))
-    total = sum(d for _, d in partes); mus = f'{TMP}/m.wav'; musica(mus, total + 1, la=ficha.get('afinacion', 440))
+    total = sum(d for _, d in partes); mus = f'{TMP}/m.wav'; (musica_misterio if ficha.get('musica') == 'misterio' else musica)(mus, total + 1, la=ficha.get('afinacion', 440))
     os.makedirs(f'{TMP}/final', exist_ok=True); final = f"{TMP}/final/{ficha.get('id', 'short')}.mp4"
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mus, '-filter_complex',
-                    f'[1:a]volume={0.08 if largo else 0.13}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0' + (',loudnorm=I=-16:TP=-1.5:LRA=11' if ficha.get('voz_propia') else '') + '[a]',
+                    f'[1:a]volume={ficha.get("volumen_musica", 0.08 if largo else 0.13)}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0' + (',loudnorm=I=-16:TP=-1.5:LRA=11' if ficha.get('voz_propia') else '') + '[a]',
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', final], check=True)
     log(f'Vídeo: {final} · {total:.1f} s · {os.path.getsize(final)//1024} KB')
     if doc:

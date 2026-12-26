@@ -1,0 +1,812 @@
+{
+ "id": "2026-12-26_ad-4-casos-ovni",
+ "canal": "Archivo Desclasificado",
+ "formato": "largo",
+ "estilo": "documental",
+ "voz_propia": false,
+ "fotos": "mixto",
+ "musica": "misterio",
+ "volumen_musica": 0.1,
+ "cabecera": "archivo",
+ "subir_desde": "2099-01-01",
+ "privacidad": "private",
+ "categoria": "24",
+ "duracion_seg": [
+  600,
+  1200
+ ],
+ "titulo": "4 casos ovni que los militares no supieron explicar (con los documentos)",
+ "miniatura_texto": "4 casos sin explicar",
+ "descripcion": "Un caza iraní que no puede disparar, un coronel americano con un medidor de radiación, un Mirage español persiguiendo una luz y el vídeo del Pentágono del «Tic Tac». Cuatro casos con documento oficial, contados de principio a fin, y el veredicto honesto de cada uno: qué dice el papel y qué cuenta el testigo.\n\nFuentes:\n- Memorando de Charles Halt, «Unexplained Lights», 13/01/1981 (The Black Vault; Archivos Nacionales británicos, DEFE 24/1948)\n- Expediente Manises, Ejército del Aire (Biblioteca Virtual de Defensa) · Pregunta al Gobierno en el Congreso, BOCG serie E n.º 378-I (1980)\n- Fernández Peris, J. A. El expediente Manises. Fundación Anomalía.\n- Memorando sobre el caso de Irán, 19/09/1976, desclasificado (NSA / DIA)\n- Vídeo FLIR1 del Departamento de Defensa de EE. UU., publicado el 27/04/2020 · AARO\n- Skeptoid n.º 315 (Teherán) · Ian Ridpath (Rendlesham)",
+ "tags": [
+  "ovnis",
+  "expedientes desclasificados",
+  "caso Manises",
+  "Rendlesham",
+  "Teherán 1976",
+  "Tic Tac",
+  "Nimitz",
+  "Pentágono",
+  "misterio",
+  "archivos ovni"
+ ],
+ "gancho": [
+  {
+   "texto": "Un piloto iraní aprieta el botón para disparar un misil… y su panel de armas se apaga.",
+   "imagen": [
+    "fighter jet cockpit night",
+    "jet cockpit instruments",
+    "cockpit dashboard dark"
+   ]
+  },
+  {
+   "texto": "Un coronel americano entra de noche en un bosque inglés con un medidor de radiación… y empieza a apuntar números.",
+   "imagen": [
+    "dark pine forest night",
+    "forest night fog",
+    "pine forest mist"
+   ]
+  },
+  {
+   "texto": "Un caza español vuela más rápido que el sonido detrás de una luz roja… y la luz acelera.",
+   "imagen": [
+    "fighter jet afterburner",
+    "jet afterburner night",
+    "military jet takeoff"
+   ]
+  },
+  {
+   "texto": "Y un piloto de la Marina de Estados Unidos ve algo blanco, liso, sin alas… que se le escapa en segundos.",
+   "imagen": [
+    "ocean aerial view clouds",
+    "pacific ocean aerial",
+    "sea from airplane"
+   ]
+  },
+  {
+   "texto": "Cuatro casos. Cuatro países. Y algo en común: todos están en papeles oficiales.",
+   "imagen": [
+    "old documents archive",
+    "archive folders shelves",
+    "old files folder"
+   ]
+  },
+  {
+   "texto": "Hoy te los cuento uno a uno. Y te aviso: el final de cada caso lo dejo para el final del vídeo.",
+   "imagen": [
+    "old typewriter dark",
+    "vintage typewriter keys",
+    "typewriter close"
+   ]
+  },
+  {
+   "texto": "Porque lo que dicen los documentos… no siempre es lo que te han contado.",
+   "imagen": [
+    "magnifying glass document",
+    "magnifier old paper",
+    "magnifying glass map"
+   ]
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "Rendlesham, Inglaterra, 1980",
+   "frases": [
+    {
+     "texto": "Navidad de 1980. Inglaterra. Dos bases aéreas pegadas a un bosque: Bentwaters y Woodbridge.",
+     "imagen": [
+      "winter forest england",
+      "english forest winter",
+      "frosty forest morning"
+     ]
+    },
+    {
+     "texto": "Son bases británicas, pero las usan los americanos.",
+     "imagen": [
+      "air base runway",
+      "airfield runway lights",
+      "runway night lights"
+     ]
+    },
+    {
+     "texto": "Son las tres de la madrugada. Una patrulla de seguridad ve unas luces que parecen bajar entre los árboles.",
+     "imagen": [
+      "lights through trees night",
+      "forest lights night",
+      "glowing light forest"
+     ]
+    },
+    {
+     "texto": "Piensan que se ha estrellado un avión. Y entran en el bosque a buscarlo.",
+     "imagen": [
+      "flashlight forest night",
+      "torch dark woods",
+      "dark forest path"
+     ]
+    },
+    {
+     "texto": "Esto lo dice el documento: vieron un objeto que brillaba, de aspecto metálico, con luces de colores.",
+     "imagen": [
+      "colored lights bokeh dark",
+      "blue red lights dark",
+      "colorful lights night blur"
+     ]
+    },
+    {
+     "texto": "Al acercarse, el objeto se movió entre los árboles… y se fue.",
+     "imagen": [
+      "trees silhouette night sky",
+      "tree silhouettes moon",
+      "forest silhouette night"
+     ]
+    },
+    {
+     "texto": "Al día siguiente vuelven con luz de día. En el suelo hay tres marcas, tres hendiduras que forman un triángulo.",
+     "imagen": [
+      "forest floor pine needles",
+      "forest ground leaves",
+      "pine needles ground"
+     ]
+    },
+    {
+     "texto": "Y aquí entra el protagonista: el teniente coronel Charles Halt, el número dos de la base.",
+     "imagen": [
+      "military uniform insignia",
+      "air force insignia",
+      "military badge"
+     ]
+    },
+    {
+     "texto": "Dos noches después, Halt va al bosque con varios hombres y un medidor de radiación del ejército.",
+     "imagen": [
+      "geiger counter",
+      "radiation meter",
+      "dosimeter"
+     ]
+    },
+    {
+     "texto": "Lo mide todo. Y lo apunta en una grabadora.",
+     "imagen": [
+      "vintage cassette recorder",
+      "cassette tape recorder",
+      "old tape recorder"
+     ]
+    },
+    {
+     "texto": "Según su memorando, el medidor marcó lo más alto en las tres marcas del suelo y en el centro del triángulo.",
+     "imagen": [
+      "File:Halt Memorandum.jpg"
+     ]
+    },
+    {
+     "texto": "Pero la noche no acaba ahí. Halt y sus hombres ven una luz roja, como un sol, que late entre los árboles.",
+     "imagen": [
+      "red light fog night",
+      "red glow forest",
+      "red sun fog"
+     ]
+    },
+    {
+     "texto": "Y después, en el cielo, unas luces como estrellas que se quedan allí mucho rato.",
+     "imagen": [
+      "starry sky trees",
+      "night sky stars forest",
+      "stars above forest"
+     ]
+    },
+    {
+     "texto": "Halt lo escribe todo en una sola página. La firma el 13 de enero de 1981 y la manda al Ministerio de Defensa británico.",
+     "imagen": [
+      "old paper letter signature",
+      "signing document pen",
+      "fountain pen paper"
+     ]
+    },
+    {
+     "texto": "El título del documento es: «Luces sin explicar».",
+     "imagen": [
+      "typed letter vintage",
+      "old letter typewritten",
+      "vintage letter paper"
+     ]
+    },
+    {
+     "texto": "Durante años no se supo nada. El memorando salió a la luz en 1983, gracias a la ley de transparencia de Estados Unidos.",
+     "imagen": [
+      "government building washington",
+      "capitol building washington",
+      "washington monument"
+     ]
+    },
+    {
+     "texto": "¿Qué había en aquel bosque? Guárdate la pregunta. Te lo cuento al final.",
+     "imagen": [
+      "misty forest dawn",
+      "foggy woods morning",
+      "forest mist sunrise"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Manises, España, 1979",
+   "frases": [
+    {
+     "texto": "11 de noviembre de 1979. Un avión de pasajeros, un Super Caravelle de la compañía TAE, vuela de Palma de Mallorca a Canarias.",
+     "imagen": [
+      "wiki:Caravelle TAE",
+      "airplane wing night",
+      "airplane flying night"
+     ]
+    },
+    {
+     "texto": "Lleva 109 personas. La mayoría, turistas que vuelven de vacaciones.",
+     "imagen": [
+      "airplane cabin empty seats",
+      "aircraft seats empty",
+      "airplane interior empty"
+     ]
+    },
+    {
+     "texto": "Pasadas las once de la noche, la tripulación ve unas luces rojas.",
+     "imagen": [
+      "red lights night sky",
+      "red light dark sky",
+      "red glow night"
+     ]
+    },
+    {
+     "texto": "El comandante, Francisco Javier Lerdo de Tejada, pregunta al control de Barcelona: ¿hay algún avión cerca?",
+     "imagen": [
+      "air traffic control tower",
+      "control tower airport",
+      "airport tower night"
+     ]
+    },
+    {
+     "texto": "La respuesta es no. En el radar no hay nada.",
+     "imagen": [
+      "radar screen",
+      "radar display green",
+      "radar scope"
+     ]
+    },
+    {
+     "texto": "El comandante cree que las luces se acercan. Y toma una decisión que nunca se había tomado en España.",
+     "imagen": [
+      "airplane window night",
+      "plane window dark",
+      "aircraft window clouds"
+     ]
+    },
+    {
+     "texto": "Desvía el avión… y aterriza de emergencia en Manises, en Valencia.",
+     "imagen": [
+      "airplane landing night",
+      "plane landing lights",
+      "runway landing lights"
+     ]
+    },
+    {
+     "texto": "Pero esto solo es la mitad de la historia.",
+     "imagen": [
+      "clock midnight",
+      "old clock dark",
+      "clock hands night"
+     ]
+    },
+    {
+     "texto": "Pasada la medianoche, en la base de Los Llanos, en Albacete, suena la alarma.",
+     "imagen": [
+      "hangar military aircraft",
+      "aircraft hangar night",
+      "hangar lights"
+     ]
+    },
+    {
+     "texto": "Despega un caza Mirage F1. Lo pilota el capitán Fernando Cámara.",
+     "imagen": [
+      "wiki:Mirage F1 Ejército del Aire",
+      "wiki:Mirage F1 Spanish Air Force",
+      "fighter jet takeoff"
+     ]
+    },
+    {
+     "texto": "Cámara encuentra una luz grande y roja. Va a por ella.",
+     "imagen": [
+      "bright light night sky",
+      "light night clouds",
+      "glowing light sky"
+     ]
+    },
+    {
+     "texto": "Pide permiso para pasar la velocidad del sonido. Y la luz… se aleja.",
+     "imagen": [
+      "jet sonic boom",
+      "fighter jet speed",
+      "jet contrail sky"
+     ]
+    },
+    {
+     "texto": "Y entonces pasa algo más. En la cabina salta el aviso: alguien le está apuntando, como si un misil le tuviera en el punto de mira.",
+     "imagen": [
+      "warning light red",
+      "red alarm light",
+      "red warning lamp"
+     ]
+    },
+    {
+     "texto": "Ojo con este detalle. Lo cuenta el propio Cámara: vio la luz, pero su radar no detectó nada.",
+     "imagen": [
+      "aircraft instrument panel",
+      "cockpit gauges",
+      "flight instruments"
+     ]
+    },
+    {
+     "texto": "Sin combustible y sin respuestas, vuelve a la base.",
+     "imagen": [
+      "fuel gauge empty",
+      "fuel gauge",
+      "gauge needle"
+     ]
+    },
+    {
+     "texto": "El Ejército del Aire abre un expediente. En 1994 se desclasifica. Hoy cualquiera puede leerlo.",
+     "imagen": [
+      "archive files stack",
+      "stacked files office",
+      "old papers stack"
+     ]
+    },
+    {
+     "texto": "¿Qué eran aquellas luces rojas? Hay una explicación… pero no todos la aceptan. Te la cuento al final.",
+     "imagen": [
+      "mediterranean sea night",
+      "sea night lights",
+      "coast night sea"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Teherán, Irán, 1976",
+   "frases": [
+    {
+     "texto": "19 de septiembre de 1976. Irán todavía es aliado de Estados Unidos.",
+     "imagen": [
+      "tehran city night",
+      "tehran skyline",
+      "tehran mountains"
+     ]
+    },
+    {
+     "texto": "Pasada la medianoche, en el centro de mando aéreo de Teherán suena el teléfono.",
+     "imagen": [
+      "vintage telephone",
+      "old rotary phone",
+      "retro telephone"
+     ]
+    },
+    {
+     "texto": "Son vecinos del barrio de Shemiran. Todos dicen lo mismo: hay una luz muy brillante en el cielo.",
+     "imagen": [
+      "city lights night sky",
+      "bright star night city",
+      "night sky city"
+     ]
+    },
+    {
+     "texto": "El general de guardia sale a mirar. Y la ve.",
+     "imagen": [
+      "bright star night",
+      "venus night sky",
+      "bright planet sky"
+     ]
+    },
+    {
+     "texto": "Ordena despegar un caza F-4 Phantom.",
+     "imagen": [
+      "wiki:F-4 Phantom Iranian Air Force",
+      "wiki:F-4E Phantom II",
+      "phantom fighter jet"
+     ]
+    },
+    {
+     "texto": "Según el informe, el primer piloto, el teniente Nazeri, se acerca… y pierde la radio y los instrumentos.",
+     "imagen": [
+      "static radio",
+      "old radio dial",
+      "radio knobs vintage"
+     ]
+    },
+    {
+     "texto": "Se aleja. Y todo vuelve a funcionar.",
+     "imagen": [
+      "night clouds moon",
+      "moonlit clouds",
+      "clouds night sky"
+     ]
+    },
+    {
+     "texto": "A la una y cuarenta despega un segundo F-4. Lo pilota el comandante Parviz Jafari.",
+     "imagen": [
+      "jet night takeoff",
+      "fighter jet night",
+      "jet engine flame"
+     ]
+    },
+    {
+     "texto": "Su radar engancha el objeto a 27 millas, unos 50 kilómetros. Según el informe, en el radar se ve tan grande como un avión cisterna.",
+     "imagen": [
+      "radar sweep",
+      "radar antenna",
+      "radar dish"
+     ]
+    },
+    {
+     "texto": "Jafari acelera. Y el objeto se aleja, como si quisiera guardar la distancia.",
+     "imagen": [
+      "lights distance night",
+      "distant light horizon",
+      "horizon night light"
+     ]
+    },
+    {
+     "texto": "Y ahora viene el momento que ha hecho famoso este caso. Del objeto sale otro más pequeño que va hacia el caza.",
+     "imagen": [
+      "light streak night sky",
+      "meteor night sky",
+      "shooting star"
+     ]
+    },
+    {
+     "texto": "Jafari intenta disparar un misil. Y en ese momento… pierde el panel de armas. Y la radio.",
+     "imagen": [
+      "missile fighter wing",
+      "missile jet",
+      "jet missiles"
+     ]
+    },
+    {
+     "texto": "Lo dice el informe: cuando intentó disparar, perdió las comunicaciones y el panel de armas.",
+     "imagen": [
+      "File:Tehran ufo 1976 1.jpg"
+     ]
+    },
+    {
+     "texto": "Después, un objeto brillante baja hacia el suelo e ilumina una zona grande del terreno.",
+     "imagen": [
+      "desert night glow",
+      "desert night sky",
+      "mountains night glow"
+     ]
+    },
+    {
+     "texto": "Lo importante no es solo lo que vieron. Es quién lo leyó.",
+     "imagen": [
+      "File:Tehran ufo 1976 2.jpg"
+     ]
+    },
+    {
+     "texto": "El informe lo escribió un oficial de la Fuerza Aérea de Estados Unidos, con lo que contaron los pilotos iraníes.",
+     "imagen": [
+      "File:Tehran ufo 1976 3.jpg"
+     ]
+    },
+    {
+     "texto": "Llegó a la Agencia de Inteligencia de Defensa. Y entre quienes lo recibieron estaba la Casa Blanca.",
+     "imagen": [
+      "white house washington",
+      "white house",
+      "white house night"
+     ]
+    },
+    {
+     "texto": "¿Qué persiguieron los cazas iraníes? Te lo cuento al final. Y la respuesta no es la que esperas.",
+     "imagen": [
+      "night sky planet",
+      "jupiter night sky",
+      "planet bright sky"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El Tic Tac del Nimitz, 2004",
+   "frases": [
+    {
+     "texto": "Noviembre de 2004. Océano Pacífico, frente a California.",
+     "imagen": [
+      "pacific ocean coast california",
+      "california coast ocean",
+      "ocean horizon blue"
+     ]
+    },
+    {
+     "texto": "El grupo del portaaviones Nimitz está de maniobras.",
+     "imagen": [
+      "wiki:USS Nimitz underway",
+      "aircraft carrier ocean",
+      "aircraft carrier"
+     ]
+    },
+    {
+     "texto": "Con él va el crucero Princeton, que lleva uno de los radares más potentes del mundo.",
+     "imagen": [
+      "wiki:USS Princeton CG-59",
+      "navy cruiser ship",
+      "warship ocean"
+     ]
+    },
+    {
+     "texto": "Durante días, en el radar del Princeton aparecen contactos extraños. No son aviones. No son pájaros.",
+     "imagen": [
+      "radar monitor dark",
+      "screen green dots",
+      "radar screen dark"
+     ]
+    },
+    {
+     "texto": "El 14 de noviembre mandan a investigar a dos cazas F/A-18. Los pilotan el comandante David Fravor y la teniente Alex Dietrich.",
+     "imagen": [
+      "wiki:F/A-18F Super Hornet VFA-41",
+      "super hornet jet",
+      "navy jet flying"
+     ]
+    },
+    {
+     "texto": "Esto lo cuentan ellos. Fravor lo ha repetido incluso ante el Congreso de Estados Unidos.",
+     "imagen": [
+      "capitol dome",
+      "us capitol",
+      "capitol hill"
+     ]
+    },
+    {
+     "texto": "Abajo, el agua se agita, como si hubiera algo debajo.",
+     "imagen": [
+      "white water ocean",
+      "ocean foam waves",
+      "churning sea water"
+     ]
+    },
+    {
+     "texto": "Y encima, un objeto blanco. Liso. Sin alas. Sin humo. Con forma de caramelo Tic Tac.",
+     "imagen": [
+      "white capsule",
+      "white pill shape",
+      "white egg shape"
+     ]
+    },
+    {
+     "texto": "Fravor baja hacia él. El objeto sube a su encuentro.",
+     "imagen": [
+      "jet banking clouds",
+      "fighter jet clouds",
+      "jet turning sky"
+     ]
+    },
+    {
+     "texto": "Y de repente… desaparece.",
+     "imagen": [
+      "empty blue sky",
+      "clear sky clouds",
+      "blue sky emptiness"
+     ]
+    },
+    {
+     "texto": "Segundos después, el Princeton lo vuelve a detectar a unos 100 kilómetros, en el punto donde los cazas tenían que encontrarse.",
+     "imagen": [
+      "radar blip",
+      "navigation screen",
+      "sonar screen"
+     ]
+    },
+    {
+     "texto": "Fravor calcula que recorrió esa distancia en menos de un minuto. Ojo: es su cálculo, no un dato del radar.",
+     "imagen": [
+      "stopwatch",
+      "stop watch time",
+      "chronometer"
+     ]
+    },
+    {
+     "texto": "Esa misma tarde despega otro caza. Lo pilota el teniente Chad Underwood.",
+     "imagen": [
+      "aircraft carrier deck",
+      "carrier deck jets",
+      "flight deck"
+     ]
+    },
+    {
+     "texto": "Con su cámara de infrarrojos graba algo durante 76 segundos.",
+     "imagen": [
+      "thermal camera image",
+      "infrared image",
+      "thermal imaging"
+     ]
+    },
+    {
+     "texto": "El 27 de abril de 2020, el Departamento de Defensa de Estados Unidos publicó oficialmente ese vídeo. Y dijo que el objeto seguía sin identificar.",
+     "imagen": [
+      "pentagon building",
+      "wiki:Pentagon aerial view",
+      "the pentagon"
+     ]
+    },
+    {
+     "texto": "¿Era un avión secreto? ¿Un fallo de la cámara? ¿Algo más? Vamos con los veredictos.",
+     "imagen": [
+      "question mark",
+      "question mark sign",
+      "neon question mark"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los veredictos",
+   "frases": [
+    {
+     "texto": "Ahora sí. Lo que sabemos de verdad.",
+     "imagen": [
+      "open book light",
+      "old book open",
+      "book pages light"
+     ]
+    },
+    {
+     "texto": "Rendlesham. Esa misma madrugada cruzó el cielo un bólido muy brillante.",
+     "imagen": [
+      "fireball meteor",
+      "meteor streak",
+      "bolide sky"
+     ]
+    },
+    {
+     "texto": "A pocos kilómetros está el faro de Orford Ness, uno de los más potentes de Inglaterra, en la misma dirección en la que miraban.",
+     "imagen": [
+      "wiki:Orfordness lighthouse",
+      "lighthouse night beam",
+      "lighthouse night"
+     ]
+    },
+    {
+     "texto": "Y las luces que vio Halt en el cielo… eran probablemente estrellas brillantes.",
+     "imagen": [
+      "bright stars sky",
+      "star field night",
+      "stars milky way"
+     ]
+    },
+    {
+     "texto": "La radiación que midieron era muy baja, y el Ministerio británico nunca la analizó.",
+     "imagen": [
+      "measuring instrument dial",
+      "analog meter needle",
+      "meter dial"
+     ]
+    },
+    {
+     "texto": "Veredicto: probablemente explicado. Aunque las marcas del suelo y lo que vieron de cerca los soldados se siguen discutiendo.",
+     "imagen": [
+      "forest path autumn",
+      "woodland path",
+      "forest trail"
+     ]
+    },
+    {
+     "texto": "Manises. Un estudio de 200 páginas apunta a destellos de un complejo industrial lejano.",
+     "imagen": [
+      "refinery flare night",
+      "oil refinery night",
+      "industrial flare"
+     ]
+    },
+    {
+     "texto": "La alarma del Mirage pudo deberse a la Sexta Flota americana, que estaba en la zona usando equipos de guerra electrónica.",
+     "imagen": [
+      "navy fleet sea",
+      "warships sea",
+      "naval ships"
+     ]
+    },
+    {
+     "texto": "Pero el piloto rechaza esa explicación. Veredicto: sin explicar por falta de datos.",
+     "imagen": [
+      "airport night empty",
+      "empty runway night",
+      "airport lights fog"
+     ]
+    },
+    {
+     "texto": "Teherán. Algunos investigadores apuntan a Júpiter, que esa noche brillaba mucho, y a una lluvia de meteoros.",
+     "imagen": [
+      "jupiter planet",
+      "planet jupiter",
+      "jupiter telescope"
+     ]
+    },
+    {
+     "texto": "Y según un técnico, el caza de Jafari ya tenía averías eléctricas de antes.",
+     "imagen": [
+      "electrical wires",
+      "wiring cables",
+      "circuit board"
+     ]
+    },
+    {
+     "texto": "Pero dos tripulaciones y un radar no se explican del todo así. Veredicto: sin explicar por falta de datos.",
+     "imagen": [
+      "night sky mountains",
+      "mountains starry sky",
+      "stars mountains"
+     ]
+    },
+    {
+     "texto": "Nimitz. El vídeo es real y está confirmado. Pero solo muestra un punto en una pantalla de infrarrojos.",
+     "imagen": [
+      "monitor screen dark",
+      "screen glow dark",
+      "computer screen dark"
+     ]
+    },
+    {
+     "texto": "Lo demás son testimonios y datos de radar que no se han publicado.",
+     "imagen": [
+      "locked file",
+      "padlock documents",
+      "padlock"
+     ]
+    },
+    {
+     "texto": "Veredicto: sin explicar. La oficina del Pentágono que estudia estos casos lo sigue teniendo como caso abierto.",
+     "imagen": [
+      "open folder",
+      "folder papers desk",
+      "file folder"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Tú qué crees?",
+   "frases": [
+    {
+     "texto": "Cuatro casos. Uno probablemente explicado. Tres abiertos.",
+     "imagen": [
+      "four candles",
+      "candles dark",
+      "candle flame dark"
+     ]
+    },
+    {
+     "texto": "Y ninguno se lo ha inventado nadie: están en papeles oficiales que hoy puedes leer.",
+     "imagen": [
+      "documents desk lamp",
+      "desk lamp papers",
+      "reading lamp desk"
+     ]
+    },
+    {
+     "texto": "Ahora te toca a ti. ¿Cuál te parece el más difícil de explicar?",
+     "imagen": [
+      "night sky telescope",
+      "telescope stars",
+      "telescope night"
+     ]
+    },
+    {
+     "texto": "Te leo en los comentarios. Y tienes todos los documentos en la descripción.",
+     "imagen": [
+      "moon night clouds",
+      "full moon clouds",
+      "moon dark sky"
+     ]
+    }
+   ]
+  }
+ ],
+ "cierre": ""
+}
