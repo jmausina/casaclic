@@ -1,0 +1,132 @@
+[
+ {
+  "id": "e31_excel_contarsi",
+  "pregunta": "Excel: ¿qué función cuenta las celdas de un rango que cumplen un criterio?",
+  "opciones": [
+   "SUMA.SI",
+   "CONTAR.SI",
+   "PROMEDIO",
+   "BUSCARV"
+  ],
+  "correcta": 1,
+  "explicacion": "CONTAR.SI cuenta las celdas que cumplen una condición. SUMA.SI suma los valores que la cumplen.",
+  "mensaje": "✅ Explicación · Excel, contar con criterio: CONTAR.SI. Cuenta cuántas celdas del rango cumplen la condición. SUMA.SI suma los valores de esas celdas, PROMEDIO calcula la media y BUSCARV busca un dato en una tabla."
+ },
+ {
+  "id": "e32_excel_copiar_formula",
+  "pregunta": "Excel: la celda C1 tiene =A1+B1. Si la copias a la celda C2, ¿cómo queda la fórmula?",
+  "opciones": [
+   "=A1+B1",
+   "=A2+B2",
+   "=$A$1+$B$1",
+   "=A2+B1"
+  ],
+  "correcta": 1,
+  "explicacion": "Las referencias normales son relativas: al bajar una fila, A1 pasa a A2 y B1 a B2.",
+  "mensaje": "✅ Explicación · Excel, referencias relativas: =A2+B2. Al copiar hacia abajo, las referencias cambian de fila. Para que no cambien hay que fijarlas con $, como en =$A$1+$B$1."
+ },
+ {
+  "id": "e33_windows_alt_tab",
+  "pregunta": "Windows 11: ¿qué atajo sirve para cambiar entre las ventanas abiertas?",
+  "opciones": [
+   "Ctrl + Esc",
+   "Alt + F4",
+   "Mayús + Tab",
+   "Alt + Tab"
+  ],
+  "correcta": 3,
+  "explicacion": "Alt + Tab muestra las ventanas abiertas y permite pasar de una a otra. Alt + F4 cierra la ventana.",
+  "mensaje": "✅ Explicación · Windows 11, cambiar de ventana: Alt + Tab. Mantén Alt y pulsa Tab para elegir. Alt + F4 cierra la ventana activa y Ctrl + Esc abre el menú Inicio."
+ },
+ {
+  "id": "e34_outlook_cco",
+  "pregunta": "Outlook: ¿qué pasa con las direcciones que pones en el campo CCO?",
+  "opciones": [
+   "Los demás destinatarios no las ven",
+   "Se envían como adjuntos",
+   "El correo se envía cifrado",
+   "Solo las ven los de CC"
+  ],
+  "correcta": 0,
+  "explicacion": "CCO es copia oculta: el mensaje llega a esas personas, pero el resto de destinatarios no ve sus direcciones.",
+  "mensaje": "✅ Explicación · Outlook, CCO: copia oculta. Esos destinatarios reciben el correo, pero los demás no ven sus direcciones. Es útil para escribir a muchas personas sin enseñar sus correos."
+ },
+ {
+  "id": "e35_word_copiar_formato",
+  "pregunta": "Word: ¿qué herramienta copia el formato de un texto (letra, tamaño, color) y lo aplica a otro?",
+  "opciones": [
+   "Buscar y reemplazar",
+   "Copiar formato (la brocha)",
+   "Control de cambios",
+   "Revisar ortografía"
+  ],
+  "correcta": 1,
+  "explicacion": "Copiar formato, la brocha de la pestaña Inicio, copia el aspecto de un texto y lo pega en otro.",
+  "mensaje": "✅ Explicación · Word, copiar formato: la brocha. Está en la pestaña Inicio. Copia letra, tamaño y color, no el texto. Buscar y reemplazar cambia palabras y Control de cambios marca las modificaciones."
+ },
+ {
+  "id": "e36_teams_archivos_canal",
+  "pregunta": "Teams: los archivos que compartes en un canal de un equipo, ¿dónde se guardan?",
+  "opciones": [
+   "En Access",
+   "En el Bloc de notas",
+   "En SharePoint",
+   "En Paint"
+  ],
+  "correcta": 2,
+  "explicacion": "Los archivos de un canal de Teams se guardan en SharePoint. Los de un chat se guardan en OneDrive.",
+  "mensaje": "✅ Explicación · Teams, archivos de un canal: SharePoint. Los de un chat personal van a OneDrive de quien los envía. Access es una base de datos, no un lugar de almacenamiento de Teams."
+ },
+ {
+  "id": "e37_ia_comprobar",
+  "pregunta": "Un asistente de inteligencia artificial te da un dato para un informe. ¿Qué es lo más prudente?",
+  "opciones": [
+   "Copiarlo tal cual porque la IA no se equivoca",
+   "Comprobarlo en una fuente fiable antes de usarlo",
+   "Pegarlo sin leerlo para ahorrar tiempo",
+   "Usarlo solo si suena convincente"
+  ],
+  "correcta": 1,
+  "explicacion": "La IA puede dar datos falsos con mucha seguridad. Hay que comprobarlos en una fuente fiable.",
+  "mensaje": "✅ Explicación · IA en el trabajo: comprobar los datos. Una IA puede inventar información y presentarla con seguridad. Además, no hay que pegarle datos personales ni confidenciales."
+ },
+ {
+  "id": "e38_edge_inprivate",
+  "pregunta": "Edge: ¿qué hace una ventana InPrivate?",
+  "opciones": [
+   "Oculta tu dirección IP",
+   "Bloquea todos los anuncios",
+   "No guarda el historial ni las cookies al cerrarla",
+   "Impide que la web sepa que la visitas"
+  ],
+  "correcta": 2,
+  "explicacion": "InPrivate no guarda en el equipo el historial, las cookies ni los datos de los sitios al cerrar. No te hace invisible en internet.",
+  "mensaje": "✅ Explicación · Edge, InPrivate: no guarda historial ni cookies al cerrar la ventana. No oculta tu IP ni te hace anónimo: la web, tu proveedor o tu empresa pueden seguir viendo la visita."
+ },
+ {
+  "id": "e39_onedrive_nube",
+  "pregunta": "OneDrive: ¿para qué sirve sobre todo?",
+  "opciones": [
+   "Guardar archivos en la nube y verlos desde varios dispositivos",
+   "Escribir correos electrónicos",
+   "Hacer cálculos con fórmulas",
+   "Hacer videollamadas"
+  ],
+  "correcta": 0,
+  "explicacion": "OneDrive guarda tus archivos en la nube de Microsoft para abrirlos desde el ordenador, el móvil o la web.",
+  "mensaje": "✅ Explicación · OneDrive: almacenamiento en la nube. Guardas archivos y los abres desde varios dispositivos. Los correos son de Outlook, las fórmulas de Excel y las videollamadas de Teams."
+ },
+ {
+  "id": "e40_windows_admin_tareas",
+  "pregunta": "Windows 11: ¿qué atajo abre directamente el Administrador de tareas?",
+  "opciones": [
+   "Alt + Esc",
+   "Windows + T",
+   "Ctrl + Mayús + Esc",
+   "Ctrl + Alt + F4"
+  ],
+  "correcta": 2,
+  "explicacion": "Ctrl + Mayús + Esc abre el Administrador de tareas, donde puedes cerrar un programa que no responde.",
+  "mensaje": "✅ Explicación · Windows 11, Administrador de tareas: Ctrl + Mayús + Esc. Sirve para ver qué consume recursos y cerrar un programa bloqueado. Alt + Esc solo pasa de una ventana a otra."
+ }
+]

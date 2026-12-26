@@ -1,0 +1,42 @@
+name: Telegram - mini-test de 10 preguntas del canal
+
+# Publica el mini-test el 27/12/2026 (solo una vez; si se retrasa, el segundo aviso de seguridad lo recoge).
+# A mano: modo «ensayo» (no envía nada) o «publicar».
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'ensayo (no envía nada) o publicar'
+        required: true
+        default: 'ensayo'
+  schedule:
+    - cron: '0 10 27 12 *'
+    - cron: '0 16 27 12 *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-minitest
+
+jobs:
+  minitest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Mini-test
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.modo }}" = "ensayo" ]; then python3 telegram/minitest_canal.py ensayo; else python3 telegram/minitest_canal.py; fi | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar el estado
+        run: |
+          git config user.name "telegram-bot"; git config user.email "telegram-bot@users.noreply.github.com"
+          git add telegram/minitest_canal_estado.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Telegram: mini-test del canal $(TZ=Europe/Madrid date +%F) [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
