@@ -640,6 +640,8 @@ def subir(ruta, ficha, creditos):
         from zoneinfo import ZoneInfo
         ahora = dt.datetime.now(ZoneInfo('Europe/Madrid')); h, m = map(int, hora.split(':'))
         cuando = ahora.replace(hour=h, minute=m, second=0, microsecond=0)
+        if ficha.get('fecha_publicacion'):  # 27/12/2026: publicar otro día ("AAAA-MM-DD"), no solo hoy
+            y_, mo_, d_ = map(int, ficha['fecha_publicacion'].split('-')); cuando = cuando.replace(year=y_, month=mo_, day=d_)
         if cuando - ahora > dt.timedelta(minutes=20):
             body['status'].update(privacyStatus='private', publishAt=cuando.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
             log('Se publicará solo a las', hora)

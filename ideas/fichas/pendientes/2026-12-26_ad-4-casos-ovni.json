@@ -8,8 +8,8 @@
  "musica": "misterio",
  "volumen_musica": 0.1,
  "cabecera": "archivo",
- "subir_desde": "2099-01-01",
- "privacidad": "private",
+ "subir_desde": "2026-12-27",
+ "privacidad": "public",
  "categoria": "24",
  "duracion_seg": [
   480,
@@ -722,5 +722,8 @@
    ]
   }
  ],
- "cierre": ""
+ "cierre": "",
+ "hora_publicacion": "19:00",
+ "fecha_publicacion": "2026-12-28",
+ "aprobado": true
 }
