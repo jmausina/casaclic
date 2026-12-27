@@ -1,7 +1,6 @@
 {
- "siguiente": 60,
+ "siguiente": 61,
  "hechos": {
-  "2026-11-20-t": "pulsera",
   "2026-11-22-m": "herramientas",
   "2026-11-22-t": "anillas",
   "2026-11-23-m": "pendientes5",
@@ -60,7 +59,8 @@
   "2026-12-25-t": "pulsera_doce_deseos",
   "2026-12-26-m": "un_protagonista",
   "2026-12-26-t": "colores_invierno",
-  "2026-12-27-t": "apilar_pulseras"
+  "2026-12-27-t": "apilar_pulseras",
+  "2026-12-28-m": "reyes_pendientes"
  },
  "usados": [
   "alambre_grosor",
@@ -115,6 +115,7 @@
   "pulsera_cordon",
   "pulsera_doce_deseos",
   "reparar_pulsera",
+  "reyes_pendientes",
   "separadores",
   "set_regalo",
   "tamanos_cuentas",
