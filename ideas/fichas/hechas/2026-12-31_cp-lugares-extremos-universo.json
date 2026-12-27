@@ -50,9 +50,7 @@
   {
    "texto": "Al lado de esos lugares, el peor rincón de la Tierra parece un jardín.",
    "imagen": [
-    "Earth Blue Marble",
-    "Blue Marble Earth",
-    "Earth from space"
+    "File:The Blue Marble (remastered).jpg"
    ]
   },
   {
@@ -69,25 +67,19 @@
     {
      "texto": "Antes de salir de viaje, conviene mirar un momento nuestra casa.",
      "imagen": [
-      "Earth from Apollo",
-      "Earth from space",
-      "Earth Apollo 17"
+      "File:The Earth seen from Apollo 17.jpg"
      ]
     },
     {
      "texto": "La Tierra tiene agua líquida, aire que se puede respirar y una temperatura amable.",
      "imagen": [
-      "Earth ocean clouds",
-      "Earth clouds ocean",
-      "ocean from orbit"
+      "File:Blue Marble Western Hemisphere.jpg"
      ]
     },
     {
      "texto": "Aun así, también aquí hay lugares durísimos.",
      "imagen": [
-      "Antarctica ice sheet",
-      "Antarctic ice",
-      "Antarctica glacier"
+      "File:Antarctica 6400px from Blue Marble.jpg"
      ]
     },
     {
@@ -116,9 +108,7 @@
     {
      "texto": "A ese frío, la piel expuesta se congela en muy poco tiempo.",
      "imagen": [
-      "Antarctic plateau",
-      "Antarctica snow plateau",
-      "Antarctic plateau snow"
+      "File:Plateau-surface.jpg"
      ]
     },
     {
@@ -147,9 +137,7 @@
     {
      "texto": "La NASA lo recoge como uno de los valores más altos medidos en la Tierra.",
      "imagen": [
-      "Death Valley thermometer",
-      "Furnace Creek",
-      "Furnace Creek Death Valley"
+      "File:Furnace Creek aerial.jpg"
      ]
     },
     {
@@ -166,7 +154,7 @@
     {
      "texto": "La Tierra nos protege con dos escudos que casi nunca vemos.",
      "imagen": [
-      "File:STS-119 International Space Station after undocking with earth atmosphere backdrop.jpg"
+      "File:ISS-51 Moon, Earth's limb and the thin blue atmosphere.jpg"
      ]
     },
     {
@@ -213,9 +201,7 @@
     {
      "texto": "Y terminaremos en los lugares más raros que conoce la ciencia.",
      "imagen": [
-      "deep field Hubble",
-      "Hubble Ultra Deep Field",
-      "Hubble deep field galaxies"
+      "File:Hubble ultra deep field high rez edit1.jpg"
      ]
     }
    ]
@@ -226,9 +212,7 @@
     {
      "texto": "Nuestra primera escala está muy cerca: la Luna.",
      "imagen": [
-      "Full Moon",
-      "Moon full",
-      "full moon photograph"
+      "File:Full Moon Luc Viatour.jpg"
      ]
     },
     {
@@ -240,7 +224,7 @@
     {
      "texto": "Los astronautas del programa Apolo llevaban trajes que los protegían de ese salto.",
      "imagen": [
-      "File:Neil-Armstrong-Apollo-11-spacesuit-torso.jpg"
+      "File:20180328 Apollo A7-LB spacesuit Udvar-Hazy.jpg"
      ]
     },
     {
@@ -257,9 +241,7 @@
     {
      "texto": "La primera parada es Mercurio, el planeta más cercano al Sol.",
      "imagen": [
-      "Mercury MESSENGER",
-      "Mercury globe MESSENGER",
-      "planet Mercury MESSENGER"
+      "File:Mercury in color - Prockter07-edit1.jpg"
      ]
     },
     {
@@ -271,7 +253,7 @@
     {
      "texto": "Visto desde allí, el Sol parece unas tres veces más grande que desde la Tierra.",
      "imagen": [
-      "File:Artificial mercury horizon with box.jpg"
+      "File:From Orbit, Looking toward Mercury's Horizon (5576757330).png"
      ]
     },
     {
@@ -288,7 +270,7 @@
     {
      "texto": "De día, el suelo de Mercurio llega a unos 430 grados.",
      "imagen": [
-      "File:1956 Mercury Monterey @ Hot August Nights 2005 (355614278).jpg"
+      "File:Mercury in true color.jpg"
      ]
     },
     {
@@ -300,9 +282,7 @@
     {
      "texto": "De noche, sin aire que guarde ese calor, baja hasta 180 grados bajo cero.",
      "imagen": [
-      "Mercury night side",
-      "Mercury terminator",
-      "Mercury shadow MESSENGER"
+      "File:The Terminator is Here (5857526747).png"
      ]
     },
     {
@@ -319,19 +299,19 @@
     {
      "texto": "Mercurio da la vuelta al Sol en solo 88 días.",
      "imagen": [
-      "File:The diagram compares Mercury's orbit with the TOI-5624 planets.jpg"
+      "File:First ever photograph from Mercury orbit.png"
      ]
     },
     {
      "texto": "Pero gira muy despacio sobre sí mismo.",
      "imagen": [
-      "File:Apparatus used to convert electrical energy into mechanical rotation, the basis of dynamos, using bar magnet, beaker of mercury, and current carrying wire) - A.A., del. ; J.B. Taylor, sc LCCN92518976.jpg"
+      "File:MESSENGER first photo of unseen side of mercury.jpg"
      ]
     },
     {
      "texto": "Por eso, de un amanecer al siguiente pasan unos 176 días terrestres.",
      "imagen": [
-      "File:Mercury at dawn 2016.10.02.jpg"
+      "File:On the Edge of Mercury (16442218401).jpg"
      ]
     },
     {
@@ -348,33 +328,25 @@
     {
      "texto": "En su superficie hay una cicatriz enorme, la cuenca Caloris.",
      "imagen": [
-      "Caloris Basin",
-      "Caloris Planitia",
-      "Caloris basin MESSENGER"
+      "File:The Mighty Caloris (PIA19213).png"
      ]
     },
     {
      "texto": "Mide unos 1.500 kilómetros de lado a lado.",
      "imagen": [
-      "Caloris Basin map",
-      "Caloris Basin color",
-      "Caloris Planitia MESSENGER"
+      "File:PIA10359 Caloris Basin - in Color!.jpg"
      ]
     },
     {
      "texto": "La abrió el impacto de una roca gigante hace miles de millones de años.",
      "imagen": [
-      "impact crater illustration",
-      "asteroid impact artwork",
-      "impact crater artist"
+      "File:Chicxulub impact - artist impression.jpg"
      ]
     },
     {
      "texto": "Se cree que el golpe fue tan fuerte que arrugó el terreno del otro lado del planeta.",
      "imagen": [
-      "Mercury chaotic terrain",
-      "Mercury hilly terrain",
-      "Mercury scarp"
+      "File:Surface of Mercury EW1007212199G.jpg"
      ]
     }
    ]
@@ -391,9 +363,7 @@
     {
      "texto": "Está escondido en el fondo de cráteres de los polos, donde nunca da el Sol.",
      "imagen": [
-      "Mercury north pole",
-      "Mercury polar craters",
-      "Mercury pole MESSENGER"
+      "File:A Mosaic of MESSENGER Images of Mercury's North Polar Region.jpg"
      ]
     },
     {
@@ -405,9 +375,7 @@
     {
      "texto": "Al terminar su misión, en 2015, se estrelló contra su superficie.",
      "imagen": [
-      "MESSENGER impact",
-      "MESSENGER final image",
-      "MESSENGER last image"
+      "File:PIA19443-PlanetMercury-MESSENGER-MissionConclusion-ImpactArea-20150429-fr.jpg"
      ]
     }
    ]
@@ -418,31 +386,25 @@
     {
      "texto": "La segunda parada es Venus, el punto más brillante del cielo después de la Luna.",
      "imagen": [
-      "Venus evening sky",
-      "Venus over horizon",
-      "Venus twilight"
+      "File:Venus by prism twilight.jpg"
      ]
     },
     {
      "texto": "Tiene casi el mismo tamaño que la Tierra.",
      "imagen": [
-      "Venus Earth comparison",
-      "Venus Earth size",
-      "Earth Venus comparison"
+      "File:Venus and Earth (4077539281).jpg"
      ]
     },
     {
      "texto": "Durante mucho tiempo se imaginó que bajo sus nubes había selvas y pantanos.",
      "imagen": [
-      "Venus clouds Mariner",
-      "Venus Mariner 10",
-      "Venus Pioneer Venus"
+      "File:Venus from Mariner 10.jpg"
      ]
     },
     {
      "texto": "La realidad resultó ser muy distinta.",
      "imagen": [
-      "File:AKATSUKI VENUS4.jpg"
+      "File:Venus in the ultraviolet (54444410132).png"
      ]
     }
    ]
@@ -453,13 +415,13 @@
     {
      "texto": "En la superficie de Venus hace unos 465 grados.",
      "imagen": [
-      "File:Space probe Venera on the venus surface (artist recreation).jpg"
+      "File:PIA00271 Venus (Computer Simulated Global View of the Northern Hemisphere).jpg"
      ]
     },
     {
      "texto": "Es más calor que en Mercurio, aunque Venus está casi el doble de lejos del Sol.",
      "imagen": [
-      "File:Sun, Mercury and Venus near the Astrocampus - geograph.org.uk - 7360922.jpg"
+      "File:Mercury, Venus and the Moon Align.jpg"
      ]
     },
     {
@@ -517,9 +479,7 @@
     {
      "texto": "Es lo que notaría un buceador a casi un kilómetro de profundidad en el mar.",
      "imagen": [
-      "deep sea",
-      "deep ocean",
-      "abyssal zone"
+      "File:Deep sea corals, Wagner Seamount.jpg"
      ]
     },
     {
@@ -531,7 +491,7 @@
     {
      "texto": "Y una persona no duraría ni un instante.",
      "imagen": [
-      "File:Tobias Verhaecht - Landscape with Venus and Adonis.jpg"
+      "File:Venera 14 surface image.jpg"
      ]
     }
    ]
@@ -542,13 +502,13 @@
     {
      "texto": "Sus nubes no son de agua: están hechas de ácido sulfúrico.",
      "imagen": [
-      "File:Oesophagus from a case of sulphuric acid poisoning Wellcome L0061572.jpg"
+      "File:Sulfuric acid H2SO4.jpg"
      ]
     },
     {
      "texto": "Cubren todo el planeta y no dejan ver el suelo.",
      "imagen": [
-      "File:The Sun rising from the clouds, while Venus is in transit.jpg"
+      "File:Venus clouds seen by Pioneer Venus Orbiter.jpg"
      ]
     },
     {
@@ -560,7 +520,7 @@
     {
      "texto": "En las capas altas, el viento da la vuelta al planeta en unos cuatro días.",
      "imagen": [
-      "File:Wind Hold Venus.jpg"
+      "File:Akatsuki - Venus - December 2 2022 (53572774062).png"
      ]
     }
    ]
@@ -571,31 +531,25 @@
     {
      "texto": "Venus, además, gira al revés que casi todos los planetas.",
      "imagen": [
-      "Venus rotation",
-      "retrograde rotation",
-      "Venus spin"
+      "File:Venus globe.jpg"
      ]
     },
     {
      "texto": "Desde su suelo, el Sol saldría por el oeste y se pondría por el este.",
      "imagen": [
-      "File:Water reflection of sunset with gray and orange clouds and boats moored to the bank in Pakse Laos.jpg"
+      "File:Cumulonimbus sunset panorama, Albury NSW Australia.jpg"
      ]
     },
     {
      "texto": "Y gira tan despacio que un giro completo dura 243 días terrestres.",
      "imagen": [
-      "Venus globe",
-      "Venus full globe",
-      "Venus planet"
+      "File:PIA00257 Venus (Computer Simulated Global View Centered at 0 Degrees East Longitude).jpg"
      ]
     },
     {
      "texto": "Es más largo que su propio año, que dura 225 días.",
      "imagen": [
-      "Venus orbit",
-      "orbit of Venus",
-      "Venus transit"
+      "File:PSM V06 D230 Orbits of venus and the earth.jpg"
      ]
     }
    ]
@@ -606,9 +560,7 @@
     {
      "texto": "Aun así, hubo sondas que se atrevieron a bajar.",
      "imagen": [
-      "Venera lander",
-      "Venera lander model",
-      "Venera probe"
+      "File:Cut-away model of a Soviet Venera 12 lander.jpg"
      ]
     },
     {
@@ -637,29 +589,25 @@
     {
      "texto": "En las imágenes se ven losas de roca plana y un cielo anaranjado.",
      "imagen": [
-      "File:2018 in Santa Venera 14.jpg"
+      "File:Surfaces of Mars and Venus (4089158361).jpg"
      ]
     },
     {
      "texto": "La NASA calcula que ninguna sonda resistió allí más de unas dos horas.",
      "imagen": [
-      "File:2018 in Santa Venera 11.jpg"
+      "File:Moscow. VDNKh. Pavillion 32 Cosmos. Venera 9 Lander P5293259 2645.jpg"
      ]
     },
     {
      "texto": "Es uno de los ambientes más duros que ha tocado una máquina humana.",
      "imagen": [
-      "Vega lander",
-      "Vega probe",
-      "Vega spacecraft Venus"
+      "File:Vega Solar System Probe Bus and Landing Apparatus.jpg"
      ]
     },
     {
      "texto": "Y todavía hoy es muy difícil construir aparatos que aguanten allí.",
      "imagen": [
-      "Venus lander concept",
-      "Venus rover concept",
-      "Venus lander"
+      "File:VenusLanderTopo.jpg"
      ]
     }
    ]
@@ -670,9 +618,7 @@
     {
      "texto": "Para ver el suelo sin bajar, se usó el radar.",
      "imagen": [
-      "Magellan spacecraft",
-      "Magellan probe",
-      "Magellan spacecraft Venus"
+      "File:Magellan - artist depiction.jpg"
      ]
     },
     {
@@ -690,7 +636,7 @@
     {
      "texto": "Venus tiene más volcanes que ningún otro planeta del sistema solar.",
      "imagen": [
-      "File:Jacopo Bassano i Francesco Bassano, Venus in the Volcano Forge, Raczyński Foundation, National Museum in Poznań.jpg"
+      "File:Sif Mons Volcano, Venus.jpg"
      ]
     }
    ]
@@ -701,9 +647,7 @@
     {
      "texto": "La tercera parada es Marte, el planeta rojo.",
      "imagen": [
-      "Mars Hubble",
-      "Mars globe",
-      "Mars Valles Marineris"
+      "File:PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg"
      ]
     },
     {
@@ -732,9 +676,7 @@
     {
      "texto": "El rover Perseverance ha medido el suelo marciano a lo largo del día.",
      "imagen": [
-      "Perseverance rover",
-      "Perseverance rover selfie",
-      "Perseverance Jezero"
+      "File:PIA26530-Mars-PerseveranceRover-JezeroCrater-RimView-20241225.jpg"
      ]
     },
     {
@@ -746,9 +688,7 @@
     {
      "texto": "El aire es tan fino que casi no guarda el calor.",
      "imagen": [
-      "Mars horizon",
-      "Martian horizon",
-      "Mars landscape Curiosity"
+      "File:Sunset on Mars - Nasa’s Perseverance Sol 257 (5434 × 1130) (51672557077).png"
      ]
     },
     {
@@ -771,9 +711,7 @@
     {
      "texto": "A veces se forman tormentas que tapan todo el planeta.",
      "imagen": [
-      "Mars dust storm",
-      "Mars global dust storm",
-      "Mars dust storm 2018"
+      "File:Spiral dust storm on Mars ESA19470498.png"
      ]
     },
     {
@@ -785,9 +723,7 @@
     {
      "texto": "Durante semanas, casi no llegó luz del Sol al suelo.",
      "imagen": [
-      "Mars dust sky",
-      "Mars dusty sky",
-      "Mars sky dust"
+      "File:Mars dust storm- October 28, 2005 (ACS-HRC) (opo0534d).jpg"
      ]
     }
    ]
@@ -804,9 +740,7 @@
     {
      "texto": "Funcionaba con placas solares, y sin luz se quedó sin energía.",
      "imagen": [
-      "Opportunity solar panels",
-      "Opportunity rover deck",
-      "MER solar panels"
+      "File:Mars Exploration Rover spacecraft model.png"
      ]
     },
     {
@@ -847,9 +781,7 @@
     {
      "texto": "Y el cañón Valles Marineris es tan largo como Estados Unidos de costa a costa.",
      "imagen": [
-      "Valles Marineris",
-      "Valles Marineris mosaic",
-      "Valles Marineris Viking"
+      "File:Mars Valles Marineris EDIT.jpg"
      ]
     }
    ]
@@ -866,23 +798,19 @@
     {
      "texto": "Sin ese escudo, la radiación del espacio llega hasta el suelo.",
      "imagen": [
-      "File:Cosmic ray hit.jpg"
+      "File:PIA03480 Estimated Radiation Dosage on Mars.jpg"
      ]
     },
     {
      "texto": "Por eso, quien viaje a Marte tendrá que protegerse muy bien.",
      "imagen": [
-      "Mars habitat",
-      "Mars base concept",
-      "Mars habitat concept"
+      "File:Mars Ice Home concept.jpg"
      ]
     },
     {
      "texto": "Aun así, de todos estos mundos, es el más amable con nosotros.",
      "imagen": [
-      "Mars sunset",
-      "Martian sunset",
-      "Mars sunset Curiosity"
+      "File:MarsSunset.jpg"
      ]
     }
    ]
@@ -893,9 +821,7 @@
     {
      "texto": "Dejamos atrás el cinturón de asteroides y llegamos a Júpiter.",
      "imagen": [
-      "asteroid belt",
-      "Ceres Dawn",
-      "Vesta Dawn"
+      "File:Pioneer 10 Crosses the Asteroid Belt.jpg"
      ]
     },
     {
@@ -907,9 +833,7 @@
     {
      "texto": "No tiene suelo firme: es una bola enorme de gas y líquido.",
      "imagen": [
-      "Jupiter Cassini",
-      "Jupiter Hubble",
-      "Jupiter globe"
+      "File:Portrait of Jupiter from Cassini.jpg"
      ]
     },
     {
@@ -984,17 +908,13 @@
     {
      "texto": "Júpiter tiene el campo magnético más fuerte de todos los planetas.",
      "imagen": [
-      "Jupiter magnetosphere",
-      "Jupiter magnetic field",
-      "Jupiter magnetosphere diagram"
+      "File:Jupiter magnetosphere schematic.jpg"
      ]
     },
     {
      "texto": "Atrapa partículas a su alrededor y forma cinturones de radiación muy intensa.",
      "imagen": [
-      "Jupiter radiation belts",
-      "Jupiter radiation",
-      "Jupiter radiation belt"
+      "File:Graphic shows a new radiation zone Juno detected surrounding Jupiter PIA22179 hires.jpg"
      ]
     },
     {
@@ -1006,7 +926,7 @@
     {
      "texto": "Para un ser humano, acercarse a Júpiter sería mortal.",
      "imagen": [
-      "File:(PIA20701) Juno on Jupiter's Doorstep.jpg"
+      "File:PIA21972 Jupiter Blues.jpg"
      ]
     }
    ]
@@ -1023,17 +943,13 @@
     {
      "texto": "Es el lugar con más actividad volcánica del sistema solar.",
      "imagen": [
-      "Io volcanoes",
-      "Io volcanic",
-      "Io surface"
+      "File:Pele Voyagercolor mosaic.jpg"
      ]
     },
     {
      "texto": "Tiene cientos de volcanes, y muchos están en erupción.",
      "imagen": [
-      "Tvashtar",
-      "Tvashtar Paterae",
-      "Tvashtar plume"
+      "File:PIA02588 Galileo and Cassini Image Two Giant Plumes on Io.jpg"
      ]
     },
     {
@@ -1050,7 +966,7 @@
     {
      "texto": "Ío no se calienta por el Sol, sino por la gravedad.",
      "imagen": [
-      "File:Jupiter and Red Spot, Ganymede (and transit), Io, Europa, and Callisto, taken with Nikon P900 - 2020-07-24.jpg"
+      "File:Io over Jupiter from Voyager 1.png"
      ]
     },
     {
@@ -1068,9 +984,7 @@
     {
      "texto": "Y el calor sale por los volcanes en fuentes de lava de decenas de kilómetros.",
      "imagen": [
-      "Pele volcano",
-      "Pele plume",
-      "Prometheus plume"
+      "File:Plume of Gas and Dust Spouts From Volcanic Eruption on Io (1997-21-489).jpg"
      ]
     }
    ]
@@ -1087,21 +1001,19 @@
     {
      "texto": "Está cubierta por una capa de hielo llena de grietas.",
      "imagen": [
-      "File:PIA01130 Interior of Europa (white surface).jpg"
+      "File:Europa Chaos.jpg"
      ]
     },
     {
      "texto": "Bajo ese hielo, la NASA cree que hay un océano de agua salada.",
      "imagen": [
-      "File:Casa della Nave Europa (Pompeii) - Interior.jpg"
+      "File:PIA01130 Interior of Europa (white surface).jpg"
      ]
     },
     {
      "texto": "La sonda Europa Clipper viaja ya hacia allí para estudiarlo.",
      "imagen": [
-      "Europa Clipper",
-      "Europa Clipper spacecraft",
-      "Europa Clipper launch"
+      "File:Europa Mission Spacecraft - Artist's Rendering.jpg"
      ]
     }
    ]
@@ -1118,9 +1030,7 @@
     {
      "texto": "Sus anillos están hechos de trozos de hielo y roca.",
      "imagen": [
-      "Saturn rings closeup",
-      "Saturn ring particles",
-      "Saturn rings Cassini"
+      "File:Saturn's rings in visible light and radio.jpg"
      ]
     },
     {
@@ -1190,9 +1100,7 @@
     {
      "texto": "Debajo de su hielo hay un océano de agua líquida.",
      "imagen": [
-      "Enceladus interior",
-      "Enceladus ocean",
-      "Enceladus cross section"
+      "File:Interior of Saturn's moon Enceladus ESA513029.jpg"
      ]
     }
    ]
@@ -1203,25 +1111,19 @@
     {
      "texto": "La mayor luna de Saturno es Titán, más grande que el planeta Mercurio.",
      "imagen": [
-      "Titan Saturn moon",
-      "Titan Cassini",
-      "Titan moon"
+      "File:Titan globe.jpg"
      ]
     },
     {
      "texto": "Es la única luna con una atmósfera espesa.",
      "imagen": [
-      "Titan atmosphere",
-      "Titan haze",
-      "Titan atmosphere layers"
+      "File:Titan's Many Layers.jpg"
      ]
     },
     {
      "texto": "Su aire es de nitrógeno, con una neblina naranja que tapa el suelo.",
      "imagen": [
-      "Titan orange haze",
-      "Titan natural color",
-      "Titan true color"
+      "File:Titan Haze.jpg"
      ]
     },
     {
@@ -1238,15 +1140,13 @@
     {
      "texto": "En Titán hace unos 179 grados bajo cero.",
      "imagen": [
-      "Titan surface Huygens",
-      "Huygens surface",
-      "Huygens Titan surface"
+      "File:PIA22770-SaturnMoon-Titan-Surface-20181206.jpg"
      ]
     },
     {
      "texto": "A ese frío, el metano, que aquí es un gas, se vuelve líquido.",
      "imagen": [
-      "File:Morpheous Project liquid methane-LOX spacecraft engine test 2009.jpg"
+      "File:Methane CH4.png"
      ]
     },
     {
@@ -1269,9 +1169,7 @@
     {
      "texto": "En enero de 2005, la sonda europea Huygens bajó hasta Titán.",
      "imagen": [
-      "Huygens probe",
-      "Huygens probe model",
-      "Huygens lander"
+      "File:Huygens probe model.jpg"
      ]
     },
     {
@@ -1289,9 +1187,7 @@
     {
      "texto": "En sus fotos se ven piedras de hielo redondeadas, como cantos de río.",
      "imagen": [
-      "Titan surface pebbles",
-      "Huygens image Titan",
-      "Titan surface color"
+      "File:Titan, the enigmatic Moon, and Huygens landing site (eso0505c).jpg"
      ]
     }
    ]
@@ -1302,31 +1198,25 @@
     {
      "texto": "Más allá de Saturno está Urano, un gigante de hielo.",
      "imagen": [
-      "Uranus Voyager",
-      "Uranus Voyager 2",
-      "Uranus planet"
+      "File:Uranus - Nasa's Voyager 2 - 1986 (52523609952).png"
      ]
     },
     {
      "texto": "Gira tumbado de lado, como una pelota que rueda.",
      "imagen": [
-      "File:Uranus Rings and the US (4078509384).jpg"
+      "File:Hubble Captures Full View of Uranus' Rings on Edge (opo0732e).jpg"
      ]
     },
     {
      "texto": "Cada polo pasa unos 42 años seguidos de sol y otros 42 a oscuras.",
      "imagen": [
-      "Uranus axial tilt",
-      "Uranus tilt",
-      "Uranus Webb"
+      "File:Uranus by Hubble Two Decades.png"
      ]
     },
     {
      "texto": "Su temperatura media ronda los 195 grados bajo cero.",
      "imagen": [
-      "Uranus Webb rings",
-      "Uranus infrared",
-      "Uranus color"
+      "File:Uranus accurate colour.png"
      ]
     }
    ]
@@ -1343,23 +1233,19 @@
     {
      "texto": "Allí está Verona Rupes, el acantilado más alto conocido del sistema solar.",
      "imagen": [
-      "File:Marine Debris Project Prep Miranda & Cliff.jpg"
+      "File:Miranda scarp.jpg"
      ]
     },
     {
      "texto": "Se calcula que mide unos 20 kilómetros de altura.",
      "imagen": [
-      "Miranda surface",
-      "Miranda Voyager 2",
-      "Miranda terrain"
+      "File:Miranda High Resolution of Large Fault (rotated).jpg"
      ]
     },
     {
      "texto": "Con su gravedad tan débil, una piedra tardaría varios minutos en caer hasta abajo.",
      "imagen": [
-      "falling rock",
-      "rockfall",
-      "cliff face"
+      "File:Sea Cliff.jpg"
      ]
     }
    ]
@@ -1376,23 +1262,19 @@
     {
      "texto": "Allí la luz del Sol llega unas novecientas veces más débil que a la Tierra.",
      "imagen": [
-      "Neptune Webb",
-      "Neptune rings Webb",
-      "Neptune infrared"
+      "File:Neptune Wide Field (NIRCam).jpg"
      ]
     },
     {
      "texto": "Su temperatura media ronda los 200 grados bajo cero.",
      "imagen": [
-      "Neptune clouds",
-      "Neptune clouds Voyager",
-      "Neptune bright clouds"
+      "File:Neptune Full.jpg"
      ]
     },
     {
      "texto": "Y, sin embargo, es el planeta más ventoso del sistema solar.",
      "imagen": [
-      "File:Italian School - Storm at Sea with Neptune in His Chariot (and Ulysses Cast Away on a Rock^) - 1257231 - National Trust.jpg"
+      "File:Neptune Dark Spot Jr. Hubble.png"
      ]
     }
    ]
@@ -1444,17 +1326,13 @@
     {
      "texto": "Casi todo lo que sabemos de cerca de Neptuno viene de ese paso.",
      "imagen": [
-      "Neptune crescent",
-      "Neptune Triton crescent",
-      "Neptune Voyager departing"
+      "File:Crescent Neptune and Triton - Nasa's Voyager 2 - 1989 (51935821827).png"
      ]
     },
     {
      "texto": "Hoy los telescopios lo siguen vigilando desde lejos.",
      "imagen": [
-      "James Webb Space Telescope",
-      "Webb telescope mirror",
-      "JWST mirror"
+      "File:James Webb Space Telescope Mirror37.jpg"
      ]
     }
    ]
@@ -1471,9 +1349,7 @@
     {
      "texto": "Es una de las superficies más frías medidas: unos 235 grados bajo cero.",
      "imagen": [
-      "Triton surface",
-      "Triton color",
-      "Triton mosaic"
+      "File:Triton Reprocessed.png"
      ]
     },
     {
@@ -1502,9 +1378,7 @@
     {
      "texto": "Es la única luna grande del sistema solar que lo hace.",
      "imagen": [
-      "moons of the Solar System",
-      "Solar System moons",
-      "largest moons"
+      "File:Moons of solar system v7.jpg"
      ]
     },
     {
@@ -1533,25 +1407,19 @@
     {
      "texto": "La sonda New Horizons lo visitó en 2015.",
      "imagen": [
-      "New Horizons spacecraft",
-      "New Horizons probe",
-      "New Horizons model"
+      "File:New Horizons launches for Pluto.jpg"
      ]
     },
     {
      "texto": "Encontró montañas de hielo de agua y llanuras de nitrógeno helado.",
      "imagen": [
-      "Sputnik Planitia",
-      "Pluto mountains",
-      "Tombaugh Regio"
+      "File:Sputnik Planum floating hills - unannotated.jpg"
      ]
     },
     {
      "texto": "Allí el Sol es solo una estrella muy brillante en un cielo negro.",
      "imagen": [
-      "Pluto haze",
-      "Pluto atmosphere haze",
-      "Pluto night side"
+      "File:Pluto crescent.jpg"
      ]
     }
    ]
@@ -1591,7 +1459,7 @@
     {
      "texto": "En el centro del Sol, la temperatura llega a unos 15 millones de grados.",
      "imagen": [
-      "File:Southern Sun Cape Sun Hotel Cape Town - Interior - DSC 3498.jpg"
+      "File:Layers of the Sun (sun layers).jpg"
      ]
     },
     {
@@ -1603,13 +1471,13 @@
     {
      "texto": "Esa energía tarda muchísimo en salir hasta la superficie.",
      "imagen": [
-      "File:Cutaway model of the sun, Maunsel Higher Lock - geograph.org.uk - 4809341.jpg"
+      "File:02 Sun Structure (2819311727).jpg"
      ]
     },
     {
      "texto": "Y luego viaja hasta la Tierra en algo más de ocho minutos.",
      "imagen": [
-      "File:ISS crosses the Sun Inverted.jpg"
+      "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg"
      ]
     }
    ]
@@ -1620,7 +1488,7 @@
     {
      "texto": "La superficie visible del Sol está a unos 5.500 grados.",
      "imagen": [
-      "File:Scheiner Viewing Sunspots 1625.jpg"
+      "File:Sun with sunspots.JPG"
      ]
     },
     {
@@ -1655,9 +1523,7 @@
     {
      "texto": "Y expulsa nubes de gas cargado hacia el espacio.",
      "imagen": [
-      "coronal mass ejection",
-      "CME SOHO",
-      "coronal mass ejection SDO"
+      "File:Magnificent CME Erupts on the Sun - August 31.jpg"
      ]
     },
     {
@@ -1680,17 +1546,13 @@
     {
      "texto": "Para estudiar el Sol de cerca, la NASA lanzó la sonda Parker Solar Probe.",
      "imagen": [
-      "Parker Solar Probe spacecraft",
-      "Parker Solar Probe artist",
-      "Parker Solar Probe launch"
+      "File:Parker Solar Probe.jpg"
      ]
     },
     {
      "texto": "Lleva un escudo de carbono que la protege del calor.",
      "imagen": [
-      "Parker Solar Probe heat shield",
-      "heat shield Parker",
-      "thermal protection system Parker"
+      "File:Parker Solar Probe Gets Its Revolutionary Heat Shield.jpg"
      ]
     },
     {
@@ -1725,9 +1587,7 @@
     {
      "texto": "Se llaman exoplanetas, y algunos son muy distintos a los nuestros.",
      "imagen": [
-      "hot Jupiter",
-      "hot Jupiter artist",
-      "hot Jupiter illustration"
+      "File:Ultra-hot-jupiter.jpg"
      ]
     },
     {
@@ -1750,25 +1610,19 @@
     {
      "texto": "Es un gigante de gas que pasa pegado a su estrella.",
      "imagen": [
-      "WASP-76",
-      "WASP-76 b",
-      "exoplanet star close"
+      "File:Another artist’s impression of WASP-76b (eso2005b).jpg"
      ]
     },
     {
      "texto": "Siempre le muestra la misma cara, igual que la Luna a la Tierra.",
      "imagen": [
-      "tidal locking",
-      "tidally locked",
-      "tidal locking diagram"
+      "File:Tidal locked earth-like planet 1.png"
      ]
     },
     {
      "texto": "Así que tiene un lado de día eterno y otro de noche eterna.",
      "imagen": [
-      "exoplanet day night",
-      "day night side planet",
-      "exoplanet night side"
+      "File:Exoplanet phase curve ESA21503702.jpg"
      ]
     }
    ]
@@ -1779,33 +1633,25 @@
     {
      "texto": "En su lado de día se superan los 2.400 grados.",
      "imagen": [
-      "WASP-76b day side",
-      "exoplanet hot",
-      "lava planet"
+      "File:Lava planet.png"
      ]
     },
     {
      "texto": "Es tanto calor que el hierro se evapora y se mezcla con el aire.",
      "imagen": [
-      "iron vapor",
-      "molten iron",
-      "liquid iron"
+      "File:Molten Metal Pouring from a Ladle.jpg"
      ]
     },
     {
      "texto": "Fuertes vientos llevan ese vapor al lado de noche, que está a unos 1.500 grados.",
      "imagen": [
-      "WASP-76b night side",
-      "WASP-76b artist",
-      "exoplanet iron rain night"
+      "File:Artist’s impression of the night side of WASP-76b.jpg"
      ]
     },
     {
      "texto": "Allí el hierro se condensa en gotas y cae como lluvia.",
      "imagen": [
-      "iron droplets",
-      "molten metal",
-      "molten metal pour"
+      "File:Molten Metal in a Casting Ladle.jpg"
      ]
     }
    ]
@@ -1822,25 +1668,19 @@
     {
      "texto": "Lo hizo el Observatorio Europeo Austral con el instrumento ESPRESSO.",
      "imagen": [
-      "ESPRESSO spectrograph",
-      "ESPRESSO instrument",
-      "ESPRESSO VLT"
+      "File:ESPRESSO in the ESO cleanroom (img 3074-cc).jpg"
      ]
     },
     {
      "texto": "Está instalado en el Very Large Telescope, en el desierto de Atacama, en Chile.",
      "imagen": [
-      "Very Large Telescope",
-      "VLT Paranal",
-      "Paranal Observatory"
+      "File:Very Large Telescope against a beautiful twilight on Cerro Paranal.jpg"
      ]
     },
     {
      "texto": "Allí el cielo es tan seco y limpio que se ven detalles imposibles desde otros sitios.",
      "imagen": [
-      "Paranal night sky",
-      "Paranal Milky Way",
-      "Atacama night sky"
+      "File:Milky Way over Paranal (img 7704).jpg"
      ]
     }
    ]
@@ -1857,17 +1697,13 @@
     {
      "texto": "Visto de cerca, sería de un azul cobalto precioso.",
      "imagen": [
-      "HD 189733b blue",
-      "blue planet artist",
-      "HD 189733b color"
+      "File:Exoplanet HD 189733 b.jpg"
      ]
     },
     {
      "texto": "Pero ese azul no viene del agua, sino de una neblina con partículas de silicato.",
      "imagen": [
-      "silicate",
-      "silicate mineral",
-      "silica sand"
+      "File:Sample of silicon dioxide.jpg"
      ]
     },
     {
@@ -1896,7 +1732,7 @@
     {
      "texto": "Eso es unas siete veces la velocidad del sonido.",
      "imagen": [
-      "File:Speed of Sound Walibi Holland 4.jpeg"
+      "File:Schlieren photograph of T-38 shock waves.jpg"
      ]
     },
     {
@@ -1925,13 +1761,13 @@
     {
      "texto": "Cada gas deja una huella en esa luz, como un código de barras.",
      "imagen": [
-      "File:ZXSpectrum48k.jpg"
+      "File:Absorption spectrum of few elements.PNG"
      ]
     },
     {
      "texto": "Los astrónomos leen esas huellas y deducen la temperatura y los vientos.",
      "imagen": [
-      "File:NIRSpec-PRISM spectrum of The Cliff.jpg"
+      "File:Echelle Spectrograph (noao-02614).jpg"
      ]
     }
    ]
@@ -1977,9 +1813,7 @@
     {
      "texto": "Mide solo unos 20 kilómetros de ancho, como una ciudad.",
      "imagen": [
-      "Manhattan aerial",
-      "Manhattan skyline",
-      "Manhattan island"
+      "File:Manhattan - Aerial view looking north.jpg"
      ]
     },
     {
@@ -1991,9 +1825,7 @@
     {
      "texto": "Es una de las cosas más densas que existen.",
      "imagen": [
-      "neutron star diagram",
-      "neutron star cross section",
-      "neutron star layers"
+      "File:Neutron star illustrated.jpg"
      ]
     }
    ]
@@ -2022,9 +1854,7 @@
     {
      "texto": "Ni siquiera los átomos pueden mantener su forma normal.",
      "imagen": [
-      "atom model",
-      "atom diagram",
-      "Bohr model"
+      "File:Carbon atom (Bohr model).png"
      ]
     }
    ]
@@ -2053,9 +1883,7 @@
     {
      "texto": "El más rápido conocido gira 43.000 veces por minuto.",
      "imagen": [
-      "Terzan 5",
-      "globular cluster Terzan 5",
-      "Terzan 5 Hubble"
+      "File:The unusual cluster Terzan 5 (eso1630a).jpg"
      ]
     }
    ]
@@ -2072,7 +1900,7 @@
     {
      "texto": "Es lo que queda de una estrella que explotó en el año 1054.",
      "imagen": [
-      "File:Messier 106 visible and infrared composite.jpg"
+      "File:Crab Nebula.jpg"
      ]
     },
     {
@@ -2095,25 +1923,19 @@
     {
      "texto": "Algunas estrellas de neutrones tienen un campo magnético descomunal.",
      "imagen": [
-      "magnetar",
-      "magnetar artist",
-      "magnetar illustration"
+      "File:Magnetar (artist’s impression) (heic2504a).jpg"
      ]
     },
     {
      "texto": "Una estrella de neutrones normal ya tiene un campo billones de veces más fuerte que la Tierra.",
      "imagen": [
-      "magnetic field lines",
-      "magnetic field",
-      "iron filings magnet"
+      "File:Magnetic field bar magnet (top).jpg"
      ]
     },
     {
      "texto": "Los magnetares son todavía unas mil veces más fuertes.",
      "imagen": [
-      "magnetar magnetic field",
-      "SGR 1806-20",
-      "magnetar burst"
+      "File:Artist’s impression of the magnetar in the star cluster Westerlund 1.jpg"
      ]
     },
     {
@@ -2136,15 +1958,13 @@
     {
      "texto": "En 2017 se detectó uno de esos choques por las ondas que movió en el espacio.",
      "imagen": [
-      "File:Breakfast at LIGO Livingston Louisiana.jpg"
+      "File:Northern leg of LIGO interferometer on Hanford Reservation.JPG"
      ]
     },
     {
      "texto": "Esos choques lanzan elementos pesados, como el oro y el platino.",
      "imagen": [
-      "gold nugget",
-      "gold nuggets",
-      "native gold"
+      "File:Gold nugget (placer gold) 1 (17001285916).jpg"
      ]
     },
     {
@@ -2161,9 +1981,7 @@
     {
      "texto": "Si la estrella que muere es aún más grande, puede formar un agujero negro.",
      "imagen": [
-      "black hole artist",
-      "black hole illustration",
-      "black hole"
+      "File:Artist’s impression of the black hole inside NGC 300 X-1 (ESO 1004a).jpg"
      ]
     },
     {
@@ -2181,9 +1999,7 @@
     {
      "texto": "Lo que lo cruza ya no puede volver a salir.",
      "imagen": [
-      "black hole visualization",
-      "black hole NASA",
-      "black hole Goddard"
+      "File:Simulation of a Supermassive Black Hole (eso1907g).jpg"
      ]
     }
    ]
@@ -2206,9 +2022,7 @@
     {
      "texto": "Allí, un agujero negro roba gas a una estrella azul gigante que tiene al lado.",
      "imagen": [
-      "black hole companion star",
-      "X-ray binary",
-      "X-ray binary artist"
+      "File:Black Hole X-ray binaries.jpg"
      ]
     },
     {
@@ -2237,7 +2051,7 @@
     {
      "texto": "Se ve como un anillo de luz alrededor de una sombra oscura.",
      "imagen": [
-      "File:In the Shadow of the Black Hole (eso1907q).jpg"
+      "File:A view of the M87 supermassive black hole in polarised light (eso2105a).jpg"
      ]
     },
     {
@@ -2283,9 +2097,7 @@
     {
      "texto": "Acercarse a un agujero negro sería el viaje más extremo posible.",
      "imagen": [
-      "black hole tidal",
-      "tidal disruption",
-      "tidal disruption event"
+      "File:Artist's concept of Tidal Disruption Event (PIA22355).jpg"
      ]
     },
     {
@@ -2303,9 +2115,7 @@
     {
      "texto": "Ningún objeto, ni de metal ni de roca, aguantaría ese tirón.",
      "imagen": [
-      "tidal disruption artist",
-      "star torn apart",
-      "star shredded black hole"
+      "File:Supermassive black hole with torn-apart star (artist’s impression).jpg"
      ]
     }
    ]
@@ -2322,21 +2132,19 @@
     {
      "texto": "Según la relatividad, el tiempo allí corre más despacio.",
      "imagen": [
-      "File:Cape Town (ZA), Waterfront, Clock Tower, Detail -- 2024 -- 2911.jpg"
+      "File:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg"
      ]
     },
     {
      "texto": "Este efecto es real y también se nota, muy poco, en la Tierra.",
      "imagen": [
-      "atomic clock",
-      "cesium atomic clock",
-      "atomic clock NIST"
+      "File:17jila003 3d strontium atomic clock.jpg"
      ]
     },
     {
      "texto": "Los satélites GPS tienen que corregirlo para no equivocarse de sitio.",
      "imagen": [
-      "File:Space Force decommissions 26-year-old GPS satellite to make way for GPSIII constellation (6061766).jpeg"
+      "File:GPS Block IIIA.jpg"
      ]
     }
    ]
@@ -2353,7 +2161,7 @@
     {
      "texto": "A unos 5.000 años luz, en la constelación del Centauro, está la nebulosa del Bumerán.",
      "imagen": [
-      "File:Constellation Centaurus Zodiac Portal Sacra di San Michele.jpg"
+      "File:Photo of the constellation Centaurus produced by NOIRLab in collaboration with Eckhard Slawik, a German astrophotographer (centaurus).jpg"
      ]
     },
     {
@@ -2365,9 +2173,7 @@
     {
      "texto": "Allí la temperatura es de unos 272 grados bajo cero.",
      "imagen": [
-      "Boomerang Nebula ALMA",
-      "Boomerang ALMA",
-      "Boomerang Nebula 1998"
+      "File:True shape of the Boomerang.jpg"
      ]
     }
    ]
@@ -2378,9 +2184,7 @@
     {
      "texto": "El cero absoluto, lo más frío posible, está a 273,15 grados bajo cero.",
      "imagen": [
-      "absolute zero",
-      "thermometer",
-      "thermometer scale"
+      "File:CelsiusKelvinThermometer.jpg"
      ]
     },
     {
@@ -2398,7 +2202,7 @@
     {
      "texto": "Se enfría porque su gas se expande muy deprisa, como el aire de un espray.",
      "imagen": [
-      "File:Physical processes that generate sea spray aerosol.jpg"
+      "File:Spray can with fixative for pastels.jpg"
      ]
     }
    ]
@@ -2409,17 +2213,13 @@
     {
      "texto": "Ese resplandor del Big Bang es la luz más antigua que podemos ver.",
      "imagen": [
-      "Planck satellite",
-      "Planck spacecraft",
-      "Planck telescope"
+      "File:Model of the Planck Satellite.jpg"
      ]
     },
     {
      "texto": "Hoy está muy fría, a menos de tres grados por encima del cero absoluto.",
      "imagen": [
-      "WMAP",
-      "WMAP sky",
-      "cosmic microwave background WMAP"
+      "File:WMAP spacecraft.jpg"
      ]
     },
     {
@@ -2431,7 +2231,7 @@
     {
      "texto": "Es como el calor que queda en una habitación mucho después de apagar el fuego.",
      "imagen": [
-      "File:Embers, 1916 - Crawley, Maude, Franzen.jpg"
+      "File:Embers 01.JPG"
      ]
     }
    ]
@@ -2454,9 +2254,7 @@
     {
      "texto": "Ni el mejor vacío de un laboratorio de la Tierra se le acerca.",
      "imagen": [
-      "vacuum chamber",
-      "vacuum chamber NASA",
-      "Space Environment Simulation"
+      "File:Europa Clipper in TVAC 25 Space Simulator.jpg"
      ]
     },
     {
@@ -2473,17 +2271,13 @@
     {
      "texto": "¿Hay algún ser vivo capaz de aguantar parte de estos ambientes?",
      "imagen": [
-      "tardigrade",
-      "tardigrade microscope",
-      "water bear tardigrade"
+      "File:Tardigrade under microscope.jpg"
      ]
     },
     {
      "texto": "Los tardígrados, animales diminutos de menos de un milímetro, son un buen candidato.",
      "imagen": [
-      "tardigrade SEM",
-      "tardigrade electron microscope",
-      "Hypsibius"
+      "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png"
      ]
     },
     {
@@ -2495,9 +2289,7 @@
     {
      "texto": "Aun así, ninguno aguantaría un día en Venus o junto a una estrella de neutrones.",
      "imagen": [
-      "tardigrade moss",
-      "moss closeup",
-      "moss macro"
+      "File:FeineFauna different-state-of-tardigrades 01.jpg"
      ]
     }
    ]
@@ -2508,17 +2300,13 @@
     {
      "texto": "Hemos visitado un planeta de 430 grados de día y 180 bajo cero de noche.",
      "imagen": [
-      "Mercury MESSENGER mosaic",
-      "Mercury mosaic",
-      "Mercury global mosaic"
+      "File:Sunlit side of Mercury in October 2013.jpg"
      ]
     },
     {
      "texto": "Un mundo que aplasta y quema a la vez, y lunas con volcanes y lagos de metano.",
      "imagen": [
-      "Venus Magellan topography",
-      "Io Voyager",
-      "Titan Cassini radar"
+      "File:Io from Galileo and Voyager missions.jpg"
      ]
     },
     {
@@ -2576,9 +2364,7 @@
     {
      "texto": "Cada año aparecen planetas nuevos y fenómenos que nadie había previsto.",
      "imagen": [
-      "TESS spacecraft",
-      "TESS satellite",
-      "Transiting Exoplanet Survey Satellite"
+      "File:TESS alone high res.jpg"
      ]
     },
     {
@@ -2600,9 +2386,7 @@
   {
    "texto": "Hay un planeta donde llueve hierro fundido cada noche.",
    "imagen": [
-    "WASP-76b",
-    "exoplanet iron rain",
-    "WASP-76 planet"
+    "File:Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2610,9 +2394,7 @@
   {
    "texto": "Hay otro, de un azul precioso, donde el viento podría lanzar cristal de lado.",
    "imagen": [
-    "HD 189733b",
-    "HD 189733 planet",
-    "blue exoplanet"
+    "File:Artist’s impression of the deep blue planet HD 189733b.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2620,9 +2402,7 @@
   {
    "texto": "Y hay una nube de gas que está a solo un grado del frío más absoluto posible.",
    "imagen": [
-    "Boomerang Nebula",
-    "Boomerang Nebula Hubble",
-    "Boomerang nebula"
+    "File:Boomerang nebula.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2630,9 +2410,7 @@
   {
    "texto": "Al lado de esos lugares, el peor rincón de la Tierra parece un jardín.",
    "imagen": [
-    "Earth Blue Marble",
-    "Blue Marble Earth",
-    "Earth from space"
+    "File:The Blue Marble (remastered).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2640,9 +2418,7 @@
   {
    "texto": "¿Dónde están los sitios más extremos del universo? Vamos a visitarlos uno a uno.",
    "imagen": [
-    "Milky Way galaxy",
-    "Milky Way panorama",
-    "Milky Way night sky"
+    "File:Bontecou Lake Milky Way panorama.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2650,9 +2426,7 @@
   {
    "texto": "Antes de salir de viaje, conviene mirar un momento nuestra casa.",
    "imagen": [
-    "Earth from Apollo",
-    "Earth from space",
-    "Earth Apollo 17"
+    "File:The Earth seen from Apollo 17.jpg"
    ],
    "rotulo": "Nuestro punto de partida",
    "audio": null
@@ -2660,9 +2434,7 @@
   {
    "texto": "La Tierra tiene agua líquida, aire que se puede respirar y una temperatura amable.",
    "imagen": [
-    "Earth ocean clouds",
-    "Earth clouds ocean",
-    "ocean from orbit"
+    "File:Blue Marble Western Hemisphere.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2670,9 +2442,7 @@
   {
    "texto": "Aun así, también aquí hay lugares durísimos.",
    "imagen": [
-    "Antarctica ice sheet",
-    "Antarctic ice",
-    "Antarctica glacier"
+    "File:Antarctica 6400px from Blue Marble.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2680,9 +2450,7 @@
   {
    "texto": "Son nuestra primera vara de medir para todo lo que vamos a ver.",
    "imagen": [
-    "Earth horizon ISS",
-    "Earth limb",
-    "Earth horizon"
+    "File:ISS-67 The Moon sets below Earth's horizon (1).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2690,9 +2458,7 @@
   {
    "texto": "En la base rusa de Vostok, en plena Antártida, el termómetro marcó una vez 89 grados bajo cero.",
    "imagen": [
-    "Vostok Station",
-    "Vostok Station Antarctica",
-    "Vostok base"
+    "File:Vostok Station 2024.png"
    ],
    "rotulo": "El frío de la Antártida",
    "audio": null
@@ -2700,9 +2466,7 @@
   {
    "texto": "Es la temperatura más baja medida en una estación de la Tierra.",
    "imagen": [
-    "Vostok Station winter",
-    "Antarctica station snow",
-    "Antarctic research station"
+    "File:Halley VI Antarctic Research Station - Science modules.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2710,9 +2474,7 @@
   {
    "texto": "A ese frío, la piel expuesta se congela en muy poco tiempo.",
    "imagen": [
-    "Antarctic plateau",
-    "Antarctica snow plateau",
-    "Antarctic plateau snow"
+    "File:Plateau-surface.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2720,9 +2482,7 @@
   {
    "texto": "Y aun así, como veremos, en el espacio hay sitios mucho más fríos.",
    "imagen": [
-    "Antarctica night stars",
-    "Antarctica aurora",
-    "aurora australis Antarctica"
+    "File:Aurora Australis Dances Between Antarctica and Australia (CIRA 2025-03-24).png"
    ],
    "rotulo": null,
    "audio": null
@@ -2730,9 +2490,7 @@
   {
    "texto": "En el otro extremo está el Valle de la Muerte, en California.",
    "imagen": [
-    "Death Valley",
-    "Death Valley California",
-    "Death Valley National Park"
+    "File:Death Valley exit SR190 view Panamint Butt flash flood 2013.jpg"
    ],
    "rotulo": "El calor del Valle de la Muerte",
    "audio": null
@@ -2740,9 +2498,7 @@
   {
    "texto": "Allí se registraron 56,7 grados a la sombra.",
    "imagen": [
-    "Death Valley Badwater",
-    "Badwater Basin",
-    "Badwater Basin salt"
+    "File:Salt pool at Badwater Basin, Death Valley National Park, California.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2750,9 +2506,7 @@
   {
    "texto": "La NASA lo recoge como uno de los valores más altos medidos en la Tierra.",
    "imagen": [
-    "Death Valley thermometer",
-    "Furnace Creek",
-    "Furnace Creek Death Valley"
+    "File:Furnace Creek aerial.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2760,9 +2514,7 @@
   {
    "texto": "Pero, de nuevo, el universo guarda hornos mucho peores.",
    "imagen": [
-    "Death Valley dunes",
-    "Mesquite Flat Sand Dunes",
-    "Death Valley sand dunes"
+    "File:Death Valley Mesquite Flats Sand Dunes 2013.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2770,9 +2522,7 @@
   {
    "texto": "La Tierra nos protege con dos escudos que casi nunca vemos.",
    "imagen": [
-    "Earth atmosphere limb",
-    "Earth atmosphere from space",
-    "atmosphere of Earth"
+    "File:ISS-51 Moon, Earth's limb and the thin blue atmosphere.jpg"
    ],
    "rotulo": "Nuestro escudo invisible",
    "audio": null
@@ -2780,9 +2530,7 @@
   {
    "texto": "El primero es la atmósfera, que frena las piedras del espacio y guarda el calor.",
    "imagen": [
-    "meteor shower",
-    "Perseid meteor",
-    "meteor night sky"
+    "File:Meteor Shower 2842 (3966291521).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2790,9 +2538,7 @@
   {
    "texto": "El segundo es el campo magnético, que desvía las partículas que llegan del Sol.",
    "imagen": [
-    "Earth magnetosphere",
-    "magnetosphere diagram",
-    "Earth magnetic field"
+    "File:Earth's magnetosphere NOAA illustration.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2800,9 +2546,7 @@
   {
    "texto": "Cuando esas partículas chocan con el aire, nacen las auroras.",
    "imagen": [
-    "aurora borealis",
-    "northern lights",
-    "aurora Norway"
+    "File:039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2810,9 +2554,7 @@
   {
    "texto": "Ahora vamos a salir de ese refugio.",
    "imagen": [
-    "rocket launch night",
-    "rocket launch",
-    "Falcon 9 launch"
+    "File:NASA’s Evolved SLS Block 1B Crew Rocket - Night Launch (B1B Crew Night Launch).jpg"
    ],
    "rotulo": "El plan del viaje",
    "audio": null
@@ -2820,9 +2562,7 @@
   {
    "texto": "Primero visitaremos los planetas vecinos, del más cercano al Sol al más lejano.",
    "imagen": [
-    "Solar System planets",
-    "planets of the Solar System",
-    "solar system montage"
+    "File:Solar System true color (planets only).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2830,9 +2570,7 @@
   {
    "texto": "Después iremos al propio Sol y a planetas que giran alrededor de otras estrellas.",
    "imagen": [
-    "Sun SDO",
-    "Sun ultraviolet",
-    "Solar Dynamics Observatory Sun"
+    "File:Solar Dynamics Observatory Shows Sun's Rainbow of Wavelengths.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2840,9 +2578,7 @@
   {
    "texto": "Y terminaremos en los lugares más raros que conoce la ciencia.",
    "imagen": [
-    "deep field Hubble",
-    "Hubble Ultra Deep Field",
-    "Hubble deep field galaxies"
+    "File:Hubble ultra deep field high rez edit1.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2850,9 +2586,7 @@
   {
    "texto": "Nuestra primera escala está muy cerca: la Luna.",
    "imagen": [
-    "Full Moon",
-    "Moon full",
-    "full moon photograph"
+    "File:Full Moon Luc Viatour.jpg"
    ],
    "rotulo": "La Luna, un vecino sin aire",
    "audio": null
@@ -2860,9 +2594,7 @@
   {
    "texto": "Sin atmósfera, su suelo pasa de más de 120 grados de día a unos 130 bajo cero de noche.",
    "imagen": [
-    "Moon surface Apollo",
-    "lunar surface",
-    "Apollo 17 lunar surface"
+    "File:Panorama view of Apollo 17 Lunar surface photos (jsc2004e52777).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2870,9 +2602,7 @@
   {
    "texto": "Los astronautas del programa Apolo llevaban trajes que los protegían de ese salto.",
    "imagen": [
-    "Apollo spacesuit",
-    "Apollo A7L",
-    "A7L spacesuit"
+    "File:20180328 Apollo A7-LB spacesuit Udvar-Hazy.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2880,9 +2610,7 @@
   {
    "texto": "Y en algunos cráteres de sus polos, donde nunca da el Sol, el frío es todavía mayor.",
    "imagen": [
-    "Moon south pole",
-    "lunar south pole",
-    "Shackleton crater"
+    "File:Lunar South Pole Region (moon-background).png"
    ],
    "rotulo": null,
    "audio": null
@@ -2890,9 +2618,7 @@
   {
    "texto": "La primera parada es Mercurio, el planeta más cercano al Sol.",
    "imagen": [
-    "Mercury MESSENGER",
-    "Mercury globe MESSENGER",
-    "planet Mercury MESSENGER"
+    "File:Mercury in color - Prockter07-edit1.jpg"
    ],
    "rotulo": "Mercurio, el vecino del Sol",
    "audio": null
@@ -2900,9 +2626,7 @@
   {
    "texto": "Es pequeño, gris y está lleno de cráteres, como nuestra Luna.",
    "imagen": [
-    "Mercury craters MESSENGER",
-    "Mercury crater",
-    "Mercury surface craters"
+    "File:Craters on the surface of Mercury - geograph.org.uk - 1758735.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2910,9 +2634,7 @@
   {
    "texto": "Visto desde allí, el Sol parece unas tres veces más grande que desde la Tierra.",
    "imagen": [
-    "Mercury limb MESSENGER",
-    "Mercury horizon",
-    "Mercury MESSENGER limb"
+    "File:From Orbit, Looking toward Mercury's Horizon (5576757330).png"
    ],
    "rotulo": null,
    "audio": null
@@ -2920,9 +2642,7 @@
   {
    "texto": "Y casi no tiene atmósfera que lo proteja.",
    "imagen": [
-    "Mercury surface MESSENGER",
-    "Mercury terrain",
-    "Mercury MESSENGER surface"
+    "File:Mercury weird terrain.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2930,9 +2650,7 @@
   {
    "texto": "De día, el suelo de Mercurio llega a unos 430 grados.",
    "imagen": [
-    "Mercury thermal map",
-    "Mercury temperature",
-    "Mercury hot"
+    "File:Mercury in true color.jpg"
    ],
    "rotulo": "Un horno de día, un congelador de noche",
    "audio": null
@@ -2940,9 +2658,7 @@
   {
    "texto": "Es tanto calor que el plomo se derretiría sin problema.",
    "imagen": [
-    "molten lead",
-    "melted lead",
-    "lead melting"
+    "File:Lead Disc, partly melted, from High Risby (FindID 468042).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2950,9 +2666,7 @@
   {
    "texto": "De noche, sin aire que guarde ese calor, baja hasta 180 grados bajo cero.",
    "imagen": [
-    "Mercury night side",
-    "Mercury terminator",
-    "Mercury shadow MESSENGER"
+    "File:The Terminator is Here (5857526747).png"
    ],
    "rotulo": null,
    "audio": null
@@ -2960,9 +2674,7 @@
   {
    "texto": "Es uno de los mayores saltos de temperatura entre el día y la noche del sistema solar.",
    "imagen": [
-    "Mercury color MESSENGER",
-    "Mercury enhanced color",
-    "Mercury false color"
+    "File:Enhanced Color Mercury Map (9312772919).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2970,9 +2682,7 @@
   {
    "texto": "Mercurio da la vuelta al Sol en solo 88 días.",
    "imagen": [
-    "Mercury orbit diagram",
-    "orbit of Mercury",
-    "Mercury orbit"
+    "File:First ever photograph from Mercury orbit.png"
    ],
    "rotulo": "El día más largo",
    "audio": null
@@ -2980,9 +2690,7 @@
   {
    "texto": "Pero gira muy despacio sobre sí mismo.",
    "imagen": [
-    "Mercury rotation",
-    "Mercury rotating",
-    "Mercury globe"
+    "File:MESSENGER first photo of unseen side of mercury.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -2990,9 +2698,7 @@
   {
    "texto": "Por eso, de un amanecer al siguiente pasan unos 176 días terrestres.",
    "imagen": [
-    "Mercury sunrise",
-    "Mercury dawn",
-    "Mercury horizon sunrise"
+    "File:On the Edge of Mercury (16442218401).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3000,9 +2706,7 @@
   {
    "texto": "Un solo día de Mercurio dura dos de sus años.",
    "imagen": [
-    "Mercury transit",
-    "transit of Mercury",
-    "Mercury transit Sun"
+    "File:Mercury transit 2016 SDO 755ET.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3010,9 +2714,7 @@
   {
    "texto": "En su superficie hay una cicatriz enorme, la cuenca Caloris.",
    "imagen": [
-    "Caloris Basin",
-    "Caloris Planitia",
-    "Caloris basin MESSENGER"
+    "File:The Mighty Caloris (PIA19213).png"
    ],
    "rotulo": "El gran golpe de Caloris",
    "audio": null
@@ -3020,9 +2722,7 @@
   {
    "texto": "Mide unos 1.500 kilómetros de lado a lado.",
    "imagen": [
-    "Caloris Basin map",
-    "Caloris Basin color",
-    "Caloris Planitia MESSENGER"
+    "File:PIA10359 Caloris Basin - in Color!.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3030,9 +2730,7 @@
   {
    "texto": "La abrió el impacto de una roca gigante hace miles de millones de años.",
    "imagen": [
-    "impact crater illustration",
-    "asteroid impact artwork",
-    "impact crater artist"
+    "File:Chicxulub impact - artist impression.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3040,9 +2738,7 @@
   {
    "texto": "Se cree que el golpe fue tan fuerte que arrugó el terreno del otro lado del planeta.",
    "imagen": [
-    "Mercury chaotic terrain",
-    "Mercury hilly terrain",
-    "Mercury scarp"
+    "File:Surface of Mercury EW1007212199G.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3050,9 +2746,7 @@
   {
    "texto": "Lo más sorprendente de Mercurio es que tiene hielo.",
    "imagen": [
-    "Mercury polar ice",
-    "Mercury north pole ice",
-    "Mercury ice MESSENGER"
+    "File:PIA19411-Mercury-WaterIce-Radar-MDIS-Messenger-20150416.jpg"
    ],
    "rotulo": "Hielo junto al fuego",
    "audio": null
@@ -3060,9 +2754,7 @@
   {
    "texto": "Está escondido en el fondo de cráteres de los polos, donde nunca da el Sol.",
    "imagen": [
-    "Mercury north pole",
-    "Mercury polar craters",
-    "Mercury pole MESSENGER"
+    "File:A Mosaic of MESSENGER Images of Mercury's North Polar Region.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3070,9 +2762,7 @@
   {
    "texto": "La sonda MESSENGER de la NASA lo confirmó tras orbitar el planeta durante cuatro años.",
    "imagen": [
-    "MESSENGER spacecraft",
-    "MESSENGER probe",
-    "MESSENGER spacecraft Mercury"
+    "File:MESSENGER - spacecraft at mercury - atmercury lg.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3080,9 +2770,7 @@
   {
    "texto": "Al terminar su misión, en 2015, se estrelló contra su superficie.",
    "imagen": [
-    "MESSENGER impact",
-    "MESSENGER final image",
-    "MESSENGER last image"
+    "File:PIA19443-PlanetMercury-MESSENGER-MissionConclusion-ImpactArea-20150429-fr.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3090,9 +2778,7 @@
   {
    "texto": "La segunda parada es Venus, el punto más brillante del cielo después de la Luna.",
    "imagen": [
-    "Venus evening sky",
-    "Venus over horizon",
-    "Venus twilight"
+    "File:Venus by prism twilight.jpg"
    ],
    "rotulo": "Venus, el gemelo de la Tierra",
    "audio": null
@@ -3100,9 +2786,7 @@
   {
    "texto": "Tiene casi el mismo tamaño que la Tierra.",
    "imagen": [
-    "Venus Earth comparison",
-    "Venus Earth size",
-    "Earth Venus comparison"
+    "File:Venus and Earth (4077539281).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3110,9 +2794,7 @@
   {
    "texto": "Durante mucho tiempo se imaginó que bajo sus nubes había selvas y pantanos.",
    "imagen": [
-    "Venus clouds Mariner",
-    "Venus Mariner 10",
-    "Venus Pioneer Venus"
+    "File:Venus from Mariner 10.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3120,9 +2802,7 @@
   {
    "texto": "La realidad resultó ser muy distinta.",
    "imagen": [
-    "Venus Akatsuki",
-    "Venus Akatsuki ultraviolet",
-    "Akatsuki Venus"
+    "File:Venus in the ultraviolet (54444410132).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3130,9 +2810,7 @@
   {
    "texto": "En la superficie de Venus hace unos 465 grados.",
    "imagen": [
-    "Venus surface illustration",
-    "Venus surface artist",
-    "Venus surface"
+    "File:PIA00271 Venus (Computer Simulated Global View of the Northern Hemisphere).jpg"
    ],
    "rotulo": "El planeta más caliente",
    "audio": null
@@ -3140,9 +2818,7 @@
   {
    "texto": "Es más calor que en Mercurio, aunque Venus está casi el doble de lejos del Sol.",
    "imagen": [
-    "Venus Mercury Sun",
-    "inner planets",
-    "inner Solar System planets"
+    "File:Mercury, Venus and the Moon Align.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3150,9 +2826,7 @@
   {
    "texto": "Y no se enfría por la noche: hace el mismo calor en todo el planeta.",
    "imagen": [
-    "Venus night side",
-    "Venus nightside infrared",
-    "Venus infrared"
+    "File:Venus' Nightside Near-Infrared Thermal Radiation (32658830980).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3160,9 +2834,7 @@
   {
    "texto": "Allí se fundiría el plomo, igual que en Mercurio, pero de día y de noche.",
    "imagen": [
-    "Venus Magellan globe",
-    "Venus Magellan",
-    "Venus radar globe"
+    "File:Magellan Venus globes.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3170,9 +2842,7 @@
   {
    "texto": "La culpa la tiene su aire, hecho casi todo de dióxido de carbono.",
    "imagen": [
-    "carbon dioxide molecule",
-    "CO2 molecule",
-    "carbon dioxide model"
+    "File:Molecule of CO2.jpg"
    ],
    "rotulo": "Un invernadero desbocado",
    "audio": null
@@ -3180,9 +2850,7 @@
   {
    "texto": "Ese gas deja entrar la luz del Sol, pero no deja salir el calor.",
    "imagen": [
-    "greenhouse effect diagram",
-    "greenhouse effect",
-    "greenhouse effect schematic"
+    "File:Greenhouse effect diagram.png"
    ],
    "rotulo": null,
    "audio": null
@@ -3190,9 +2858,7 @@
   {
    "texto": "Es el efecto invernadero llevado al extremo.",
    "imagen": [
-    "Venus atmosphere",
-    "Venus atmosphere clouds",
-    "Venus cloud tops"
+    "File:Venusian atmosphere.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3200,9 +2866,7 @@
   {
    "texto": "Por eso Venus se ha convertido en una olla a presión cerrada.",
    "imagen": [
-    "Venus Express",
-    "Venus Express clouds",
-    "Venus Express south pole"
+    "File:Venus Express in orbit.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3210,9 +2874,7 @@
   {
    "texto": "La presión del aire en Venus es unas noventa veces la de la Tierra.",
    "imagen": [
-    "pressure gauge",
-    "barometer",
-    "manometer"
+    "File:MAXIMATOR-High-Pressure-Manometer-04.jpg"
    ],
    "rotulo": "Bajo el peso del aire",
    "audio": null
@@ -3220,9 +2882,7 @@
   {
    "texto": "Es lo que notaría un buceador a casi un kilómetro de profundidad en el mar.",
    "imagen": [
-    "deep sea",
-    "deep ocean",
-    "abyssal zone"
+    "File:Deep sea corals, Wagner Seamount.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3230,9 +2890,7 @@
   {
    "texto": "Un submarino normal quedaría aplastado.",
    "imagen": [
-    "submarine hull",
-    "submarine",
-    "submarine surface"
+    "File:Submarine M-296 2016 G2.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3240,9 +2898,7 @@
   {
    "texto": "Y una persona no duraría ni un instante.",
    "imagen": [
-    "Venus surface Venera",
-    "Venera surface",
-    "Venus landscape"
+    "File:Venera 14 surface image.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3250,9 +2906,7 @@
   {
    "texto": "Sus nubes no son de agua: están hechas de ácido sulfúrico.",
    "imagen": [
-    "sulfuric acid",
-    "sulphuric acid",
-    "sulfuric acid bottle"
+    "File:Sulfuric acid H2SO4.jpg"
    ],
    "rotulo": "Nubes de ácido",
    "audio": null
@@ -3260,9 +2914,7 @@
   {
    "texto": "Cubren todo el planeta y no dejan ver el suelo.",
    "imagen": [
-    "Venus clouds",
-    "Venus clouds ultraviolet",
-    "Venus cloud"
+    "File:Venus clouds seen by Pioneer Venus Orbiter.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3270,9 +2922,7 @@
   {
    "texto": "Reflejan tanta luz que por eso Venus brilla tanto en nuestro cielo.",
    "imagen": [
-    "Venus brightest",
-    "Venus and Moon",
-    "Moon and Venus"
+    "File:Venus and the Moon strike a pose.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3280,9 +2930,7 @@
   {
    "texto": "En las capas altas, el viento da la vuelta al planeta en unos cuatro días.",
    "imagen": [
-    "Venus clouds Akatsuki",
-    "Venus Akatsuki clouds",
-    "Venus wind"
+    "File:Akatsuki - Venus - December 2 2022 (53572774062).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3290,9 +2938,7 @@
   {
    "texto": "Venus, además, gira al revés que casi todos los planetas.",
    "imagen": [
-    "Venus rotation",
-    "retrograde rotation",
-    "Venus spin"
+    "File:Venus globe.jpg"
    ],
    "rotulo": "Al revés que los demás",
    "audio": null
@@ -3300,9 +2946,7 @@
   {
    "texto": "Desde su suelo, el Sol saldría por el oeste y se pondría por el este.",
    "imagen": [
-    "sunset clouds orange",
-    "orange sunset",
-    "sunset orange sky"
+    "File:Cumulonimbus sunset panorama, Albury NSW Australia.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3310,9 +2954,7 @@
   {
    "texto": "Y gira tan despacio que un giro completo dura 243 días terrestres.",
    "imagen": [
-    "Venus globe",
-    "Venus full globe",
-    "Venus planet"
+    "File:PIA00257 Venus (Computer Simulated Global View Centered at 0 Degrees East Longitude).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3320,9 +2962,7 @@
   {
    "texto": "Es más largo que su propio año, que dura 225 días.",
    "imagen": [
-    "Venus orbit",
-    "orbit of Venus",
-    "Venus transit"
+    "File:PSM V06 D230 Orbits of venus and the earth.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3330,9 +2970,7 @@
   {
    "texto": "Aun así, hubo sondas que se atrevieron a bajar.",
    "imagen": [
-    "Venera lander",
-    "Venera lander model",
-    "Venera probe"
+    "File:Cut-away model of a Soviet Venera 12 lander.jpg"
    ],
    "rotulo": "Las sondas que bajaron al infierno",
    "audio": null
@@ -3340,9 +2978,7 @@
   {
    "texto": "Las soviéticas Venera se posaron en Venus en los años setenta y ochenta.",
    "imagen": [
-    "Venera 9",
-    "Venera 7",
-    "Venera lander museum"
+    "File:Foto de Venera 9.png"
    ],
    "rotulo": null,
    "audio": null
@@ -3350,9 +2986,7 @@
   {
    "texto": "La Venera 13 aterrizó el 1 de marzo de 1982.",
    "imagen": [
-    "Venera 13",
-    "Venera 13 lander",
-    "Venera-13"
+    "File:Surface of Venus from Venera 13.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3360,9 +2994,7 @@
   {
    "texto": "Envió fotos en color del suelo antes de que el calor la destruyera.",
    "imagen": [
-    "Venera 13 surface",
-    "Venera 13 color",
-    "Venera 13 panorama"
+    "File:Surfaces of Venus, Venere 13 and Venera14.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3370,9 +3002,7 @@
   {
    "texto": "En las imágenes se ven losas de roca plana y un cielo anaranjado.",
    "imagen": [
-    "Venera 14 surface",
-    "Venera 14",
-    "Venera 14 panorama"
+    "File:Surfaces of Mars and Venus (4089158361).jpg"
    ],
    "rotulo": "Lo que vieron",
    "audio": null
@@ -3380,9 +3010,7 @@
   {
    "texto": "La NASA calcula que ninguna sonda resistió allí más de unas dos horas.",
    "imagen": [
-    "Venera 10",
-    "Venera 11",
-    "Venera 12"
+    "File:Moscow. VDNKh. Pavillion 32 Cosmos. Venera 9 Lander P5293259 2645.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3390,9 +3018,7 @@
   {
    "texto": "Es uno de los ambientes más duros que ha tocado una máquina humana.",
    "imagen": [
-    "Vega lander",
-    "Vega probe",
-    "Vega spacecraft Venus"
+    "File:Vega Solar System Probe Bus and Landing Apparatus.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3400,9 +3026,7 @@
   {
    "texto": "Y todavía hoy es muy difícil construir aparatos que aguanten allí.",
    "imagen": [
-    "Venus lander concept",
-    "Venus rover concept",
-    "Venus lander"
+    "File:VenusLanderTopo.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3410,9 +3034,7 @@
   {
    "texto": "Para ver el suelo sin bajar, se usó el radar.",
    "imagen": [
-    "Magellan spacecraft",
-    "Magellan probe",
-    "Magellan spacecraft Venus"
+    "File:Magellan - artist depiction.jpg"
    ],
    "rotulo": "El mapa de radar",
    "audio": null
@@ -3420,9 +3042,7 @@
   {
    "texto": "La sonda Magellan de la NASA cartografió casi todo Venus en los años noventa.",
    "imagen": [
-    "Venus Magellan map",
-    "Magellan Venus map",
-    "Venus radar map"
+    "File:Venus map NASA JPL Magellan-Venera-Pioneer.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3430,9 +3050,7 @@
   {
    "texto": "Descubrió volcanes enormes y llanuras de lava.",
    "imagen": [
-    "Maat Mons",
-    "Maat Mons Venus",
-    "Maat Mons Magellan"
+    "File:Maat Mons on Venus.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3440,9 +3058,7 @@
   {
    "texto": "Venus tiene más volcanes que ningún otro planeta del sistema solar.",
    "imagen": [
-    "Venus volcano",
-    "Venus pancake domes",
-    "Venus volcanoes Magellan"
+    "File:Sif Mons Volcano, Venus.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3450,9 +3066,7 @@
   {
    "texto": "La tercera parada es Marte, el planeta rojo.",
    "imagen": [
-    "Mars Hubble",
-    "Mars globe",
-    "Mars Valles Marineris"
+    "File:PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg"
    ],
    "rotulo": "Marte, el desierto rojo",
    "audio": null
@@ -3460,9 +3074,7 @@
   {
    "texto": "Su color viene del óxido de hierro: el suelo está, literalmente, oxidado.",
    "imagen": [
-    "Mars red soil",
-    "Mars soil",
-    "Martian soil"
+    "File:PIA21254 - Curiosity's Rock or Soil Sampling Sites on Mars, Through November 2016.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3470,9 +3082,7 @@
   {
    "texto": "Es un mundo frío, con una media de unos 65 grados bajo cero.",
    "imagen": [
-    "Mars frost",
-    "Mars frost Viking",
-    "Mars ice"
+    "File:Mars - Frost in Utopia Planitia - NASA Viking Lander 2 (52930637274).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3480,9 +3090,7 @@
   {
    "texto": "Y su aire es tan fino que no podríamos respirar ni un segundo.",
    "imagen": [
-    "Mars atmosphere limb",
-    "Mars limb",
-    "Mars atmosphere"
+    "File:Mars approaching the limb of the Moon, prior to the lunar occultation - Flickr - chris.rycroft.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3490,9 +3098,7 @@
   {
    "texto": "El rover Perseverance ha medido el suelo marciano a lo largo del día.",
    "imagen": [
-    "Perseverance rover",
-    "Perseverance rover selfie",
-    "Perseverance Jezero"
+    "File:PIA26530-Mars-PerseveranceRover-JezeroCrater-RimView-20241225.jpg"
    ],
    "rotulo": "Un frío que cambia en horas",
    "audio": null
@@ -3500,9 +3106,7 @@
   {
    "texto": "Puede pasar de 17 grados a mediodía a 93 bajo cero por la noche.",
    "imagen": [
-    "Jezero crater",
-    "Jezero Crater Perseverance",
-    "Jezero crater delta"
+    "File:260184-JezeroCrater-Delta-Full.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3510,9 +3114,7 @@
   {
    "texto": "El aire es tan fino que casi no guarda el calor.",
    "imagen": [
-    "Mars horizon",
-    "Martian horizon",
-    "Mars landscape Curiosity"
+    "File:Sunset on Mars - Nasa’s Perseverance Sol 257 (5434 × 1130) (51672557077).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3520,9 +3122,7 @@
   {
    "texto": "Es como un desierto de montaña llevado al extremo.",
    "imagen": [
-    "Mars Curiosity panorama",
-    "Curiosity panorama",
-    "Gale Crater panorama"
+    "File:Curiosity Postcard (SVS31355 - morning panorama).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3530,9 +3130,7 @@
   {
    "texto": "En Marte el viento no es muy fuerte, pero levanta mucho polvo.",
    "imagen": [
-    "Mars dust devil",
-    "dust devil Mars",
-    "Martian dust devil"
+    "File:Mars - Dust Devil Tracks.jpg"
    ],
    "rotulo": "Las tormentas de polvo",
    "audio": null
@@ -3540,9 +3138,7 @@
   {
    "texto": "A veces se forman tormentas que tapan todo el planeta.",
    "imagen": [
-    "Mars dust storm",
-    "Mars global dust storm",
-    "Mars dust storm 2018"
+    "File:Spiral dust storm on Mars ESA19470498.png"
    ],
    "rotulo": null,
    "audio": null
@@ -3550,9 +3146,7 @@
   {
    "texto": "En 2018, una de ellas fue más grande que Norteamérica y Rusia juntas.",
    "imagen": [
-    "Mars before after dust storm",
-    "Mars 2018 dust storm",
-    "Mars dust storm MRO"
+    "File:Mars dust storm ESA397109.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3560,9 +3154,7 @@
   {
    "texto": "Durante semanas, casi no llegó luz del Sol al suelo.",
    "imagen": [
-    "Mars dust sky",
-    "Mars dusty sky",
-    "Mars sky dust"
+    "File:Mars dust storm- October 28, 2005 (ACS-HRC) (opo0534d).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3570,9 +3162,7 @@
   {
    "texto": "En medio de esa tormenta estaba el rover Opportunity.",
    "imagen": [
-    "Opportunity rover",
-    "Mars Exploration Rover",
-    "Opportunity rover artist"
+    "File:The twin rovers of the Mars Exploration Rover Mission.jpg"
    ],
    "rotulo": "El último día de Opportunity",
    "audio": null
@@ -3580,9 +3170,7 @@
   {
    "texto": "Funcionaba con placas solares, y sin luz se quedó sin energía.",
    "imagen": [
-    "Opportunity solar panels",
-    "Opportunity rover deck",
-    "MER solar panels"
+    "File:Mars Exploration Rover spacecraft model.png"
    ],
    "rotulo": null,
    "audio": null
@@ -3590,9 +3178,7 @@
   {
    "texto": "Su última comunicación llegó el 10 de junio de 2018.",
    "imagen": [
-    "Opportunity last image",
-    "Opportunity Perseverance Valley",
-    "Perseverance Valley Mars"
+    "File:PIA22217 – Rock Stripes Pattern in Mars' 'Perseverance Valley'.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3600,9 +3186,7 @@
   {
    "texto": "Había sido diseñado para 90 días marcianos y aguantó catorce años y medio.",
    "imagen": [
-    "Opportunity tracks",
-    "Opportunity rover tracks",
-    "Endeavour Crater Opportunity"
+    "File:Opportunity's tracks at Victoria Crater through Sol 1216 (PIA09692).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3610,9 +3194,7 @@
   {
    "texto": "Marte guarda también récords de tamaño.",
    "imagen": [
-    "Olympus Mons",
-    "Olympus Mons Viking",
-    "Olympus Mons Mars"
+    "File:The View of Olympus Mons from Viking 1.jpg"
    ],
    "rotulo": "El volcán más grande",
    "audio": null
@@ -3620,9 +3202,7 @@
   {
    "texto": "El Monte Olimpo es el volcán más grande conocido del sistema solar.",
    "imagen": [
-    "Olympus Mons caldera",
-    "Olympus Mons color",
-    "Olympus Mons topography"
+    "File:Color Mosaic of Olympus Mons on Mars.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3630,9 +3210,7 @@
   {
    "texto": "Sube más de 20 kilómetros, más de dos veces la altura del Everest.",
    "imagen": [
-    "Mount Everest",
-    "Everest summit",
-    "Everest north face"
+    "File:Mount Everest as seen from Drukair2 PLW edit.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3640,9 +3218,7 @@
   {
    "texto": "Y el cañón Valles Marineris es tan largo como Estados Unidos de costa a costa.",
    "imagen": [
-    "Valles Marineris",
-    "Valles Marineris mosaic",
-    "Valles Marineris Viking"
+    "File:Mars Valles Marineris EDIT.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3650,9 +3226,7 @@
   {
    "texto": "Marte perdió hace mucho casi todo su campo magnético.",
    "imagen": [
-    "Mars magnetic field",
-    "Mars MAVEN",
-    "MAVEN spacecraft"
+    "File:Mars-MAVEN-Orbiter-20140921.jpg"
    ],
    "rotulo": "Radiación sin escudo",
    "audio": null
@@ -3660,9 +3234,7 @@
   {
    "texto": "Sin ese escudo, la radiación del espacio llega hasta el suelo.",
    "imagen": [
-    "cosmic ray",
-    "cosmic rays",
-    "solar wind Mars"
+    "File:PIA03480 Estimated Radiation Dosage on Mars.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3670,9 +3242,7 @@
   {
    "texto": "Por eso, quien viaje a Marte tendrá que protegerse muy bien.",
    "imagen": [
-    "Mars habitat",
-    "Mars base concept",
-    "Mars habitat concept"
+    "File:Mars Ice Home concept.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3680,9 +3250,7 @@
   {
    "texto": "Aun así, de todos estos mundos, es el más amable con nosotros.",
    "imagen": [
-    "Mars sunset",
-    "Martian sunset",
-    "Mars sunset Curiosity"
+    "File:MarsSunset.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3690,9 +3258,7 @@
   {
    "texto": "Dejamos atrás el cinturón de asteroides y llegamos a Júpiter.",
    "imagen": [
-    "asteroid belt",
-    "Ceres Dawn",
-    "Vesta Dawn"
+    "File:Pioneer 10 Crosses the Asteroid Belt.jpg"
    ],
    "rotulo": "Júpiter, el gigante",
    "audio": null
@@ -3700,9 +3266,7 @@
   {
    "texto": "Es el planeta más grande: cabrían dentro más de mil Tierras.",
    "imagen": [
-    "Jupiter Earth size",
-    "Jupiter Earth comparison",
-    "Earth Jupiter comparison"
+    "File:Jupiter, Earth size comparison 2.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3710,9 +3274,7 @@
   {
    "texto": "No tiene suelo firme: es una bola enorme de gas y líquido.",
    "imagen": [
-    "Jupiter Cassini",
-    "Jupiter Hubble",
-    "Jupiter globe"
+    "File:Portrait of Jupiter from Cassini.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3720,9 +3282,7 @@
   {
    "texto": "Sus franjas de colores son nubes que se mueven a gran velocidad.",
    "imagen": [
-    "Jupiter cloud belts",
-    "Jupiter belts",
-    "Jupiter clouds Juno"
+    "File:Jupiter's Mid-Northern Temperate Belts - Juno Perijove 10 - December 16 2017 (38286688395).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3730,9 +3290,7 @@
   {
    "texto": "En Júpiter hay una tormenta más grande que toda la Tierra.",
    "imagen": [
-    "Great Red Spot",
-    "Jupiter Great Red Spot",
-    "Great Red Spot Juno"
+    "File:Jupiter - Great Red Spot - PJ7-60 61 62 - Balanced (49803032983).png"
    ],
    "rotulo": "La gran tormenta",
    "audio": null
@@ -3740,9 +3298,7 @@
   {
    "texto": "Se llama la Gran Mancha Roja y se observa desde hace casi dos siglos.",
    "imagen": [
-    "Great Red Spot Voyager",
-    "Great Red Spot Hubble",
-    "Red Spot Jupiter"
+    "File:PIA00022 Jupiter Great Red Spot Mosaic.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3750,9 +3306,7 @@
   {
    "texto": "Es un remolino gigante que gira sin parar.",
    "imagen": [
-    "Great Red Spot close",
-    "Great Red Spot detail",
-    "Jupiter red spot closeup"
+    "File:Jupiter Great Red Spot - PJ18-41 42 43 44 - Detail (49913776268).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3760,9 +3314,7 @@
   {
    "texto": "En los últimos años se ha ido encogiendo, y nadie sabe bien por qué.",
    "imagen": [
-    "Great Red Spot shrinking",
-    "Great Red Spot 2014",
-    "Great Red Spot comparison"
+    "File:Jupiter's Great Red Spot, 1979.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3770,9 +3322,7 @@
   {
    "texto": "La sonda Juno de la NASA llegó a Júpiter en 2016.",
    "imagen": [
-    "Juno spacecraft",
-    "Juno spacecraft Jupiter",
-    "Juno probe"
+    "File:Juno Spacecraft and Instruments.jpg"
    ],
    "rotulo": "Los polos de Júpiter",
    "audio": null
@@ -3780,9 +3330,7 @@
   {
    "texto": "Fue la primera en ver bien sus polos.",
    "imagen": [
-    "Jupiter south pole Juno",
-    "Jupiter south pole",
-    "Jupiter pole Juno"
+    "File:Jupiter - PJ27-58 - South Pole (50019444403).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3790,9 +3338,7 @@
   {
    "texto": "Allí encontró grupos de ciclones gigantes, colocados como en un mosaico.",
    "imagen": [
-    "Jupiter cyclones",
-    "Jupiter polar cyclones",
-    "Jupiter north pole cyclones"
+    "File:Jupiter - Northern Circumpolar Cyclones - Nasa’s Juno PJ 41 (52028935467).png"
    ],
    "rotulo": null,
    "audio": null
@@ -3800,9 +3346,7 @@
   {
    "texto": "Y auroras mucho más potentes que las nuestras.",
    "imagen": [
-    "Jupiter aurora",
-    "Jupiter aurora Hubble",
-    "Jupiter auroras"
+    "File:NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3810,9 +3354,7 @@
   {
    "texto": "Júpiter tiene el campo magnético más fuerte de todos los planetas.",
    "imagen": [
-    "Jupiter magnetosphere",
-    "Jupiter magnetic field",
-    "Jupiter magnetosphere diagram"
+    "File:Jupiter magnetosphere schematic.jpg"
    ],
    "rotulo": "Una trampa de radiación",
    "audio": null
@@ -3820,9 +3362,7 @@
   {
    "texto": "Atrapa partículas a su alrededor y forma cinturones de radiación muy intensa.",
    "imagen": [
-    "Jupiter radiation belts",
-    "Jupiter radiation",
-    "Jupiter radiation belt"
+    "File:Graphic shows a new radiation zone Juno detected surrounding Jupiter PIA22179 hires.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3830,9 +3370,7 @@
   {
    "texto": "Por eso las sondas que lo visitan llevan blindaje.",
    "imagen": [
-    "Juno radiation vault",
-    "Juno spacecraft model",
-    "Juno assembly"
+    "File:Installing Juno's Radiation Vault.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3840,9 +3378,7 @@
   {
    "texto": "Para un ser humano, acercarse a Júpiter sería mortal.",
    "imagen": [
-    "Jupiter Juno",
-    "Jupiter JunoCam",
-    "Jupiter Juno color"
+    "File:PIA21972 Jupiter Blues.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3850,9 +3386,7 @@
   {
    "texto": "Muy cerca de Júpiter gira Ío, del tamaño de nuestra Luna.",
    "imagen": [
-    "Io moon",
-    "Io true color",
-    "Io Jupiter"
+    "File:Io and the Earth's Moon (4078050555).jpg"
    ],
    "rotulo": "Ío, la luna de fuego",
    "audio": null
@@ -3860,9 +3394,7 @@
   {
    "texto": "Es el lugar con más actividad volcánica del sistema solar.",
    "imagen": [
-    "Io volcanoes",
-    "Io volcanic",
-    "Io surface"
+    "File:Pele Voyagercolor mosaic.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3870,9 +3402,7 @@
   {
    "texto": "Tiene cientos de volcanes, y muchos están en erupción.",
    "imagen": [
-    "Tvashtar",
-    "Tvashtar Paterae",
-    "Tvashtar plume"
+    "File:PIA02588 Galileo and Cassini Image Two Giant Plumes on Io.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3880,9 +3410,7 @@
   {
    "texto": "Su superficie amarilla y roja cambia de un año a otro.",
    "imagen": [
-    "Io color mosaic",
-    "Io mosaic",
-    "Io global mosaic"
+    "File:Io mosaic in true color.png"
    ],
    "rotulo": null,
    "audio": null
@@ -3890,9 +3418,7 @@
   {
    "texto": "Ío no se calienta por el Sol, sino por la gravedad.",
    "imagen": [
-    "Io Jupiter transit",
-    "Io transit",
-    "Io shadow Jupiter"
+    "File:Io over Jupiter from Voyager 1.png"
    ],
    "rotulo": "El motor de Ío",
    "audio": null
@@ -3900,9 +3426,7 @@
   {
    "texto": "Júpiter y otras dos lunas tiran de él en direcciones distintas.",
    "imagen": [
-    "Galilean moons",
-    "Galilean satellites",
-    "Jupiter moons montage"
+    "File:Galilean satellites noborder.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3910,9 +3434,7 @@
   {
    "texto": "Ese estiramiento constante produce un calor enorme en su interior.",
    "imagen": [
-    "tidal heating",
-    "tidal heating diagram",
-    "tidal forces"
+    "File:Tidal heating on Io-fr.png"
    ],
    "rotulo": null,
    "audio": null
@@ -3920,9 +3442,7 @@
   {
    "texto": "Y el calor sale por los volcanes en fuentes de lava de decenas de kilómetros.",
    "imagen": [
-    "Pele volcano",
-    "Pele plume",
-    "Prometheus plume"
+    "File:Plume of Gas and Dust Spouts From Volcanic Eruption on Io (1997-21-489).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3930,9 +3450,7 @@
   {
    "texto": "Al lado de Ío hay un mundo muy distinto: Europa.",
    "imagen": [
-    "Europa moon",
-    "Europa Juno",
-    "Europa true color"
+    "File:Europa Flyby - Nasa's Juno PJ 45 (52401392707).png"
    ],
    "rotulo": "Europa, el océano escondido",
    "audio": null
@@ -3940,9 +3458,7 @@
   {
    "texto": "Está cubierta por una capa de hielo llena de grietas.",
    "imagen": [
-    "Europa ice",
-    "Europa cracks",
-    "Europa surface"
+    "File:Europa Chaos.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3950,9 +3466,7 @@
   {
    "texto": "Bajo ese hielo, la NASA cree que hay un océano de agua salada.",
    "imagen": [
-    "Europa ocean",
-    "Europa interior",
-    "Europa interior diagram"
+    "File:PIA01130 Interior of Europa (white surface).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3960,9 +3474,7 @@
   {
    "texto": "La sonda Europa Clipper viaja ya hacia allí para estudiarlo.",
    "imagen": [
-    "Europa Clipper",
-    "Europa Clipper spacecraft",
-    "Europa Clipper launch"
+    "File:Europa Mission Spacecraft - Artist's Rendering.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3970,9 +3482,7 @@
   {
    "texto": "La siguiente parada es Saturno, el planeta de los anillos.",
    "imagen": [
-    "Saturn Cassini",
-    "Saturn rings",
-    "Saturn Cassini mosaic"
+    "File:Top view of the rings of Saturn by Cassini - October 10, 2013.jpg"
    ],
    "rotulo": "Saturno y sus anillos",
    "audio": null
@@ -3980,9 +3490,7 @@
   {
    "texto": "Sus anillos están hechos de trozos de hielo y roca.",
    "imagen": [
-    "Saturn rings closeup",
-    "Saturn ring particles",
-    "Saturn rings Cassini"
+    "File:Saturn's rings in visible light and radio.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -3990,9 +3498,7 @@
   {
    "texto": "Algunos son tan pequeños como granos de arena, y otros, grandes como casas.",
    "imagen": [
-    "Saturn rings detail",
-    "Saturn ring detail",
-    "Saturn rings spokes"
+    "File:Spokes Spotted In Saturn's Rings (opo2305a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4000,9 +3506,7 @@
   {
    "texto": "Son muy anchos, pero en muchas zonas no llegan a un kilómetro de grosor.",
    "imagen": [
-    "Saturn rings edge",
-    "Saturn ring plane",
-    "Saturn rings edge-on"
+    "File:Saturn's Rings as the Sun Sets Behind the Ring Plane (1996-18-419).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4010,9 +3514,7 @@
   {
    "texto": "En lo alto de su atmósfera, el viento sopla a unos 500 metros por segundo.",
    "imagen": [
-    "Saturn storm",
-    "Saturn great storm",
-    "Saturn storm 2011"
+    "File:Major Storm On Saturn (1991-04-35).jpg"
    ],
    "rotulo": "Los vientos de Saturno",
    "audio": null
@@ -4020,9 +3522,7 @@
   {
    "texto": "Son unos 1.800 kilómetros por hora, más que cualquier huracán terrestre.",
    "imagen": [
-    "hurricane from space",
-    "hurricane ISS",
-    "hurricane satellite"
+    "File:Dramatic Views of Hurricane Florence from the International Space Station From 9 12 (42828603210) (cropped).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4030,9 +3530,7 @@
   {
    "texto": "En su polo norte hay una nube con forma de hexágono.",
    "imagen": [
-    "Saturn hexagon",
-    "Saturn north pole hexagon",
-    "hexagon Saturn"
+    "File:Saturn with polar hexagon.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4040,9 +3538,7 @@
   {
    "texto": "Es más ancha que la Tierra y lleva décadas en el mismo sitio.",
    "imagen": [
-    "Saturn hexagon Cassini",
-    "Saturn north pole",
-    "Saturn polar vortex"
+    "File:Saturn's North Polar Vortex - March 29 2017.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4050,9 +3546,7 @@
   {
    "texto": "Saturno tiene otra luna asombrosa: Encélado, pequeña y blanca como la nieve.",
    "imagen": [
-    "Enceladus Cassini",
-    "Enceladus moon",
-    "Enceladus"
+    "File:Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the south pole of Saturn’s moon Enceladus in this image released on Feb 23 (newly-found-organics-in-enceladus-plumes).jpg"
    ],
    "rotulo": "Encélado, la luna que escupe agua",
    "audio": null
@@ -4060,9 +3554,7 @@
   {
    "texto": "En 2005, la sonda Cassini descubrió chorros de vapor y hielo en su polo sur.",
    "imagen": [
-    "Enceladus plumes",
-    "Enceladus geysers",
-    "Enceladus jets"
+    "File:Jets of Enceladus and shadows (PIA17184).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4070,9 +3562,7 @@
   {
    "texto": "Salen de unas grietas largas a las que llaman rayas de tigre.",
    "imagen": [
-    "Enceladus tiger stripes",
-    "tiger stripes Enceladus",
-    "Enceladus south pole"
+    "File:Enceladus Tiger Stripes Up Close PIA06247.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4080,9 +3570,7 @@
   {
    "texto": "Debajo de su hielo hay un océano de agua líquida.",
    "imagen": [
-    "Enceladus interior",
-    "Enceladus ocean",
-    "Enceladus cross section"
+    "File:Interior of Saturn's moon Enceladus ESA513029.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4090,9 +3578,7 @@
   {
    "texto": "La mayor luna de Saturno es Titán, más grande que el planeta Mercurio.",
    "imagen": [
-    "Titan Saturn moon",
-    "Titan Cassini",
-    "Titan moon"
+    "File:Titan globe.jpg"
    ],
    "rotulo": "Titán, el mundo naranja",
    "audio": null
@@ -4100,9 +3586,7 @@
   {
    "texto": "Es la única luna con una atmósfera espesa.",
    "imagen": [
-    "Titan atmosphere",
-    "Titan haze",
-    "Titan atmosphere layers"
+    "File:Titan's Many Layers.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4110,9 +3594,7 @@
   {
    "texto": "Su aire es de nitrógeno, con una neblina naranja que tapa el suelo.",
    "imagen": [
-    "Titan orange haze",
-    "Titan natural color",
-    "Titan true color"
+    "File:Titan Haze.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4120,9 +3602,7 @@
   {
    "texto": "En su superficie la presión es un 60 por ciento mayor que en la Tierra.",
    "imagen": [
-    "Titan surface infrared",
-    "Titan infrared",
-    "Titan surface map"
+    "File:Map of Titan's surface features (eso0412a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4130,9 +3610,7 @@
   {
    "texto": "En Titán hace unos 179 grados bajo cero.",
    "imagen": [
-    "Titan surface Huygens",
-    "Huygens surface",
-    "Huygens Titan surface"
+    "File:PIA22770-SaturnMoon-Titan-Surface-20181206.jpg"
    ],
    "rotulo": "Lluvia de metano",
    "audio": null
@@ -4140,9 +3618,7 @@
   {
    "texto": "A ese frío, el metano, que aquí es un gas, se vuelve líquido.",
    "imagen": [
-    "liquid methane",
-    "methane molecule",
-    "methane model"
+    "File:Methane CH4.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4150,9 +3626,7 @@
   {
    "texto": "Hay nubes, lluvia, ríos y mares de metano y etano.",
    "imagen": [
-    "Titan lakes",
-    "Titan seas",
-    "Titan lakes radar"
+    "File:PIA10008 Seas and Lakes on Titan.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4160,9 +3634,7 @@
   {
    "texto": "Es el único lugar, además de la Tierra, con líquido en su superficie.",
    "imagen": [
-    "Kraken Mare",
-    "Ligeia Mare",
-    "Titan Ligeia Mare"
+    "File:PIA09180 Kraken Mare.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4170,9 +3642,7 @@
   {
    "texto": "En enero de 2005, la sonda europea Huygens bajó hasta Titán.",
    "imagen": [
-    "Huygens probe",
-    "Huygens probe model",
-    "Huygens lander"
+    "File:Huygens probe model.jpg"
    ],
    "rotulo": "El aterrizaje más lejano",
    "audio": null
@@ -4180,9 +3650,7 @@
   {
    "texto": "Viajó pegada a la nave Cassini durante siete años.",
    "imagen": [
-    "Cassini spacecraft",
-    "Cassini Huygens",
-    "Cassini spacecraft model"
+    "File:Cassini spacecraft de.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4190,9 +3658,7 @@
   {
    "texto": "Es el aterrizaje más lejano jamás hecho por una máquina humana.",
    "imagen": [
-    "Huygens descent",
-    "Huygens landing",
-    "Huygens descent Titan"
+    "File:Huygens landing site (approx).png"
    ],
    "rotulo": null,
    "audio": null
@@ -4200,9 +3666,7 @@
   {
    "texto": "En sus fotos se ven piedras de hielo redondeadas, como cantos de río.",
    "imagen": [
-    "Titan surface pebbles",
-    "Huygens image Titan",
-    "Titan surface color"
+    "File:Titan, the enigmatic Moon, and Huygens landing site (eso0505c).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4210,9 +3674,7 @@
   {
    "texto": "Más allá de Saturno está Urano, un gigante de hielo.",
    "imagen": [
-    "Uranus Voyager",
-    "Uranus Voyager 2",
-    "Uranus planet"
+    "File:Uranus - Nasa's Voyager 2 - 1986 (52523609952).png"
    ],
    "rotulo": "Urano, el planeta tumbado",
    "audio": null
@@ -4220,9 +3682,7 @@
   {
    "texto": "Gira tumbado de lado, como una pelota que rueda.",
    "imagen": [
-    "Uranus rings",
-    "Uranus Keck",
-    "Uranus Hubble"
+    "File:Hubble Captures Full View of Uranus' Rings on Edge (opo0732e).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4230,9 +3690,7 @@
   {
    "texto": "Cada polo pasa unos 42 años seguidos de sol y otros 42 a oscuras.",
    "imagen": [
-    "Uranus axial tilt",
-    "Uranus tilt",
-    "Uranus Webb"
+    "File:Uranus by Hubble Two Decades.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4240,9 +3698,7 @@
   {
    "texto": "Su temperatura media ronda los 195 grados bajo cero.",
    "imagen": [
-    "Uranus Webb rings",
-    "Uranus infrared",
-    "Uranus color"
+    "File:Uranus accurate colour.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4250,9 +3706,7 @@
   {
    "texto": "Una de las lunas de Urano, Miranda, parece hecha de trozos pegados.",
    "imagen": [
-    "Miranda Voyager",
-    "Miranda moon",
-    "Miranda Uranus"
+    "File:Exploring Planet Uranus Resource Page (SVS20390 - Shot11 Miranda 4kProRes 00001 print).jpg"
    ],
    "rotulo": "Miranda y el gran acantilado",
    "audio": null
@@ -4260,9 +3714,7 @@
   {
    "texto": "Allí está Verona Rupes, el acantilado más alto conocido del sistema solar.",
    "imagen": [
-    "Verona Rupes",
-    "Verona Rupes Miranda",
-    "Miranda cliff"
+    "File:Miranda scarp.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4270,9 +3722,7 @@
   {
    "texto": "Se calcula que mide unos 20 kilómetros de altura.",
    "imagen": [
-    "Miranda surface",
-    "Miranda Voyager 2",
-    "Miranda terrain"
+    "File:Miranda High Resolution of Large Fault (rotated).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4280,9 +3730,7 @@
   {
    "texto": "Con su gravedad tan débil, una piedra tardaría varios minutos en caer hasta abajo.",
    "imagen": [
-    "falling rock",
-    "rockfall",
-    "cliff face"
+    "File:Sea Cliff.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4290,9 +3738,7 @@
   {
    "texto": "Seguimos hasta Neptuno, a unos 4.500 millones de kilómetros del Sol.",
    "imagen": [
-    "Neptune Voyager",
-    "Neptune Voyager 2",
-    "Neptune planet"
+    "File:Neptune - Nasa's Voyager 2 - 1989 (53506151058).png"
    ],
    "rotulo": "Neptuno, el reino del viento",
    "audio": null
@@ -4300,9 +3746,7 @@
   {
    "texto": "Allí la luz del Sol llega unas novecientas veces más débil que a la Tierra.",
    "imagen": [
-    "Neptune Webb",
-    "Neptune rings Webb",
-    "Neptune infrared"
+    "File:Neptune Wide Field (NIRCam).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4310,9 +3754,7 @@
   {
    "texto": "Su temperatura media ronda los 200 grados bajo cero.",
    "imagen": [
-    "Neptune clouds",
-    "Neptune clouds Voyager",
-    "Neptune bright clouds"
+    "File:Neptune Full.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4320,9 +3762,7 @@
   {
    "texto": "Y, sin embargo, es el planeta más ventoso del sistema solar.",
    "imagen": [
-    "Neptune Hubble",
-    "Neptune storm",
-    "Neptune storm Hubble"
+    "File:Neptune Dark Spot Jr. Hubble.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4330,9 +3770,7 @@
   {
    "texto": "Sus vientos superan los 2.000 kilómetros por hora.",
    "imagen": [
-    "Neptune scooter",
-    "Neptune Scooter cloud",
-    "Neptune wind"
+    "File:PIA00049 Neptune - Great Dark Spot, Scooter, Dark Spot 2.jpg"
    ],
    "rotulo": "Vientos de dos mil kilómetros por hora",
    "audio": null
@@ -4340,9 +3778,7 @@
   {
    "texto": "Van más rápido que el sonido en la Tierra.",
    "imagen": [
-    "sonic boom",
-    "supersonic jet",
-    "vapor cone jet"
+    "File:'F-BVFB' Air France Concorde supersonic passenger jet, Technik Museum Sinsheim, Baden-Württemberg, Germany (Ank Kumar, Infosys Limited) 02.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4350,9 +3786,7 @@
   {
    "texto": "En 1989 se vio en Neptuno una mancha oscura tan grande como la Tierra.",
    "imagen": [
-    "Great Dark Spot",
-    "Neptune Great Dark Spot",
-    "Neptune dark spot"
+    "File:Neptune's Great Dark Spot (cropped).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4360,9 +3794,7 @@
   {
    "texto": "Años después, esa tormenta había desaparecido.",
    "imagen": [
-    "Neptune dark spot Hubble",
-    "Neptune dark vortex",
-    "Neptune new dark spot"
+    "File:Hubble Finds New Dark Spot on Neptune (1995-21-290).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4370,9 +3802,7 @@
   {
    "texto": "Solo una nave ha visitado Neptuno: la Voyager 2, en agosto de 1989.",
    "imagen": [
-    "Voyager 2",
-    "Voyager spacecraft",
-    "Voyager spacecraft model"
+    "File:Voyager spacecraft.jpg"
    ],
    "rotulo": "Una sola visita",
    "audio": null
@@ -4380,9 +3810,7 @@
   {
    "texto": "Tardó doce años en llegar.",
    "imagen": [
-    "Voyager launch",
-    "Titan Centaur Voyager",
-    "Voyager 2 launch"
+    "File:Voyager 2 Launch - GPN-2003-000002.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4390,9 +3818,7 @@
   {
    "texto": "Casi todo lo que sabemos de cerca de Neptuno viene de ese paso.",
    "imagen": [
-    "Neptune crescent",
-    "Neptune Triton crescent",
-    "Neptune Voyager departing"
+    "File:Crescent Neptune and Triton - Nasa's Voyager 2 - 1989 (51935821827).png"
    ],
    "rotulo": null,
    "audio": null
@@ -4400,9 +3826,7 @@
   {
    "texto": "Hoy los telescopios lo siguen vigilando desde lejos.",
    "imagen": [
-    "James Webb Space Telescope",
-    "Webb telescope mirror",
-    "JWST mirror"
+    "File:James Webb Space Telescope Mirror37.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4410,9 +3834,7 @@
   {
    "texto": "La gran luna de Neptuno es Tritón.",
    "imagen": [
-    "Triton Voyager",
-    "Triton moon",
-    "Triton Voyager 2"
+    "File:Triton moon mosaic Voyager 2 (large) - non-edit version.jpg"
    ],
    "rotulo": "Tritón y sus géiseres",
    "audio": null
@@ -4420,9 +3842,7 @@
   {
    "texto": "Es una de las superficies más frías medidas: unos 235 grados bajo cero.",
    "imagen": [
-    "Triton surface",
-    "Triton color",
-    "Triton mosaic"
+    "File:Triton Reprocessed.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4430,9 +3850,7 @@
   {
    "texto": "Aun así, la Voyager 2 descubrió que tiene géiseres activos.",
    "imagen": [
-    "Triton geyser",
-    "Triton plumes",
-    "Triton south polar cap"
+    "File:Geyser on Triton (4078509628).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4440,9 +3858,7 @@
   {
    "texto": "Lanzan material a más de ocho kilómetros de altura.",
    "imagen": [
-    "Triton cantaloupe terrain",
-    "Triton terrain",
-    "Triton limb"
+    "File:Triton - False Color of 'Cantaloupe' Terrain.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4450,9 +3866,7 @@
   {
    "texto": "Tritón tiene otra rareza: gira alrededor de Neptuno en sentido contrario.",
    "imagen": [
-    "Triton orbit",
-    "retrograde orbit",
-    "Triton Neptune"
+    "File:Triton orbit & Neptune.png"
    ],
    "rotulo": "La luna que va al revés",
    "audio": null
@@ -4460,9 +3874,7 @@
   {
    "texto": "Es la única luna grande del sistema solar que lo hace.",
    "imagen": [
-    "moons of the Solar System",
-    "Solar System moons",
-    "largest moons"
+    "File:Moons of solar system v7.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4470,9 +3882,7 @@
   {
    "texto": "Por eso se cree que fue un mundo capturado por la gravedad de Neptuno.",
    "imagen": [
-    "Kuiper belt",
-    "Kuiper belt objects",
-    "Pluto New Horizons"
+    "File:Hubble detects smallest known Kuiper Belt Object (opo0933c).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4480,9 +3890,7 @@
   {
    "texto": "Quizá fue un pariente de Plutón, atrapado hace mucho tiempo.",
    "imagen": [
-    "Pluto New Horizons color",
-    "Pluto true color",
-    "Pluto Charon"
+    "File:Pluto and Charon (4092391173).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4490,9 +3898,7 @@
   {
    "texto": "Más allá está Plutón, con una media de unos 225 grados bajo cero.",
    "imagen": [
-    "Pluto New Horizons",
-    "Pluto global",
-    "Pluto enhanced color"
+    "File:New Horizons over Pluto (17620333413).jpg"
    ],
    "rotulo": "Plutón, el frío del borde",
    "audio": null
@@ -4500,9 +3906,7 @@
   {
    "texto": "La sonda New Horizons lo visitó en 2015.",
    "imagen": [
-    "New Horizons spacecraft",
-    "New Horizons probe",
-    "New Horizons model"
+    "File:New Horizons launches for Pluto.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4510,9 +3914,7 @@
   {
    "texto": "Encontró montañas de hielo de agua y llanuras de nitrógeno helado.",
    "imagen": [
-    "Sputnik Planitia",
-    "Pluto mountains",
-    "Tombaugh Regio"
+    "File:Sputnik Planum floating hills - unannotated.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4520,9 +3922,7 @@
   {
    "texto": "Allí el Sol es solo una estrella muy brillante en un cielo negro.",
    "imagen": [
-    "Pluto haze",
-    "Pluto atmosphere haze",
-    "Pluto night side"
+    "File:Pluto crescent.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4530,9 +3930,7 @@
   {
    "texto": "Hemos visto el frío del borde del sistema solar.",
    "imagen": [
-    "Solar System diagram",
-    "Solar System scale",
-    "Solar System orbits"
+    "File:Diagram of the Earths Solar System.png"
    ],
    "rotulo": "Vuelta hacia el centro",
    "audio": null
@@ -4540,9 +3938,7 @@
   {
    "texto": "Ahora toca ir en dirección contraria, hacia el corazón de todo.",
    "imagen": [
-    "Sun corona eclipse",
-    "total solar eclipse",
-    "solar eclipse corona"
+    "File:2024 Total Solar Eclipse Corona.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4550,9 +3946,7 @@
   {
    "texto": "Vamos al Sol, la estrella que lo mueve todo.",
    "imagen": [
-    "Sun visible light",
-    "Sun photosphere",
-    "Sun SDO visible"
+    "File:PHI's view of the Sun in visible light.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4560,9 +3954,7 @@
   {
    "texto": "Y allí las cifras dejan de parecer reales.",
    "imagen": [
-    "Sun ultraviolet SDO",
-    "Sun extreme ultraviolet",
-    "Sun SOHO"
+    "File:Ultiwavelength extreme ultraviolet sun.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4570,9 +3962,7 @@
   {
    "texto": "En el centro del Sol, la temperatura llega a unos 15 millones de grados.",
    "imagen": [
-    "solar interior",
-    "Sun interior",
-    "Sun structure"
+    "File:Layers of the Sun (sun layers).jpg"
    ],
    "rotulo": "El Sol por dentro",
    "audio": null
@@ -4580,9 +3970,7 @@
   {
    "texto": "Allí el hidrógeno se une para formar helio y suelta una energía enorme.",
    "imagen": [
-    "nuclear fusion",
-    "proton-proton chain",
-    "fusion hydrogen helium"
+    "File:Proton–proton chain reaction.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4590,9 +3978,7 @@
   {
    "texto": "Esa energía tarda muchísimo en salir hasta la superficie.",
    "imagen": [
-    "Sun layers",
-    "Sun cutaway",
-    "solar structure diagram"
+    "File:02 Sun Structure (2819311727).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4600,9 +3986,7 @@
   {
    "texto": "Y luego viaja hasta la Tierra en algo más de ocho minutos.",
    "imagen": [
-    "sunlight Earth",
-    "sunrise from space",
-    "Sun from ISS"
+    "File:Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4610,9 +3994,7 @@
   {
    "texto": "La superficie visible del Sol está a unos 5.500 grados.",
    "imagen": [
-    "sunspots",
-    "sunspot",
-    "sunspot closeup"
+    "File:Sun with sunspots.JPG"
    ],
    "rotulo": "La superficie y la corona",
    "audio": null
@@ -4620,9 +4002,7 @@
   {
    "texto": "Pero su atmósfera exterior, la corona, puede llegar a dos millones de grados.",
    "imagen": [
-    "solar corona",
-    "corona eclipse",
-    "solar corona eclipse"
+    "File:The solar corona.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4630,9 +4010,7 @@
   {
    "texto": "Es uno de los grandes misterios: lejos del centro hace más calor.",
    "imagen": [
-    "coronal loops",
-    "solar loops",
-    "coronal loop"
+    "File:Coronal Loops Reveal Magnetic Dance.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4640,9 +4018,7 @@
   {
    "texto": "Esa corona solo se ve a simple vista durante un eclipse total.",
    "imagen": [
-    "eclipse 2017",
-    "total eclipse 2017",
-    "eclipse totality"
+    "File:2024 Solar Eclipse Totality in Derby, VT.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4650,9 +4026,7 @@
   {
    "texto": "A veces, el Sol lanza llamaradas que brillan de golpe.",
    "imagen": [
-    "solar flare",
-    "solar flare SDO",
-    "X-class solar flare"
+    "File:Solar flare (noao-02245).jpg"
    ],
    "rotulo": "Las tormentas del Sol",
    "audio": null
@@ -4660,9 +4034,7 @@
   {
    "texto": "Y expulsa nubes de gas cargado hacia el espacio.",
    "imagen": [
-    "coronal mass ejection",
-    "CME SOHO",
-    "coronal mass ejection SDO"
+    "File:Magnificent CME Erupts on the Sun - August 31.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4670,9 +4042,7 @@
   {
    "texto": "Cuando llegan a la Tierra, provocan auroras y pueden dañar satélites y redes eléctricas.",
    "imagen": [
-    "aurora storm",
-    "aurora australis",
-    "aurora ISS"
+    "File:Aurora australis dancing over an LED illuminated igloo.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4680,9 +4050,7 @@
   {
    "texto": "En 1859, una de esas tormentas hizo saltar chispas en los telégrafos.",
    "imagen": [
-    "telegraph",
-    "telegraph key",
-    "Morse telegraph"
+    "File:Wallace Study-Telegraph.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4690,9 +4058,7 @@
   {
    "texto": "Para estudiar el Sol de cerca, la NASA lanzó la sonda Parker Solar Probe.",
    "imagen": [
-    "Parker Solar Probe spacecraft",
-    "Parker Solar Probe artist",
-    "Parker Solar Probe launch"
+    "File:Parker Solar Probe.jpg"
    ],
    "rotulo": "La nave que tocó el Sol",
    "audio": null
@@ -4700,9 +4066,7 @@
   {
    "texto": "Lleva un escudo de carbono que la protege del calor.",
    "imagen": [
-    "Parker Solar Probe heat shield",
-    "heat shield Parker",
-    "thermal protection system Parker"
+    "File:Parker Solar Probe Gets Its Revolutionary Heat Shield.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4710,9 +4074,7 @@
   {
    "texto": "El 24 de diciembre de 2024 pasó a solo 6,1 millones de kilómetros de la superficie.",
    "imagen": [
-    "Parker Solar Probe perihelion",
-    "Parker Solar Probe Sun",
-    "Parker Solar Probe corona"
+    "File:Parker Solar Probe- Humanity’s Closest Encounter with the Sun (SVS14741 ParkerMessage NicolaFox H264 00001 print).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4720,9 +4082,7 @@
   {
    "texto": "Iba a unos 690.000 kilómetros por hora, el objeto más rápido hecho nunca por el ser humano.",
    "imagen": [
-    "Parker Solar Probe WISPR",
-    "WISPR",
-    "Parker Solar Probe image"
+    "File:Parker-Solar-Probe-WISPR.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4730,9 +4090,7 @@
   {
    "texto": "El Sol es solo una estrella entre cientos de miles de millones en nuestra galaxia.",
    "imagen": [
-    "Milky Way",
-    "Milky Way center",
-    "Milky Way Gaia"
+    "File:Center of the Milky Way Galaxy IV – Composite.jpg"
    ],
    "rotulo": "Más allá del Sol",
    "audio": null
@@ -4740,9 +4098,7 @@
   {
    "texto": "Hoy conocemos miles de planetas que giran alrededor de otras estrellas.",
    "imagen": [
-    "exoplanets",
-    "exoplanet artist",
-    "exoplanet illustration"
+    "File:Rocky Exoplanet TRAPPIST-1 c (Artist Concept).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4750,9 +4106,7 @@
   {
    "texto": "Se llaman exoplanetas, y algunos son muy distintos a los nuestros.",
    "imagen": [
-    "hot Jupiter",
-    "hot Jupiter artist",
-    "hot Jupiter illustration"
+    "File:Ultra-hot-jupiter.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4760,9 +4114,7 @@
   {
    "texto": "Entre ellos están algunos de los lugares más extremos que conocemos.",
    "imagen": [
-    "Kepler telescope",
-    "Kepler spacecraft",
-    "Kepler space telescope"
+    "File:Kepler space telescope orbit.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4770,9 +4122,7 @@
   {
    "texto": "A unos 640 años luz, en la constelación de Piscis, gira el planeta WASP-76b.",
    "imagen": [
-    "WASP-76b",
-    "Pisces constellation",
-    "Pisces constellation map"
+    "File:Arabskypedia Pisces constellation map (Arabic).png"
    ],
    "rotulo": "WASP-76b, donde llueve hierro",
    "audio": null
@@ -4780,9 +4130,7 @@
   {
    "texto": "Es un gigante de gas que pasa pegado a su estrella.",
    "imagen": [
-    "WASP-76",
-    "WASP-76 b",
-    "exoplanet star close"
+    "File:Another artist’s impression of WASP-76b (eso2005b).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4790,9 +4138,7 @@
   {
    "texto": "Siempre le muestra la misma cara, igual que la Luna a la Tierra.",
    "imagen": [
-    "tidal locking",
-    "tidally locked",
-    "tidal locking diagram"
+    "File:Tidal locked earth-like planet 1.png"
    ],
    "rotulo": null,
    "audio": null
@@ -4800,9 +4146,7 @@
   {
    "texto": "Así que tiene un lado de día eterno y otro de noche eterna.",
    "imagen": [
-    "exoplanet day night",
-    "day night side planet",
-    "exoplanet night side"
+    "File:Exoplanet phase curve ESA21503702.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4810,9 +4154,7 @@
   {
    "texto": "En su lado de día se superan los 2.400 grados.",
    "imagen": [
-    "WASP-76b day side",
-    "exoplanet hot",
-    "lava planet"
+    "File:Lava planet.png"
    ],
    "rotulo": "Un horno de un lado, lluvia del otro",
    "audio": null
@@ -4820,9 +4162,7 @@
   {
    "texto": "Es tanto calor que el hierro se evapora y se mezcla con el aire.",
    "imagen": [
-    "iron vapor",
-    "molten iron",
-    "liquid iron"
+    "File:Molten Metal Pouring from a Ladle.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4830,9 +4170,7 @@
   {
    "texto": "Fuertes vientos llevan ese vapor al lado de noche, que está a unos 1.500 grados.",
    "imagen": [
-    "WASP-76b night side",
-    "WASP-76b artist",
-    "exoplanet iron rain night"
+    "File:Artist’s impression of the night side of WASP-76b.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4840,9 +4178,7 @@
   {
    "texto": "Allí el hierro se condensa en gotas y cae como lluvia.",
    "imagen": [
-    "iron droplets",
-    "molten metal",
-    "molten metal pour"
+    "File:Molten Metal in a Casting Ladle.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4850,9 +4186,7 @@
   {
    "texto": "Este hallazgo se anunció en marzo de 2020.",
    "imagen": [
-    "ESO headquarters",
-    "ESO Garching",
-    "European Southern Observatory"
+    "File:ESO Headquarters (eso-hq2007).jpg"
    ],
    "rotulo": "Cómo se descubrió",
    "audio": null
@@ -4860,9 +4194,7 @@
   {
    "texto": "Lo hizo el Observatorio Europeo Austral con el instrumento ESPRESSO.",
    "imagen": [
-    "ESPRESSO spectrograph",
-    "ESPRESSO instrument",
-    "ESPRESSO VLT"
+    "File:ESPRESSO in the ESO cleanroom (img 3074-cc).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4870,9 +4202,7 @@
   {
    "texto": "Está instalado en el Very Large Telescope, en el desierto de Atacama, en Chile.",
    "imagen": [
-    "Very Large Telescope",
-    "VLT Paranal",
-    "Paranal Observatory"
+    "File:Very Large Telescope against a beautiful twilight on Cerro Paranal.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4880,9 +4210,7 @@
   {
    "texto": "Allí el cielo es tan seco y limpio que se ven detalles imposibles desde otros sitios.",
    "imagen": [
-    "Paranal night sky",
-    "Paranal Milky Way",
-    "Atacama night sky"
+    "File:Milky Way over Paranal (img 7704).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4890,9 +4218,7 @@
   {
    "texto": "Ahora viajamos a otro planeta, llamado HD 189733b.",
    "imagen": [
-    "HD 189733b",
-    "HD 189733 b",
-    "HD 189733"
+    "File:HD 189733b's atmosphere.jpg"
    ],
    "rotulo": "HD 189733b, el planeta azul",
    "audio": null
@@ -4900,9 +4226,7 @@
   {
    "texto": "Visto de cerca, sería de un azul cobalto precioso.",
    "imagen": [
-    "HD 189733b blue",
-    "blue planet artist",
-    "HD 189733b color"
+    "File:Exoplanet HD 189733 b.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4910,9 +4234,7 @@
   {
    "texto": "Pero ese azul no viene del agua, sino de una neblina con partículas de silicato.",
    "imagen": [
-    "silicate",
-    "silicate mineral",
-    "silica sand"
+    "File:Sample of silicon dioxide.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4920,9 +4242,7 @@
   {
    "texto": "Es el mismo tipo de material del que está hecho el vidrio.",
    "imagen": [
-    "glass shards",
-    "broken glass",
-    "glass fragments"
+    "File:Glass Shards (54639748).jpeg"
    ],
    "rotulo": null,
    "audio": null
@@ -4930,9 +4250,7 @@
   {
    "texto": "La NASA calcula que allí hace unos 1.200 grados.",
    "imagen": [
-    "HD 189733b Hubble",
-    "HD 189733b artist",
-    "hot Jupiter HD 189733b"
+    "File:Artist's impression of the hazy red sunset on HD 189733b (heic0720a).jpg"
    ],
    "rotulo": "Cristal de lado",
    "audio": null
@@ -4940,9 +4258,7 @@
   {
    "texto": "Y sus vientos soplan a más de 8.600 kilómetros por hora.",
    "imagen": [
-    "HD 189733b winds",
-    "exoplanet winds",
-    "exoplanet atmosphere"
+    "File:How magnetic fields govern winds in exoplanets (eso2606b).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4950,9 +4266,7 @@
   {
    "texto": "Eso es unas siete veces la velocidad del sonido.",
    "imagen": [
-    "speed of sound",
-    "shock wave",
-    "Schlieren photograph"
+    "File:Schlieren photograph of T-38 shock waves.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4960,9 +4274,7 @@
   {
    "texto": "La NASA dice que allí podría llover cristal, y además de lado, empujado por esos vientos.",
    "imagen": [
-    "glass rain",
-    "glass beads",
-    "glass marbles"
+    "File:Recycled glass beads with a white thread.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4970,9 +4282,7 @@
   {
    "texto": "Ninguna nave ha llegado a esos planetas.",
    "imagen": [
-    "Hubble Space Telescope",
-    "Hubble telescope",
-    "Hubble orbit"
+    "File:SM2 Hubble in Free Orbit (44823156584).jpg"
    ],
    "rotulo": "Cómo se estudian mundos tan lejanos",
    "audio": null
@@ -4980,9 +4290,7 @@
   {
    "texto": "Lo que sabemos viene de la luz de su estrella al atravesar su aire.",
    "imagen": [
-    "exoplanet transit",
-    "transit method",
-    "planet transit diagram"
+    "File:Kepler-167 exoplanet transit photometry.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -4990,9 +4298,7 @@
   {
    "texto": "Cada gas deja una huella en esa luz, como un código de barras.",
    "imagen": [
-    "spectrum",
-    "absorption spectrum",
-    "spectral lines"
+    "File:Absorption spectrum of few elements.PNG"
    ],
    "rotulo": null,
    "audio": null
@@ -5000,9 +4306,7 @@
   {
    "texto": "Los astrónomos leen esas huellas y deducen la temperatura y los vientos.",
    "imagen": [
-    "spectrograph",
-    "spectroscope",
-    "prism spectrum"
+    "File:Echelle Spectrograph (noao-02614).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5010,9 +4314,7 @@
   {
    "texto": "Ahora vamos a lugares todavía más raros.",
    "imagen": [
-    "supernova remnant",
-    "Cassiopeia A",
-    "Cassiopeia A Chandra"
+    "File:Cassiopeia A NW.jpg"
    ],
    "rotulo": "Cuando muere una estrella gigante",
    "audio": null
@@ -5020,9 +4322,7 @@
   {
    "texto": "Cuando una estrella muy grande se queda sin combustible, explota.",
    "imagen": [
-    "supernova",
-    "supernova 1987A",
-    "SN 1987A"
+    "File:Supernova 1987A (1991-03-34).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5030,9 +4330,7 @@
   {
    "texto": "Es una supernova, y puede brillar más que toda una galaxia durante un tiempo.",
    "imagen": [
-    "supernova galaxy",
-    "supernova Hubble",
-    "SN 2014J"
+    "File:Supernova 2012Z in spiral galaxy NGC 1309, annotated.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5040,9 +4338,7 @@
   {
    "texto": "Lo que queda en el centro puede ser algo increíble.",
    "imagen": [
-    "neutron star artist",
-    "neutron star illustration",
-    "neutron star"
+    "File:Illustration of Colliding Neutron Stars (2005-grb050709-more-3).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5050,9 +4346,7 @@
   {
    "texto": "A veces queda una estrella de neutrones.",
    "imagen": [
-    "neutron star",
-    "neutron star size",
-    "neutron star comparison"
+    "File:Neutron star magnetic fields simulation.jpg"
    ],
    "rotulo": "Estrellas de neutrones",
    "audio": null
@@ -5060,9 +4354,7 @@
   {
    "texto": "Mide solo unos 20 kilómetros de ancho, como una ciudad.",
    "imagen": [
-    "Manhattan aerial",
-    "Manhattan skyline",
-    "Manhattan island"
+    "File:Manhattan - Aerial view looking north.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5070,9 +4362,7 @@
   {
    "texto": "Pero tiene más masa que todo nuestro Sol.",
    "imagen": [
-    "neutron star Sun",
-    "neutron star structure",
-    "neutron star interior"
+    "File:Neutron star magnetic field structure.png"
    ],
    "rotulo": null,
    "audio": null
@@ -5080,9 +4370,7 @@
   {
    "texto": "Es una de las cosas más densas que existen.",
    "imagen": [
-    "neutron star diagram",
-    "neutron star cross section",
-    "neutron star layers"
+    "File:Neutron star illustrated.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5090,9 +4378,7 @@
   {
    "texto": "Un terrón de azúcar de su materia pesaría unos mil millones de toneladas.",
    "imagen": [
-    "sugar cube",
-    "sugar cubes",
-    "cube of sugar"
+    "File:Individually wrapped sugar cubes.jpg"
    ],
    "rotulo": "Un terrón que pesa como una montaña",
    "audio": null
@@ -5100,9 +4386,7 @@
   {
    "texto": "Es tanto como una montaña entera.",
    "imagen": [
-    "mountain",
-    "Matterhorn",
-    "Mont Blanc"
+    "File:Matterhorn, March 2019 (01).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5110,9 +4394,7 @@
   {
    "texto": "Allí la gravedad es tan fuerte que todo queda aplastado.",
    "imagen": [
-    "neutron star gravity",
-    "gravity well",
-    "spacetime curvature"
+    "File:Force Field-Gravity Well Inter-relationship.png"
    ],
    "rotulo": null,
    "audio": null
@@ -5120,9 +4402,7 @@
   {
    "texto": "Ni siquiera los átomos pueden mantener su forma normal.",
    "imagen": [
-    "atom model",
-    "atom diagram",
-    "Bohr model"
+    "File:Carbon atom (Bohr model).png"
    ],
    "rotulo": null,
    "audio": null
@@ -5130,9 +4410,7 @@
   {
    "texto": "Muchas estrellas de neutrones giran muy deprisa y lanzan rayos de energía.",
    "imagen": [
-    "pulsar",
-    "pulsar artist",
-    "pulsar diagram"
+    "File:PIA21085 - Pulsar Artist's Concept.jpg"
    ],
    "rotulo": "Faros que giran",
    "audio": null
@@ -5140,9 +4418,7 @@
   {
    "texto": "Si uno de esos rayos nos apunta, lo vemos parpadear como un faro.",
    "imagen": [
-    "lighthouse night",
-    "lighthouse beam",
-    "lighthouse"
+    "File:2016-11-13 01 Kjeungskjær Lighthouse, Sør-Trøndelag, Norway.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5150,9 +4426,7 @@
   {
    "texto": "Se llaman púlsares.",
    "imagen": [
-    "pulsar illustration",
-    "pulsar beams",
-    "pulsar schematic"
+    "File:Illustration of Shock Wave Around Millisecond Pulsar (2005-47tuc-more-1 - 47tuc ill).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5160,9 +4434,7 @@
   {
    "texto": "El más rápido conocido gira 43.000 veces por minuto.",
    "imagen": [
-    "Terzan 5",
-    "globular cluster Terzan 5",
-    "Terzan 5 Hubble"
+    "File:The unusual cluster Terzan 5 (eso1630a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5170,9 +4442,7 @@
   {
    "texto": "Uno de los púlsares más famosos está en la nebulosa del Cangrejo.",
    "imagen": [
-    "Crab Nebula",
-    "Crab Nebula Hubble",
-    "Crab Nebula Webb"
+    "File:Crab Nebula (Webb and Hubble Comparison) (2023-137).jpg"
    ],
    "rotulo": "La nebulosa del Cangrejo",
    "audio": null
@@ -5180,9 +4450,7 @@
   {
    "texto": "Es lo que queda de una estrella que explotó en el año 1054.",
    "imagen": [
-    "Crab Nebula mosaic",
-    "Crab nebula composite",
-    "Messier 1"
+    "File:Crab Nebula.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5190,9 +4458,7 @@
   {
    "texto": "Astrónomos de China la vieron brillar en el cielo incluso de día.",
    "imagen": [
-    "Chinese astronomy",
-    "Chinese star map",
-    "Dunhuang star chart"
+    "File:Dunhuang Star Chart BLX273 OR8210S3326R2 8.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5200,9 +4466,7 @@
   {
    "texto": "Su púlsar central gira unas treinta veces por segundo.",
    "imagen": [
-    "Crab Pulsar",
-    "Crab Nebula pulsar",
-    "Crab Nebula Chandra"
+    "File:Chandra X-ray Observations of the Crab Nebula (2011-crab-more-2 - 154).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5210,9 +4474,7 @@
   {
    "texto": "Algunas estrellas de neutrones tienen un campo magnético descomunal.",
    "imagen": [
-    "magnetar",
-    "magnetar artist",
-    "magnetar illustration"
+    "File:Magnetar (artist’s impression) (heic2504a).jpg"
    ],
    "rotulo": "Magnetares",
    "audio": null
@@ -5220,9 +4482,7 @@
   {
    "texto": "Una estrella de neutrones normal ya tiene un campo billones de veces más fuerte que la Tierra.",
    "imagen": [
-    "magnetic field lines",
-    "magnetic field",
-    "iron filings magnet"
+    "File:Magnetic field bar magnet (top).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5230,9 +4490,7 @@
   {
    "texto": "Los magnetares son todavía unas mil veces más fuertes.",
    "imagen": [
-    "magnetar magnetic field",
-    "SGR 1806-20",
-    "magnetar burst"
+    "File:Artist’s impression of the magnetar in the star cluster Westerlund 1.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5240,9 +4498,7 @@
   {
    "texto": "De vez en cuando sueltan destellos tan potentes que se detectan desde muy lejos.",
    "imagen": [
-    "gamma-ray burst",
-    "gamma ray burst",
-    "Fermi gamma-ray"
+    "File:Fermi Gamma-ray Space Telescope spacecraft model.png"
    ],
    "rotulo": null,
    "audio": null
@@ -5250,9 +4506,7 @@
   {
    "texto": "A veces, dos estrellas de neutrones giran juntas hasta chocar.",
    "imagen": [
-    "neutron star merger",
-    "neutron star collision",
-    "kilonova"
+    "File:Hubble captures infrared glow of a kilonova blast.jpg"
    ],
    "rotulo": "Choques que fabrican oro",
    "audio": null
@@ -5260,9 +4514,7 @@
   {
    "texto": "En 2017 se detectó uno de esos choques por las ondas que movió en el espacio.",
    "imagen": [
-    "LIGO",
-    "LIGO Hanford",
-    "LIGO Livingston"
+    "File:Northern leg of LIGO interferometer on Hanford Reservation.JPG"
    ],
    "rotulo": null,
    "audio": null
@@ -5270,9 +4522,7 @@
   {
    "texto": "Esos choques lanzan elementos pesados, como el oro y el platino.",
    "imagen": [
-    "gold nugget",
-    "gold nuggets",
-    "native gold"
+    "File:Gold nugget (placer gold) 1 (17001285916).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5280,9 +4530,7 @@
   {
    "texto": "Así que parte del oro de la Tierra pudo nacer en un sitio así.",
    "imagen": [
-    "gold coins",
-    "gold bars",
-    "gold ingot"
+    "File:Gold bars from Spanish treasure ships on display at the Mel Fisher Museum, Key West, Florida.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5290,9 +4538,7 @@
   {
    "texto": "Si la estrella que muere es aún más grande, puede formar un agujero negro.",
    "imagen": [
-    "black hole artist",
-    "black hole illustration",
-    "black hole"
+    "File:Artist’s impression of the black hole inside NGC 300 X-1 (ESO 1004a).jpg"
    ],
    "rotulo": "Los agujeros negros",
    "audio": null
@@ -5300,9 +4546,7 @@
   {
    "texto": "Es una zona donde la gravedad es tan fuerte que ni la luz puede escapar.",
    "imagen": [
-    "black hole accretion disk",
-    "accretion disk",
-    "black hole disk"
+    "File:Apparent image of the accretion disks of a black hole - Hat.png"
    ],
    "rotulo": null,
    "audio": null
@@ -5310,9 +4554,7 @@
   {
    "texto": "Su borde se llama horizonte de sucesos.",
    "imagen": [
-    "event horizon",
-    "black hole event horizon",
-    "black hole simulation"
+    "File:Unstable photon orbit just outside of the event horizon of a black hole.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5320,9 +4562,7 @@
   {
    "texto": "Lo que lo cruza ya no puede volver a salir.",
    "imagen": [
-    "black hole visualization",
-    "black hole NASA",
-    "black hole Goddard"
+    "File:Simulation of a Supermassive Black Hole (eso1907g).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5330,9 +4570,7 @@
   {
    "texto": "El primer objeto aceptado como agujero negro fue Cygnus X-1.",
    "imagen": [
-    "Cygnus X-1",
-    "Cygnus X-1 artist",
-    "Cygnus X-1 illustration"
+    "File:Artist's impression of Cygnus X-1.jpg"
    ],
    "rotulo": "Cygnus X-1, el primero",
    "audio": null
@@ -5340,9 +4578,7 @@
   {
    "texto": "Se descubrió en 1964 como una fuente de rayos X en la constelación del Cisne.",
    "imagen": [
-    "Cygnus constellation",
-    "Cygnus constellation map",
-    "Cygnus star chart"
+    "File:Arabskypedia Cygnus constellation map (Arabic).png"
    ],
    "rotulo": null,
    "audio": null
@@ -5350,9 +4586,7 @@
   {
    "texto": "Allí, un agujero negro roba gas a una estrella azul gigante que tiene al lado.",
    "imagen": [
-    "black hole companion star",
-    "X-ray binary",
-    "X-ray binary artist"
+    "File:Black Hole X-ray binaries.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5360,9 +4594,7 @@
   {
    "texto": "Ese gas se calienta tanto al caer que brilla en rayos X.",
    "imagen": [
-    "Chandra X-ray Observatory",
-    "Chandra spacecraft",
-    "Chandra telescope"
+    "File:Chandra X-Ray Observatory (noirlab2427c).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5370,9 +4602,7 @@
   {
    "texto": "En 2019 se presentó la primera imagen de un agujero negro.",
    "imagen": [
-    "M87 black hole",
-    "M87 Event Horizon Telescope",
-    "Messier 87 black hole"
+    "File:Black hole - Messier 87.jpg"
    ],
    "rotulo": "La primera foto de un agujero negro",
    "audio": null
@@ -5380,9 +4610,7 @@
   {
    "texto": "Está en el centro de la galaxia M87, muy lejos de nosotros.",
    "imagen": [
-    "Messier 87",
-    "M87 galaxy",
-    "M87 jet"
+    "File:Messier 87 NIRCam.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5390,9 +4618,7 @@
   {
    "texto": "Se ve como un anillo de luz alrededor de una sombra oscura.",
    "imagen": [
-    "black hole shadow",
-    "M87 polarized",
-    "M87 shadow"
+    "File:A view of the M87 supermassive black hole in polarised light (eso2105a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5400,9 +4626,7 @@
   {
    "texto": "Para lograrla, se unieron radiotelescopios de todo el planeta.",
    "imagen": [
-    "Event Horizon Telescope",
-    "ALMA antennas",
-    "ALMA observatory"
+    "File:Event Horizon Telescope Collaboration (testing-general-relativity-with-the-event-horizon).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5410,9 +4634,7 @@
   {
    "texto": "En el centro de nuestra galaxia hay otro agujero negro gigante: Sagitario A*.",
    "imagen": [
-    "Sagittarius A*",
-    "Sagittarius A",
-    "Sgr A*"
+    "File:Deneb, Rigel A, Sagittarius A* size comparison..png"
    ],
    "rotulo": "El agujero negro de nuestra galaxia",
    "audio": null
@@ -5420,9 +4642,7 @@
   {
    "texto": "Tiene unos cuatro millones de veces la masa del Sol.",
    "imagen": [
-    "Galactic Center",
-    "Galactic Center Chandra",
-    "Milky Way center infrared"
+    "File:Uncropped Chandra image of the Galactic Center (2009-gcenter-more-3).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5430,9 +4650,7 @@
   {
    "texto": "Está a unos 27.000 años luz de la Tierra.",
    "imagen": [
-    "Sagittarius constellation",
-    "Sagittarius Milky Way",
-    "Sagittarius star field"
+    "File:Milky Way and Sagittarius (with note).JPG"
    ],
    "rotulo": null,
    "audio": null
@@ -5440,9 +4658,7 @@
   {
    "texto": "Su primera imagen se presentó en mayo de 2022.",
    "imagen": [
-    "Sagittarius A* Event Horizon Telescope",
-    "Sgr A* image",
-    "Sagittarius A* image"
+    "File:Messier 87* and Sagittarius A* (size-comparison-of-m87-to-sgr-a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5450,9 +4666,7 @@
   {
    "texto": "Acercarse a un agujero negro sería el viaje más extremo posible.",
    "imagen": [
-    "black hole tidal",
-    "tidal disruption",
-    "tidal disruption event"
+    "File:Artist's concept of Tidal Disruption Event (PIA22355).jpg"
    ],
    "rotulo": "Estirados como fideos",
    "audio": null
@@ -5460,9 +4674,7 @@
   {
    "texto": "La gravedad tiraría mucho más de los pies que de la cabeza.",
    "imagen": [
-    "spaghettification",
-    "tidal force diagram",
-    "tidal stretching"
+    "File:Result of Spaghettification.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5470,9 +4682,7 @@
   {
    "texto": "Los científicos lo llaman, con humor, espaguetización.",
    "imagen": [
-    "spaghetti",
-    "spaghetti pasta",
-    "dry spaghetti"
+    "File:Spaghetti (53257476437) (cropped).png"
    ],
    "rotulo": null,
    "audio": null
@@ -5480,9 +4690,7 @@
   {
    "texto": "Ningún objeto, ni de metal ni de roca, aguantaría ese tirón.",
    "imagen": [
-    "tidal disruption artist",
-    "star torn apart",
-    "star shredded black hole"
+    "File:Supermassive black hole with torn-apart star (artist’s impression).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5490,9 +4698,7 @@
   {
    "texto": "Cerca de un agujero negro pasa algo todavía más extraño.",
    "imagen": [
-    "gravitational lensing",
-    "gravitational lens",
-    "Einstein ring"
+    "File:Gravitational lensing by a black hole.jpg"
    ],
    "rotulo": "El tiempo que se frena",
    "audio": null
@@ -5500,9 +4706,7 @@
   {
    "texto": "Según la relatividad, el tiempo allí corre más despacio.",
    "imagen": [
-    "clock",
-    "pocket watch",
-    "clock face"
+    "File:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5510,9 +4714,7 @@
   {
    "texto": "Este efecto es real y también se nota, muy poco, en la Tierra.",
    "imagen": [
-    "atomic clock",
-    "cesium atomic clock",
-    "atomic clock NIST"
+    "File:17jila003 3d strontium atomic clock.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5520,9 +4722,7 @@
   {
    "texto": "Los satélites GPS tienen que corregirlo para no equivocarse de sitio.",
    "imagen": [
-    "GPS satellite",
-    "GPS Block",
-    "GPS constellation"
+    "File:GPS Block IIIA.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5530,9 +4730,7 @@
   {
    "texto": "Después de tanto fuego, vamos al frío.",
    "imagen": [
-    "Boomerang Nebula",
-    "Boomerang Nebula Hubble",
-    "Boomerang nebula"
+    "File:Boomerang Nebula (48124509866).jpg"
    ],
    "rotulo": "El lugar más frío del universo",
    "audio": null
@@ -5540,9 +4738,7 @@
   {
    "texto": "A unos 5.000 años luz, en la constelación del Centauro, está la nebulosa del Bumerán.",
    "imagen": [
-    "Centaurus constellation",
-    "Centaurus constellation map",
-    "Centaurus star chart"
+    "File:Photo of the constellation Centaurus produced by NOIRLab in collaboration with Eckhard Slawik, a German astrophotographer (centaurus).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5550,9 +4746,7 @@
   {
    "texto": "Es una nube de gas que expulsa una estrella moribunda.",
    "imagen": [
-    "planetary nebula",
-    "protoplanetary nebula",
-    "Egg Nebula"
+    "File:Egg Nebula.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5560,9 +4754,7 @@
   {
    "texto": "Allí la temperatura es de unos 272 grados bajo cero.",
    "imagen": [
-    "Boomerang Nebula ALMA",
-    "Boomerang ALMA",
-    "Boomerang Nebula 1998"
+    "File:True shape of the Boomerang.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5570,9 +4762,7 @@
   {
    "texto": "El cero absoluto, lo más frío posible, está a 273,15 grados bajo cero.",
    "imagen": [
-    "absolute zero",
-    "thermometer",
-    "thermometer scale"
+    "File:CelsiusKelvinThermometer.jpg"
    ],
    "rotulo": "Más frío que el espacio vacío",
    "audio": null
@@ -5580,9 +4770,7 @@
   {
    "texto": "La nebulosa del Bumerán está a solo un grado de ese límite.",
    "imagen": [
-    "Boomerang Nebula Hubble 2005",
-    "Bow tie nebula",
-    "Boomerang Nebula image"
+    "File:Hubble catches scattered light from the Boomerang Nebula (opo0525a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5590,9 +4778,7 @@
   {
    "texto": "Es más fría incluso que el resplandor del Big Bang que llena todo el espacio.",
    "imagen": [
-    "cosmic microwave background",
-    "Planck CMB",
-    "CMB Planck"
+    "File:Cosmic Microwave Background (CMB).jpeg"
    ],
    "rotulo": null,
    "audio": null
@@ -5600,9 +4786,7 @@
   {
    "texto": "Se enfría porque su gas se expande muy deprisa, como el aire de un espray.",
    "imagen": [
-    "aerosol spray",
-    "spray can",
-    "aerosol can"
+    "File:Spray can with fixative for pastels.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5610,9 +4794,7 @@
   {
    "texto": "Ese resplandor del Big Bang es la luz más antigua que podemos ver.",
    "imagen": [
-    "Planck satellite",
-    "Planck spacecraft",
-    "Planck telescope"
+    "File:Model of the Planck Satellite.jpg"
    ],
    "rotulo": "El eco del Big Bang",
    "audio": null
@@ -5620,9 +4802,7 @@
   {
    "texto": "Hoy está muy fría, a menos de tres grados por encima del cero absoluto.",
    "imagen": [
-    "WMAP",
-    "WMAP sky",
-    "cosmic microwave background WMAP"
+    "File:WMAP spacecraft.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5630,9 +4810,7 @@
   {
    "texto": "Llega desde todas las direcciones del cielo.",
    "imagen": [
-    "all-sky map",
-    "all sky",
-    "Planck all-sky"
+    "File:Planck Microwave All Sky (AllSky-10 Micro05-10mm-Planck-Radio-multiband).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5640,9 +4818,7 @@
   {
    "texto": "Es como el calor que queda en una habitación mucho después de apagar el fuego.",
    "imagen": [
-    "embers",
-    "glowing embers",
-    "fireplace embers"
+    "File:Embers 01.JPG"
    ],
    "rotulo": null,
    "audio": null
@@ -5650,9 +4826,7 @@
   {
    "texto": "Entre las galaxias hay enormes espacios casi vacíos.",
    "imagen": [
-    "cosmic web",
-    "cosmic web simulation",
-    "large-scale structure"
+    "File:Cruising the Cosmic Web (Dome Version) (SVS14598).jpg"
    ],
    "rotulo": "El vacío entre galaxias",
    "audio": null
@@ -5660,9 +4834,7 @@
   {
    "texto": "Allí puede haber apenas unos pocos átomos por metro cúbico.",
    "imagen": [
-    "intergalactic space",
-    "galaxy cluster",
-    "galaxy cluster Hubble"
+    "File:Lensed Galaxy Arc in Galaxy Cluster RCS2 032727-132623.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5670,9 +4842,7 @@
   {
    "texto": "Ni el mejor vacío de un laboratorio de la Tierra se le acerca.",
    "imagen": [
-    "vacuum chamber",
-    "vacuum chamber NASA",
-    "Space Environment Simulation"
+    "File:Europa Clipper in TVAC 25 Space Simulator.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5680,9 +4850,7 @@
   {
    "texto": "Es oscuro, frío y silencioso como ningún otro lugar.",
    "imagen": [
-    "dark sky stars",
-    "starry sky",
-    "night sky stars"
+    "File:Lascar The stars, dark blue sky and the Kilimanjaro! (4463943705).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5690,9 +4858,7 @@
   {
    "texto": "¿Hay algún ser vivo capaz de aguantar parte de estos ambientes?",
    "imagen": [
-    "tardigrade",
-    "tardigrade microscope",
-    "water bear tardigrade"
+    "File:Tardigrade under microscope.jpg"
    ],
    "rotulo": "¿Puede sobrevivir algo?",
    "audio": null
@@ -5700,9 +4866,7 @@
   {
    "texto": "Los tardígrados, animales diminutos de menos de un milímetro, son un buen candidato.",
    "imagen": [
-    "tardigrade SEM",
-    "tardigrade electron microscope",
-    "Hypsibius"
+    "File:SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png"
    ],
    "rotulo": null,
    "audio": null
@@ -5710,9 +4874,7 @@
   {
    "texto": "En 2007, la Agencia Espacial Europea los expuso al vacío del espacio y algunos sobrevivieron.",
    "imagen": [
-    "Foton-M3",
-    "Foton capsule",
-    "Foton spacecraft"
+    "File:Foton capsule, Russia - Evergreen Aviation & Space Museum - McMinnville, Oregon - DSC00777.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5720,9 +4882,7 @@
   {
    "texto": "Aun así, ninguno aguantaría un día en Venus o junto a una estrella de neutrones.",
    "imagen": [
-    "tardigrade moss",
-    "moss closeup",
-    "moss macro"
+    "File:FeineFauna different-state-of-tardigrades 01.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5730,9 +4890,7 @@
   {
    "texto": "Hemos visitado un planeta de 430 grados de día y 180 bajo cero de noche.",
    "imagen": [
-    "Mercury MESSENGER mosaic",
-    "Mercury mosaic",
-    "Mercury global mosaic"
+    "File:Sunlit side of Mercury in October 2013.jpg"
    ],
    "rotulo": "Lo que hemos visto",
    "audio": null
@@ -5740,9 +4898,7 @@
   {
    "texto": "Un mundo que aplasta y quema a la vez, y lunas con volcanes y lagos de metano.",
    "imagen": [
-    "Venus Magellan topography",
-    "Io Voyager",
-    "Titan Cassini radar"
+    "File:Io from Galileo and Voyager missions.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5750,9 +4906,7 @@
   {
    "texto": "Planetas donde llueve hierro o, quizá, cristal.",
    "imagen": [
-    "exoplanet artwork",
-    "exoplanet artist concept",
-    "alien planet artist"
+    "File:Exoplanet WD 1856 b (artist’s concept) (weic2614a).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5760,9 +4914,7 @@
   {
    "texto": "Y estrellas tan densas que un terrón pesaría como una montaña.",
    "imagen": [
-    "neutron star NASA",
-    "neutron star Goddard",
-    "neutron star rendering"
+    "File:Released to Public Neutron Star 2004 by NASA (NASA) (291708133).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5770,9 +4922,7 @@
   {
    "texto": "En febrero de 1990, la Voyager 1 se giró y fotografió la Tierra desde muy lejos.",
    "imagen": [
-    "Pale Blue Dot",
-    "Pale Blue Dot Voyager",
-    "Pale Blue Dot revisited"
+    "File:Pale blue dot.jpg"
    ],
    "rotulo": "El punto azul pálido",
    "audio": null
@@ -5780,9 +4930,7 @@
   {
    "texto": "Desde allí, nuestro planeta era un punto diminuto en un rayo de luz.",
    "imagen": [
-    "Family Portrait Voyager",
-    "Voyager family portrait",
-    "Solar System family portrait"
+    "File:Family portrait (Voyager 1).png"
    ],
    "rotulo": null,
    "audio": null
@@ -5790,9 +4938,7 @@
   {
    "texto": "Después de este viaje, ese punto parece todavía más especial.",
    "imagen": [
-    "Earth from Cassini",
-    "Earth from Saturn",
-    "Day the Earth Smiled"
+    "File:Cassini Saturn rings Earth 2D444EE2-AEEB-4BD3-85E1-43F101722DC4 w974 n s.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5800,9 +4946,7 @@
   {
    "texto": "Es, que sepamos, el único lugar del universo donde podemos vivir sin protección.",
    "imagen": [
-    "Earthrise",
-    "Earthrise Apollo 8",
-    "Earth rising Moon"
+    "File:Earth rising behind the Moon.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5810,9 +4954,7 @@
   {
    "texto": "La ciencia sigue buscando lugares aún más extremos.",
    "imagen": [
-    "radio telescope",
-    "radio telescope array",
-    "Very Large Array"
+    "File:West arm of UTR-2 radio telescope phased array antenna.jpg"
    ],
    "rotulo": "Y ahora, tú",
    "audio": null
@@ -5820,9 +4962,7 @@
   {
    "texto": "Cada año aparecen planetas nuevos y fenómenos que nadie había previsto.",
    "imagen": [
-    "TESS spacecraft",
-    "TESS satellite",
-    "Transiting Exoplanet Survey Satellite"
+    "File:TESS alone high res.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5830,9 +4970,7 @@
   {
    "texto": "Y dime: ¿cuál de estos lugares te ha parecido más increíble?",
    "imagen": [
-    "Milky Way over observatory",
-    "observatory night",
-    "observatory Milky Way"
+    "File:Griffith Observatory night 2010.jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5840,9 +4978,7 @@
   {
    "texto": "Déjalo en los comentarios: leo todas las respuestas.",
    "imagen": [
-    "telescope night",
-    "amateur telescope",
-    "telescope stars"
+    "File:US-ELTP Giant Magellan Telescope and Thirty Meter Telescope Laser Guide Stars (US-ELTP-Two-Telescopes-lasers-CC).jpg"
    ],
    "rotulo": null,
    "audio": null
@@ -5850,44 +4986,63 @@
  ],
  "resultado": {
   "video_id": null,
-  "segundos": 1406.7,
+  "segundos": 1405.7,
   "creditos": [
    "Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg — International Gemini Observatory/NOIRLab/NSF/AURA/J. da Silv (CC BY 4.0)",
    "Artist’s impression of the deep blue planet HD 189733b.jpg — NASA, ESA, M. Kornmesser (CC BY 4.0)",
    "Boomerang nebula.jpg — ESA/NASA (Public domain)",
+   "The Blue Marble (remastered).jpg — NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron (Public domain)",
    "Bontecou Lake Milky Way panorama.jpg — Juliancolton (CC BY-SA 4.0)",
+   "The Earth seen from Apollo 17.jpg — NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron (Public domain)",
+   "Blue Marble Western Hemisphere.jpg — NASA images by Reto Stöckli, based on data from NASA and NOA (Public domain)",
+   "Antarctica 6400px from Blue Marble.jpg — Dave Pape (Public domain)",
    "ISS-67 The Moon sets below Earth's horizon (1).jpg — NASA (Public domain)",
    "Vostok Station 2024.png — Arctic and Antarctic Research Institute (CC BY 4.0)",
    "Halley VI Antarctic Research Station - Science modules.jpg — Hugh Broughton Architects (CC BY-SA 4.0)",
+   "Plateau-surface.jpg — Stephen Bannister (CC BY 2.5)",
    "Aurora Australis Dances Between Antarctica and Australia (CIRA 2025-03-24).png — JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS (Public domain)",
    "Death Valley exit SR190 view Panamint Butt flash flood 2013.jpg — Tuxyso (CC BY-SA 3.0)",
    "Salt pool at Badwater Basin, Death Valley National Park, California.jpg — Christian David (CC BY-SA 4.0)",
+   "Furnace Creek aerial.jpg — Dicklyon (CC BY-SA 4.0)",
    "Death Valley Mesquite Flats Sand Dunes 2013.jpg — Tuxyso (CC BY-SA 3.0)",
-   "STS-119 International Space Station after undocking with earth atmosphere backdrop.jpg — NASA (Public domain)",
+   "ISS-51 Moon, Earth's limb and the thin blue atmosphere.jpg — NASA (Public domain)",
    "Meteor Shower 2842 (3966291521).jpg — David Warrington from England (CC BY 2.0)",
    "Earth's magnetosphere NOAA illustration.jpg — NOAA (Public domain)",
    "039 Northern lights over Mývatn (Iceland) Photo by Giles Laurent.jpg — Giles Laurent (CC BY-SA 4.0)",
    "NASA’s Evolved SLS Block 1B Crew Rocket - Night Launch (B1B Crew Night Launch).jpg — NASA Marshall Space Flight Center / Terry White/SLS (Public domain)",
    "Solar System true color (planets only).jpg — CactiStaccingCrane (CC BY-SA 4.0)",
    "Solar Dynamics Observatory Shows Sun's Rainbow of Wavelengths.jpg — NASA Goddard Space Flight Center (Public domain)",
+   "Hubble ultra deep field high rez edit1.jpg — NASA and the European Space Agency. Edited by Noodle snacks (Public domain)",
+   "Full Moon Luc Viatour.jpg — Luc Viatour (CC BY-SA 3.0)",
    "Panorama view of Apollo 17 Lunar surface photos (jsc2004e52777).jpg — NASA Headquarters (Public domain)",
-   "Neil-Armstrong-Apollo-11-spacesuit-torso.jpg — Original photo: Phil Plait on Flickr\n\nModified by Gazebo on  (CC BY-SA 2.0)",
+   "20180328 Apollo A7-LB spacesuit Udvar-Hazy.jpg — Balon Greyjoy (CC0)",
    "Lunar South Pole Region (moon-background).png — NASA (Public domain)",
+   "Mercury in color - Prockter07-edit1.jpg — National Aeronautics and Space Administration/Johns Hopkins  (Public domain)",
    "Craters on the surface of Mercury - geograph.org.uk - 1758735.jpg — M J Richardson (CC BY-SA 2.0)",
-   "Artificial mercury horizon with box.jpg — made by John Dennett Potter, 31 Poultry, City of London, Eng (CC BY-SA 4.0)",
+   "From Orbit, Looking toward Mercury's Horizon (5576757330).png — NASA Goddard Space Flight Center from Greenbelt, MD, USA (Public domain)",
    "Mercury weird terrain.jpg — NASA/JPL (Public domain)",
-   "1956 Mercury Monterey @ Hot August Nights 2005 (355614278).jpg — Lyn Gateley from Silicon Valley, CA, USA (CC BY 2.0)",
+   "Mercury in true color.jpg — NASA/Johns Hopkins University Applied Physics Laboratory/Ari (Public domain)",
    "Lead Disc, partly melted, from High Risby (FindID 468042).jpg — North Lincolnshire Museum, Martin Foreman, 2011-11-22 15:28: (CC BY-SA 4.0)",
+   "The Terminator is Here (5857526747).png — NASA Goddard Space Flight Center from Greenbelt, MD, USA (Public domain)",
    "Enhanced Color Mercury Map (9312772919).jpg — NASA Goddard Space Flight Center from Greenbelt, MD, USA (Public domain)",
-   "The diagram compares Mercury's orbit with the TOI-5624 planets.jpg — Вики-Персик (CC BY-SA 4.0)",
-   "Apparatus used to convert electrical energy into mechanical rotation, the basis of dynamos, using bar magnet, beaker of mercury, and current carrying wire) - A.A., del. ; J.B. Taylor, sc LCCN92518976.jpg — Miscellaneous Items in High Demand, PPOC, Library of Congres (Public domain)",
-   "Mercury at dawn 2016.10.02.jpg — Radoslaw Ziomber (CC BY-SA 4.0)",
+   "First ever photograph from Mercury orbit.png — NASA/Johns Hopkins University Applied Physics Laboratory/Car (Public domain)",
+   "MESSENGER first photo of unseen side of mercury.jpg — NASA/Johns Hopkins University Applied Physics Laboratory/Car (Public domain)",
+   "On the Edge of Mercury (16442218401).jpg — NASA Goddard Space Flight Center from Greenbelt, MD, USA (Public domain)",
    "Mercury transit 2016 SDO 755ET.jpg — Solar Dynamic Observatory NASA (Public domain)",
+   "The Mighty Caloris (PIA19213).png — NASA (Public domain)",
+   "PIA10359 Caloris Basin - in Color!.jpg — NASA/Johns Hopkins University Applied Physics Laboratory/Ari (Public domain)",
+   "Chicxulub impact - artist impression.jpg — Donald E. Davis (Public domain)",
+   "Surface of Mercury EW1007212199G.jpg — NASA (Public domain)",
    "PIA19411-Mercury-WaterIce-Radar-MDIS-Messenger-20150416.jpg — NASA/Johns Hopkins University Applied Physics Laboratory/Car (Public domain)",
+   "A Mosaic of MESSENGER Images of Mercury's North Polar Region.jpg — NASA/Johns Hopkins University Applied Physics Laboratory/Car (Public domain)",
    "MESSENGER - spacecraft at mercury - atmercury lg.jpg — NASA / JHU/APL (Public domain)",
-   "AKATSUKI VENUS4.jpg — Hanegi (CC BY-SA 4.0)",
-   "Space probe Venera on the venus surface (artist recreation).jpg — wewewegrafikbaydeh (Reimund Bertrams) (CC0)",
-   "Sun, Mercury and Venus near the Astrocampus - geograph.org.uk - 7360922.jpg — DS Pugh (CC BY-SA 2.0)",
+   "PIA19443-PlanetMercury-MESSENGER-MissionConclusion-ImpactArea-20150429-fr.jpg — NASA (Public domain)",
+   "Venus by prism twilight.jpg — inajeep (CC BY 2.0)",
+   "Venus and Earth (4077539281).jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
+   "Venus from Mariner 10.jpg — NASA/JPL-Caltech (Public domain)",
+   "Venus in the ultraviolet (54444410132).png — Mark McCaughrean (CC BY-SA 4.0)",
+   "PIA00271 Venus (Computer Simulated Global View of the Northern Hemisphere).jpg — NASA/JPL (Public domain)",
+   "Mercury, Venus and the Moon Align.jpg — ESO/Y. Beletsky (CC BY 4.0)",
    "Venus' Nightside Near-Infrared Thermal Radiation (32658830980).jpg — Giuseppe Donatiello (CC0)",
    "Magellan Venus globes.jpg — NASA/JPL (Public domain)",
    "Molecule of CO2.jpg — Ljeto (CC BY-SA 4.0)",
@@ -5895,37 +5050,56 @@
    "Venusian atmosphere.jpg — Space Travel Blog / Rute Marta Jansone / Laila Kaasik (CC BY 4.0)",
    "Venus Express in orbit.jpg — Andrzej Mirecki (Public domain)",
    "MAXIMATOR-High-Pressure-Manometer-04.jpg — CEphoto, Uwe Aranas (CC BY-SA 3.0)",
+   "Deep sea corals, Wagner Seamount.jpg — NOAA Office of Ocean Exploration and Research, Deep-Sea Symp (Public domain)",
    "Submarine M-296 2016 G2.jpg — George Chernilevsky (Public domain)",
-   "Tobias Verhaecht - Landscape with Venus and Adonis.jpg — Tobias Verhaecht (Public domain)",
-   "Oesophagus from a case of sulphuric acid poisoning Wellcome L0061572.jpg — Godart, Thomas (CC BY 4.0)",
-   "The Sun rising from the clouds, while Venus is in transit.jpg — Ababamov (CC BY-SA 4.0)",
+   "Venera 14 surface image.jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
+   "Sulfuric acid H2SO4.jpg — Ljeto (CC BY 4.0)",
+   "Venus clouds seen by Pioneer Venus Orbiter.jpg — Pioneer Venus Orbiter (NASA) (Public domain)",
    "Venus and the Moon strike a pose.jpg — P. Horálek/ESO (CC BY 4.0)",
-   "Wind Hold Venus.jpg — daumdna (CC BY 2.0)",
-   "Water reflection of sunset with gray and orange clouds and boats moored to the bank in Pakse Laos.jpg — Basile Morin (CC BY-SA 4.0)",
+   "Akatsuki - Venus - December 2 2022 (53572774062).png — Kevin M. Gill (CC BY 2.0)",
+   "Venus globe.jpg — NASA/JPL (Public domain)",
+   "Cumulonimbus sunset panorama, Albury NSW Australia.jpg — Thennicke (CC BY-SA 4.0)",
+   "PIA00257 Venus (Computer Simulated Global View Centered at 0 Degrees East Longitude).jpg — NASA/JPL (Public domain)",
+   "PSM V06 D230 Orbits of venus and the earth.jpg — Unknown authorUnknown author (Public domain)",
+   "Cut-away model of a Soviet Venera 12 lander.jpg — Don S. Montgomery, U.S. Navy (Ret.) (Public domain)",
    "Foto de Venera 9.png — Ted Stryk (Public domain)",
    "Surface of Venus from Venera 13.jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
    "Surfaces of Venus, Venere 13 and Venera14.jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
-   "2018 in Santa Venera 14.jpg — Continentaleurope (CC BY-SA 4.0)",
-   "2018 in Santa Venera 11.jpg — Continentaleurope (CC BY-SA 4.0)",
+   "Surfaces of Mars and Venus (4089158361).jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
+   "Moscow. VDNKh. Pavillion 32 Cosmos. Venera 9 Lander P5293259 2645.jpg — Alexxx1979 (CC BY-SA 4.0)",
+   "Vega Solar System Probe Bus and Landing Apparatus.jpg — Ryan Somma (CC BY-SA 2.0)",
+   "VenusLanderTopo.jpg — Zamonin (CC BY-SA 3.0)",
+   "Magellan - artist depiction.jpg — NASA (Public domain)",
    "Venus map NASA JPL Magellan-Venera-Pioneer.jpg — NASA / JPL / Caltech (McAuley) (Public domain)",
    "Maat Mons on Venus.jpg — NASA - Jet Propulsion Laboratory (Public domain)",
-   "Jacopo Bassano i Francesco Bassano, Venus in the Volcano Forge, Raczyński Foundation, National Museum in Poznań.jpg — Jacopo Bassano / Francesco Bassano the Younger (Public domain)",
+   "Sif Mons Volcano, Venus.jpg — NASA/JPL (Public domain)",
+   "PlanetMars-VallesMarineris-VikingOrbiter-1980.jpg — NASA/USGS (Public domain)",
    "PIA21254 - Curiosity's Rock or Soil Sampling Sites on Mars, Through November 2016.jpg — NASA/JPL-Caltech/MSSS/UA (Public domain)",
    "Mars - Frost in Utopia Planitia - NASA Viking Lander 2 (52930637274).png — Andrea Luck (CC BY 2.0)",
    "Mars approaching the limb of the Moon, prior to the lunar occultation - Flickr - chris.rycroft.jpg — Chris Rycroft from Madison, Wisconsin, United States (CC BY 2.0)",
+   "PIA26530-Mars-PerseveranceRover-JezeroCrater-RimView-20241225.jpg — NASA/JPL-Caltech/ASU/MSSS ()",
    "260184-JezeroCrater-Delta-Full.jpg — NASA/JPL/JHU-APL/MSSS/Brown University (Public domain)",
+   "Sunset on Mars - Nasa’s Perseverance Sol 257 (5434 × 1130) (51672557077).png — Andrea Luck (CC BY 2.0)",
    "Curiosity Postcard (SVS31355 - morning panorama).png — NASA's Scientific Visualization Studio - Global Science and  (Public domain)",
    "Mars - Dust Devil Tracks.jpg — Mariagat Włodek Głażewski (CC BY-SA 4.0)",
+   "Spiral dust storm on Mars ESA19470498.png — ESA/DLR/FU Berlin (CC BY-SA 3.0 igo)",
    "Mars dust storm ESA397109.jpg — European Space Agency (CC BY-SA 3.0 igo)",
+   "Mars dust storm- October 28, 2005 (ACS-HRC) (opo0534d).jpg — NASA, ESA, The Hubble Heritage Team (STScI/AURA), J. Bell (C (Public domain)",
    "The twin rovers of the Mars Exploration Rover Mission.jpg — NASA (Public domain)",
+   "Mars Exploration Rover spacecraft model.png — NASA (Public domain)",
    "PIA22217 – Rock Stripes Pattern in Mars' 'Perseverance Valley'.jpg — NASA/JPL-Caltech (Public domain)",
    "Opportunity's tracks at Victoria Crater through Sol 1216 (PIA09692).jpg — NASA/JPL/University of Arizona (Public domain)",
    "The View of Olympus Mons from Viking 1.jpg — NASA/JPL (Public domain)",
    "Color Mosaic of Olympus Mons on Mars.jpg — NASA on The Commons (No restrictions)",
    "Mount Everest as seen from Drukair2 PLW edit.jpg — Mount_Everest_as_seen_from_Drukair2.jpg: shrimpo1967\nderivat (CC BY-SA 2.0)",
+   "Mars Valles Marineris EDIT.jpg — Mars_Valles_Marineris.jpeg: NASA picture\nderivative work: Lo (Public domain)",
    "Mars-MAVEN-Orbiter-20140921.jpg — NASA/Goddard Space Flight Center (Public domain)",
-   "Cosmic ray hit.jpg — Radoslaw Ziomber (CC BY-SA 3.0)",
+   "PIA03480 Estimated Radiation Dosage on Mars.jpg — NASA/Jet Propulsion Laboratory/JSC (Public domain)",
+   "Mars Ice Home concept.jpg — NASA/Clouds AO/SEArch (Public domain)",
+   "MarsSunset.jpg — NASA/JPL/Texas A&amp;M/Cornell (Public domain)",
+   "Pioneer 10 Crosses the Asteroid Belt.jpg — Rick Guidice (Public domain)",
    "Jupiter, Earth size comparison 2.jpg — NASA (image modified by Jcpag2012) (Public domain)",
+   "Portrait of Jupiter from Cassini.jpg — NASA/JPL/Space Science Institute (Public domain)",
    "Jupiter's Mid-Northern Temperate Belts - Juno Perijove 10 - December 16 2017 (38286688395).jpg — Kevin Gill from Los Angeles, CA, United States (CC BY 2.0)",
    "Jupiter - Great Red Spot - PJ7-60 61 62 - Balanced (49803032983).png — Kevin Gill from Los Angeles, CA, United States (CC BY 2.0)",
    "PIA00022 Jupiter Great Red Spot Mosaic.jpg — NASA/JPL (Public domain)",
@@ -5935,17 +5109,24 @@
    "Jupiter - PJ27-58 - South Pole (50019444403).png — Kevin M. Gill (CC BY 2.0)",
    "Jupiter - Northern Circumpolar Cyclones - Nasa’s Juno PJ 41 (52028935467).png — Andrea Luck (CC BY 2.0)",
    "NASA Hubble Space Telescope Photographs Jupiter Aurora (1992-13-62).jpg — John Caldwell, Institute for Space and Terrestrial Science,  (Public domain)",
+   "Jupiter magnetosphere schematic.jpg — The original uploader was Volcanopele at English Wikipedia. (CC BY-SA 3.0)",
+   "Graphic shows a new radiation zone Juno detected surrounding Jupiter PIA22179 hires.jpg — NASA (Public domain)",
    "Installing Juno's Radiation Vault.jpg — NASA (Public domain)",
-   "(PIA20701) Juno on Jupiter's Doorstep.jpg — NASA/JPL-Caltech/SwRI/MSSS JunoCam on Juno spacecraft (Public domain)",
+   "PIA21972 Jupiter Blues.jpg — NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichstadt/Sean Doran (Public domain)",
    "Io and the Earth's Moon (4078050555).jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
+   "Pele Voyagercolor mosaic.jpg — NASA/JPL/USGS (Public domain)",
+   "PIA02588 Galileo and Cassini Image Two Giant Plumes on Io.jpg — NASA/JPL/University of Arizona (Public domain)",
    "Io mosaic in true color.png — zelario12 (CC BY-SA 4.0)",
-   "Jupiter and Red Spot, Ganymede (and transit), Io, Europa, and Callisto, taken with Nikon P900 - 2020-07-24.jpg — Rehman Abubakr (CC BY-SA 4.0)",
+   "Io over Jupiter from Voyager 1.png — NASA / JPL-Caltech / Alexis Tranchandon / Solaris (CC BY-SA 4.0)",
    "Galilean satellites noborder.jpg — NASA (Public domain)",
    "Tidal heating on Io-fr.png — Original work : Lsuanli\n\nFrench translation : Charlestpt (CC BY-SA 3.0)",
+   "Plume of Gas and Dust Spouts From Volcanic Eruption on Io (1997-21-489).jpg — John Spencer (Lowell Observatory) and NASA (Public domain)",
    "Europa Flyby - Nasa's Juno PJ 45 (52401392707).png — Andrea Luck (CC BY 2.0)",
+   "Europa Chaos.jpg — NASA / JPL / University of Arizona (Public domain)",
    "PIA01130 Interior of Europa (white surface).jpg — unknown author of the NASA\nderivative work: MagentaGreen (Public domain)",
-   "Casa della Nave Europa (Pompeii) - Interior.jpg — Commonists (CC BY-SA 4.0)",
+   "Europa Mission Spacecraft - Artist's Rendering.jpg — NASA/JPL-Caltech ()",
    "Top view of the rings of Saturn by Cassini - October 10, 2013.jpg — NASA/JPL-Caltech/SSI/Cornell (Public domain)",
+   "Saturn's rings in visible light and radio.jpg — NASA / JPL / Space Science Institute (Public domain)",
    "Spokes Spotted In Saturn's Rings (opo2305a).jpg — ESA/Hubble, NASA &amp; A. Simon, A. Pagan (STScI) (CC BY 4.0)",
    "Saturn's Rings as the Sun Sets Behind the Ring Plane (1996-18-419).jpg — Credit: Phil Nicholson (Cornell University), Steve Larson (U (Public domain)",
    "Major Storm On Saturn (1991-04-35).jpg — NASA, ESA, and STScI (Public domain)",
@@ -5955,112 +5136,173 @@
    "Dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the south pole of Saturn’s moon Enceladus in this image released on Feb 23 (newly-found-organics-in-enceladus-plumes).jpg — NASA/JPL-Caltech/Space Science Institute (Public domain)",
    "Jets of Enceladus and shadows (PIA17184).jpg — NASA/JPL-Caltech/Space Science Institute (Public domain)",
    "Enceladus Tiger Stripes Up Close PIA06247.jpg — NASA/JPL/Space Science Institute (Public domain)",
+   "Interior of Saturn's moon Enceladus ESA513029.jpg — European Space Agency (CC BY-SA 3.0 igo)",
+   "Titan globe.jpg — NASA/JPL/Space Science Institute (Public domain)",
+   "Titan's Many Layers.jpg — Desconocido (Public domain)",
+   "Titan Haze.jpg — NASA (Public domain)",
    "Map of Titan's surface features (eso0412a).jpg — ESO (CC BY 4.0)",
-   "Morpheous Project liquid methane-LOX spacecraft engine test 2009.jpg — NASA (Public domain)",
+   "PIA22770-SaturnMoon-Titan-Surface-20181206.jpg — NASA/JPL-Caltech/Univ. Arizona ()",
+   "Methane CH4.png — Christinelmiller (CC BY-SA 4.0)",
    "PIA10008 Seas and Lakes on Titan.jpg — NASA / JPL-Caltech / USGS (Public domain)",
    "PIA09180 Kraken Mare.jpg — NASA / Jet Propulsion Laboratory-Caltech / Agenzia Spaziale  (Public domain)",
+   "Huygens probe model.jpg — David Monniaux (CC BY-SA 3.0)",
    "Cassini spacecraft de.jpg — Cassini_spacecraft.jpg: NASA\nderivative work: Nova13 (talk) (Public domain)",
    "Huygens landing site (approx).png — NASA, User:Mmm - uploader + added an ellipse to show the app (Public domain)",
-   "Uranus Rings and the US (4078509384).jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
+   "Titan, the enigmatic Moon, and Huygens landing site (eso0505c).jpg — ESO (CC BY 4.0)",
+   "Uranus - Nasa's Voyager 2 - 1986 (52523609952).png — Andrea Luck (CC BY 2.0)",
+   "Hubble Captures Full View of Uranus' Rings on Edge (opo0732e).jpg — NASA, ESA, M. Showalter (SETI Institute) and Z. Levay (STScI (Public domain)",
+   "Uranus by Hubble Two Decades.png — NASA/Hubble S.T.A.R.S./ Erich Karkoschka (LPL) (Public domain)",
+   "Uranus accurate colour.png — Sturm 1 (CC BY 4.0)",
    "Exploring Planet Uranus Resource Page (SVS20390 - Shot11 Miranda 4kProRes 00001 print).jpg — NASA's Scientific Visualization Studio - KBR Wyle Services,  (Public domain)",
-   "Marine Debris Project Prep Miranda & Cliff.jpg — Louisiana Sea Grant (CC BY 2.0)",
+   "Miranda scarp.jpg — NASA/JPL (Public domain)",
+   "Miranda High Resolution of Large Fault (rotated).jpg — NASA/JPL (Public domain)",
+   "Sea Cliff.jpg — Serhio Magpie (CC BY 4.0)",
    "Neptune - Nasa's Voyager 2 - 1989 (53506151058).png — Andrea Luck from Glasgow, Scotland, United Kingdom (CC BY 2.0)",
-   "Italian School - Storm at Sea with Neptune in His Chariot (and Ulysses Cast Away on a Rock^) - 1257231 - National Trust.jpg — anonymous (Public domain)",
+   "Neptune Wide Field (NIRCam).jpg — IMAGE: NASA, ESA, CSA, STScI\n\nIMAGE PROCESSING: Joseph DePas (Public domain)",
+   "Neptune Full.jpg — NASA (Public domain)",
+   "Neptune Dark Spot Jr. Hubble.png — NASA, ESA, STScI, M.H. Wong (University of California, Berke (Public domain)",
    "PIA00049 Neptune - Great Dark Spot, Scooter, Dark Spot 2.jpg — NASA/JPL (Public domain)",
    "'F-BVFB' Air France Concorde supersonic passenger jet, Technik Museum Sinsheim, Baden-Württemberg, Germany (Ank Kumar, Infosys Limited) 02.jpg — Ank Kumar (CC BY-SA 4.0)",
    "Neptune's Great Dark Spot (cropped).jpg — NASA / Jet Propulsion Lab (Public domain)",
    "Hubble Finds New Dark Spot on Neptune (1995-21-290).jpg — H. Hammel (Massachusetts Institute of Technology) and NASA (Public domain)",
    "Voyager spacecraft.jpg — NASA/JPL (Public domain)",
    "Voyager 2 Launch - GPN-2003-000002.jpg — NASA (Public domain)",
+   "Crescent Neptune and Triton - Nasa's Voyager 2 - 1989 (51935821827).png — Andrea Luck (CC BY 2.0)",
+   "James Webb Space Telescope Mirror37.jpg — NASA/MSFC/David Higginbotham/Emmett Given (Public domain)",
    "Triton moon mosaic Voyager 2 (large) - non-edit version.jpg — NASA / Jet Propulsion Lab / U.S. Geological Survey (Public domain)",
+   "Triton Reprocessed.png — NASA (Public domain)",
    "Geyser on Triton (4078509628).jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
    "Triton - False Color of 'Cantaloupe' Terrain.jpg — Desconocido (Public domain)",
    "Triton orbit & Neptune.png — ZYjacklin's modification of NASA / Jet Propulsion Lab / U.S. (Public domain)",
+   "Moons of solar system v7.jpg — Originally uploaded from NASA by Bricktop; edited by Deuar,  (Public domain)",
    "Hubble detects smallest known Kuiper Belt Object (opo0933c).jpg — NASA, ESA, and A. Feild (STScI) (CC BY 4.0)",
    "Pluto and Charon (4092391173).jpg — Lunar and Planetary Institute from Houston, TX, USA (CC BY 2.0)",
    "New Horizons over Pluto (17620333413).jpg — Kevin Gill from Nashua, NH, United States (CC BY-SA 2.0)",
+   "New Horizons launches for Pluto.jpg — NASA on The Commons (No restrictions)",
+   "Sputnik Planum floating hills - unannotated.jpg — NASA / Johns Hopkins University Applied Physics Laboratory / (Public domain)",
+   "Pluto crescent.jpg — NASA/JHUAPL/SwRI (Public domain)",
    "Diagram of the Earths Solar System.png — D A R C 12345 (CC BY-SA 4.0)",
    "2024 Total Solar Eclipse Corona.jpg — Brucewaters (CC BY 4.0)",
    "PHI's view of the Sun in visible light.jpg — CREDIT\nESA &amp; NASA/Solar Orbiter/PHI Team\nACKNOWLEDGEMENT (CC BY-SA 3.0 igo)",
    "Ultiwavelength extreme ultraviolet sun.jpg — NASA/Goddard/SDO AIA Team (Public domain)",
-   "Southern Sun Cape Sun Hotel Cape Town - Interior - DSC 3498.jpg — Ranjithsiji (CC BY-SA 4.0)",
+   "Layers of the Sun (sun layers).jpg — NASA/SDO/NOIRLab/NSF/AURA (CC BY 4.0)",
    "Proton–proton chain reaction.png — Nagendra Nath Mondal (CC BY 4.0)",
-   "Cutaway model of the sun, Maunsel Higher Lock - geograph.org.uk - 4809341.jpg — David Smith (CC BY-SA 2.0)",
-   "ISS crosses the Sun Inverted.jpg — Dylan O'Donnell, deography.com (CC0)",
-   "Scheiner Viewing Sunspots 1625.jpg — Christoph Scheiner (Public domain)",
+   "02 Sun Structure (2819311727).jpg — Image Editor (CC BY 2.0)",
+   "Solar Orbiter’s widest high-res view of the Sun ESA508430.jpg — European Space Agency (CC BY-SA 3.0 igo)",
+   "Sun with sunspots.JPG — Hans Bernhard (Schnobby) (CC BY-SA 3.0)",
    "The solar corona.jpg — Lpchitta (CC BY-SA 4.0)",
    "Coronal Loops Reveal Magnetic Dance.jpg — NASA/SDO/HMI/AIA/LMSAL (Public domain)",
    "2024 Solar Eclipse Totality in Derby, VT.jpg — A5678 (CC BY 4.0)",
    "Solar flare (noao-02245).jpg — NSO/AURA/NSF (CC BY 4.0)",
+   "Magnificent CME Erupts on the Sun - August 31.jpg — NASA Goddard Space Flight Center (CC BY 2.0)",
    "Aurora australis dancing over an LED illuminated igloo.jpg — Ross Burgener (Public domain)",
    "Wallace Study-Telegraph.jpg — John Schanlaub from Lafayette,IN, USA (CC BY 2.0)",
+   "Parker Solar Probe.jpg — NASA/Johns Hopkins APL/Steve Gribben (Public domain)",
+   "Parker Solar Probe Gets Its Revolutionary Heat Shield.jpg — NASA Goddard Space Flight Center (CC BY 2.0)",
    "Parker Solar Probe- Humanity’s Closest Encounter with the Sun (SVS14741 ParkerMessage NicolaFox H264 00001 print).jpg — NASA's Scientific Visualization Studio - Johns Hopkins Unive (Public domain)",
    "Parker-Solar-Probe-WISPR.png — NASA (Public domain)",
    "Center of the Milky Way Galaxy IV – Composite.jpg — NASA/JPL-Caltech/ESA/CXC/STScI (Public domain)",
    "Rocky Exoplanet TRAPPIST-1 c (Artist Concept).jpg — NASA, ESA, CSA, Joseph Olmsted (STScI) (Public domain)",
+   "Ultra-hot-jupiter.jpg — Pablo Carlos Budassi (CC BY-SA 4.0)",
    "Kepler space telescope orbit.png — DKG (Public domain)",
    "Arabskypedia Pisces constellation map (Arabic).png — موسوعة السماء العربية (arabskypedia.com) (CC BY 4.0)",
+   "Another artist’s impression of WASP-76b (eso2005b).jpg — Frederik Peeters (https://frederikpeeters.tumblr.com/) (CC BY 4.0)",
+   "Tidal locked earth-like planet 1.png — Merikanto (CC BY-SA 4.0)",
+   "Exoplanet phase curve ESA21503702.jpg — European Space Agency (CC BY-SA 3.0 igo)",
+   "Lava planet.png — Max (CC BY-SA 3.0)",
+   "Molten Metal Pouring from a Ladle.jpg — Mnooralam11 (CC BY 4.0)",
+   "Artist’s impression of the night side of WASP-76b.jpg — ESO/M. Kornmesser (CC BY 4.0)",
+   "Molten Metal in a Casting Ladle.jpg — Mnooralam11 (CC BY 4.0)",
    "ESO Headquarters (eso-hq2007).jpg — ESO (CC BY 4.0)",
+   "ESPRESSO in the ESO cleanroom (img 3074-cc).jpg — ESO/M. Zamani (CC BY 4.0)",
+   "Very Large Telescope against a beautiful twilight on Cerro Paranal.jpg — ESO/B. Tafreshi (twanight.org) (CC BY 4.0)",
+   "Milky Way over Paranal (img 7704).jpg — ESO/H.H.Heyer (CC BY 4.0)",
    "HD 189733b's atmosphere.jpg — NASA's Goddard Space Flight Center (Public domain)",
+   "Exoplanet HD 189733 b.jpg — X-ray: NASA/CXC/SAO/K. Poppenhaeger et al; Illustration: NAS (Public domain)",
+   "Sample of silicon dioxide.jpg — LHcheM (CC BY-SA 3.0)",
    "Glass Shards (54639748).jpeg — Corentin Monmasson (CC BY-SA 3.0)",
    "Artist's impression of the hazy red sunset on HD 189733b (heic0720a).jpg — ESA, NASA and Frédéric Pont (Geneva University Observatory) (Public domain)",
    "How magnetic fields govern winds in exoplanets (eso2606b).jpg — ESO/M. Kornmesser, L. Calçada (CC BY 4.0)",
-   "Speed of Sound Walibi Holland 4.jpeg — TBloemink (CC BY 3.0)",
+   "Schlieren photograph of T-38 shock waves.jpg — Leonard Weinstein / NASA (Public domain)",
    "Recycled glass beads with a white thread.jpg — Warmglow (CC BY-SA 4.0)",
    "SM2 Hubble in Free Orbit (44823156584).jpg — NASA/JSC (Public domain)",
    "Kepler-167 exoplanet transit photometry.jpg — Yayaati Chachan, Paul A. Dalba, Heather A. Knutson, Benjamin (CC BY 4.0)",
-   "ZXSpectrum48k.jpg — Bill Bertram (CC BY-SA 2.5)",
-   "NIRSpec-PRISM spectrum of The Cliff.jpg — Anna de Graaff et al (CC BY 4.0)",
+   "Absorption spectrum of few elements.PNG — Almuazi (CC BY-SA 4.0)",
+   "Echelle Spectrograph (noao-02614).jpg — NOIRLab/NSF/AURA (CC BY 4.0)",
    "Cassiopeia A NW.jpg — Joxeankoret (CC BY-SA 4.0)",
    "Supernova 1987A (1991-03-34).jpg — NASA and ESA (Public domain)",
    "Supernova 2012Z in spiral galaxy NGC 1309, annotated.jpg — NASA, ESA, C. McCully and S. Jha (Rutgers University), R. Fo (CC BY 4.0)",
    "Illustration of Colliding Neutron Stars (2005-grb050709-more-3).jpg — (Illustration: NASA/D.Berry) (Public domain)",
    "Neutron star magnetic fields simulation.jpg — NASA Jet propulsion laboratory (Public domain)",
+   "Manhattan - Aerial view looking north.jpg — woo from irvine, ca, USA (CC BY 2.0)",
    "Neutron star magnetic field structure.png — Fedosin (CC BY-SA 4.0)",
+   "Neutron star illustrated.jpg — Casey Reed - Penn State University (Public domain)",
    "Individually wrapped sugar cubes.jpg — Викидим (CC BY 4.0)",
    "Matterhorn, March 2019 (01).jpg — Liridon (CC BY-SA 4.0)",
    "Force Field-Gravity Well Inter-relationship.png — Invent2HelpAll (CC0)",
+   "Carbon atom (Bohr model).png — SrKellyOP (CC0)",
    "PIA21085 - Pulsar Artist's Concept.jpg — NASA/JPL-Caltech (Public domain)",
    "2016-11-13 01 Kjeungskjær Lighthouse, Sør-Trøndelag, Norway.jpg — Gordon Leggett (CC BY-SA 4.0)",
    "Illustration of Shock Wave Around Millisecond Pulsar (2005-47tuc-more-1 - 47tuc ill).jpg — (Illustration: NASA/CfA/S.Bogdanov) (Public domain)",
+   "The unusual cluster Terzan 5 (eso1630a).jpg — ESO/F. Ferraro (CC BY 4.0)",
    "Crab Nebula (Webb and Hubble Comparison) (2023-137).jpg — Image: NASA, ESA, CSA, STScI, Jeff Hester (ASU), Allison Lol (Public domain)",
-   "Messier 106 visible and infrared composite.jpg — NASA, ESA, the Hubble Heritage Team (STScI/AURA), and R. Gen (Public domain)",
+   "Crab Nebula.jpg — NASA, ESA, J. Hester and A. Loll (Arizona State University) (Public domain)",
    "Dunhuang Star Chart BLX273 OR8210S3326R2 8.jpg — unknown (CC0)",
    "Chandra X-ray Observations of the Crab Nebula (2011-crab-more-2 - 154).jpg — (Credit: NASA/CXC/MSFC/M.Weisskopf et al) (Public domain)",
+   "Magnetar (artist’s impression) (heic2504a).jpg — ESA (CC BY 4.0)",
+   "Magnetic field bar magnet (top).jpg — Maciej J. Mrowinski (CC BY-SA 4.0)",
+   "Artist’s impression of the magnetar in the star cluster Westerlund 1.jpg — ESO/L. Calçada (CC BY 4.0)",
    "Fermi Gamma-ray Space Telescope spacecraft model.png — NASA (Public domain)",
    "Hubble captures infrared glow of a kilonova blast.jpg — NASA, ESA, N. Tanvir (University of Leicester), A. Fruchter  (Public domain)",
-   "Breakfast at LIGO Livingston Louisiana.jpg — Tobin (CC BY-SA 2.0)",
+   "Northern leg of LIGO interferometer on Hanford Reservation.JPG — Umptanum (CC BY-SA 3.0)",
+   "Gold nugget (placer gold) 1 (17001285916).jpg — James St. John (CC BY 2.0)",
    "Gold bars from Spanish treasure ships on display at the Mel Fisher Museum, Key West, Florida.jpg — OKJaguar (CC BY 4.0)",
+   "Artist’s impression of the black hole inside NGC 300 X-1 (ESO 1004a).jpg — ESO/L. Calçada/M.Kornmesser (CC BY 4.0)",
    "Apparent image of the accretion disks of a black hole - Hat.png — Cornelius Fyla (CC BY-SA 4.0)",
    "Unstable photon orbit just outside of the event horizon of a black hole.jpg — Oliver James, Eugénie von Tunzelmann, Paul Franklin and Kip  (CC BY 3.0)",
+   "Simulation of a Supermassive Black Hole (eso1907g).jpg — Jordy Davelaar et al./Radboud University/BlackHoleCam (CC BY 4.0)",
    "Artist's impression of Cygnus X-1.jpg — NASA, ESA, Martin Kornmesser (ESA/Hubble) (CC BY 4.0)",
    "Arabskypedia Cygnus constellation map (Arabic).png — موسوعة السماء العربية (arabskypedia.com) (CC BY 4.0)",
+   "Black Hole X-ray binaries.jpg — NASA's Goddard Space Flight Center and Scientific Visualizat (Public domain)",
    "Chandra X-Ray Observatory (noirlab2427c).jpg — NASA/CXC &amp; J.Vaughan (CC BY 4.0)",
    "Black hole - Messier 87.jpg — Event Horizon Telescope (CC BY 4.0)",
    "Messier 87 NIRCam.jpg — NASA/ESA/CSA JWST NIRCam; R. Tully et al. &amp; Melina Théve (CC BY-SA 4.0)",
-   "In the Shadow of the Black Hole (eso1907q).jpg — EHT Collaboration/ESO (CC BY 4.0)",
+   "A view of the M87 supermassive black hole in polarised light (eso2105a).jpg — EHT Collaboration (CC BY 4.0)",
    "Event Horizon Telescope Collaboration (testing-general-relativity-with-the-event-horizon).jpg — D. Marrone/UofA (CC BY 4.0)",
    "Deneb, Rigel A, Sagittarius A* size comparison..png — Typhoon2021 (CC0)",
    "Uncropped Chandra image of the Galactic Center (2009-gcenter-more-3).jpg — (Credit: NASA/CXC/UMass/D. Wang et al.) (Public domain)",
    "Milky Way and Sagittarius (with note).JPG — Alpsdake (CC BY-SA 4.0)",
    "Messier 87* and Sagittarius A* (size-comparison-of-m87-to-sgr-a).jpg — National Science Foundation/Keyi \"Onyx\" Li; Lia Medeiros, In (CC BY 4.0)",
+   "Artist's concept of Tidal Disruption Event (PIA22355).jpg — NRAO/AUI/NSF/NASA (Public domain)",
    "Result of Spaghettification.jpg — WikiOneil (CC BY-SA 4.0)",
    "Spaghetti (53257476437) (cropped).png — Choo Yut Shing (CC BY 3.0)",
+   "Supermassive black hole with torn-apart star (artist’s impression).jpg — ESA/Hubble, ESO, M. Kornmesser (CC BY 4.0)",
    "Gravitational lensing by a black hole.jpg — NASA, ESA, STScI, Joseph Olmsted (Public domain)",
-   "Cape Town (ZA), Waterfront, Clock Tower, Detail -- 2024 -- 2911.jpg — Dietmar Rabich (CC BY-SA 4.0)",
-   "Space Force decommissions 26-year-old GPS satellite to make way for GPSIII constellation (6061766).jpeg — U.S. Air Force photo by Airman Amanda Lovelace (Public domain)",
+   "Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg — Christoph Braun (CC0)",
+   "17jila003 3d strontium atomic clock.jpg — National Institute of Standards and Technology (Public domain)",
+   "GPS Block IIIA.jpg — U.S. Air Force (Public domain)",
    "Boomerang Nebula (48124509866).jpg — Kevin M. Gill (CC BY 2.0)",
-   "Constellation Centaurus Zodiac Portal Sacra di San Michele.jpg — Marie-Lan Taÿ Pamart (CC BY 4.0)",
+   "Photo of the constellation Centaurus produced by NOIRLab in collaboration with Eckhard Slawik, a German astrophotographer (centaurus).jpg — E. Slawik/NOIRLab/NSF/AURA/M. Zamani (CC BY 4.0)",
    "Egg Nebula.jpg — NASA and The Hubble Heritage Team (STScI/AURA); Acknowledgme (Public domain)",
+   "True shape of the Boomerang.jpg — ALMA (ESO/NAOJ/NRAO)/R. Sahai (CC BY 4.0)",
+   "CelsiusKelvinThermometer.jpg — Martinvl (CC BY-SA 3.0)",
    "Hubble catches scattered light from the Boomerang Nebula (opo0525a).jpg — NASA, ESA and The Hubble Heritage Team STScI/AURA (Public domain)",
    "Cosmic Microwave Background (CMB).jpeg — ESA and the Planck Collaboration (CC BY 4.0)",
-   "Physical processes that generate sea spray aerosol.jpg — Alyssa N. Alsante, Daniel C. O. Thornton and Sarah D. Brooks (CC BY-SA 4.0)",
+   "Spray can with fixative for pastels.jpg — W.carter (CC BY 4.0)",
+   "Model of the Planck Satellite.jpg — Photograph by Mike Peel (www.mikepeel.net). (CC BY-SA 4.0)",
+   "WMAP spacecraft.jpg — NASA / WMAP Science Team (Public domain)",
    "Planck Microwave All Sky (AllSky-10 Micro05-10mm-Planck-Radio-multiband).jpg — ESA/NASA/JPL-Caltech/Planck Collaboration (CC BY 4.0)",
-   "Embers, 1916 - Crawley, Maude, Franzen.jpg — Arthur Maude (Public domain)",
+   "Embers 01.JPG — Jens Buurgaard Nielsen (Public domain)",
    "Cruising the Cosmic Web (Dome Version) (SVS14598).jpg — NASA's Scientific Visualization Studio - KBR Wyle Services,  (Public domain)",
    "Lensed Galaxy Arc in Galaxy Cluster RCS2 032727-132623.jpg — NASA Hubble (CC BY 2.0)",
+   "Europa Clipper in TVAC 25 Space Simulator.jpg — NASA/JPL-Caltech (Public domain)",
    "Lascar The stars, dark blue sky and the Kilimanjaro! (4463943705).jpg — Jorge Láscar from Australia (CC BY 2.0)",
+   "Tardigrade under microscope.jpg — DSparrow14 (CC BY-SA 4.0)",
+   "SEM image of Milnesium tardigradum in active state - journal.pone.0045682.g001-2.png — Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Henghe (CC BY 2.5)",
    "Foton capsule, Russia - Evergreen Aviation & Space Museum - McMinnville, Oregon - DSC00777.jpg — Daderot (CC0)",
+   "FeineFauna different-state-of-tardigrades 01.jpg — Benjamin Stein (CC BY-SA 4.0)",
+   "Sunlit side of Mercury in October 2013.jpg — NASA/Johns Hopkins University Applied Physics Laboratory/Car (Public domain)",
+   "Io from Galileo and Voyager missions.jpg — Desconocido (Public domain)",
    "Exoplanet WD 1856 b (artist’s concept) (weic2614a).jpg — NASA, ESA, CSA, R. Crawford (STScI) (CC BY 4.0)",
    "Released to Public Neutron Star 2004 by NASA (NASA) (291708133).jpg — pingnews.com (Public domain)",
    "Pale blue dot.jpg — AmirDGB 00 (CC BY-SA 4.0)",
@@ -6068,9 +5310,10 @@
    "Cassini Saturn rings Earth 2D444EE2-AEEB-4BD3-85E1-43F101722DC4 w974 n s.jpg — NASA Cassini craft (Public domain)",
    "Earth rising behind the Moon.jpg — NASA Johnson (Public domain)",
    "West arm of UTR-2 radio telescope phased array antenna.jpg — Serge Yerin (YeS) (CC BY 4.0)",
+   "TESS alone high res.jpg — Orbital ATK / NASA (Public domain)",
    "Griffith Observatory night 2010.jpg — FairbanksMike (CC BY 2.0)",
    "US-ELTP Giant Magellan Telescope and Thirty Meter Telescope Laser Guide Stars (US-ELTP-Two-Telescopes-lasers-CC).jpg — US-ELTP/NOIRLab/NSF/AURA (CC BY 4.0)"
   ],
-  "fecha": "2026-12-27 16:26"
+  "fecha": "2026-12-27 17:04"
  }
 }
