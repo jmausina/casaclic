@@ -1,0 +1,3035 @@
+{
+ "id": "2026-12-31_cp-lugares-extremos-universo",
+ "canal": "Ciencia y Porqués",
+ "formato": "largo",
+ "estilo": "documental",
+ "subir_desde": "2026-12-31",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "inspirado_en": "Tema: «What If You Visited the Universe's Deadliest Environments?» (vídeo en inglés, outlier ×57). Solo el tema. Guion propio en español escrito desde cero, con datos comprobados en NASA, ESO, ESA/Hubble y el EHT; nada traducido.",
+ "titulo": "Los lugares más extremos del universo: de Venus a los agujeros negros",
+ "miniatura_texto": "¿Sobrevivirías aquí?",
+ "descripcion": "Un viaje documental por los lugares más extremos que conoce la ciencia: el calor y el frío de Mercurio, el infierno de Venus y las sondas Venera, las tormentas de polvo de Marte, los volcanes de Ío, la lluvia de metano de Titán, los vientos de Neptuno, los géiseres de Tritón, el Sol y la sonda Parker, el planeta donde llueve hierro (WASP-76b), el planeta azul donde podría llover cristal (HD 189733b), las estrellas de neutrones, los agujeros negros y la nebulosa del Bumerán, el lugar más frío conocido.\n\nTodos los datos están comprobados en fuentes oficiales.\n\n¿Cuál de estos lugares te parece más increíble? Te leo en los comentarios.\n\nFuentes: NASA, temperaturas del sistema solar: https://science.nasa.gov/solar-system/temperatures-across-our-solar-system/ · NASA, Venus: https://science.nasa.gov/venus/venus-facts/ · NASA, Titán: https://science.nasa.gov/saturn/moons/titan/facts/ · NASA, Neptuno: https://science.nasa.gov/neptune/neptune-facts/ · NASA, Ío: https://science.nasa.gov/jupiter/jupiter-moons/io/facts/ · NASA/JPL, Opportunity: https://www.jpl.nasa.gov/edu/resources/teachable-moment/mars-rover-mission-comes-to-an-end-but-science-legacy-live-on/ · NASA, sonda Parker: https://science.nasa.gov/blogs/parker-solar-probe/2024/12/27/nasas-parker-solar-probe-reports-successful-closest-approach-to-sun/ · ESO, WASP-76b: https://www.eso.org/public/spain/news/eso2005/ · NASA, HD 189733b: https://www.nasa.gov/image-article/rains-of-terror-exoplanet-hd-189733b/ · NASA, estrellas de neutrones: https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html · EHT, Sagitario A*: https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy · ESA/Hubble, nebulosa del Bumerán: https://esahubble.org/news/heic0301/\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués: documentales nuevos los lunes y jueves.",
+ "tags": [
+  "lugares más extremos del universo",
+  "sistema solar",
+  "Venus",
+  "Mercurio",
+  "Titán",
+  "Neptuno",
+  "exoplanetas",
+  "estrellas de neutrones",
+  "agujeros negros",
+  "documental de ciencia",
+  "documental en español",
+  "astronomía"
+ ],
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Gracias por acompañarme. Suscríbete para un nuevo porqué cada semana.",
+ "evitar": [],
+ "gancho": [
+  {
+   "texto": "Hay un planeta donde llueve hierro fundido cada noche.",
+   "imagen": [
+    "WASP-76b",
+    "exoplanet iron rain",
+    "WASP-76 planet"
+   ]
+  },
+  {
+   "texto": "Hay otro, de un azul precioso, donde el viento podría lanzar cristal de lado.",
+   "imagen": [
+    "HD 189733b",
+    "HD 189733 planet",
+    "blue exoplanet"
+   ]
+  },
+  {
+   "texto": "Y hay una nube de gas que está a solo un grado del frío más absoluto posible.",
+   "imagen": [
+    "Boomerang Nebula",
+    "Boomerang Nebula Hubble",
+    "Boomerang nebula"
+   ]
+  },
+  {
+   "texto": "Al lado de esos lugares, el peor rincón de la Tierra parece un jardín.",
+   "imagen": [
+    "Earth Blue Marble",
+    "Blue Marble Earth",
+    "Earth from space"
+   ]
+  },
+  {
+   "texto": "¿Dónde están los sitios más extremos del universo? Vamos a visitarlos uno a uno.",
+   "imagen": [
+    "Milky Way galaxy",
+    "Milky Way panorama",
+    "Milky Way night sky"
+   ]
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "Nuestro punto de partida",
+   "frases": [
+    {
+     "texto": "Antes de salir de viaje, conviene mirar un momento nuestra casa.",
+     "imagen": [
+      "Earth from Apollo",
+      "Earth from space",
+      "Earth Apollo 17"
+     ]
+    },
+    {
+     "texto": "La Tierra tiene agua líquida, aire que se puede respirar y una temperatura amable.",
+     "imagen": [
+      "Earth ocean clouds",
+      "Earth clouds ocean",
+      "ocean from orbit"
+     ]
+    },
+    {
+     "texto": "Aun así, también aquí hay lugares durísimos.",
+     "imagen": [
+      "Antarctica ice sheet",
+      "Antarctic ice",
+      "Antarctica glacier"
+     ]
+    },
+    {
+     "texto": "Son nuestra primera vara de medir para todo lo que vamos a ver.",
+     "imagen": [
+      "Earth horizon ISS",
+      "Earth limb",
+      "Earth horizon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El frío de la Antártida",
+   "frases": [
+    {
+     "texto": "En la base rusa de Vostok, en plena Antártida, el termómetro marcó una vez 89 grados bajo cero.",
+     "imagen": [
+      "Vostok Station",
+      "Vostok Station Antarctica",
+      "Vostok base"
+     ]
+    },
+    {
+     "texto": "Es la temperatura más baja medida en una estación de la Tierra.",
+     "imagen": [
+      "Vostok Station winter",
+      "Antarctica station snow",
+      "Antarctic research station"
+     ]
+    },
+    {
+     "texto": "A ese frío, la piel expuesta se congela en muy poco tiempo.",
+     "imagen": [
+      "Antarctic plateau",
+      "Antarctica snow plateau",
+      "Antarctic plateau snow"
+     ]
+    },
+    {
+     "texto": "Y aun así, como veremos, en el espacio hay sitios mucho más fríos.",
+     "imagen": [
+      "Antarctica night stars",
+      "Antarctica aurora",
+      "aurora australis Antarctica"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El calor del Valle de la Muerte",
+   "frases": [
+    {
+     "texto": "En el otro extremo está el Valle de la Muerte, en California.",
+     "imagen": [
+      "Death Valley",
+      "Death Valley California",
+      "Death Valley National Park"
+     ]
+    },
+    {
+     "texto": "Allí se registraron 56,7 grados a la sombra.",
+     "imagen": [
+      "Death Valley Badwater",
+      "Badwater Basin",
+      "Badwater Basin salt"
+     ]
+    },
+    {
+     "texto": "La NASA lo recoge como uno de los valores más altos medidos en la Tierra.",
+     "imagen": [
+      "Death Valley thermometer",
+      "Furnace Creek",
+      "Furnace Creek Death Valley"
+     ]
+    },
+    {
+     "texto": "Pero, de nuevo, el universo guarda hornos mucho peores.",
+     "imagen": [
+      "Death Valley dunes",
+      "Mesquite Flat Sand Dunes",
+      "Death Valley sand dunes"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Nuestro escudo invisible",
+   "frases": [
+    {
+     "texto": "La Tierra nos protege con dos escudos que casi nunca vemos.",
+     "imagen": [
+      "Earth atmosphere limb",
+      "Earth atmosphere from space",
+      "atmosphere of Earth"
+     ]
+    },
+    {
+     "texto": "El primero es la atmósfera, que frena las piedras del espacio y guarda el calor.",
+     "imagen": [
+      "meteor shower",
+      "Perseid meteor",
+      "meteor night sky"
+     ]
+    },
+    {
+     "texto": "El segundo es el campo magnético, que desvía las partículas que llegan del Sol.",
+     "imagen": [
+      "Earth magnetosphere",
+      "magnetosphere diagram",
+      "Earth magnetic field"
+     ]
+    },
+    {
+     "texto": "Cuando esas partículas chocan con el aire, nacen las auroras.",
+     "imagen": [
+      "aurora borealis",
+      "northern lights",
+      "aurora Norway"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El plan del viaje",
+   "frases": [
+    {
+     "texto": "Ahora vamos a salir de ese refugio.",
+     "imagen": [
+      "rocket launch night",
+      "rocket launch",
+      "Falcon 9 launch"
+     ]
+    },
+    {
+     "texto": "Primero visitaremos los planetas vecinos, del más cercano al Sol al más lejano.",
+     "imagen": [
+      "Solar System planets",
+      "planets of the Solar System",
+      "solar system montage"
+     ]
+    },
+    {
+     "texto": "Después iremos al propio Sol y a planetas que giran alrededor de otras estrellas.",
+     "imagen": [
+      "Sun SDO",
+      "Sun ultraviolet",
+      "Solar Dynamics Observatory Sun"
+     ]
+    },
+    {
+     "texto": "Y terminaremos en los lugares más raros que conoce la ciencia.",
+     "imagen": [
+      "deep field Hubble",
+      "Hubble Ultra Deep Field",
+      "Hubble deep field galaxies"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La Luna, un vecino sin aire",
+   "frases": [
+    {
+     "texto": "Nuestra primera escala está muy cerca: la Luna.",
+     "imagen": [
+      "Full Moon",
+      "Moon full",
+      "full moon photograph"
+     ]
+    },
+    {
+     "texto": "Sin atmósfera, su suelo pasa de más de 120 grados de día a unos 130 bajo cero de noche.",
+     "imagen": [
+      "Moon surface Apollo",
+      "lunar surface",
+      "Apollo 17 lunar surface"
+     ]
+    },
+    {
+     "texto": "Los astronautas del programa Apolo llevaban trajes que los protegían de ese salto.",
+     "imagen": [
+      "Apollo spacesuit",
+      "Apollo A7L",
+      "A7L spacesuit"
+     ]
+    },
+    {
+     "texto": "Y en algunos cráteres de sus polos, donde nunca da el Sol, el frío es todavía mayor.",
+     "imagen": [
+      "Moon south pole",
+      "lunar south pole",
+      "Shackleton crater"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Mercurio, el vecino del Sol",
+   "frases": [
+    {
+     "texto": "La primera parada es Mercurio, el planeta más cercano al Sol.",
+     "imagen": [
+      "Mercury MESSENGER",
+      "Mercury globe MESSENGER",
+      "planet Mercury MESSENGER"
+     ]
+    },
+    {
+     "texto": "Es pequeño, gris y está lleno de cráteres, como nuestra Luna.",
+     "imagen": [
+      "Mercury craters MESSENGER",
+      "Mercury crater",
+      "Mercury surface craters"
+     ]
+    },
+    {
+     "texto": "Visto desde allí, el Sol parece unas tres veces más grande que desde la Tierra.",
+     "imagen": [
+      "Mercury limb MESSENGER",
+      "Mercury horizon",
+      "Mercury MESSENGER limb"
+     ]
+    },
+    {
+     "texto": "Y casi no tiene atmósfera que lo proteja.",
+     "imagen": [
+      "Mercury surface MESSENGER",
+      "Mercury terrain",
+      "Mercury MESSENGER surface"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un horno de día, un congelador de noche",
+   "frases": [
+    {
+     "texto": "De día, el suelo de Mercurio llega a unos 430 grados.",
+     "imagen": [
+      "Mercury thermal map",
+      "Mercury temperature",
+      "Mercury hot"
+     ]
+    },
+    {
+     "texto": "Es tanto calor que el plomo se derretiría sin problema.",
+     "imagen": [
+      "molten lead",
+      "melted lead",
+      "lead melting"
+     ]
+    },
+    {
+     "texto": "De noche, sin aire que guarde ese calor, baja hasta 180 grados bajo cero.",
+     "imagen": [
+      "Mercury night side",
+      "Mercury terminator",
+      "Mercury shadow MESSENGER"
+     ]
+    },
+    {
+     "texto": "Es uno de los mayores saltos de temperatura entre el día y la noche del sistema solar.",
+     "imagen": [
+      "Mercury color MESSENGER",
+      "Mercury enhanced color",
+      "Mercury false color"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El día más largo",
+   "frases": [
+    {
+     "texto": "Mercurio da la vuelta al Sol en solo 88 días.",
+     "imagen": [
+      "Mercury orbit diagram",
+      "orbit of Mercury",
+      "Mercury orbit"
+     ]
+    },
+    {
+     "texto": "Pero gira muy despacio sobre sí mismo.",
+     "imagen": [
+      "Mercury rotation",
+      "Mercury rotating",
+      "Mercury globe"
+     ]
+    },
+    {
+     "texto": "Por eso, de un amanecer al siguiente pasan unos 176 días terrestres.",
+     "imagen": [
+      "Mercury sunrise",
+      "Mercury dawn",
+      "Mercury horizon sunrise"
+     ]
+    },
+    {
+     "texto": "Un solo día de Mercurio dura dos de sus años.",
+     "imagen": [
+      "Mercury transit",
+      "transit of Mercury",
+      "Mercury transit Sun"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El gran golpe de Caloris",
+   "frases": [
+    {
+     "texto": "En su superficie hay una cicatriz enorme, la cuenca Caloris.",
+     "imagen": [
+      "Caloris Basin",
+      "Caloris Planitia",
+      "Caloris basin MESSENGER"
+     ]
+    },
+    {
+     "texto": "Mide unos 1.500 kilómetros de lado a lado.",
+     "imagen": [
+      "Caloris Basin map",
+      "Caloris Basin color",
+      "Caloris Planitia MESSENGER"
+     ]
+    },
+    {
+     "texto": "La abrió el impacto de una roca gigante hace miles de millones de años.",
+     "imagen": [
+      "impact crater illustration",
+      "asteroid impact artwork",
+      "impact crater artist"
+     ]
+    },
+    {
+     "texto": "Se cree que el golpe fue tan fuerte que arrugó el terreno del otro lado del planeta.",
+     "imagen": [
+      "Mercury chaotic terrain",
+      "Mercury hilly terrain",
+      "Mercury scarp"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Hielo junto al fuego",
+   "frases": [
+    {
+     "texto": "Lo más sorprendente de Mercurio es que tiene hielo.",
+     "imagen": [
+      "Mercury polar ice",
+      "Mercury north pole ice",
+      "Mercury ice MESSENGER"
+     ]
+    },
+    {
+     "texto": "Está escondido en el fondo de cráteres de los polos, donde nunca da el Sol.",
+     "imagen": [
+      "Mercury north pole",
+      "Mercury polar craters",
+      "Mercury pole MESSENGER"
+     ]
+    },
+    {
+     "texto": "La sonda MESSENGER de la NASA lo confirmó tras orbitar el planeta durante cuatro años.",
+     "imagen": [
+      "MESSENGER spacecraft",
+      "MESSENGER probe",
+      "MESSENGER spacecraft Mercury"
+     ]
+    },
+    {
+     "texto": "Al terminar su misión, en 2015, se estrelló contra su superficie.",
+     "imagen": [
+      "MESSENGER impact",
+      "MESSENGER final image",
+      "MESSENGER last image"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Venus, el gemelo de la Tierra",
+   "frases": [
+    {
+     "texto": "La segunda parada es Venus, el punto más brillante del cielo después de la Luna.",
+     "imagen": [
+      "Venus evening sky",
+      "Venus over horizon",
+      "Venus twilight"
+     ]
+    },
+    {
+     "texto": "Tiene casi el mismo tamaño que la Tierra.",
+     "imagen": [
+      "Venus Earth comparison",
+      "Venus Earth size",
+      "Earth Venus comparison"
+     ]
+    },
+    {
+     "texto": "Durante mucho tiempo se imaginó que bajo sus nubes había selvas y pantanos.",
+     "imagen": [
+      "Venus clouds Mariner",
+      "Venus Mariner 10",
+      "Venus Pioneer Venus"
+     ]
+    },
+    {
+     "texto": "La realidad resultó ser muy distinta.",
+     "imagen": [
+      "Venus Akatsuki",
+      "Venus Akatsuki ultraviolet",
+      "Akatsuki Venus"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El planeta más caliente",
+   "frases": [
+    {
+     "texto": "En la superficie de Venus hace unos 465 grados.",
+     "imagen": [
+      "Venus surface illustration",
+      "Venus surface artist",
+      "Venus surface"
+     ]
+    },
+    {
+     "texto": "Es más calor que en Mercurio, aunque Venus está casi el doble de lejos del Sol.",
+     "imagen": [
+      "Venus Mercury Sun",
+      "inner planets",
+      "inner Solar System planets"
+     ]
+    },
+    {
+     "texto": "Y no se enfría por la noche: hace el mismo calor en todo el planeta.",
+     "imagen": [
+      "Venus night side",
+      "Venus nightside infrared",
+      "Venus infrared"
+     ]
+    },
+    {
+     "texto": "Allí se fundiría el plomo, igual que en Mercurio, pero de día y de noche.",
+     "imagen": [
+      "Venus Magellan globe",
+      "Venus Magellan",
+      "Venus radar globe"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un invernadero desbocado",
+   "frases": [
+    {
+     "texto": "La culpa la tiene su aire, hecho casi todo de dióxido de carbono.",
+     "imagen": [
+      "carbon dioxide molecule",
+      "CO2 molecule",
+      "carbon dioxide model"
+     ]
+    },
+    {
+     "texto": "Ese gas deja entrar la luz del Sol, pero no deja salir el calor.",
+     "imagen": [
+      "greenhouse effect diagram",
+      "greenhouse effect",
+      "greenhouse effect schematic"
+     ]
+    },
+    {
+     "texto": "Es el efecto invernadero llevado al extremo.",
+     "imagen": [
+      "Venus atmosphere",
+      "Venus atmosphere clouds",
+      "Venus cloud tops"
+     ]
+    },
+    {
+     "texto": "Por eso Venus se ha convertido en una olla a presión cerrada.",
+     "imagen": [
+      "Venus Express",
+      "Venus Express clouds",
+      "Venus Express south pole"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Bajo el peso del aire",
+   "frases": [
+    {
+     "texto": "La presión del aire en Venus es unas noventa veces la de la Tierra.",
+     "imagen": [
+      "pressure gauge",
+      "barometer",
+      "manometer"
+     ]
+    },
+    {
+     "texto": "Es lo que notaría un buceador a casi un kilómetro de profundidad en el mar.",
+     "imagen": [
+      "deep sea",
+      "deep ocean",
+      "abyssal zone"
+     ]
+    },
+    {
+     "texto": "Un submarino normal quedaría aplastado.",
+     "imagen": [
+      "submarine hull",
+      "submarine",
+      "submarine surface"
+     ]
+    },
+    {
+     "texto": "Y una persona no duraría ni un instante.",
+     "imagen": [
+      "Venus surface Venera",
+      "Venera surface",
+      "Venus landscape"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Nubes de ácido",
+   "frases": [
+    {
+     "texto": "Sus nubes no son de agua: están hechas de ácido sulfúrico.",
+     "imagen": [
+      "sulfuric acid",
+      "sulphuric acid",
+      "sulfuric acid bottle"
+     ]
+    },
+    {
+     "texto": "Cubren todo el planeta y no dejan ver el suelo.",
+     "imagen": [
+      "Venus clouds",
+      "Venus clouds ultraviolet",
+      "Venus cloud"
+     ]
+    },
+    {
+     "texto": "Reflejan tanta luz que por eso Venus brilla tanto en nuestro cielo.",
+     "imagen": [
+      "Venus brightest",
+      "Venus and Moon",
+      "Moon and Venus"
+     ]
+    },
+    {
+     "texto": "En las capas altas, el viento da la vuelta al planeta en unos cuatro días.",
+     "imagen": [
+      "Venus clouds Akatsuki",
+      "Venus Akatsuki clouds",
+      "Venus wind"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Al revés que los demás",
+   "frases": [
+    {
+     "texto": "Venus, además, gira al revés que casi todos los planetas.",
+     "imagen": [
+      "Venus rotation",
+      "retrograde rotation",
+      "Venus spin"
+     ]
+    },
+    {
+     "texto": "Desde su suelo, el Sol saldría por el oeste y se pondría por el este.",
+     "imagen": [
+      "sunset clouds orange",
+      "orange sunset",
+      "sunset orange sky"
+     ]
+    },
+    {
+     "texto": "Y gira tan despacio que un giro completo dura 243 días terrestres.",
+     "imagen": [
+      "Venus globe",
+      "Venus full globe",
+      "Venus planet"
+     ]
+    },
+    {
+     "texto": "Es más largo que su propio año, que dura 225 días.",
+     "imagen": [
+      "Venus orbit",
+      "orbit of Venus",
+      "Venus transit"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las sondas que bajaron al infierno",
+   "frases": [
+    {
+     "texto": "Aun así, hubo sondas que se atrevieron a bajar.",
+     "imagen": [
+      "Venera lander",
+      "Venera lander model",
+      "Venera probe"
+     ]
+    },
+    {
+     "texto": "Las soviéticas Venera se posaron en Venus en los años setenta y ochenta.",
+     "imagen": [
+      "Venera 9",
+      "Venera 7",
+      "Venera lander museum"
+     ]
+    },
+    {
+     "texto": "La Venera 13 aterrizó el 1 de marzo de 1982.",
+     "imagen": [
+      "Venera 13",
+      "Venera 13 lander",
+      "Venera-13"
+     ]
+    },
+    {
+     "texto": "Envió fotos en color del suelo antes de que el calor la destruyera.",
+     "imagen": [
+      "Venera 13 surface",
+      "Venera 13 color",
+      "Venera 13 panorama"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que vieron",
+   "frases": [
+    {
+     "texto": "En las imágenes se ven losas de roca plana y un cielo anaranjado.",
+     "imagen": [
+      "Venera 14 surface",
+      "Venera 14",
+      "Venera 14 panorama"
+     ]
+    },
+    {
+     "texto": "La NASA calcula que ninguna sonda resistió allí más de unas dos horas.",
+     "imagen": [
+      "Venera 10",
+      "Venera 11",
+      "Venera 12"
+     ]
+    },
+    {
+     "texto": "Es uno de los ambientes más duros que ha tocado una máquina humana.",
+     "imagen": [
+      "Vega lander",
+      "Vega probe",
+      "Vega spacecraft Venus"
+     ]
+    },
+    {
+     "texto": "Y todavía hoy es muy difícil construir aparatos que aguanten allí.",
+     "imagen": [
+      "Venus lander concept",
+      "Venus rover concept",
+      "Venus lander"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El mapa de radar",
+   "frases": [
+    {
+     "texto": "Para ver el suelo sin bajar, se usó el radar.",
+     "imagen": [
+      "Magellan spacecraft",
+      "Magellan probe",
+      "Magellan spacecraft Venus"
+     ]
+    },
+    {
+     "texto": "La sonda Magellan de la NASA cartografió casi todo Venus en los años noventa.",
+     "imagen": [
+      "Venus Magellan map",
+      "Magellan Venus map",
+      "Venus radar map"
+     ]
+    },
+    {
+     "texto": "Descubrió volcanes enormes y llanuras de lava.",
+     "imagen": [
+      "Maat Mons",
+      "Maat Mons Venus",
+      "Maat Mons Magellan"
+     ]
+    },
+    {
+     "texto": "Venus tiene más volcanes que ningún otro planeta del sistema solar.",
+     "imagen": [
+      "Venus volcano",
+      "Venus pancake domes",
+      "Venus volcanoes Magellan"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Marte, el desierto rojo",
+   "frases": [
+    {
+     "texto": "La tercera parada es Marte, el planeta rojo.",
+     "imagen": [
+      "Mars Hubble",
+      "Mars globe",
+      "Mars Valles Marineris"
+     ]
+    },
+    {
+     "texto": "Su color viene del óxido de hierro: el suelo está, literalmente, oxidado.",
+     "imagen": [
+      "Mars red soil",
+      "Mars soil",
+      "Martian soil"
+     ]
+    },
+    {
+     "texto": "Es un mundo frío, con una media de unos 65 grados bajo cero.",
+     "imagen": [
+      "Mars frost",
+      "Mars frost Viking",
+      "Mars ice"
+     ]
+    },
+    {
+     "texto": "Y su aire es tan fino que no podríamos respirar ni un segundo.",
+     "imagen": [
+      "Mars atmosphere limb",
+      "Mars limb",
+      "Mars atmosphere"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un frío que cambia en horas",
+   "frases": [
+    {
+     "texto": "El rover Perseverance ha medido el suelo marciano a lo largo del día.",
+     "imagen": [
+      "Perseverance rover",
+      "Perseverance rover selfie",
+      "Perseverance Jezero"
+     ]
+    },
+    {
+     "texto": "Puede pasar de 17 grados a mediodía a 93 bajo cero por la noche.",
+     "imagen": [
+      "Jezero crater",
+      "Jezero Crater Perseverance",
+      "Jezero crater delta"
+     ]
+    },
+    {
+     "texto": "El aire es tan fino que casi no guarda el calor.",
+     "imagen": [
+      "Mars horizon",
+      "Martian horizon",
+      "Mars landscape Curiosity"
+     ]
+    },
+    {
+     "texto": "Es como un desierto de montaña llevado al extremo.",
+     "imagen": [
+      "Mars Curiosity panorama",
+      "Curiosity panorama",
+      "Gale Crater panorama"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las tormentas de polvo",
+   "frases": [
+    {
+     "texto": "En Marte el viento no es muy fuerte, pero levanta mucho polvo.",
+     "imagen": [
+      "Mars dust devil",
+      "dust devil Mars",
+      "Martian dust devil"
+     ]
+    },
+    {
+     "texto": "A veces se forman tormentas que tapan todo el planeta.",
+     "imagen": [
+      "Mars dust storm",
+      "Mars global dust storm",
+      "Mars dust storm 2018"
+     ]
+    },
+    {
+     "texto": "En 2018, una de ellas fue más grande que Norteamérica y Rusia juntas.",
+     "imagen": [
+      "Mars before after dust storm",
+      "Mars 2018 dust storm",
+      "Mars dust storm MRO"
+     ]
+    },
+    {
+     "texto": "Durante semanas, casi no llegó luz del Sol al suelo.",
+     "imagen": [
+      "Mars dust sky",
+      "Mars dusty sky",
+      "Mars sky dust"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El último día de Opportunity",
+   "frases": [
+    {
+     "texto": "En medio de esa tormenta estaba el rover Opportunity.",
+     "imagen": [
+      "Opportunity rover",
+      "Mars Exploration Rover",
+      "Opportunity rover artist"
+     ]
+    },
+    {
+     "texto": "Funcionaba con placas solares, y sin luz se quedó sin energía.",
+     "imagen": [
+      "Opportunity solar panels",
+      "Opportunity rover deck",
+      "MER solar panels"
+     ]
+    },
+    {
+     "texto": "Su última comunicación llegó el 10 de junio de 2018.",
+     "imagen": [
+      "Opportunity last image",
+      "Opportunity Perseverance Valley",
+      "Perseverance Valley Mars"
+     ]
+    },
+    {
+     "texto": "Había sido diseñado para 90 días marcianos y aguantó catorce años y medio.",
+     "imagen": [
+      "Opportunity tracks",
+      "Opportunity rover tracks",
+      "Endeavour Crater Opportunity"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El volcán más grande",
+   "frases": [
+    {
+     "texto": "Marte guarda también récords de tamaño.",
+     "imagen": [
+      "Olympus Mons",
+      "Olympus Mons Viking",
+      "Olympus Mons Mars"
+     ]
+    },
+    {
+     "texto": "El Monte Olimpo es el volcán más grande conocido del sistema solar.",
+     "imagen": [
+      "Olympus Mons caldera",
+      "Olympus Mons color",
+      "Olympus Mons topography"
+     ]
+    },
+    {
+     "texto": "Sube más de 20 kilómetros, más de dos veces la altura del Everest.",
+     "imagen": [
+      "Mount Everest",
+      "Everest summit",
+      "Everest north face"
+     ]
+    },
+    {
+     "texto": "Y el cañón Valles Marineris es tan largo como Estados Unidos de costa a costa.",
+     "imagen": [
+      "Valles Marineris",
+      "Valles Marineris mosaic",
+      "Valles Marineris Viking"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Radiación sin escudo",
+   "frases": [
+    {
+     "texto": "Marte perdió hace mucho casi todo su campo magnético.",
+     "imagen": [
+      "Mars magnetic field",
+      "Mars MAVEN",
+      "MAVEN spacecraft"
+     ]
+    },
+    {
+     "texto": "Sin ese escudo, la radiación del espacio llega hasta el suelo.",
+     "imagen": [
+      "cosmic ray",
+      "cosmic rays",
+      "solar wind Mars"
+     ]
+    },
+    {
+     "texto": "Por eso, quien viaje a Marte tendrá que protegerse muy bien.",
+     "imagen": [
+      "Mars habitat",
+      "Mars base concept",
+      "Mars habitat concept"
+     ]
+    },
+    {
+     "texto": "Aun así, de todos estos mundos, es el más amable con nosotros.",
+     "imagen": [
+      "Mars sunset",
+      "Martian sunset",
+      "Mars sunset Curiosity"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Júpiter, el gigante",
+   "frases": [
+    {
+     "texto": "Dejamos atrás el cinturón de asteroides y llegamos a Júpiter.",
+     "imagen": [
+      "asteroid belt",
+      "Ceres Dawn",
+      "Vesta Dawn"
+     ]
+    },
+    {
+     "texto": "Es el planeta más grande: cabrían dentro más de mil Tierras.",
+     "imagen": [
+      "Jupiter Earth size",
+      "Jupiter Earth comparison",
+      "Earth Jupiter comparison"
+     ]
+    },
+    {
+     "texto": "No tiene suelo firme: es una bola enorme de gas y líquido.",
+     "imagen": [
+      "Jupiter Cassini",
+      "Jupiter Hubble",
+      "Jupiter globe"
+     ]
+    },
+    {
+     "texto": "Sus franjas de colores son nubes que se mueven a gran velocidad.",
+     "imagen": [
+      "Jupiter cloud belts",
+      "Jupiter belts",
+      "Jupiter clouds Juno"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La gran tormenta",
+   "frases": [
+    {
+     "texto": "En Júpiter hay una tormenta más grande que toda la Tierra.",
+     "imagen": [
+      "Great Red Spot",
+      "Jupiter Great Red Spot",
+      "Great Red Spot Juno"
+     ]
+    },
+    {
+     "texto": "Se llama la Gran Mancha Roja y se observa desde hace casi dos siglos.",
+     "imagen": [
+      "Great Red Spot Voyager",
+      "Great Red Spot Hubble",
+      "Red Spot Jupiter"
+     ]
+    },
+    {
+     "texto": "Es un remolino gigante que gira sin parar.",
+     "imagen": [
+      "Great Red Spot close",
+      "Great Red Spot detail",
+      "Jupiter red spot closeup"
+     ]
+    },
+    {
+     "texto": "En los últimos años se ha ido encogiendo, y nadie sabe bien por qué.",
+     "imagen": [
+      "Great Red Spot shrinking",
+      "Great Red Spot 2014",
+      "Great Red Spot comparison"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los polos de Júpiter",
+   "frases": [
+    {
+     "texto": "La sonda Juno de la NASA llegó a Júpiter en 2016.",
+     "imagen": [
+      "Juno spacecraft",
+      "Juno spacecraft Jupiter",
+      "Juno probe"
+     ]
+    },
+    {
+     "texto": "Fue la primera en ver bien sus polos.",
+     "imagen": [
+      "Jupiter south pole Juno",
+      "Jupiter south pole",
+      "Jupiter pole Juno"
+     ]
+    },
+    {
+     "texto": "Allí encontró grupos de ciclones gigantes, colocados como en un mosaico.",
+     "imagen": [
+      "Jupiter cyclones",
+      "Jupiter polar cyclones",
+      "Jupiter north pole cyclones"
+     ]
+    },
+    {
+     "texto": "Y auroras mucho más potentes que las nuestras.",
+     "imagen": [
+      "Jupiter aurora",
+      "Jupiter aurora Hubble",
+      "Jupiter auroras"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una trampa de radiación",
+   "frases": [
+    {
+     "texto": "Júpiter tiene el campo magnético más fuerte de todos los planetas.",
+     "imagen": [
+      "Jupiter magnetosphere",
+      "Jupiter magnetic field",
+      "Jupiter magnetosphere diagram"
+     ]
+    },
+    {
+     "texto": "Atrapa partículas a su alrededor y forma cinturones de radiación muy intensa.",
+     "imagen": [
+      "Jupiter radiation belts",
+      "Jupiter radiation",
+      "Jupiter radiation belt"
+     ]
+    },
+    {
+     "texto": "Por eso las sondas que lo visitan llevan blindaje.",
+     "imagen": [
+      "Juno radiation vault",
+      "Juno spacecraft model",
+      "Juno assembly"
+     ]
+    },
+    {
+     "texto": "Para un ser humano, acercarse a Júpiter sería mortal.",
+     "imagen": [
+      "Jupiter Juno",
+      "Jupiter JunoCam",
+      "Jupiter Juno color"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Ío, la luna de fuego",
+   "frases": [
+    {
+     "texto": "Muy cerca de Júpiter gira Ío, del tamaño de nuestra Luna.",
+     "imagen": [
+      "Io moon",
+      "Io true color",
+      "Io Jupiter"
+     ]
+    },
+    {
+     "texto": "Es el lugar con más actividad volcánica del sistema solar.",
+     "imagen": [
+      "Io volcanoes",
+      "Io volcanic",
+      "Io surface"
+     ]
+    },
+    {
+     "texto": "Tiene cientos de volcanes, y muchos están en erupción.",
+     "imagen": [
+      "Tvashtar",
+      "Tvashtar Paterae",
+      "Tvashtar plume"
+     ]
+    },
+    {
+     "texto": "Su superficie amarilla y roja cambia de un año a otro.",
+     "imagen": [
+      "Io color mosaic",
+      "Io mosaic",
+      "Io global mosaic"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El motor de Ío",
+   "frases": [
+    {
+     "texto": "Ío no se calienta por el Sol, sino por la gravedad.",
+     "imagen": [
+      "Io Jupiter transit",
+      "Io transit",
+      "Io shadow Jupiter"
+     ]
+    },
+    {
+     "texto": "Júpiter y otras dos lunas tiran de él en direcciones distintas.",
+     "imagen": [
+      "Galilean moons",
+      "Galilean satellites",
+      "Jupiter moons montage"
+     ]
+    },
+    {
+     "texto": "Ese estiramiento constante produce un calor enorme en su interior.",
+     "imagen": [
+      "tidal heating",
+      "tidal heating diagram",
+      "tidal forces"
+     ]
+    },
+    {
+     "texto": "Y el calor sale por los volcanes en fuentes de lava de decenas de kilómetros.",
+     "imagen": [
+      "Pele volcano",
+      "Pele plume",
+      "Prometheus plume"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Europa, el océano escondido",
+   "frases": [
+    {
+     "texto": "Al lado de Ío hay un mundo muy distinto: Europa.",
+     "imagen": [
+      "Europa moon",
+      "Europa Juno",
+      "Europa true color"
+     ]
+    },
+    {
+     "texto": "Está cubierta por una capa de hielo llena de grietas.",
+     "imagen": [
+      "Europa ice",
+      "Europa cracks",
+      "Europa surface"
+     ]
+    },
+    {
+     "texto": "Bajo ese hielo, la NASA cree que hay un océano de agua salada.",
+     "imagen": [
+      "Europa ocean",
+      "Europa interior",
+      "Europa interior diagram"
+     ]
+    },
+    {
+     "texto": "La sonda Europa Clipper viaja ya hacia allí para estudiarlo.",
+     "imagen": [
+      "Europa Clipper",
+      "Europa Clipper spacecraft",
+      "Europa Clipper launch"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Saturno y sus anillos",
+   "frases": [
+    {
+     "texto": "La siguiente parada es Saturno, el planeta de los anillos.",
+     "imagen": [
+      "Saturn Cassini",
+      "Saturn rings",
+      "Saturn Cassini mosaic"
+     ]
+    },
+    {
+     "texto": "Sus anillos están hechos de trozos de hielo y roca.",
+     "imagen": [
+      "Saturn rings closeup",
+      "Saturn ring particles",
+      "Saturn rings Cassini"
+     ]
+    },
+    {
+     "texto": "Algunos son tan pequeños como granos de arena, y otros, grandes como casas.",
+     "imagen": [
+      "Saturn rings detail",
+      "Saturn ring detail",
+      "Saturn rings spokes"
+     ]
+    },
+    {
+     "texto": "Son muy anchos, pero en muchas zonas no llegan a un kilómetro de grosor.",
+     "imagen": [
+      "Saturn rings edge",
+      "Saturn ring plane",
+      "Saturn rings edge-on"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los vientos de Saturno",
+   "frases": [
+    {
+     "texto": "En lo alto de su atmósfera, el viento sopla a unos 500 metros por segundo.",
+     "imagen": [
+      "Saturn storm",
+      "Saturn great storm",
+      "Saturn storm 2011"
+     ]
+    },
+    {
+     "texto": "Son unos 1.800 kilómetros por hora, más que cualquier huracán terrestre.",
+     "imagen": [
+      "hurricane from space",
+      "hurricane ISS",
+      "hurricane satellite"
+     ]
+    },
+    {
+     "texto": "En su polo norte hay una nube con forma de hexágono.",
+     "imagen": [
+      "Saturn hexagon",
+      "Saturn north pole hexagon",
+      "hexagon Saturn"
+     ]
+    },
+    {
+     "texto": "Es más ancha que la Tierra y lleva décadas en el mismo sitio.",
+     "imagen": [
+      "Saturn hexagon Cassini",
+      "Saturn north pole",
+      "Saturn polar vortex"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Encélado, la luna que escupe agua",
+   "frases": [
+    {
+     "texto": "Saturno tiene otra luna asombrosa: Encélado, pequeña y blanca como la nieve.",
+     "imagen": [
+      "Enceladus Cassini",
+      "Enceladus moon",
+      "Enceladus"
+     ]
+    },
+    {
+     "texto": "En 2005, la sonda Cassini descubrió chorros de vapor y hielo en su polo sur.",
+     "imagen": [
+      "Enceladus plumes",
+      "Enceladus geysers",
+      "Enceladus jets"
+     ]
+    },
+    {
+     "texto": "Salen de unas grietas largas a las que llaman rayas de tigre.",
+     "imagen": [
+      "Enceladus tiger stripes",
+      "tiger stripes Enceladus",
+      "Enceladus south pole"
+     ]
+    },
+    {
+     "texto": "Debajo de su hielo hay un océano de agua líquida.",
+     "imagen": [
+      "Enceladus interior",
+      "Enceladus ocean",
+      "Enceladus cross section"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Titán, el mundo naranja",
+   "frases": [
+    {
+     "texto": "La mayor luna de Saturno es Titán, más grande que el planeta Mercurio.",
+     "imagen": [
+      "Titan Saturn moon",
+      "Titan Cassini",
+      "Titan moon"
+     ]
+    },
+    {
+     "texto": "Es la única luna con una atmósfera espesa.",
+     "imagen": [
+      "Titan atmosphere",
+      "Titan haze",
+      "Titan atmosphere layers"
+     ]
+    },
+    {
+     "texto": "Su aire es de nitrógeno, con una neblina naranja que tapa el suelo.",
+     "imagen": [
+      "Titan orange haze",
+      "Titan natural color",
+      "Titan true color"
+     ]
+    },
+    {
+     "texto": "En su superficie la presión es un 60 por ciento mayor que en la Tierra.",
+     "imagen": [
+      "Titan surface infrared",
+      "Titan infrared",
+      "Titan surface map"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lluvia de metano",
+   "frases": [
+    {
+     "texto": "En Titán hace unos 179 grados bajo cero.",
+     "imagen": [
+      "Titan surface Huygens",
+      "Huygens surface",
+      "Huygens Titan surface"
+     ]
+    },
+    {
+     "texto": "A ese frío, el metano, que aquí es un gas, se vuelve líquido.",
+     "imagen": [
+      "liquid methane",
+      "methane molecule",
+      "methane model"
+     ]
+    },
+    {
+     "texto": "Hay nubes, lluvia, ríos y mares de metano y etano.",
+     "imagen": [
+      "Titan lakes",
+      "Titan seas",
+      "Titan lakes radar"
+     ]
+    },
+    {
+     "texto": "Es el único lugar, además de la Tierra, con líquido en su superficie.",
+     "imagen": [
+      "Kraken Mare",
+      "Ligeia Mare",
+      "Titan Ligeia Mare"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El aterrizaje más lejano",
+   "frases": [
+    {
+     "texto": "En enero de 2005, la sonda europea Huygens bajó hasta Titán.",
+     "imagen": [
+      "Huygens probe",
+      "Huygens probe model",
+      "Huygens lander"
+     ]
+    },
+    {
+     "texto": "Viajó pegada a la nave Cassini durante siete años.",
+     "imagen": [
+      "Cassini spacecraft",
+      "Cassini Huygens",
+      "Cassini spacecraft model"
+     ]
+    },
+    {
+     "texto": "Es el aterrizaje más lejano jamás hecho por una máquina humana.",
+     "imagen": [
+      "Huygens descent",
+      "Huygens landing",
+      "Huygens descent Titan"
+     ]
+    },
+    {
+     "texto": "En sus fotos se ven piedras de hielo redondeadas, como cantos de río.",
+     "imagen": [
+      "Titan surface pebbles",
+      "Huygens image Titan",
+      "Titan surface color"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Urano, el planeta tumbado",
+   "frases": [
+    {
+     "texto": "Más allá de Saturno está Urano, un gigante de hielo.",
+     "imagen": [
+      "Uranus Voyager",
+      "Uranus Voyager 2",
+      "Uranus planet"
+     ]
+    },
+    {
+     "texto": "Gira tumbado de lado, como una pelota que rueda.",
+     "imagen": [
+      "Uranus rings",
+      "Uranus Keck",
+      "Uranus Hubble"
+     ]
+    },
+    {
+     "texto": "Cada polo pasa unos 42 años seguidos de sol y otros 42 a oscuras.",
+     "imagen": [
+      "Uranus axial tilt",
+      "Uranus tilt",
+      "Uranus Webb"
+     ]
+    },
+    {
+     "texto": "Su temperatura media ronda los 195 grados bajo cero.",
+     "imagen": [
+      "Uranus Webb rings",
+      "Uranus infrared",
+      "Uranus color"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Miranda y el gran acantilado",
+   "frases": [
+    {
+     "texto": "Una de las lunas de Urano, Miranda, parece hecha de trozos pegados.",
+     "imagen": [
+      "Miranda Voyager",
+      "Miranda moon",
+      "Miranda Uranus"
+     ]
+    },
+    {
+     "texto": "Allí está Verona Rupes, el acantilado más alto conocido del sistema solar.",
+     "imagen": [
+      "Verona Rupes",
+      "Verona Rupes Miranda",
+      "Miranda cliff"
+     ]
+    },
+    {
+     "texto": "Se calcula que mide unos 20 kilómetros de altura.",
+     "imagen": [
+      "Miranda surface",
+      "Miranda Voyager 2",
+      "Miranda terrain"
+     ]
+    },
+    {
+     "texto": "Con su gravedad tan débil, una piedra tardaría varios minutos en caer hasta abajo.",
+     "imagen": [
+      "falling rock",
+      "rockfall",
+      "cliff face"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Neptuno, el reino del viento",
+   "frases": [
+    {
+     "texto": "Seguimos hasta Neptuno, a unos 4.500 millones de kilómetros del Sol.",
+     "imagen": [
+      "Neptune Voyager",
+      "Neptune Voyager 2",
+      "Neptune planet"
+     ]
+    },
+    {
+     "texto": "Allí la luz del Sol llega unas novecientas veces más débil que a la Tierra.",
+     "imagen": [
+      "Neptune Webb",
+      "Neptune rings Webb",
+      "Neptune infrared"
+     ]
+    },
+    {
+     "texto": "Su temperatura media ronda los 200 grados bajo cero.",
+     "imagen": [
+      "Neptune clouds",
+      "Neptune clouds Voyager",
+      "Neptune bright clouds"
+     ]
+    },
+    {
+     "texto": "Y, sin embargo, es el planeta más ventoso del sistema solar.",
+     "imagen": [
+      "Neptune Hubble",
+      "Neptune storm",
+      "Neptune storm Hubble"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Vientos de dos mil kilómetros por hora",
+   "frases": [
+    {
+     "texto": "Sus vientos superan los 2.000 kilómetros por hora.",
+     "imagen": [
+      "Neptune scooter",
+      "Neptune Scooter cloud",
+      "Neptune wind"
+     ]
+    },
+    {
+     "texto": "Van más rápido que el sonido en la Tierra.",
+     "imagen": [
+      "sonic boom",
+      "supersonic jet",
+      "vapor cone jet"
+     ]
+    },
+    {
+     "texto": "En 1989 se vio en Neptuno una mancha oscura tan grande como la Tierra.",
+     "imagen": [
+      "Great Dark Spot",
+      "Neptune Great Dark Spot",
+      "Neptune dark spot"
+     ]
+    },
+    {
+     "texto": "Años después, esa tormenta había desaparecido.",
+     "imagen": [
+      "Neptune dark spot Hubble",
+      "Neptune dark vortex",
+      "Neptune new dark spot"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una sola visita",
+   "frases": [
+    {
+     "texto": "Solo una nave ha visitado Neptuno: la Voyager 2, en agosto de 1989.",
+     "imagen": [
+      "Voyager 2",
+      "Voyager spacecraft",
+      "Voyager spacecraft model"
+     ]
+    },
+    {
+     "texto": "Tardó doce años en llegar.",
+     "imagen": [
+      "Voyager launch",
+      "Titan Centaur Voyager",
+      "Voyager 2 launch"
+     ]
+    },
+    {
+     "texto": "Casi todo lo que sabemos de cerca de Neptuno viene de ese paso.",
+     "imagen": [
+      "Neptune crescent",
+      "Neptune Triton crescent",
+      "Neptune Voyager departing"
+     ]
+    },
+    {
+     "texto": "Hoy los telescopios lo siguen vigilando desde lejos.",
+     "imagen": [
+      "James Webb Space Telescope",
+      "Webb telescope mirror",
+      "JWST mirror"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Tritón y sus géiseres",
+   "frases": [
+    {
+     "texto": "La gran luna de Neptuno es Tritón.",
+     "imagen": [
+      "Triton Voyager",
+      "Triton moon",
+      "Triton Voyager 2"
+     ]
+    },
+    {
+     "texto": "Es una de las superficies más frías medidas: unos 235 grados bajo cero.",
+     "imagen": [
+      "Triton surface",
+      "Triton color",
+      "Triton mosaic"
+     ]
+    },
+    {
+     "texto": "Aun así, la Voyager 2 descubrió que tiene géiseres activos.",
+     "imagen": [
+      "Triton geyser",
+      "Triton plumes",
+      "Triton south polar cap"
+     ]
+    },
+    {
+     "texto": "Lanzan material a más de ocho kilómetros de altura.",
+     "imagen": [
+      "Triton cantaloupe terrain",
+      "Triton terrain",
+      "Triton limb"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La luna que va al revés",
+   "frases": [
+    {
+     "texto": "Tritón tiene otra rareza: gira alrededor de Neptuno en sentido contrario.",
+     "imagen": [
+      "Triton orbit",
+      "retrograde orbit",
+      "Triton Neptune"
+     ]
+    },
+    {
+     "texto": "Es la única luna grande del sistema solar que lo hace.",
+     "imagen": [
+      "moons of the Solar System",
+      "Solar System moons",
+      "largest moons"
+     ]
+    },
+    {
+     "texto": "Por eso se cree que fue un mundo capturado por la gravedad de Neptuno.",
+     "imagen": [
+      "Kuiper belt",
+      "Kuiper belt objects",
+      "Pluto New Horizons"
+     ]
+    },
+    {
+     "texto": "Quizá fue un pariente de Plutón, atrapado hace mucho tiempo.",
+     "imagen": [
+      "Pluto New Horizons color",
+      "Pluto true color",
+      "Pluto Charon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Plutón, el frío del borde",
+   "frases": [
+    {
+     "texto": "Más allá está Plutón, con una media de unos 225 grados bajo cero.",
+     "imagen": [
+      "Pluto New Horizons",
+      "Pluto global",
+      "Pluto enhanced color"
+     ]
+    },
+    {
+     "texto": "La sonda New Horizons lo visitó en 2015.",
+     "imagen": [
+      "New Horizons spacecraft",
+      "New Horizons probe",
+      "New Horizons model"
+     ]
+    },
+    {
+     "texto": "Encontró montañas de hielo de agua y llanuras de nitrógeno helado.",
+     "imagen": [
+      "Sputnik Planitia",
+      "Pluto mountains",
+      "Tombaugh Regio"
+     ]
+    },
+    {
+     "texto": "Allí el Sol es solo una estrella muy brillante en un cielo negro.",
+     "imagen": [
+      "Pluto haze",
+      "Pluto atmosphere haze",
+      "Pluto night side"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Vuelta hacia el centro",
+   "frases": [
+    {
+     "texto": "Hemos visto el frío del borde del sistema solar.",
+     "imagen": [
+      "Solar System diagram",
+      "Solar System scale",
+      "Solar System orbits"
+     ]
+    },
+    {
+     "texto": "Ahora toca ir en dirección contraria, hacia el corazón de todo.",
+     "imagen": [
+      "Sun corona eclipse",
+      "total solar eclipse",
+      "solar eclipse corona"
+     ]
+    },
+    {
+     "texto": "Vamos al Sol, la estrella que lo mueve todo.",
+     "imagen": [
+      "Sun visible light",
+      "Sun photosphere",
+      "Sun SDO visible"
+     ]
+    },
+    {
+     "texto": "Y allí las cifras dejan de parecer reales.",
+     "imagen": [
+      "Sun ultraviolet SDO",
+      "Sun extreme ultraviolet",
+      "Sun SOHO"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El Sol por dentro",
+   "frases": [
+    {
+     "texto": "En el centro del Sol, la temperatura llega a unos 15 millones de grados.",
+     "imagen": [
+      "solar interior",
+      "Sun interior",
+      "Sun structure"
+     ]
+    },
+    {
+     "texto": "Allí el hidrógeno se une para formar helio y suelta una energía enorme.",
+     "imagen": [
+      "nuclear fusion",
+      "proton-proton chain",
+      "fusion hydrogen helium"
+     ]
+    },
+    {
+     "texto": "Esa energía tarda muchísimo en salir hasta la superficie.",
+     "imagen": [
+      "Sun layers",
+      "Sun cutaway",
+      "solar structure diagram"
+     ]
+    },
+    {
+     "texto": "Y luego viaja hasta la Tierra en algo más de ocho minutos.",
+     "imagen": [
+      "sunlight Earth",
+      "sunrise from space",
+      "Sun from ISS"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La superficie y la corona",
+   "frases": [
+    {
+     "texto": "La superficie visible del Sol está a unos 5.500 grados.",
+     "imagen": [
+      "sunspots",
+      "sunspot",
+      "sunspot closeup"
+     ]
+    },
+    {
+     "texto": "Pero su atmósfera exterior, la corona, puede llegar a dos millones de grados.",
+     "imagen": [
+      "solar corona",
+      "corona eclipse",
+      "solar corona eclipse"
+     ]
+    },
+    {
+     "texto": "Es uno de los grandes misterios: lejos del centro hace más calor.",
+     "imagen": [
+      "coronal loops",
+      "solar loops",
+      "coronal loop"
+     ]
+    },
+    {
+     "texto": "Esa corona solo se ve a simple vista durante un eclipse total.",
+     "imagen": [
+      "eclipse 2017",
+      "total eclipse 2017",
+      "eclipse totality"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las tormentas del Sol",
+   "frases": [
+    {
+     "texto": "A veces, el Sol lanza llamaradas que brillan de golpe.",
+     "imagen": [
+      "solar flare",
+      "solar flare SDO",
+      "X-class solar flare"
+     ]
+    },
+    {
+     "texto": "Y expulsa nubes de gas cargado hacia el espacio.",
+     "imagen": [
+      "coronal mass ejection",
+      "CME SOHO",
+      "coronal mass ejection SDO"
+     ]
+    },
+    {
+     "texto": "Cuando llegan a la Tierra, provocan auroras y pueden dañar satélites y redes eléctricas.",
+     "imagen": [
+      "aurora storm",
+      "aurora australis",
+      "aurora ISS"
+     ]
+    },
+    {
+     "texto": "En 1859, una de esas tormentas hizo saltar chispas en los telégrafos.",
+     "imagen": [
+      "telegraph",
+      "telegraph key",
+      "Morse telegraph"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La nave que tocó el Sol",
+   "frases": [
+    {
+     "texto": "Para estudiar el Sol de cerca, la NASA lanzó la sonda Parker Solar Probe.",
+     "imagen": [
+      "Parker Solar Probe spacecraft",
+      "Parker Solar Probe artist",
+      "Parker Solar Probe launch"
+     ]
+    },
+    {
+     "texto": "Lleva un escudo de carbono que la protege del calor.",
+     "imagen": [
+      "Parker Solar Probe heat shield",
+      "heat shield Parker",
+      "thermal protection system Parker"
+     ]
+    },
+    {
+     "texto": "El 24 de diciembre de 2024 pasó a solo 6,1 millones de kilómetros de la superficie.",
+     "imagen": [
+      "Parker Solar Probe perihelion",
+      "Parker Solar Probe Sun",
+      "Parker Solar Probe corona"
+     ]
+    },
+    {
+     "texto": "Iba a unos 690.000 kilómetros por hora, el objeto más rápido hecho nunca por el ser humano.",
+     "imagen": [
+      "Parker Solar Probe WISPR",
+      "WISPR",
+      "Parker Solar Probe image"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Más allá del Sol",
+   "frases": [
+    {
+     "texto": "El Sol es solo una estrella entre cientos de miles de millones en nuestra galaxia.",
+     "imagen": [
+      "Milky Way",
+      "Milky Way center",
+      "Milky Way Gaia"
+     ]
+    },
+    {
+     "texto": "Hoy conocemos miles de planetas que giran alrededor de otras estrellas.",
+     "imagen": [
+      "exoplanets",
+      "exoplanet artist",
+      "exoplanet illustration"
+     ]
+    },
+    {
+     "texto": "Se llaman exoplanetas, y algunos son muy distintos a los nuestros.",
+     "imagen": [
+      "hot Jupiter",
+      "hot Jupiter artist",
+      "hot Jupiter illustration"
+     ]
+    },
+    {
+     "texto": "Entre ellos están algunos de los lugares más extremos que conocemos.",
+     "imagen": [
+      "Kepler telescope",
+      "Kepler spacecraft",
+      "Kepler space telescope"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "WASP-76b, donde llueve hierro",
+   "frases": [
+    {
+     "texto": "A unos 640 años luz, en la constelación de Piscis, gira el planeta WASP-76b.",
+     "imagen": [
+      "WASP-76b",
+      "Pisces constellation",
+      "Pisces constellation map"
+     ]
+    },
+    {
+     "texto": "Es un gigante de gas que pasa pegado a su estrella.",
+     "imagen": [
+      "WASP-76",
+      "WASP-76 b",
+      "exoplanet star close"
+     ]
+    },
+    {
+     "texto": "Siempre le muestra la misma cara, igual que la Luna a la Tierra.",
+     "imagen": [
+      "tidal locking",
+      "tidally locked",
+      "tidal locking diagram"
+     ]
+    },
+    {
+     "texto": "Así que tiene un lado de día eterno y otro de noche eterna.",
+     "imagen": [
+      "exoplanet day night",
+      "day night side planet",
+      "exoplanet night side"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un horno de un lado, lluvia del otro",
+   "frases": [
+    {
+     "texto": "En su lado de día se superan los 2.400 grados.",
+     "imagen": [
+      "WASP-76b day side",
+      "exoplanet hot",
+      "lava planet"
+     ]
+    },
+    {
+     "texto": "Es tanto calor que el hierro se evapora y se mezcla con el aire.",
+     "imagen": [
+      "iron vapor",
+      "molten iron",
+      "liquid iron"
+     ]
+    },
+    {
+     "texto": "Fuertes vientos llevan ese vapor al lado de noche, que está a unos 1.500 grados.",
+     "imagen": [
+      "WASP-76b night side",
+      "WASP-76b artist",
+      "exoplanet iron rain night"
+     ]
+    },
+    {
+     "texto": "Allí el hierro se condensa en gotas y cae como lluvia.",
+     "imagen": [
+      "iron droplets",
+      "molten metal",
+      "molten metal pour"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo se descubrió",
+   "frases": [
+    {
+     "texto": "Este hallazgo se anunció en marzo de 2020.",
+     "imagen": [
+      "ESO headquarters",
+      "ESO Garching",
+      "European Southern Observatory"
+     ]
+    },
+    {
+     "texto": "Lo hizo el Observatorio Europeo Austral con el instrumento ESPRESSO.",
+     "imagen": [
+      "ESPRESSO spectrograph",
+      "ESPRESSO instrument",
+      "ESPRESSO VLT"
+     ]
+    },
+    {
+     "texto": "Está instalado en el Very Large Telescope, en el desierto de Atacama, en Chile.",
+     "imagen": [
+      "Very Large Telescope",
+      "VLT Paranal",
+      "Paranal Observatory"
+     ]
+    },
+    {
+     "texto": "Allí el cielo es tan seco y limpio que se ven detalles imposibles desde otros sitios.",
+     "imagen": [
+      "Paranal night sky",
+      "Paranal Milky Way",
+      "Atacama night sky"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "HD 189733b, el planeta azul",
+   "frases": [
+    {
+     "texto": "Ahora viajamos a otro planeta, llamado HD 189733b.",
+     "imagen": [
+      "HD 189733b",
+      "HD 189733 b",
+      "HD 189733"
+     ]
+    },
+    {
+     "texto": "Visto de cerca, sería de un azul cobalto precioso.",
+     "imagen": [
+      "HD 189733b blue",
+      "blue planet artist",
+      "HD 189733b color"
+     ]
+    },
+    {
+     "texto": "Pero ese azul no viene del agua, sino de una neblina con partículas de silicato.",
+     "imagen": [
+      "silicate",
+      "silicate mineral",
+      "silica sand"
+     ]
+    },
+    {
+     "texto": "Es el mismo tipo de material del que está hecho el vidrio.",
+     "imagen": [
+      "glass shards",
+      "broken glass",
+      "glass fragments"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cristal de lado",
+   "frases": [
+    {
+     "texto": "La NASA calcula que allí hace unos 1.200 grados.",
+     "imagen": [
+      "HD 189733b Hubble",
+      "HD 189733b artist",
+      "hot Jupiter HD 189733b"
+     ]
+    },
+    {
+     "texto": "Y sus vientos soplan a más de 8.600 kilómetros por hora.",
+     "imagen": [
+      "HD 189733b winds",
+      "exoplanet winds",
+      "exoplanet atmosphere"
+     ]
+    },
+    {
+     "texto": "Eso es unas siete veces la velocidad del sonido.",
+     "imagen": [
+      "speed of sound",
+      "shock wave",
+      "Schlieren photograph"
+     ]
+    },
+    {
+     "texto": "La NASA dice que allí podría llover cristal, y además de lado, empujado por esos vientos.",
+     "imagen": [
+      "glass rain",
+      "glass beads",
+      "glass marbles"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cómo se estudian mundos tan lejanos",
+   "frases": [
+    {
+     "texto": "Ninguna nave ha llegado a esos planetas.",
+     "imagen": [
+      "Hubble Space Telescope",
+      "Hubble telescope",
+      "Hubble orbit"
+     ]
+    },
+    {
+     "texto": "Lo que sabemos viene de la luz de su estrella al atravesar su aire.",
+     "imagen": [
+      "exoplanet transit",
+      "transit method",
+      "planet transit diagram"
+     ]
+    },
+    {
+     "texto": "Cada gas deja una huella en esa luz, como un código de barras.",
+     "imagen": [
+      "spectrum",
+      "absorption spectrum",
+      "spectral lines"
+     ]
+    },
+    {
+     "texto": "Los astrónomos leen esas huellas y deducen la temperatura y los vientos.",
+     "imagen": [
+      "spectrograph",
+      "spectroscope",
+      "prism spectrum"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cuando muere una estrella gigante",
+   "frases": [
+    {
+     "texto": "Ahora vamos a lugares todavía más raros.",
+     "imagen": [
+      "supernova remnant",
+      "Cassiopeia A",
+      "Cassiopeia A Chandra"
+     ]
+    },
+    {
+     "texto": "Cuando una estrella muy grande se queda sin combustible, explota.",
+     "imagen": [
+      "supernova",
+      "supernova 1987A",
+      "SN 1987A"
+     ]
+    },
+    {
+     "texto": "Es una supernova, y puede brillar más que toda una galaxia durante un tiempo.",
+     "imagen": [
+      "supernova galaxy",
+      "supernova Hubble",
+      "SN 2014J"
+     ]
+    },
+    {
+     "texto": "Lo que queda en el centro puede ser algo increíble.",
+     "imagen": [
+      "neutron star artist",
+      "neutron star illustration",
+      "neutron star"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Estrellas de neutrones",
+   "frases": [
+    {
+     "texto": "A veces queda una estrella de neutrones.",
+     "imagen": [
+      "neutron star",
+      "neutron star size",
+      "neutron star comparison"
+     ]
+    },
+    {
+     "texto": "Mide solo unos 20 kilómetros de ancho, como una ciudad.",
+     "imagen": [
+      "Manhattan aerial",
+      "Manhattan skyline",
+      "Manhattan island"
+     ]
+    },
+    {
+     "texto": "Pero tiene más masa que todo nuestro Sol.",
+     "imagen": [
+      "neutron star Sun",
+      "neutron star structure",
+      "neutron star interior"
+     ]
+    },
+    {
+     "texto": "Es una de las cosas más densas que existen.",
+     "imagen": [
+      "neutron star diagram",
+      "neutron star cross section",
+      "neutron star layers"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un terrón que pesa como una montaña",
+   "frases": [
+    {
+     "texto": "Un terrón de azúcar de su materia pesaría unos mil millones de toneladas.",
+     "imagen": [
+      "sugar cube",
+      "sugar cubes",
+      "cube of sugar"
+     ]
+    },
+    {
+     "texto": "Es tanto como una montaña entera.",
+     "imagen": [
+      "mountain",
+      "Matterhorn",
+      "Mont Blanc"
+     ]
+    },
+    {
+     "texto": "Allí la gravedad es tan fuerte que todo queda aplastado.",
+     "imagen": [
+      "neutron star gravity",
+      "gravity well",
+      "spacetime curvature"
+     ]
+    },
+    {
+     "texto": "Ni siquiera los átomos pueden mantener su forma normal.",
+     "imagen": [
+      "atom model",
+      "atom diagram",
+      "Bohr model"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Faros que giran",
+   "frases": [
+    {
+     "texto": "Muchas estrellas de neutrones giran muy deprisa y lanzan rayos de energía.",
+     "imagen": [
+      "pulsar",
+      "pulsar artist",
+      "pulsar diagram"
+     ]
+    },
+    {
+     "texto": "Si uno de esos rayos nos apunta, lo vemos parpadear como un faro.",
+     "imagen": [
+      "lighthouse night",
+      "lighthouse beam",
+      "lighthouse"
+     ]
+    },
+    {
+     "texto": "Se llaman púlsares.",
+     "imagen": [
+      "pulsar illustration",
+      "pulsar beams",
+      "pulsar schematic"
+     ]
+    },
+    {
+     "texto": "El más rápido conocido gira 43.000 veces por minuto.",
+     "imagen": [
+      "Terzan 5",
+      "globular cluster Terzan 5",
+      "Terzan 5 Hubble"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La nebulosa del Cangrejo",
+   "frases": [
+    {
+     "texto": "Uno de los púlsares más famosos está en la nebulosa del Cangrejo.",
+     "imagen": [
+      "Crab Nebula",
+      "Crab Nebula Hubble",
+      "Crab Nebula Webb"
+     ]
+    },
+    {
+     "texto": "Es lo que queda de una estrella que explotó en el año 1054.",
+     "imagen": [
+      "Crab Nebula mosaic",
+      "Crab nebula composite",
+      "Messier 1"
+     ]
+    },
+    {
+     "texto": "Astrónomos de China la vieron brillar en el cielo incluso de día.",
+     "imagen": [
+      "Chinese astronomy",
+      "Chinese star map",
+      "Dunhuang star chart"
+     ]
+    },
+    {
+     "texto": "Su púlsar central gira unas treinta veces por segundo.",
+     "imagen": [
+      "Crab Pulsar",
+      "Crab Nebula pulsar",
+      "Crab Nebula Chandra"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Magnetares",
+   "frases": [
+    {
+     "texto": "Algunas estrellas de neutrones tienen un campo magnético descomunal.",
+     "imagen": [
+      "magnetar",
+      "magnetar artist",
+      "magnetar illustration"
+     ]
+    },
+    {
+     "texto": "Una estrella de neutrones normal ya tiene un campo billones de veces más fuerte que la Tierra.",
+     "imagen": [
+      "magnetic field lines",
+      "magnetic field",
+      "iron filings magnet"
+     ]
+    },
+    {
+     "texto": "Los magnetares son todavía unas mil veces más fuertes.",
+     "imagen": [
+      "magnetar magnetic field",
+      "SGR 1806-20",
+      "magnetar burst"
+     ]
+    },
+    {
+     "texto": "De vez en cuando sueltan destellos tan potentes que se detectan desde muy lejos.",
+     "imagen": [
+      "gamma-ray burst",
+      "gamma ray burst",
+      "Fermi gamma-ray"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Choques que fabrican oro",
+   "frases": [
+    {
+     "texto": "A veces, dos estrellas de neutrones giran juntas hasta chocar.",
+     "imagen": [
+      "neutron star merger",
+      "neutron star collision",
+      "kilonova"
+     ]
+    },
+    {
+     "texto": "En 2017 se detectó uno de esos choques por las ondas que movió en el espacio.",
+     "imagen": [
+      "LIGO",
+      "LIGO Hanford",
+      "LIGO Livingston"
+     ]
+    },
+    {
+     "texto": "Esos choques lanzan elementos pesados, como el oro y el platino.",
+     "imagen": [
+      "gold nugget",
+      "gold nuggets",
+      "native gold"
+     ]
+    },
+    {
+     "texto": "Así que parte del oro de la Tierra pudo nacer en un sitio así.",
+     "imagen": [
+      "gold coins",
+      "gold bars",
+      "gold ingot"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los agujeros negros",
+   "frases": [
+    {
+     "texto": "Si la estrella que muere es aún más grande, puede formar un agujero negro.",
+     "imagen": [
+      "black hole artist",
+      "black hole illustration",
+      "black hole"
+     ]
+    },
+    {
+     "texto": "Es una zona donde la gravedad es tan fuerte que ni la luz puede escapar.",
+     "imagen": [
+      "black hole accretion disk",
+      "accretion disk",
+      "black hole disk"
+     ]
+    },
+    {
+     "texto": "Su borde se llama horizonte de sucesos.",
+     "imagen": [
+      "event horizon",
+      "black hole event horizon",
+      "black hole simulation"
+     ]
+    },
+    {
+     "texto": "Lo que lo cruza ya no puede volver a salir.",
+     "imagen": [
+      "black hole visualization",
+      "black hole NASA",
+      "black hole Goddard"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Cygnus X-1, el primero",
+   "frases": [
+    {
+     "texto": "El primer objeto aceptado como agujero negro fue Cygnus X-1.",
+     "imagen": [
+      "Cygnus X-1",
+      "Cygnus X-1 artist",
+      "Cygnus X-1 illustration"
+     ]
+    },
+    {
+     "texto": "Se descubrió en 1964 como una fuente de rayos X en la constelación del Cisne.",
+     "imagen": [
+      "Cygnus constellation",
+      "Cygnus constellation map",
+      "Cygnus star chart"
+     ]
+    },
+    {
+     "texto": "Allí, un agujero negro roba gas a una estrella azul gigante que tiene al lado.",
+     "imagen": [
+      "black hole companion star",
+      "X-ray binary",
+      "X-ray binary artist"
+     ]
+    },
+    {
+     "texto": "Ese gas se calienta tanto al caer que brilla en rayos X.",
+     "imagen": [
+      "Chandra X-ray Observatory",
+      "Chandra spacecraft",
+      "Chandra telescope"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La primera foto de un agujero negro",
+   "frases": [
+    {
+     "texto": "En 2019 se presentó la primera imagen de un agujero negro.",
+     "imagen": [
+      "M87 black hole",
+      "M87 Event Horizon Telescope",
+      "Messier 87 black hole"
+     ]
+    },
+    {
+     "texto": "Está en el centro de la galaxia M87, muy lejos de nosotros.",
+     "imagen": [
+      "Messier 87",
+      "M87 galaxy",
+      "M87 jet"
+     ]
+    },
+    {
+     "texto": "Se ve como un anillo de luz alrededor de una sombra oscura.",
+     "imagen": [
+      "black hole shadow",
+      "M87 polarized",
+      "M87 shadow"
+     ]
+    },
+    {
+     "texto": "Para lograrla, se unieron radiotelescopios de todo el planeta.",
+     "imagen": [
+      "Event Horizon Telescope",
+      "ALMA antennas",
+      "ALMA observatory"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El agujero negro de nuestra galaxia",
+   "frases": [
+    {
+     "texto": "En el centro de nuestra galaxia hay otro agujero negro gigante: Sagitario A*.",
+     "imagen": [
+      "Sagittarius A*",
+      "Sagittarius A",
+      "Sgr A*"
+     ]
+    },
+    {
+     "texto": "Tiene unos cuatro millones de veces la masa del Sol.",
+     "imagen": [
+      "Galactic Center",
+      "Galactic Center Chandra",
+      "Milky Way center infrared"
+     ]
+    },
+    {
+     "texto": "Está a unos 27.000 años luz de la Tierra.",
+     "imagen": [
+      "Sagittarius constellation",
+      "Sagittarius Milky Way",
+      "Sagittarius star field"
+     ]
+    },
+    {
+     "texto": "Su primera imagen se presentó en mayo de 2022.",
+     "imagen": [
+      "Sagittarius A* Event Horizon Telescope",
+      "Sgr A* image",
+      "Sagittarius A* image"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Estirados como fideos",
+   "frases": [
+    {
+     "texto": "Acercarse a un agujero negro sería el viaje más extremo posible.",
+     "imagen": [
+      "black hole tidal",
+      "tidal disruption",
+      "tidal disruption event"
+     ]
+    },
+    {
+     "texto": "La gravedad tiraría mucho más de los pies que de la cabeza.",
+     "imagen": [
+      "spaghettification",
+      "tidal force diagram",
+      "tidal stretching"
+     ]
+    },
+    {
+     "texto": "Los científicos lo llaman, con humor, espaguetización.",
+     "imagen": [
+      "spaghetti",
+      "spaghetti pasta",
+      "dry spaghetti"
+     ]
+    },
+    {
+     "texto": "Ningún objeto, ni de metal ni de roca, aguantaría ese tirón.",
+     "imagen": [
+      "tidal disruption artist",
+      "star torn apart",
+      "star shredded black hole"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El tiempo que se frena",
+   "frases": [
+    {
+     "texto": "Cerca de un agujero negro pasa algo todavía más extraño.",
+     "imagen": [
+      "gravitational lensing",
+      "gravitational lens",
+      "Einstein ring"
+     ]
+    },
+    {
+     "texto": "Según la relatividad, el tiempo allí corre más despacio.",
+     "imagen": [
+      "clock",
+      "pocket watch",
+      "clock face"
+     ]
+    },
+    {
+     "texto": "Este efecto es real y también se nota, muy poco, en la Tierra.",
+     "imagen": [
+      "atomic clock",
+      "cesium atomic clock",
+      "atomic clock NIST"
+     ]
+    },
+    {
+     "texto": "Los satélites GPS tienen que corregirlo para no equivocarse de sitio.",
+     "imagen": [
+      "GPS satellite",
+      "GPS Block",
+      "GPS constellation"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El lugar más frío del universo",
+   "frases": [
+    {
+     "texto": "Después de tanto fuego, vamos al frío.",
+     "imagen": [
+      "Boomerang Nebula",
+      "Boomerang Nebula Hubble",
+      "Boomerang nebula"
+     ]
+    },
+    {
+     "texto": "A unos 5.000 años luz, en la constelación del Centauro, está la nebulosa del Bumerán.",
+     "imagen": [
+      "Centaurus constellation",
+      "Centaurus constellation map",
+      "Centaurus star chart"
+     ]
+    },
+    {
+     "texto": "Es una nube de gas que expulsa una estrella moribunda.",
+     "imagen": [
+      "planetary nebula",
+      "protoplanetary nebula",
+      "Egg Nebula"
+     ]
+    },
+    {
+     "texto": "Allí la temperatura es de unos 272 grados bajo cero.",
+     "imagen": [
+      "Boomerang Nebula ALMA",
+      "Boomerang ALMA",
+      "Boomerang Nebula 1998"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Más frío que el espacio vacío",
+   "frases": [
+    {
+     "texto": "El cero absoluto, lo más frío posible, está a 273,15 grados bajo cero.",
+     "imagen": [
+      "absolute zero",
+      "thermometer",
+      "thermometer scale"
+     ]
+    },
+    {
+     "texto": "La nebulosa del Bumerán está a solo un grado de ese límite.",
+     "imagen": [
+      "Boomerang Nebula Hubble 2005",
+      "Bow tie nebula",
+      "Boomerang Nebula image"
+     ]
+    },
+    {
+     "texto": "Es más fría incluso que el resplandor del Big Bang que llena todo el espacio.",
+     "imagen": [
+      "cosmic microwave background",
+      "Planck CMB",
+      "CMB Planck"
+     ]
+    },
+    {
+     "texto": "Se enfría porque su gas se expande muy deprisa, como el aire de un espray.",
+     "imagen": [
+      "aerosol spray",
+      "spray can",
+      "aerosol can"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El eco del Big Bang",
+   "frases": [
+    {
+     "texto": "Ese resplandor del Big Bang es la luz más antigua que podemos ver.",
+     "imagen": [
+      "Planck satellite",
+      "Planck spacecraft",
+      "Planck telescope"
+     ]
+    },
+    {
+     "texto": "Hoy está muy fría, a menos de tres grados por encima del cero absoluto.",
+     "imagen": [
+      "WMAP",
+      "WMAP sky",
+      "cosmic microwave background WMAP"
+     ]
+    },
+    {
+     "texto": "Llega desde todas las direcciones del cielo.",
+     "imagen": [
+      "all-sky map",
+      "all sky",
+      "Planck all-sky"
+     ]
+    },
+    {
+     "texto": "Es como el calor que queda en una habitación mucho después de apagar el fuego.",
+     "imagen": [
+      "embers",
+      "glowing embers",
+      "fireplace embers"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El vacío entre galaxias",
+   "frases": [
+    {
+     "texto": "Entre las galaxias hay enormes espacios casi vacíos.",
+     "imagen": [
+      "cosmic web",
+      "cosmic web simulation",
+      "large-scale structure"
+     ]
+    },
+    {
+     "texto": "Allí puede haber apenas unos pocos átomos por metro cúbico.",
+     "imagen": [
+      "intergalactic space",
+      "galaxy cluster",
+      "galaxy cluster Hubble"
+     ]
+    },
+    {
+     "texto": "Ni el mejor vacío de un laboratorio de la Tierra se le acerca.",
+     "imagen": [
+      "vacuum chamber",
+      "vacuum chamber NASA",
+      "Space Environment Simulation"
+     ]
+    },
+    {
+     "texto": "Es oscuro, frío y silencioso como ningún otro lugar.",
+     "imagen": [
+      "dark sky stars",
+      "starry sky",
+      "night sky stars"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Puede sobrevivir algo?",
+   "frases": [
+    {
+     "texto": "¿Hay algún ser vivo capaz de aguantar parte de estos ambientes?",
+     "imagen": [
+      "tardigrade",
+      "tardigrade microscope",
+      "water bear tardigrade"
+     ]
+    },
+    {
+     "texto": "Los tardígrados, animales diminutos de menos de un milímetro, son un buen candidato.",
+     "imagen": [
+      "tardigrade SEM",
+      "tardigrade electron microscope",
+      "Hypsibius"
+     ]
+    },
+    {
+     "texto": "En 2007, la Agencia Espacial Europea los expuso al vacío del espacio y algunos sobrevivieron.",
+     "imagen": [
+      "Foton-M3",
+      "Foton capsule",
+      "Foton spacecraft"
+     ]
+    },
+    {
+     "texto": "Aun así, ninguno aguantaría un día en Venus o junto a una estrella de neutrones.",
+     "imagen": [
+      "tardigrade moss",
+      "moss closeup",
+      "moss macro"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que hemos visto",
+   "frases": [
+    {
+     "texto": "Hemos visitado un planeta de 430 grados de día y 180 bajo cero de noche.",
+     "imagen": [
+      "Mercury MESSENGER mosaic",
+      "Mercury mosaic",
+      "Mercury global mosaic"
+     ]
+    },
+    {
+     "texto": "Un mundo que aplasta y quema a la vez, y lunas con volcanes y lagos de metano.",
+     "imagen": [
+      "Venus Magellan topography",
+      "Io Voyager",
+      "Titan Cassini radar"
+     ]
+    },
+    {
+     "texto": "Planetas donde llueve hierro o, quizá, cristal.",
+     "imagen": [
+      "exoplanet artwork",
+      "exoplanet artist concept",
+      "alien planet artist"
+     ]
+    },
+    {
+     "texto": "Y estrellas tan densas que un terrón pesaría como una montaña.",
+     "imagen": [
+      "neutron star NASA",
+      "neutron star Goddard",
+      "neutron star rendering"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El punto azul pálido",
+   "frases": [
+    {
+     "texto": "En febrero de 1990, la Voyager 1 se giró y fotografió la Tierra desde muy lejos.",
+     "imagen": [
+      "Pale Blue Dot",
+      "Pale Blue Dot Voyager",
+      "Pale Blue Dot revisited"
+     ]
+    },
+    {
+     "texto": "Desde allí, nuestro planeta era un punto diminuto en un rayo de luz.",
+     "imagen": [
+      "Family Portrait Voyager",
+      "Voyager family portrait",
+      "Solar System family portrait"
+     ]
+    },
+    {
+     "texto": "Después de este viaje, ese punto parece todavía más especial.",
+     "imagen": [
+      "Earth from Cassini",
+      "Earth from Saturn",
+      "Day the Earth Smiled"
+     ]
+    },
+    {
+     "texto": "Es, que sepamos, el único lugar del universo donde podemos vivir sin protección.",
+     "imagen": [
+      "Earthrise",
+      "Earthrise Apollo 8",
+      "Earth rising Moon"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Y ahora, tú",
+   "frases": [
+    {
+     "texto": "La ciencia sigue buscando lugares aún más extremos.",
+     "imagen": [
+      "radio telescope",
+      "radio telescope array",
+      "Very Large Array"
+     ]
+    },
+    {
+     "texto": "Cada año aparecen planetas nuevos y fenómenos que nadie había previsto.",
+     "imagen": [
+      "TESS spacecraft",
+      "TESS satellite",
+      "Transiting Exoplanet Survey Satellite"
+     ]
+    },
+    {
+     "texto": "Y dime: ¿cuál de estos lugares te ha parecido más increíble?",
+     "imagen": [
+      "Milky Way over observatory",
+      "observatory night",
+      "observatory Milky Way"
+     ]
+    },
+    {
+     "texto": "Déjalo en los comentarios: leo todas las respuestas.",
+     "imagen": [
+      "telescope night",
+      "amateur telescope",
+      "telescope stars"
+     ]
+    }
+   ]
+  }
+ ]
+}
