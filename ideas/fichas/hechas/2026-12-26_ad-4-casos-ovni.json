@@ -3,7 +3,7 @@
  "canal": "Archivo Desclasificado",
  "formato": "largo",
  "estilo": "documental",
- "voz_propia": false,
+ "voz_propia": true,
  "fotos": "mixto",
  "musica": "misterio",
  "volumen_musica": 0.1,
@@ -35,43 +35,50 @@
    "texto": "Un piloto iraní aprieta el botón para disparar un misil… y su panel de armas se apaga.",
    "imagen": [
     "pixabay:659687"
-   ]
+   ],
+   "audio": "archivo/voz/4casos/planos/p001.m4a"
   },
   {
    "texto": "Un coronel americano entra de noche en un bosque inglés con un medidor de radiación… y empieza a apuntar números.",
    "imagen": [
     "pixabay:2616537"
-   ]
+   ],
+   "audio": "archivo/voz/4casos/planos/p002.m4a"
   },
   {
    "texto": "Un caza español vuela más rápido que el sonido detrás de una luz roja… y la luz acelera.",
    "imagen": [
     "pixabay:9788636"
-   ]
+   ],
+   "audio": "archivo/voz/4casos/planos/p003.m4a"
   },
   {
    "texto": "Y un piloto de la Marina de Estados Unidos ve algo blanco, liso, sin alas… que se le escapa en segundos.",
    "imagen": [
     "pixabay:2562563"
-   ]
+   ],
+   "audio": "archivo/voz/4casos/planos/p004.m4a"
   },
   {
    "texto": "Cuatro casos. Cuatro países. Y algo en común: todos están en papeles oficiales.",
    "imagen": [
     "pixabay:7382940"
-   ]
+   ],
+   "audio": "archivo/voz/4casos/planos/p005.m4a"
   },
   {
    "texto": "Hoy te los cuento uno a uno. Y te aviso: el final de cada caso lo dejo para el final del vídeo.",
    "imagen": [
     "pixabay:7686633"
-   ]
+   ],
+   "audio": "archivo/voz/4casos/planos/p006.m4a"
   },
   {
    "texto": "Porque lo que dicen los documentos… no siempre es lo que te han contado.",
    "imagen": [
     "pixabay:424566"
-   ]
+   ],
+   "audio": "archivo/voz/4casos/planos/p007.m4a"
   }
  ],
  "secciones": [
@@ -82,103 +89,120 @@
      "texto": "Navidad de 1980. Inglaterra. Dos bases aéreas pegadas a un bosque: Bentwaters y Woodbridge.",
      "imagen": [
       "pixabay:5895422"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p008.m4a"
     },
     {
      "texto": "Son bases británicas, pero las usan los americanos.",
      "imagen": [
       "pixabay:170272"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p009.m4a"
     },
     {
      "texto": "Son las tres de la madrugada. Una patrulla de seguridad ve unas luces que parecen bajar entre los árboles.",
      "imagen": [
       "pixabay:5222267"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p010.m4a"
     },
     {
      "texto": "Piensan que se ha estrellado un avión. Y entran en el bosque a buscarlo.",
      "imagen": [
       "pixabay:3072434"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p011.m4a"
     },
     {
      "texto": "Esto lo dice el documento: vieron un objeto que brillaba, de aspecto metálico, con luces de colores.",
      "imagen": [
       "pixabay:3894871"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p012.m4a"
     },
     {
      "texto": "Al acercarse, el objeto se movió entre los árboles… y se fue.",
      "imagen": [
       "pixabay:2933976"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p013.m4a"
     },
     {
      "texto": "Al día siguiente vuelven con luz de día. En el suelo hay tres marcas, tres hendiduras que forman un triángulo.",
      "imagen": [
       "pixabay:6902428"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p014.m4a"
     },
     {
      "texto": "Y aquí entra el protagonista: el teniente coronel Charles Halt, el número dos de la base.",
      "imagen": [
       "pixabay:2436194"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p015.m4a"
     },
     {
      "texto": "Dos noches después, Halt va al bosque con varios hombres y un medidor de radiación del ejército.",
      "imagen": [
       "pixabay:1921149"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p016.m4a"
     },
     {
      "texto": "Lo mide todo. Y lo apunta en una grabadora.",
      "imagen": [
       "pixabay:1836298"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p017.m4a"
     },
     {
      "texto": "Según su memorando, el medidor marcó lo más alto en las tres marcas del suelo y en el centro del triángulo.",
      "imagen": [
       "File:Halt Memorandum.jpg"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p018.m4a"
     },
     {
      "texto": "Pero la noche no acaba ahí. Halt y sus hombres ven una luz roja, como un sol, que late entre los árboles.",
      "imagen": [
       "pixabay:2818748"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p019.m4a"
     },
     {
      "texto": "Y después, en el cielo, unas luces como estrellas que se quedan allí mucho rato.",
      "imagen": [
       "pixabay:4072727"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p020.m4a"
     },
     {
      "texto": "Halt lo escribe todo en una sola página. La firma el 13 de enero de 1981 y la manda al Ministerio de Defensa británico.",
      "imagen": [
       "pixabay:1941269"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p021.m4a"
     },
     {
      "texto": "El título del documento es: «Luces sin explicar».",
      "imagen": [
       "pixabay:1362879"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p022.m4a"
     },
     {
      "texto": "Durante años no se supo nada. El memorando salió a la luz en 1983, gracias a la ley de transparencia de Estados Unidos.",
      "imagen": [
       "pixabay:1273914"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p023.m4a"
     },
     {
      "texto": "¿Qué había en aquel bosque? Guárdate la pregunta. Te lo cuento al final.",
      "imagen": [
       "pixabay:1868885"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p024.m4a"
     }
    ]
   },
@@ -189,103 +213,120 @@
      "texto": "11 de noviembre de 1979. Un avión de pasajeros, un Super Caravelle de la compañía TAE, vuela de Palma de Mallorca a Canarias.",
      "imagen": [
       "pixabay:2307018"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p025.m4a"
     },
     {
      "texto": "Lleva 109 personas. La mayoría, turistas austriacos y alemanes.",
      "imagen": [
       "pixabay:70165"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p026.m4a"
     },
     {
      "texto": "Pasadas las once de la noche, la tripulación ve unas luces rojas.",
      "imagen": [
       "pixabay:7016815"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p027.m4a"
     },
     {
      "texto": "El comandante, Francisco Javier Lerdo de Tejada, pregunta al control de Barcelona: ¿hay algún avión cerca?",
      "imagen": [
       "pixabay:1379715"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p028.m4a"
     },
     {
      "texto": "La respuesta es no. En el radar no hay nada.",
      "imagen": [
       "pixabay:6599449"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p029.m4a"
     },
     {
      "texto": "El comandante cree que las luces se acercan. Y toma una decisión que nunca se había tomado en España.",
      "imagen": [
       "pixabay:3227572"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p030.m4a"
     },
     {
      "texto": "Desvía el avión… y aterriza de emergencia en Manises, en Valencia.",
      "imagen": [
       "pixabay:521540"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p031.m4a"
     },
     {
      "texto": "Pero esto solo es la mitad de la historia.",
      "imagen": [
       "pixabay:2939420"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p032.m4a"
     },
     {
      "texto": "Pasada la medianoche, en la base de Los Llanos, en Albacete, suena la alarma.",
      "imagen": [
       "pixabay:81779"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p033.m4a"
     },
     {
      "texto": "Despega un caza Mirage F1. Lo pilota el capitán Fernando Cámara.",
      "imagen": [
       "pixabay:89348"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p034.m4a"
     },
     {
      "texto": "Cámara encuentra una luz grande y roja. Va a por ella.",
      "imagen": [
       "pixabay:3335585"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p035.m4a"
     },
     {
      "texto": "Pide permiso para pasar la velocidad del sonido. Y la luz… se aleja.",
      "imagen": [
       "pixabay:99684"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p036.m4a"
     },
     {
      "texto": "Y entonces pasa algo más. En la cabina salta el aviso: alguien le está apuntando, como si un misil le tuviera en el punto de mira.",
      "imagen": [
       "pixabay:959592"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p037.m4a"
     },
     {
      "texto": "Ojo con este detalle. Lo cuenta el propio Cámara: vio la luz, pero su radar no detectó nada.",
      "imagen": [
       "pixabay:5336532"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p038.m4a"
     },
     {
      "texto": "Sin combustible y sin respuestas, vuelve a la base.",
      "imagen": [
       "pixabay:2741"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p039.m4a"
     },
     {
      "texto": "El Ejército del Aire abre un expediente. En 1994 se desclasifica. Hoy cualquiera puede leerlo.",
      "imagen": [
       "pixabay:1633406"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p040.m4a"
     },
     {
      "texto": "¿Qué eran aquellas luces rojas? Hay una explicación… pero no todos la aceptan. Te la cuento al final.",
      "imagen": [
       "pixabay:2762111"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p041.m4a"
     }
    ]
   },
@@ -296,109 +337,127 @@
      "texto": "19 de septiembre de 1976. Irán todavía es aliado de Estados Unidos.",
      "imagen": [
       "pixabay:2601591"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p042.m4a"
     },
     {
      "texto": "Pasada la medianoche, en el centro de mando aéreo de Teherán suena el teléfono.",
      "imagen": [
       "pixabay:3649196"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p043.m4a"
     },
     {
      "texto": "Son vecinos del barrio de Shemiran. Todos dicen lo mismo: hay una luz muy brillante en el cielo.",
      "imagen": [
       "pixabay:5164370"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p044.m4a"
     },
     {
      "texto": "El general de guardia sale a mirar. Y la ve.",
      "imagen": [
       "pixabay:5114501"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p045.m4a"
     },
     {
      "texto": "Ordena despegar un caza F-4 Phantom.",
      "imagen": [
       "pixabay:60528"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p046.m4a"
     },
     {
      "texto": "Según el informe, el primer piloto, el teniente Nazeri, se acerca… y pierde la radio y los instrumentos.",
      "imagen": [
       "pixabay:2829992"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p047.m4a"
     },
     {
      "texto": "Se aleja. Y todo vuelve a funcionar.",
      "imagen": [
       "pixabay:1869753"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p048.m4a"
     },
     {
      "texto": "A la una y cuarenta despega un segundo F-4. Lo pilota el comandante Parviz Jafari.",
      "imagen": [
       "pixabay:5016209"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p049.m4a"
     },
     {
      "texto": "Su radar engancha el objeto a 27 millas, unos 50 kilómetros. Según el informe, en el radar se ve tan grande como un avión cisterna.",
      "imagen": [
       "pixabay:5120030"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p050.m4a"
     },
     {
      "texto": "Jafari acelera. Y el objeto se aleja, como si quisiera guardar la distancia.",
      "imagen": [
       "pixabay:5727732"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p051.m4a"
     },
     {
      "texto": "Y ahora viene el momento que ha hecho famoso este caso. Del objeto sale otro, también brillante, que va hacia el caza.",
      "imagen": [
       "pixabay:7511785"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p052.m4a"
     },
     {
      "texto": "Jafari intenta disparar un misil. Y en ese momento… pierde el panel de armas. Y la radio.",
      "imagen": [
       "pixabay:63028"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p053.m4a"
     },
     {
      "texto": "Lo dice el informe: cuando intentó disparar, perdió las comunicaciones y el panel de armas.",
      "imagen": [
       "File:Tehran ufo 1976 1.jpg"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p054.m4a"
     },
     {
      "texto": "Después, un objeto brillante baja hacia el suelo e ilumina una zona grande del terreno.",
      "imagen": [
       "pixabay:8338929"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p055.m4a"
     },
     {
      "texto": "Lo importante no es solo lo que vieron. Es quién lo leyó.",
      "imagen": [
       "File:Tehran ufo 1976 2.jpg"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p056.m4a"
     },
     {
      "texto": "El informe lo escribió un oficial de la Fuerza Aérea de Estados Unidos, con lo que contaron los pilotos iraníes.",
      "imagen": [
       "File:Tehran ufo 1976 3.jpg"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p057.m4a"
     },
     {
      "texto": "Llegó a la Agencia de Inteligencia de Defensa. Y entre quienes lo recibieron estaba la Casa Blanca.",
      "imagen": [
       "pixabay:1623005"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p058.m4a"
     },
     {
      "texto": "¿Qué persiguieron los cazas iraníes? Te lo cuento al final. Y la respuesta no es la que esperas.",
      "imagen": [
       "pixabay:3608029"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p059.m4a"
     }
    ]
   },
@@ -409,97 +468,113 @@
      "texto": "Noviembre de 2004. Océano Pacífico, frente a California.",
      "imagen": [
       "pixabay:4331835"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p060.m4a"
     },
     {
      "texto": "El grupo del portaaviones Nimitz está de maniobras.",
      "imagen": [
       "File:USS Nimitz USS Bridge and USS Princeton participate in an underway replenishment.jpg"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p061.m4a"
     },
     {
      "texto": "Con él va el crucero Princeton, que lleva uno de los radares más potentes del mundo.",
      "imagen": [
       "pixabay:5765364"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p062.m4a"
     },
     {
      "texto": "Durante días, en el radar del Princeton aparecen contactos extraños. No son aviones. No son pájaros.",
      "imagen": [
       "pixabay:7087312"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p063.m4a"
     },
     {
      "texto": "El 14 de noviembre mandan a investigar a dos cazas F/A-18. Los pilotan el comandante David Fravor y la teniente Alex Dietrich.",
      "imagen": [
       "File:F-18F Super Hornet of VFA-41 in flight 2013.jpg"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p064.m4a"
     },
     {
      "texto": "Esto lo cuentan ellos. Fravor lo ha repetido incluso ante el Congreso de Estados Unidos.",
      "imagen": [
       "pixabay:1624419"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p065.m4a"
     },
     {
      "texto": "Abajo, el agua se agita, como si hubiera algo debajo.",
      "imagen": [
       "pixabay:10345738"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p066.m4a"
     },
     {
      "texto": "Y encima, un objeto blanco. Liso. Sin alas. Sin humo. Con forma de caramelo Tic Tac.",
      "imagen": [
       "pixabay:7158340"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p067.m4a"
     },
     {
      "texto": "Fravor baja hacia él. El objeto sube a su encuentro.",
      "imagen": [
       "pixabay:4442088"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p068.m4a"
     },
     {
      "texto": "Y de repente… desaparece.",
      "imagen": [
       "pixabay:49520"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p069.m4a"
     },
     {
      "texto": "Segundos después, el Princeton lo vuelve a detectar a unos 100 kilómetros, en el punto donde los cazas tenían que encontrarse.",
      "imagen": [
       "pixabay:4777615"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p070.m4a"
     },
     {
      "texto": "Fravor calcula que recorrió esa distancia en menos de un minuto. Ojo: es su cálculo, no un dato del radar.",
      "imagen": [
       "pixabay:3699314"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p071.m4a"
     },
     {
      "texto": "Esa misma tarde despega otro caza. Lo pilota el teniente Chad Underwood.",
      "imagen": [
       "pixabay:2486768"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p072.m4a"
     },
     {
      "texto": "Con su cámara de infrarrojos graba algo durante 76 segundos.",
      "imagen": [
       "pixabay:3756103"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p073.m4a"
     },
     {
      "texto": "El 27 de abril de 2020, el Departamento de Defensa de Estados Unidos publicó oficialmente ese vídeo. Y dijo que el objeto seguía sin identificar.",
      "imagen": [
       "pixabay:80394"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p074.m4a"
     },
     {
      "texto": "¿Era un avión secreto? ¿Un fallo de la cámara? ¿Algo más? Vamos con los veredictos.",
      "imagen": [
       "pixabay:3707306"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p075.m4a"
     }
    ]
   },
@@ -510,91 +585,106 @@
      "texto": "Ahora sí. Lo que sabemos de verdad.",
      "imagen": [
       "pixabay:1869164"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p076.m4a"
     },
     {
      "texto": "Rendlesham. Esa misma madrugada cruzó el cielo un bólido muy brillante.",
      "imagen": [
       "pixabay:3601173"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p077.m4a"
     },
     {
      "texto": "A pocos kilómetros está el faro de Orford Ness, uno de los más potentes de Inglaterra, en la misma dirección en la que miraban.",
      "imagen": [
       "pixabay:5293966"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p078.m4a"
     },
     {
      "texto": "Y las luces que vio Halt en el cielo… eran probablemente estrellas brillantes.",
      "imagen": [
       "pixabay:736882"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p079.m4a"
     },
     {
      "texto": "La radiación que midieron era muy baja, y el Ministerio británico nunca la analizó.",
      "imagen": [
       "pixabay:3078292"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p080.m4a"
     },
     {
      "texto": "Veredicto: probablemente explicado. Aunque las marcas del suelo y lo que vieron de cerca los soldados se siguen discutiendo.",
      "imagen": [
       "pixabay:1072821"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p081.m4a"
     },
     {
      "texto": "Manises. Un estudio de 200 páginas apunta a destellos de un complejo industrial lejano.",
      "imagen": [
       "pixabay:1980292"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p082.m4a"
     },
     {
      "texto": "La alarma del Mirage pudo deberse a la Sexta Flota americana, que estaba en la zona usando equipos de guerra electrónica.",
      "imagen": [
       "pixabay:6234694"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p083.m4a"
     },
     {
      "texto": "Pero el piloto rechaza esa explicación. Veredicto: sin explicar por falta de datos.",
      "imagen": [
       "pixabay:1807610"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p084.m4a"
     },
     {
      "texto": "Teherán. Algunos investigadores apuntan al planeta Júpiter y a los meteoros que cruzaron el cielo esa noche.",
      "imagen": [
       "pixabay:439046"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p085.m4a"
     },
     {
      "texto": "Y según un técnico, el caza de Jafari ya tenía averías eléctricas de antes.",
      "imagen": [
       "pixabay:7997980"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p086.m4a"
     },
     {
      "texto": "Pero dos tripulaciones y un radar no se explican del todo así. Veredicto: sin explicar por falta de datos.",
      "imagen": [
       "pixabay:4702174"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p087.m4a"
     },
     {
      "texto": "Nimitz. El vídeo es real y está confirmado. Pero solo muestra un punto en una pantalla de infrarrojos.",
      "imagen": [
       "pixabay:5017973"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p088.m4a"
     },
     {
      "texto": "Lo demás son testimonios y datos de radar que no se han publicado.",
      "imagen": [
       "pixabay:1587863"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p089.m4a"
     },
     {
      "texto": "Veredicto: sin explicar. La oficina del Pentágono que estudia estos casos lo sigue teniendo como caso abierto.",
      "imagen": [
       "pixabay:4850059"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p090.m4a"
     }
    ]
   },
@@ -605,25 +695,29 @@
      "texto": "Cuatro casos. Uno probablemente explicado. Tres abiertos.",
      "imagen": [
       "pixabay:1883840"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p091.m4a"
     },
     {
      "texto": "Y ninguno se lo ha inventado nadie: están en papeles oficiales que hoy puedes leer.",
      "imagen": [
       "pixabay:5626841"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p092.m4a"
     },
     {
      "texto": "Ahora te toca a ti. ¿Cuál te parece el más difícil de explicar?",
      "imagen": [
       "pixabay:7042666"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p093.m4a"
     },
     {
      "texto": "Te leo en los comentarios. Y tienes todos los documentos en la descripción.",
      "imagen": [
       "pixabay:323426"
-     ]
+     ],
+     "audio": "archivo/voz/4casos/planos/p094.m4a"
     }
    ]
   }
@@ -636,7 +730,7 @@
     "pixabay:659687"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p001.m4a"
   },
   {
    "texto": "Un coronel americano entra de noche en un bosque inglés con un medidor de radiación… y empieza a apuntar números.",
@@ -644,7 +738,7 @@
     "pixabay:2616537"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p002.m4a"
   },
   {
    "texto": "Un caza español vuela más rápido que el sonido detrás de una luz roja… y la luz acelera.",
@@ -652,7 +746,7 @@
     "pixabay:9788636"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p003.m4a"
   },
   {
    "texto": "Y un piloto de la Marina de Estados Unidos ve algo blanco, liso, sin alas… que se le escapa en segundos.",
@@ -660,7 +754,7 @@
     "pixabay:2562563"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p004.m4a"
   },
   {
    "texto": "Cuatro casos. Cuatro países. Y algo en común: todos están en papeles oficiales.",
@@ -668,7 +762,7 @@
     "pixabay:7382940"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p005.m4a"
   },
   {
    "texto": "Hoy te los cuento uno a uno. Y te aviso: el final de cada caso lo dejo para el final del vídeo.",
@@ -676,7 +770,7 @@
     "pixabay:7686633"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p006.m4a"
   },
   {
    "texto": "Porque lo que dicen los documentos… no siempre es lo que te han contado.",
@@ -684,7 +778,7 @@
     "pixabay:424566"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p007.m4a"
   },
   {
    "texto": "Navidad de 1980. Inglaterra. Dos bases aéreas pegadas a un bosque: Bentwaters y Woodbridge.",
@@ -692,7 +786,7 @@
     "pixabay:5895422"
    ],
    "rotulo": "Rendlesham, Inglaterra, 1980",
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p008.m4a"
   },
   {
    "texto": "Son bases británicas, pero las usan los americanos.",
@@ -700,7 +794,7 @@
     "pixabay:170272"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p009.m4a"
   },
   {
    "texto": "Son las tres de la madrugada. Una patrulla de seguridad ve unas luces que parecen bajar entre los árboles.",
@@ -708,7 +802,7 @@
     "pixabay:5222267"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p010.m4a"
   },
   {
    "texto": "Piensan que se ha estrellado un avión. Y entran en el bosque a buscarlo.",
@@ -716,7 +810,7 @@
     "pixabay:3072434"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p011.m4a"
   },
   {
    "texto": "Esto lo dice el documento: vieron un objeto que brillaba, de aspecto metálico, con luces de colores.",
@@ -724,7 +818,7 @@
     "pixabay:3894871"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p012.m4a"
   },
   {
    "texto": "Al acercarse, el objeto se movió entre los árboles… y se fue.",
@@ -732,7 +826,7 @@
     "pixabay:2933976"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p013.m4a"
   },
   {
    "texto": "Al día siguiente vuelven con luz de día. En el suelo hay tres marcas, tres hendiduras que forman un triángulo.",
@@ -740,7 +834,7 @@
     "pixabay:6902428"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p014.m4a"
   },
   {
    "texto": "Y aquí entra el protagonista: el teniente coronel Charles Halt, el número dos de la base.",
@@ -748,7 +842,7 @@
     "pixabay:2436194"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p015.m4a"
   },
   {
    "texto": "Dos noches después, Halt va al bosque con varios hombres y un medidor de radiación del ejército.",
@@ -756,7 +850,7 @@
     "pixabay:1921149"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p016.m4a"
   },
   {
    "texto": "Lo mide todo. Y lo apunta en una grabadora.",
@@ -764,7 +858,7 @@
     "pixabay:1836298"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p017.m4a"
   },
   {
    "texto": "Según su memorando, el medidor marcó lo más alto en las tres marcas del suelo y en el centro del triángulo.",
@@ -772,7 +866,7 @@
     "File:Halt Memorandum.jpg"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p018.m4a"
   },
   {
    "texto": "Pero la noche no acaba ahí. Halt y sus hombres ven una luz roja, como un sol, que late entre los árboles.",
@@ -780,7 +874,7 @@
     "pixabay:2818748"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p019.m4a"
   },
   {
    "texto": "Y después, en el cielo, unas luces como estrellas que se quedan allí mucho rato.",
@@ -788,7 +882,7 @@
     "pixabay:4072727"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p020.m4a"
   },
   {
    "texto": "Halt lo escribe todo en una sola página. La firma el 13 de enero de 1981 y la manda al Ministerio de Defensa británico.",
@@ -796,7 +890,7 @@
     "pixabay:1941269"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p021.m4a"
   },
   {
    "texto": "El título del documento es: «Luces sin explicar».",
@@ -804,7 +898,7 @@
     "pixabay:1362879"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p022.m4a"
   },
   {
    "texto": "Durante años no se supo nada. El memorando salió a la luz en 1983, gracias a la ley de transparencia de Estados Unidos.",
@@ -812,7 +906,7 @@
     "pixabay:1273914"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p023.m4a"
   },
   {
    "texto": "¿Qué había en aquel bosque? Guárdate la pregunta. Te lo cuento al final.",
@@ -820,7 +914,7 @@
     "pixabay:1868885"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p024.m4a"
   },
   {
    "texto": "11 de noviembre de 1979. Un avión de pasajeros, un Super Caravelle de la compañía TAE, vuela de Palma de Mallorca a Canarias.",
@@ -828,7 +922,7 @@
     "pixabay:2307018"
    ],
    "rotulo": "Manises, España, 1979",
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p025.m4a"
   },
   {
    "texto": "Lleva 109 personas. La mayoría, turistas austriacos y alemanes.",
@@ -836,7 +930,7 @@
     "pixabay:70165"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p026.m4a"
   },
   {
    "texto": "Pasadas las once de la noche, la tripulación ve unas luces rojas.",
@@ -844,7 +938,7 @@
     "pixabay:7016815"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p027.m4a"
   },
   {
    "texto": "El comandante, Francisco Javier Lerdo de Tejada, pregunta al control de Barcelona: ¿hay algún avión cerca?",
@@ -852,7 +946,7 @@
     "pixabay:1379715"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p028.m4a"
   },
   {
    "texto": "La respuesta es no. En el radar no hay nada.",
@@ -860,7 +954,7 @@
     "pixabay:6599449"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p029.m4a"
   },
   {
    "texto": "El comandante cree que las luces se acercan. Y toma una decisión que nunca se había tomado en España.",
@@ -868,7 +962,7 @@
     "pixabay:3227572"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p030.m4a"
   },
   {
    "texto": "Desvía el avión… y aterriza de emergencia en Manises, en Valencia.",
@@ -876,7 +970,7 @@
     "pixabay:521540"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p031.m4a"
   },
   {
    "texto": "Pero esto solo es la mitad de la historia.",
@@ -884,7 +978,7 @@
     "pixabay:2939420"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p032.m4a"
   },
   {
    "texto": "Pasada la medianoche, en la base de Los Llanos, en Albacete, suena la alarma.",
@@ -892,7 +986,7 @@
     "pixabay:81779"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p033.m4a"
   },
   {
    "texto": "Despega un caza Mirage F1. Lo pilota el capitán Fernando Cámara.",
@@ -900,7 +994,7 @@
     "pixabay:89348"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p034.m4a"
   },
   {
    "texto": "Cámara encuentra una luz grande y roja. Va a por ella.",
@@ -908,7 +1002,7 @@
     "pixabay:3335585"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p035.m4a"
   },
   {
    "texto": "Pide permiso para pasar la velocidad del sonido. Y la luz… se aleja.",
@@ -916,7 +1010,7 @@
     "pixabay:99684"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p036.m4a"
   },
   {
    "texto": "Y entonces pasa algo más. En la cabina salta el aviso: alguien le está apuntando, como si un misil le tuviera en el punto de mira.",
@@ -924,7 +1018,7 @@
     "pixabay:959592"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p037.m4a"
   },
   {
    "texto": "Ojo con este detalle. Lo cuenta el propio Cámara: vio la luz, pero su radar no detectó nada.",
@@ -932,7 +1026,7 @@
     "pixabay:5336532"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p038.m4a"
   },
   {
    "texto": "Sin combustible y sin respuestas, vuelve a la base.",
@@ -940,7 +1034,7 @@
     "pixabay:2741"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p039.m4a"
   },
   {
    "texto": "El Ejército del Aire abre un expediente. En 1994 se desclasifica. Hoy cualquiera puede leerlo.",
@@ -948,7 +1042,7 @@
     "pixabay:1633406"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p040.m4a"
   },
   {
    "texto": "¿Qué eran aquellas luces rojas? Hay una explicación… pero no todos la aceptan. Te la cuento al final.",
@@ -956,7 +1050,7 @@
     "pixabay:2762111"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p041.m4a"
   },
   {
    "texto": "19 de septiembre de 1976. Irán todavía es aliado de Estados Unidos.",
@@ -964,7 +1058,7 @@
     "pixabay:2601591"
    ],
    "rotulo": "Teherán, Irán, 1976",
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p042.m4a"
   },
   {
    "texto": "Pasada la medianoche, en el centro de mando aéreo de Teherán suena el teléfono.",
@@ -972,7 +1066,7 @@
     "pixabay:3649196"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p043.m4a"
   },
   {
    "texto": "Son vecinos del barrio de Shemiran. Todos dicen lo mismo: hay una luz muy brillante en el cielo.",
@@ -980,7 +1074,7 @@
     "pixabay:5164370"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p044.m4a"
   },
   {
    "texto": "El general de guardia sale a mirar. Y la ve.",
@@ -988,7 +1082,7 @@
     "pixabay:5114501"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p045.m4a"
   },
   {
    "texto": "Ordena despegar un caza F-4 Phantom.",
@@ -996,7 +1090,7 @@
     "pixabay:60528"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p046.m4a"
   },
   {
    "texto": "Según el informe, el primer piloto, el teniente Nazeri, se acerca… y pierde la radio y los instrumentos.",
@@ -1004,7 +1098,7 @@
     "pixabay:2829992"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p047.m4a"
   },
   {
    "texto": "Se aleja. Y todo vuelve a funcionar.",
@@ -1012,7 +1106,7 @@
     "pixabay:1869753"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p048.m4a"
   },
   {
    "texto": "A la una y cuarenta despega un segundo F-4. Lo pilota el comandante Parviz Jafari.",
@@ -1020,7 +1114,7 @@
     "pixabay:5016209"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p049.m4a"
   },
   {
    "texto": "Su radar engancha el objeto a 27 millas, unos 50 kilómetros. Según el informe, en el radar se ve tan grande como un avión cisterna.",
@@ -1028,7 +1122,7 @@
     "pixabay:5120030"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p050.m4a"
   },
   {
    "texto": "Jafari acelera. Y el objeto se aleja, como si quisiera guardar la distancia.",
@@ -1036,7 +1130,7 @@
     "pixabay:5727732"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p051.m4a"
   },
   {
    "texto": "Y ahora viene el momento que ha hecho famoso este caso. Del objeto sale otro, también brillante, que va hacia el caza.",
@@ -1044,7 +1138,7 @@
     "pixabay:7511785"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p052.m4a"
   },
   {
    "texto": "Jafari intenta disparar un misil. Y en ese momento… pierde el panel de armas. Y la radio.",
@@ -1052,7 +1146,7 @@
     "pixabay:63028"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p053.m4a"
   },
   {
    "texto": "Lo dice el informe: cuando intentó disparar, perdió las comunicaciones y el panel de armas.",
@@ -1060,7 +1154,7 @@
     "File:Tehran ufo 1976 1.jpg"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p054.m4a"
   },
   {
    "texto": "Después, un objeto brillante baja hacia el suelo e ilumina una zona grande del terreno.",
@@ -1068,7 +1162,7 @@
     "pixabay:8338929"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p055.m4a"
   },
   {
    "texto": "Lo importante no es solo lo que vieron. Es quién lo leyó.",
@@ -1076,7 +1170,7 @@
     "File:Tehran ufo 1976 2.jpg"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p056.m4a"
   },
   {
    "texto": "El informe lo escribió un oficial de la Fuerza Aérea de Estados Unidos, con lo que contaron los pilotos iraníes.",
@@ -1084,7 +1178,7 @@
     "File:Tehran ufo 1976 3.jpg"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p057.m4a"
   },
   {
    "texto": "Llegó a la Agencia de Inteligencia de Defensa. Y entre quienes lo recibieron estaba la Casa Blanca.",
@@ -1092,7 +1186,7 @@
     "pixabay:1623005"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p058.m4a"
   },
   {
    "texto": "¿Qué persiguieron los cazas iraníes? Te lo cuento al final. Y la respuesta no es la que esperas.",
@@ -1100,7 +1194,7 @@
     "pixabay:3608029"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p059.m4a"
   },
   {
    "texto": "Noviembre de 2004. Océano Pacífico, frente a California.",
@@ -1108,7 +1202,7 @@
     "pixabay:4331835"
    ],
    "rotulo": "El Tic Tac del Nimitz, 2004",
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p060.m4a"
   },
   {
    "texto": "El grupo del portaaviones Nimitz está de maniobras.",
@@ -1116,7 +1210,7 @@
     "File:USS Nimitz USS Bridge and USS Princeton participate in an underway replenishment.jpg"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p061.m4a"
   },
   {
    "texto": "Con él va el crucero Princeton, que lleva uno de los radares más potentes del mundo.",
@@ -1124,7 +1218,7 @@
     "pixabay:5765364"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p062.m4a"
   },
   {
    "texto": "Durante días, en el radar del Princeton aparecen contactos extraños. No son aviones. No son pájaros.",
@@ -1132,7 +1226,7 @@
     "pixabay:7087312"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p063.m4a"
   },
   {
    "texto": "El 14 de noviembre mandan a investigar a dos cazas F/A-18. Los pilotan el comandante David Fravor y la teniente Alex Dietrich.",
@@ -1140,7 +1234,7 @@
     "File:F-18F Super Hornet of VFA-41 in flight 2013.jpg"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p064.m4a"
   },
   {
    "texto": "Esto lo cuentan ellos. Fravor lo ha repetido incluso ante el Congreso de Estados Unidos.",
@@ -1148,7 +1242,7 @@
     "pixabay:1624419"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p065.m4a"
   },
   {
    "texto": "Abajo, el agua se agita, como si hubiera algo debajo.",
@@ -1156,7 +1250,7 @@
     "pixabay:10345738"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p066.m4a"
   },
   {
    "texto": "Y encima, un objeto blanco. Liso. Sin alas. Sin humo. Con forma de caramelo Tic Tac.",
@@ -1164,7 +1258,7 @@
     "pixabay:7158340"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p067.m4a"
   },
   {
    "texto": "Fravor baja hacia él. El objeto sube a su encuentro.",
@@ -1172,7 +1266,7 @@
     "pixabay:4442088"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p068.m4a"
   },
   {
    "texto": "Y de repente… desaparece.",
@@ -1180,7 +1274,7 @@
     "pixabay:49520"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p069.m4a"
   },
   {
    "texto": "Segundos después, el Princeton lo vuelve a detectar a unos 100 kilómetros, en el punto donde los cazas tenían que encontrarse.",
@@ -1188,7 +1282,7 @@
     "pixabay:4777615"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p070.m4a"
   },
   {
    "texto": "Fravor calcula que recorrió esa distancia en menos de un minuto. Ojo: es su cálculo, no un dato del radar.",
@@ -1196,7 +1290,7 @@
     "pixabay:3699314"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p071.m4a"
   },
   {
    "texto": "Esa misma tarde despega otro caza. Lo pilota el teniente Chad Underwood.",
@@ -1204,7 +1298,7 @@
     "pixabay:2486768"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p072.m4a"
   },
   {
    "texto": "Con su cámara de infrarrojos graba algo durante 76 segundos.",
@@ -1212,7 +1306,7 @@
     "pixabay:3756103"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p073.m4a"
   },
   {
    "texto": "El 27 de abril de 2020, el Departamento de Defensa de Estados Unidos publicó oficialmente ese vídeo. Y dijo que el objeto seguía sin identificar.",
@@ -1220,7 +1314,7 @@
     "pixabay:80394"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p074.m4a"
   },
   {
    "texto": "¿Era un avión secreto? ¿Un fallo de la cámara? ¿Algo más? Vamos con los veredictos.",
@@ -1228,7 +1322,7 @@
     "pixabay:3707306"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p075.m4a"
   },
   {
    "texto": "Ahora sí. Lo que sabemos de verdad.",
@@ -1236,7 +1330,7 @@
     "pixabay:1869164"
    ],
    "rotulo": "Los veredictos",
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p076.m4a"
   },
   {
    "texto": "Rendlesham. Esa misma madrugada cruzó el cielo un bólido muy brillante.",
@@ -1244,7 +1338,7 @@
     "pixabay:3601173"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p077.m4a"
   },
   {
    "texto": "A pocos kilómetros está el faro de Orford Ness, uno de los más potentes de Inglaterra, en la misma dirección en la que miraban.",
@@ -1252,7 +1346,7 @@
     "pixabay:5293966"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p078.m4a"
   },
   {
    "texto": "Y las luces que vio Halt en el cielo… eran probablemente estrellas brillantes.",
@@ -1260,7 +1354,7 @@
     "pixabay:736882"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p079.m4a"
   },
   {
    "texto": "La radiación que midieron era muy baja, y el Ministerio británico nunca la analizó.",
@@ -1268,7 +1362,7 @@
     "pixabay:3078292"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p080.m4a"
   },
   {
    "texto": "Veredicto: probablemente explicado. Aunque las marcas del suelo y lo que vieron de cerca los soldados se siguen discutiendo.",
@@ -1276,7 +1370,7 @@
     "pixabay:1072821"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p081.m4a"
   },
   {
    "texto": "Manises. Un estudio de 200 páginas apunta a destellos de un complejo industrial lejano.",
@@ -1284,7 +1378,7 @@
     "pixabay:1980292"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p082.m4a"
   },
   {
    "texto": "La alarma del Mirage pudo deberse a la Sexta Flota americana, que estaba en la zona usando equipos de guerra electrónica.",
@@ -1292,7 +1386,7 @@
     "pixabay:6234694"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p083.m4a"
   },
   {
    "texto": "Pero el piloto rechaza esa explicación. Veredicto: sin explicar por falta de datos.",
@@ -1300,7 +1394,7 @@
     "pixabay:1807610"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p084.m4a"
   },
   {
    "texto": "Teherán. Algunos investigadores apuntan al planeta Júpiter y a los meteoros que cruzaron el cielo esa noche.",
@@ -1308,7 +1402,7 @@
     "pixabay:439046"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p085.m4a"
   },
   {
    "texto": "Y según un técnico, el caza de Jafari ya tenía averías eléctricas de antes.",
@@ -1316,7 +1410,7 @@
     "pixabay:7997980"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p086.m4a"
   },
   {
    "texto": "Pero dos tripulaciones y un radar no se explican del todo así. Veredicto: sin explicar por falta de datos.",
@@ -1324,7 +1418,7 @@
     "pixabay:4702174"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p087.m4a"
   },
   {
    "texto": "Nimitz. El vídeo es real y está confirmado. Pero solo muestra un punto en una pantalla de infrarrojos.",
@@ -1332,7 +1426,7 @@
     "pixabay:5017973"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p088.m4a"
   },
   {
    "texto": "Lo demás son testimonios y datos de radar que no se han publicado.",
@@ -1340,7 +1434,7 @@
     "pixabay:1587863"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p089.m4a"
   },
   {
    "texto": "Veredicto: sin explicar. La oficina del Pentágono que estudia estos casos lo sigue teniendo como caso abierto.",
@@ -1348,7 +1442,7 @@
     "pixabay:4850059"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p090.m4a"
   },
   {
    "texto": "Cuatro casos. Uno probablemente explicado. Tres abiertos.",
@@ -1356,7 +1450,7 @@
     "pixabay:1883840"
    ],
    "rotulo": "¿Tú qué crees?",
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p091.m4a"
   },
   {
    "texto": "Y ninguno se lo ha inventado nadie: están en papeles oficiales que hoy puedes leer.",
@@ -1364,7 +1458,7 @@
     "pixabay:5626841"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p092.m4a"
   },
   {
    "texto": "Ahora te toca a ti. ¿Cuál te parece el más difícil de explicar?",
@@ -1372,7 +1466,7 @@
     "pixabay:7042666"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p093.m4a"
   },
   {
    "texto": "Te leo en los comentarios. Y tienes todos los documentos en la descripción.",
@@ -1380,12 +1474,12 @@
     "pixabay:323426"
    ],
    "rotulo": null,
-   "audio": null
+   "audio": "archivo/voz/4casos/planos/p094.m4a"
   }
  ],
  "resultado": {
   "video_id": null,
-  "segundos": 568.6,
+  "segundos": 657.0,
   "creditos": [
    "Pixabay 659687 — ArtTower (Licencia de Pixabay)",
    "Pixabay 2616537 — StockSnap (Licencia de Pixabay)",
@@ -1411,7 +1505,6 @@
    "Pixabay 1362879 — cocoparisienne (Licencia de Pixabay)",
    "Pixabay 1273914 — Proulain (Licencia de Pixabay)",
    "Pixabay 1868885 — Pexels (Licencia de Pixabay)",
-   "Pixabay 2307018 — DaniloBueno (Licencia de Pixabay)",
    "Pixabay 70165 — 12019 (Licencia de Pixabay)",
    "Pixabay 7016815 — CharlVera (Licencia de Pixabay)",
    "Pixabay 1379715 — bernswaelz (Licencia de Pixabay)",
@@ -1482,6 +1575,6 @@
    "Pixabay 7042666 — Sunriseforever (Licencia de Pixabay)",
    "Pixabay 323426 — jrperes (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-26 21:22"
+  "fecha": "2026-12-27 19:32"
  }
 }
