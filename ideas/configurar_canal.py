@@ -8,13 +8,14 @@ cr = Credentials(None, refresh_token=os.environ[c['token']], token_uri='https://
                  client_id=os.environ['YT_CLIENT_ID'], client_secret=os.environ['YT_CLIENT_SECRET'])
 yt = build('youtube', 'v3', credentials=cr, cache_discovery=False)
 ch = yt.channels().list(part='brandingSettings,snippet', mine=True).execute()['items'][0]
-if ch['snippet']['title'] != c['canal']:
+if ch['snippet']['title'].replace(' ', '').lower() != c['canal'].replace(' ', '').lower():
     sys.exit(f"ERROR: el token es de «{ch['snippet']['title']}», no de «{c['canal']}».")
 b = ch['brandingSettings']; b.setdefault('channel', {})
-b['channel'].update(description=c['descripcion'], keywords=c['palabras_clave'], defaultLanguage='es', country='ES')
+if c.get('descripcion'):  # 27/12/2026: sin descripción en la ficha, no se toca la del canal (solo el banner)
+    b['channel'].update(description=c['descripcion'], keywords=c['palabras_clave'], defaultLanguage='es', country='ES')
 if c.get('banner'):
     from googleapiclient.http import MediaFileUpload
-    r = yt.channelBanners().insert(media_body=MediaFileUpload(c['banner'], mimetype='image/png')).execute()
+    r = yt.channelBanners().insert(media_body=MediaFileUpload(c['banner'], mimetype='image/jpeg' if c['banner'].endswith('.jpg') else 'image/png')).execute()
     b.setdefault('image', {})['bannerExternalUrl'] = r['url']
     print('Banner subido')
 yt.channels().update(part='brandingSettings', body={'id': ch['id'], 'brandingSettings': b}).execute()
