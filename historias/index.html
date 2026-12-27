@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historias de Belleza Ancestral · Un viaje por los rituales de las mujeres del mundo</title>
+<meta name="description" content="Un libro para leer con calma: 10 viajes por los cuidados de belleza de las mujeres del mundo, con sus recetas caseras. 136 páginas con fotos y letra grande. 9,97 €.">
+<meta name="theme-color" content="#3B2A1E">
+<meta property="og:title" content="Historias de Belleza Ancestral">
+<meta property="og:description" content="10 viajes por los rituales de belleza de las mujeres del mundo, con sus recetas caseras. 136 páginas con fotos y letra grande.">
+<meta property="og:image" content="https://jmausina.github.io/casaclic/historias/img/portada.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tierra:#3B2A1E; --pergamino:#F5EDE0; --crema:#FBF7F0; --tinta:#2A211A;
+  --miel:#C98A2B; --miel-claro:#E3A945; --rosa:#B5654F; --oliva:#6E7A4E;
+  --serif:"Lora", Georgia, "Times New Roman", serif;
+  --sans:"Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--pergamino);color:var(--tinta);font:400 1.1875rem/1.65 var(--sans);overflow-x:hidden;-webkit-tap-highlight-color:rgba(201,138,43,.25);touch-action:manipulation}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--miel);outline-offset:3px;border-radius:4px}
+.saltar{position:absolute;left:-999px;top:0;background:var(--miel);color:var(--tinta);padding:.6rem 1rem;z-index:10}
+.saltar:focus{left:1rem;top:1rem}
+.envoltura{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+.estrecho{max-width:40rem}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.7rem,3.6vw,2.3rem);margin-bottom:1rem}
+p{margin:0 0 1rem;text-wrap:pretty}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.9rem 1.8rem;border-radius:999px;background:var(--miel);color:#1E150E;font:600 1.1875rem/1 var(--sans);text-decoration:none;transition:background-color .15s ease, transform .15s ease}
+.boton:hover{background:var(--miel-claro)}
+.boton:active{transform:translateY(1px)}
+.nota-pago{font-size:1rem;opacity:.85;margin-top:.75rem}
+
+/* Portada */
+.portada{background:var(--tierra);color:var(--crema);padding:2.5rem 0 3.5rem}
+.portada .envoltura{display:grid;gap:2.25rem;align-items:center}
+@media (min-width:860px){.portada .envoltura{grid-template-columns:1.15fr .85fr}}
+.antetitulo{font-size:.9375rem;letter-spacing:.14em;text-transform:uppercase;color:var(--miel-claro);margin-bottom:.75rem}
+.portada h1{font-size:clamp(2.2rem,5.8vw,3.5rem);margin-bottom:1rem}
+.portada .entrada{font-size:1.25rem;max-width:34rem;opacity:.94}
+.precio{display:flex;align-items:baseline;gap:.75rem;margin:1.5rem 0 1.25rem}
+.precio strong{font-family:var(--serif);font-size:2.5rem;font-variant-numeric:tabular-nums}
+.libro{justify-self:center;width:min(20rem,78vw);border-radius:4px 10px 10px 4px;box-shadow:-10px 0 0 -4px #2A1D13, 0 22px 44px rgba(0,0,0,.4)}
+@media (prefers-reduced-motion:no-preference){
+  .libro{animation:aparece .8s ease-out both}
+  @keyframes aparece{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+}
+
+/* Secciones */
+section{padding:3.5rem 0}
+.claro{background:var(--crema)}
+.datos{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));margin:1.5rem 0 0;padding:0;list-style:none}
+.datos li{background:var(--crema);border:1px solid rgba(59,42,30,.15);border-radius:12px;padding:1rem;text-align:center}
+.datos strong{display:block;font-family:var(--serif);font-size:1.6rem;color:var(--rosa)}
+
+/* Viajes */
+.viajes{counter-reset:v;list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:.6rem}
+@media (min-width:760px){.viajes{grid-template-columns:1fr 1fr;column-gap:2rem}}
+.viajes li{counter-increment:v;display:grid;grid-template-columns:2.4rem 1fr;align-items:baseline;padding:.55rem 0;border-bottom:1px dashed rgba(59,42,30,.25)}
+.viajes li::before{content:counter(v);font-family:var(--serif);font-size:1.25rem;color:var(--miel)}
+
+/* Páginas */
+.paginas{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin-top:1.5rem}
+.paginas figure{margin:0}
+.paginas img{border-radius:6px;box-shadow:0 10px 26px rgba(42,33,26,.18);background:#fff}
+.paginas figcaption{font-size:1rem;margin-top:.6rem;opacity:.85;text-align:center}
+
+/* Para quién */
+.lista{margin:0;padding-left:1.2rem}
+.lista li{margin-bottom:.5rem}
+.cita{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.55;border-left:3px solid var(--rosa);padding-left:1rem;margin:1.5rem 0}
+
+/* Garantía */
+.garantia{background:var(--crema);border:1px solid rgba(110,122,78,.5);border-radius:14px;padding:1.5rem}
+
+/* Preguntas */
+details{border-bottom:1px solid rgba(59,42,30,.2);padding:1rem 0}
+summary{cursor:pointer;font-weight:600;font-size:1.1875rem;min-height:2.5rem;display:flex;align-items:center}
+details p{margin:.6rem 0 0}
+
+.final{background:var(--tierra);color:var(--crema);text-align:center}
+.final h2{color:var(--crema)}
+footer{padding:2rem 0;font-size:.9375rem;color:rgba(42,33,26,.75)}
+footer p{margin:0 0 .5rem}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="portada">
+  <div class="envoltura">
+    <div>
+      <p class="antetitulo">Belleza Ancestral · Libro digital</p>
+      <h1>Historias de Belleza Ancestral</h1>
+      <p class="entrada">Un viaje sin salir de casa por los rituales de las mujeres del mundo: de los olivares de Jaén a las orillas del Nilo, de la India a los jardines de China. Cada capítulo, una historia y sus recetas caseras.</p>
+      <div class="precio"><strong>9,97&nbsp;€</strong><span>IVA incluido</span></div>
+      <a class="boton" href="https://pay.hotmart.com/U109172740R" rel="noopener">Quiero el libro</a>
+      <p class="nota-pago">Pago seguro en Hotmart. Te llega al correo en cuanto pagas.</p>
+    </div>
+    <img class="libro" src="img/portada.webp" width="640" height="907" alt="Portada del libro Historias de Belleza Ancestral, con frascos de aceite, lavanda, rosas y miel sobre un mapa antiguo">
+  </div>
+</header>
+
+<main id="contenido">
+  <section aria-labelledby="t-que">
+    <div class="envoltura estrecho">
+      <h2 id="t-que">Un libro para leer con calma</h2>
+      <p>Antes de los tarros de crema había un frasco de aceite en cada casa, un puñado de flores secas bajo la almohada y una abuela que sabía qué hacer con ellos.</p>
+      <p>Este libro cuenta esas costumbres. Cómo se cuidaban las mujeres de la India con aceite tibio, cómo usaban la arcilla en Marruecos o la miel y el aceite junto al Nilo. Y al final de cada historia, las recetas para probarlas en casa, con cosas de la cocina o del herbolario.</p>
+      <ul class="datos" aria-label="El libro en cifras">
+        <li><strong>10</strong>viajes por el mundo</li>
+        <li><strong>136</strong>páginas</li>
+        <li><strong>Fotos</strong>en todos los capítulos</li>
+        <li><strong>Letra</strong>grande y clara</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="claro" aria-labelledby="t-viajes">
+    <div class="envoltura">
+      <h2 id="t-viajes">Los 10 viajes</h2>
+      <ol class="viajes">
+        <li>El oro líquido de las mujeres del mundo</li>
+        <li>La India dorada: aceite tibio, rosas y cúrcuma</li>
+        <li>Flores para la almohada: los rituales de la noche</li>
+        <li>Un puñado de tierra: las arcillas de las mujeres del mundo</li>
+        <li>El cuaderno de la abuela: cuatro plantas para el pelo</li>
+        <li>Manos al calor: los cuidados del invierno</li>
+        <li>El tocador junto al Nilo</li>
+        <li>El regalo de la selva y del lago</li>
+        <li>Bajo la sombra del baobab</li>
+        <li>Té, flores y piedra: la calma de la antigua China</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-dentro">
+    <div class="envoltura">
+      <h2 id="t-dentro">Así es por dentro</h2>
+      <p class="estrecho">Páginas reales del libro, tal como las verás en el móvil, la tableta o en papel si lo imprimes.</p>
+      <div class="paginas">
+        <figure><img src="img/pagina-capitulo.webp" width="641" height="910" loading="lazy" alt="Página de inicio del capítulo 1, El oro líquido de las mujeres del mundo, con una foto de aceite de oliva"><figcaption>Cada viaje empieza con su historia</figcaption></figure>
+        <figure><img src="img/pagina-receta.webp" width="641" height="910" loading="lazy" alt="Página interior con ingredientes, paso a paso y consejos de cuidado del aceite de argán"><figcaption>Recetas con ingredientes y paso a paso</figcaption></figure>
+        <figure><img src="img/pagina-noche.webp" width="641" height="910" loading="lazy" alt="Página de inicio del capítulo 3, Flores para la almohada, con una bolsita de lavanda"><figcaption>Rituales sencillos para regalarte un rato</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="claro" aria-labelledby="t-quien">
+    <div class="envoltura estrecho">
+      <h2 id="t-quien">Para quién es</h2>
+      <ul class="lista">
+        <li>Para quien disfruta leyendo historias de otras épocas y otros países.</li>
+        <li>Para quien quiere cuidarse con cosas sencillas, como lo hacían nuestras abuelas.</li>
+        <li>Para quien prefiere una letra grande y un libro bonito antes que una lista de trucos.</li>
+        <li>Para regalar: se puede imprimir y encuadernar.</li>
+      </ul>
+      <p class="cita">«Léelo sin prisa, un capítulo cada vez. Prueba lo que te apetezca y quédate con lo que te siente bien.»</p>
+      <p>No es un libro de medicina. Las recetas no curan enfermedades: hablan de costumbres, cuidados y momentos de calma. Al principio tienes una página de seguridad, con la prueba de piel que conviene hacer siempre.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-recibes">
+    <div class="envoltura estrecho">
+      <h2 id="t-recibes">Qué recibes</h2>
+      <ul class="lista">
+        <li>El libro en PDF, de 136 páginas, para leer en el móvil, la tableta o el ordenador.</li>
+        <li>Puedes imprimirlo en casa o en una copistería (tamaño A5).</li>
+        <li>Lo descargas desde el correo de Hotmart y desde tu cuenta de Hotmart.</li>
+      </ul>
+      <div class="garantia" role="note" aria-labelledby="t-garantia">
+        <h3 id="t-garantia">Garantía de 15 días</h3>
+        <p style="margin:.5rem 0 0">Si no te convence, pides la devolución desde Hotmart en los 15 días siguientes a la compra y te devuelven el dinero.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="claro" aria-labelledby="t-preguntas">
+    <div class="envoltura estrecho">
+      <h2 id="t-preguntas">Preguntas frecuentes</h2>
+      <details><summary>¿Cuándo me llega?</summary><p>Hotmart te envía el acceso al correo en cuanto se confirma el pago. No hay envíos ni esperas.</p></details>
+      <details><summary>¿Es lo mismo que el Recetario de Belleza Ancestral?</summary><p>No. El Recetario es una colección de 40 recetas para ir al grano. Este libro es para leer: cuenta las historias y las costumbres de cada lugar, y trae sus recetas al final de cada capítulo.</p></details>
+      <details><summary>¿Lo puedo leer en el móvil?</summary><p>Sí. La letra es grande para que se lea bien en el móvil y en la tableta.</p></details>
+      <details><summary>¿Cómo pago?</summary><p>El pago se hace en Hotmart, la plataforma que vende y entrega el libro, con tarjeta u otros métodos. Nunca se paga por fuera.</p></details>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="t-final">
+    <div class="envoltura estrecho">
+      <h2 id="t-final">Empieza el viaje hoy</h2>
+      <p>10 historias, sus recetas y 136 páginas para leer con calma.</p>
+      <a class="boton" href="https://pay.hotmart.com/U109172740R" rel="noopener">Quiero el libro · 9,97&nbsp;€</a>
+      <p class="nota-pago">Pago seguro en Hotmart, con garantía de 15 días.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="envoltura">
+    <p>Historias de Belleza Ancestral · José Miguel Ausina · Belleza Ancestral.</p>
+    <p>El pago y la entrega los gestiona Hotmart. Esta página no usa cookies.</p>
+  </div>
+</footer>
+<script>
+/* Pasa la etiqueta de origen (src) a los botones de pago, como en la página del recetario */
+try{var s=new URLSearchParams(location.search).get('src');if(s){document.querySelectorAll('a[href^="https://pay.hotmart.com/"]').forEach(function(a){var u=new URL(a.href);u.searchParams.set('src',s);a.href=u.toString();});}}catch(e){}
+</script>
+</body>
+</html>
