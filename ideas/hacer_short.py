@@ -14,7 +14,8 @@ W, H = 720, 1280
 FB = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 TOKENS = {'CasaClic Oficial': 'YT_REFRESH_TOKEN', 'Chollos de Belleza': 'YT_CHOLLOS_REFRESH_TOKEN',
           'Belleza Ancestral': 'YT_BELLEZA_REFRESH_TOKEN',
-          'Ciencia y Porqués': 'YT_CIENCIA_REFRESH_TOKEN'}
+          'Ciencia y Porqués': 'YT_CIENCIA_REFRESH_TOKEN',
+          'Archivo Desclasificado': 'YT_ARCHIVO_REFRESH_TOKEN'}
 # 20/12/2026 (orden de Jose Miguel): canales de YouTube en PAUSA. Sus fichas no se fabrican ni se suben.
 PAUSADOS = {'belleza ancestral', 'casaclic oficial', 'estudio arte y bisutería', 'estudio arte y bisuteria', 'chollos de belleza'}
 COLORES = {'CasaClic Oficial': ((15, 107, 92), (255, 122, 89)), 'Chollos de Belleza': ((122, 31, 61), (255, 243, 176)),
@@ -612,7 +613,7 @@ def conectar(ficha):
                      client_id=os.environ['YT_CLIENT_ID'], client_secret=os.environ['YT_CLIENT_SECRET'])
     yt = build('youtube', 'v3', credentials=cr, cache_discovery=False)
     nombre = yt.channels().list(part='snippet', mine=True).execute()['items'][0]['snippet']['title']
-    if nombre.strip().lower() != ficha['canal'].strip().lower():
+    if nombre.replace(' ', '').lower() != ficha['canal'].replace(' ', '').lower():  # 27/12: YouTube muestra «ArchivoDesclasificado» sin espacio
         raise SystemExit(f"ERROR: el token es de «{nombre}», no de «{ficha['canal']}». No se sube nada.")
     return yt, nombre
 
