@@ -629,6 +629,8 @@ def subir(ruta, ficha, creditos):
     desc, _ = descripcion(ficha, creditos)
     if ficha['canal'].strip().lower() == 'belleza ancestral':
         desc = yt_extra.con_telegram_ba(desc)
+        if ficha.get('voz_propia'):
+            desc = yt_extra.con_libro_ba(desc)
     body = {'snippet': {'title': ficha['titulo'][:100], 'description': desc[:5000], 'tags': ficha.get('tags', [])[:15],
                         'categoryId': ficha.get('categoria', '26'), 'defaultLanguage': 'es', 'defaultAudioLanguage': 'es'},
             'status': {'privacyStatus': ficha.get('privacidad', 'private'), 'selfDeclaredMadeForKids': False, **yt_extra.SINTETICO}}

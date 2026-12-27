@@ -12,6 +12,8 @@ ficha = json.load(open(os.environ["FICHA"]))
 desc, url = h.descripcion(ficha, ficha["resultado"]["creditos"])
 if os.environ["CANAL"] == "ba":  # igual que en la subida: línea del canal de Telegram de Belleza Ancestral
     desc = h.yt_extra.con_telegram_ba(desc)
+    if ficha.get("voz_propia"):  # 27/12/2026: línea del libro Historias en los vídeos con la voz de Jose Miguel
+        desc = h.yt_extra.con_libro_ba(desc)
 print("Descripción nueva:", len(desc), "caracteres. Página de créditos:", url)
 cr = Credentials(None, refresh_token=os.environ[var], token_uri="https://oauth2.googleapis.com/token",
                  client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"])

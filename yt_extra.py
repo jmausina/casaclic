@@ -47,6 +47,20 @@ def con_telegram_ba(descripcion):
     return "\n".join(lineas)
 
 
+LIBRO_BA = "📖 Libro «Historias de Belleza Ancestral» (10 viajes, con este y otros rituales): https://jmausina.github.io/casaclic/historias/?src=youtube"
+
+
+def con_libro_ba(descripcion):
+    """27/12/2026 (pedido por Jose Miguel): en los vídeos de Belleza Ancestral con su voz, línea del libro
+    «Historias de Belleza Ancestral» justo debajo del enlace del recetario. No la repite si ya está."""
+    if "casaclic/historias" in descripcion:
+        return descripcion
+    lineas = descripcion.split("\n")
+    pos = next((i + 1 for i, l in enumerate(lineas) if "M108343227O" in l or "casaclic/regalo" in l), 1)
+    lineas.insert(min(pos, len(lineas)), LIBRO_BA)
+    return "\n".join(lineas)
+
+
 def con_src_ba(descripcion):
     """Belleza Ancestral (aprobado 06/12/2026): añade ?src=youtube al enlace de Hotmart del recetario, para que
     Hotmart diga en «Origen de ventas» qué ventas vienen de YouTube. No lo repite si el enlace ya lleva parámetros."""
