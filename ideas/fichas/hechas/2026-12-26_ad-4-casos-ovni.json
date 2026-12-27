@@ -8,8 +8,8 @@
  "musica": "misterio",
  "volumen_musica": 0.1,
  "cabecera": "archivo",
- "subir_desde": "2099-01-01",
- "privacidad": "private",
+ "subir_desde": "2026-12-27",
+ "privacidad": "public",
  "categoria": "24",
  "duracion_seg": [
   480,
@@ -723,6 +723,9 @@
   }
  ],
  "cierre": "",
+ "hora_publicacion": "19:00",
+ "fecha_publicacion": "2026-12-28",
+ "aprobado": true,
  "escenas": [
   {
    "texto": "Un piloto iraní aprieta el botón para disparar un misil… y su panel de armas se apaga.",
@@ -1478,7 +1481,7 @@
   }
  ],
  "resultado": {
-  "video_id": null,
+  "video_id": "Bf1jb8wHJSQ",
   "segundos": 657.0,
   "creditos": [
    "Pixabay 659687 — ArtTower (Licencia de Pixabay)",
@@ -1576,6 +1579,6 @@
    "Pixabay 7042666 — Sunriseforever (Licencia de Pixabay)",
    "Pixabay 323426 — jrperes (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-27 19:41"
+  "fecha": "2026-12-27 20:00"
  }
 }
