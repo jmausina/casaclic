@@ -48,7 +48,7 @@ if len(titulo) > 88:
 titulo += ' #Shorts'
 tags_txt = ' '.join(re.findall(r'#\S+', texto))
 desc = (f'{frase}\n\n'
-        f'📚 ¿Quieres aprender bisutería desde cero? Curso recomendado (enlace de afiliado): {AFILIADO}\n\n'
+        f'📚 ¿Quieres aprender bisutería desde cero? Curso recomendado (enlace de afiliado): {AFILIADO}\n👉 En los Shorts el enlace no se puede pulsar: lo tienes en el perfil del canal, debajo del nombre.\n\n'
         f'🔔 Suscríbete a Estudio Arte y Bisutería para más trucos.\n'
         f'Ilustraciones propias. Narración con voz generada por ordenador.\n\n{tags_txt} #shorts')
 tags = [t.lstrip('#') for t in re.findall(r'#\S+', texto)] + ['bisutería', 'shorts']
