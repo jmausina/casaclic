@@ -839,5 +839,873 @@
   ],
   "q": "lentils",
   "q2": "lentil stew"
+ },
+ {
+  "pais": "Grecia",
+  "plato": "Fasolada (sopa de alubias)",
+  "ingredientes": [
+   "alubias blancas",
+   "cebolla",
+   "zanahoria",
+   "tomate",
+   "aceite de oliva"
+  ],
+  "pasos": [
+   [
+    "Cuece las alubias",
+    "hasta que estén tiernas"
+   ],
+   [
+    "Sofríe cebolla",
+    "y zanahoria"
+   ],
+   [
+    "Añade tomate",
+    "y las alubias"
+   ],
+   [
+    "Cuece 20 min",
+    "y sirve caliente"
+   ]
+  ],
+  "q": "bean soup",
+  "q2": "white beans"
+ },
+ {
+  "pais": "Italia",
+  "plato": "Risotto de setas",
+  "ingredientes": [
+   "arroz arborio",
+   "setas",
+   "cebolla",
+   "caldo de verduras",
+   "queso parmesano"
+  ],
+  "pasos": [
+   [
+    "Sofríe la cebolla",
+    "y las setas"
+   ],
+   [
+    "Añade el arroz",
+    "y remueve"
+   ],
+   [
+    "Echa caldo caliente",
+    "poco a poco"
+   ],
+   [
+    "Termina con",
+    "parmesano rallado"
+   ]
+  ],
+  "q": "risotto",
+  "q2": "mushroom risotto"
+ },
+ {
+  "pais": "México",
+  "plato": "Guacamole casero",
+  "ingredientes": [
+   "aguacates",
+   "tomate",
+   "cebolla",
+   "cilantro",
+   "lima"
+  ],
+  "pasos": [
+   [
+    "Machaca",
+    "los aguacates"
+   ],
+   [
+    "Pica tomate,",
+    "cebolla y cilantro"
+   ],
+   [
+    "Mezcla todo",
+    "con zumo de lima"
+   ],
+   [
+    "Sirve con",
+    "tortillas de maíz"
+   ]
+  ],
+  "q": "guacamole",
+  "q2": "avocado dip"
+ },
+ {
+  "pais": "Perú",
+  "plato": "Ceviche de pescado",
+  "ingredientes": [
+   "pescado blanco fresco",
+   "limas",
+   "cebolla roja",
+   "cilantro",
+   "ají suave"
+  ],
+  "pasos": [
+   [
+    "Corta el pescado",
+    "en cubos"
+   ],
+   [
+    "Exprime limas",
+    "y cubre el pescado"
+   ],
+   [
+    "Añade cebolla",
+    "cilantro y ají"
+   ],
+   [
+    "Sirve enseguida",
+    "bien fresco"
+   ]
+  ],
+  "q": "ceviche",
+  "q2": "peruvian ceviche"
+ },
+ {
+  "pais": "Marruecos",
+  "plato": "Cuscús de verduras",
+  "ingredientes": [
+   "cuscús",
+   "calabacín",
+   "zanahoria",
+   "garbanzos",
+   "comino"
+  ],
+  "pasos": [
+   [
+    "Cuece las verduras",
+    "con comino"
+   ],
+   [
+    "Añade",
+    "los garbanzos"
+   ],
+   [
+    "Hidrata el cuscús",
+    "con agua caliente"
+   ],
+   [
+    "Sirve el cuscús",
+    "con las verduras"
+   ]
+  ],
+  "q": "couscous",
+  "q2": "couscous vegetables"
+ },
+ {
+  "pais": "India",
+  "plato": "Palak paneer",
+  "ingredientes": [
+   "espinacas",
+   "queso paneer",
+   "cebolla",
+   "tomate",
+   "especias suaves"
+  ],
+  "pasos": [
+   [
+    "Cuece las espinacas",
+    "y tritúralas"
+   ],
+   [
+    "Sofríe cebolla",
+    "y tomate"
+   ],
+   [
+    "Añade especias",
+    "y las espinacas"
+   ],
+   [
+    "Incorpora el paneer",
+    "y cuece 5 min"
+   ]
+  ],
+  "q": "spinach curry",
+  "q2": "paneer"
+ },
+ {
+  "pais": "Turquía",
+  "plato": "Berenjenas rellenas",
+  "ingredientes": [
+   "berenjenas",
+   "cebolla",
+   "tomate",
+   "ajo",
+   "perejil"
+  ],
+  "pasos": [
+   [
+    "Abre las berenjenas",
+    "y dóralas"
+   ],
+   [
+    "Sofríe cebolla,",
+    "ajo y tomate"
+   ],
+   [
+    "Rellena",
+    "las berenjenas"
+   ],
+   [
+    "Hornea 30 min",
+    "y sirve tibias"
+   ]
+  ],
+  "q": "stuffed eggplant",
+  "q2": "eggplant"
+ },
+ {
+  "pais": "Francia",
+  "plato": "Quiche de verduras",
+  "ingredientes": [
+   "masa quebrada",
+   "huevos",
+   "nata ligera",
+   "calabacín",
+   "queso rallado"
+  ],
+  "pasos": [
+   [
+    "Forra un molde",
+    "con la masa"
+   ],
+   [
+    "Reparte",
+    "las verduras"
+   ],
+   [
+    "Bate huevos",
+    "con la nata"
+   ],
+   [
+    "Hornea 35 min",
+    "hasta dorar"
+   ]
+  ],
+  "q": "quiche",
+  "q2": "vegetable quiche"
+ },
+ {
+  "pais": "Alemania",
+  "plato": "Ensalada de patata",
+  "ingredientes": [
+   "patatas",
+   "cebolla",
+   "pepinillos",
+   "caldo",
+   "mostaza"
+  ],
+  "pasos": [
+   [
+    "Cuece las patatas",
+    "y pélalas"
+   ],
+   [
+    "Córtalas",
+    "en rodajas"
+   ],
+   [
+    "Aliña con caldo,",
+    "mostaza y cebolla"
+   ],
+   [
+    "Añade pepinillos",
+    "y deja reposar"
+   ]
+  ],
+  "q": "potato salad",
+  "q2": "german potato salad"
+ },
+ {
+  "pais": "Polonia",
+  "plato": "Pierogi de patata",
+  "ingredientes": [
+   "harina",
+   "patatas",
+   "cebolla",
+   "queso fresco",
+   "sal"
+  ],
+  "pasos": [
+   [
+    "Haz la masa",
+    "con harina y agua"
+   ],
+   [
+    "Prepara el relleno",
+    "de patata y queso"
+   ],
+   [
+    "Rellena",
+    "y cierra bien"
+   ],
+   [
+    "Cuece hasta",
+    "que suban a la superficie"
+   ]
+  ],
+  "q": "pierogi",
+  "q2": "dumplings"
+ },
+ {
+  "pais": "Suecia",
+  "plato": "Albóndigas suecas",
+  "ingredientes": [
+   "carne picada",
+   "cebolla",
+   "pan rallado",
+   "leche",
+   "nata ligera"
+  ],
+  "pasos": [
+   [
+    "Mezcla la carne",
+    "con cebolla y pan"
+   ],
+   [
+    "Forma",
+    "las albóndigas"
+   ],
+   [
+    "Dóralas",
+    "en la sartén"
+   ],
+   [
+    "Cubre con salsa",
+    "de nata ligera"
+   ]
+  ],
+  "q": "meatballs",
+  "q2": "swedish meatballs"
+ },
+ {
+  "pais": "Israel",
+  "plato": "Falafel al horno",
+  "ingredientes": [
+   "garbanzos",
+   "perejil",
+   "ajo",
+   "comino",
+   "cebolla"
+  ],
+  "pasos": [
+   [
+    "Tritura garbanzos,",
+    "perejil y ajo"
+   ],
+   [
+    "Añade comino",
+    "y forma bolitas"
+   ],
+   [
+    "Hornea 25 min",
+    "dando la vuelta"
+   ],
+   [
+    "Sirve en pan pita",
+    "con ensalada"
+   ]
+  ],
+  "q": "falafel",
+  "q2": "falafel pita"
+ },
+ {
+  "pais": "Escocia",
+  "plato": "Porridge de avena",
+  "ingredientes": [
+   "copos de avena",
+   "leche",
+   "canela",
+   "manzana",
+   "frutos rojos"
+  ],
+  "pasos": [
+   [
+    "Pon la avena",
+    "con la leche"
+   ],
+   [
+    "Cuece 5 min",
+    "removiendo"
+   ],
+   [
+    "Añade canela",
+    "y manzana"
+   ],
+   [
+    "Sirve con",
+    "frutos rojos"
+   ]
+  ],
+  "q": "oatmeal",
+  "q2": "porridge berries"
+ },
+ {
+  "pais": "Japón",
+  "plato": "Onigiri de atún",
+  "ingredientes": [
+   "arroz de sushi",
+   "atún al natural",
+   "alga nori",
+   "sal",
+   "sésamo"
+  ],
+  "pasos": [
+   [
+    "Cuece el arroz",
+    "y deja templar"
+   ],
+   [
+    "Forma una bola",
+    "con atún dentro"
+   ],
+   [
+    "Dale forma",
+    "de triángulo"
+   ],
+   [
+    "Envuelve en nori",
+    "y sirve"
+   ]
+  ],
+  "q": "onigiri",
+  "q2": "rice balls"
+ },
+ {
+  "pais": "Corea",
+  "plato": "Sopa de kimchi",
+  "ingredientes": [
+   "kimchi",
+   "tofu",
+   "cebolleta",
+   "caldo",
+   "ajo"
+  ],
+  "pasos": [
+   [
+    "Sofríe el kimchi",
+    "con ajo"
+   ],
+   [
+    "Añade caldo",
+    "y cuece 10 min"
+   ],
+   [
+    "Incorpora",
+    "el tofu en dados"
+   ],
+   [
+    "Sirve con",
+    "cebolleta fresca"
+   ]
+  ],
+  "q": "kimchi",
+  "q2": "kimchi stew"
+ },
+ {
+  "pais": "Tailandia",
+  "plato": "Ensalada de papaya verde",
+  "ingredientes": [
+   "papaya verde",
+   "tomates cherry",
+   "judías verdes",
+   "lima",
+   "cacahuetes"
+  ],
+  "pasos": [
+   [
+    "Ralla",
+    "la papaya verde"
+   ],
+   [
+    "Machaca ajo,",
+    "lima y cacahuetes"
+   ],
+   [
+    "Añade tomates",
+    "y judías"
+   ],
+   [
+    "Mezcla bien",
+    "y sirve"
+   ]
+  ],
+  "q": "papaya salad",
+  "q2": "thai salad"
+ },
+ {
+  "pais": "Vietnam",
+  "plato": "Pho de pollo",
+  "ingredientes": [
+   "caldo de pollo",
+   "fideos de arroz",
+   "pollo",
+   "jengibre",
+   "cebolleta"
+  ],
+  "pasos": [
+   [
+    "Calienta el caldo",
+    "con jengibre"
+   ],
+   [
+    "Cuece",
+    "los fideos de arroz"
+   ],
+   [
+    "Añade el pollo",
+    "desmenuzado"
+   ],
+   [
+    "Sirve con",
+    "cebolleta y lima"
+   ]
+  ],
+  "q": "pho",
+  "q2": "noodle soup"
+ },
+ {
+  "pais": "Filipinas",
+  "plato": "Adobo de pollo",
+  "ingredientes": [
+   "pollo",
+   "vinagre",
+   "salsa de soja",
+   "ajo",
+   "laurel"
+  ],
+  "pasos": [
+   [
+    "Mezcla pollo,",
+    "vinagre y soja"
+   ],
+   [
+    "Añade ajo",
+    "y laurel"
+   ],
+   [
+    "Cuece 35 min",
+    "a fuego suave"
+   ],
+   [
+    "Sirve con",
+    "arroz blanco"
+   ]
+  ],
+  "q": "chicken adobo",
+  "q2": "filipino food"
+ },
+ {
+  "pais": "Brasil",
+  "plato": "Frijoles negros con arroz",
+  "ingredientes": [
+   "frijoles negros",
+   "arroz",
+   "cebolla",
+   "ajo",
+   "laurel"
+  ],
+  "pasos": [
+   [
+    "Sofríe cebolla",
+    "y ajo"
+   ],
+   [
+    "Añade los frijoles",
+    "cocidos y laurel"
+   ],
+   [
+    "Cuece 15 min",
+    "a fuego lento"
+   ],
+   [
+    "Sirve con",
+    "arroz blanco"
+   ]
+  ],
+  "q": "black beans",
+  "q2": "beans rice"
+ },
+ {
+  "pais": "Chile",
+  "plato": "Cazuela de pollo",
+  "ingredientes": [
+   "pollo",
+   "patata",
+   "calabaza",
+   "maíz",
+   "cilantro"
+  ],
+  "pasos": [
+   [
+    "Dora",
+    "el pollo"
+   ],
+   [
+    "Añade agua",
+    "y patata"
+   ],
+   [
+    "Suma calabaza",
+    "y maíz"
+   ],
+   [
+    "Cuece 30 min",
+    "y sirve con cilantro"
+   ]
+  ],
+  "q": "chicken soup",
+  "q2": "corn soup"
+ },
+ {
+  "pais": "España",
+  "plato": "Gazpacho andaluz",
+  "ingredientes": [
+   "tomates maduros",
+   "pepino",
+   "pimiento verde",
+   "ajo",
+   "aceite de oliva"
+  ],
+  "pasos": [
+   [
+    "Trocea",
+    "las verduras"
+   ],
+   [
+    "Tritura con ajo",
+    "y aceite"
+   ],
+   [
+    "Cuela",
+    "si quieres"
+   ],
+   [
+    "Sirve muy frío",
+    "con pepino"
+   ]
+  ],
+  "q": "gazpacho",
+  "q2": "tomato soup"
+ },
+ {
+  "pais": "España",
+  "plato": "Tortilla de patatas",
+  "ingredientes": [
+   "patatas",
+   "huevos",
+   "cebolla",
+   "aceite de oliva",
+   "sal"
+  ],
+  "pasos": [
+   [
+    "Pocha",
+    "patata y cebolla"
+   ],
+   [
+    "Bate los huevos",
+    "y mezcla"
+   ],
+   [
+    "Cuaja",
+    "por un lado"
+   ],
+   [
+    "Dale la vuelta",
+    "y termina"
+   ]
+  ],
+  "q": "spanish omelette",
+  "q2": "potato omelette"
+ },
+ {
+  "pais": "Italia",
+  "plato": "Ensalada caprese",
+  "ingredientes": [
+   "tomates",
+   "mozzarella",
+   "albahaca",
+   "aceite de oliva",
+   "sal"
+  ],
+  "pasos": [
+   [
+    "Corta",
+    "los tomates"
+   ],
+   [
+    "Corta",
+    "la mozzarella"
+   ],
+   [
+    "Alterna capas",
+    "con albahaca"
+   ],
+   [
+    "Aliña con aceite",
+    "y sal"
+   ]
+  ],
+  "q": "caprese salad",
+  "q2": "mozzarella tomato"
+ },
+ {
+  "pais": "Suiza",
+  "plato": "Rösti de patata",
+  "ingredientes": [
+   "patatas",
+   "cebolla",
+   "aceite",
+   "sal",
+   "pimienta"
+  ],
+  "pasos": [
+   [
+    "Ralla",
+    "las patatas cocidas"
+   ],
+   [
+    "Mezcla con",
+    "cebolla y sal"
+   ],
+   [
+    "Aplasta",
+    "en la sartén"
+   ],
+   [
+    "Dora por ambos",
+    "lados"
+   ]
+  ],
+  "q": "rosti",
+  "q2": "potato pancake"
+ },
+ {
+  "pais": "Irán",
+  "plato": "Ensalada shirazi",
+  "ingredientes": [
+   "pepino",
+   "tomate",
+   "cebolla",
+   "menta",
+   "limón"
+  ],
+  "pasos": [
+   [
+    "Corta pepino",
+    "y tomate en dados"
+   ],
+   [
+    "Pica",
+    "cebolla y menta"
+   ],
+   [
+    "Mezcla todo",
+    "en un bol"
+   ],
+   [
+    "Aliña con limón",
+    "y aceite"
+   ]
+  ],
+  "q": "cucumber salad",
+  "q2": "tomato cucumber"
+ },
+ {
+  "pais": "Senegal",
+  "plato": "Pollo yassa",
+  "ingredientes": [
+   "pollo",
+   "cebollas",
+   "limón",
+   "mostaza",
+   "ajo"
+  ],
+  "pasos": [
+   [
+    "Marina el pollo",
+    "con limón y mostaza"
+   ],
+   [
+    "Dora",
+    "el pollo"
+   ],
+   [
+    "Cuece las cebollas",
+    "hasta que se doren"
+   ],
+   [
+    "Junta todo",
+    "y sirve con arroz"
+   ]
+  ],
+  "q": "lemon chicken",
+  "q2": "african food"
+ },
+ {
+  "pais": "Austria",
+  "plato": "Sopa de calabaza",
+  "ingredientes": [
+   "calabaza",
+   "cebolla",
+   "patata",
+   "caldo",
+   "semillas de calabaza"
+  ],
+  "pasos": [
+   [
+    "Sofríe",
+    "cebolla"
+   ],
+   [
+    "Añade calabaza,",
+    "patata y caldo"
+   ],
+   [
+    "Cuece 25 min",
+    "y tritura"
+   ],
+   [
+    "Sirve con",
+    "semillas por encima"
+   ]
+  ],
+  "q": "pumpkin soup",
+  "q2": "squash soup"
+ },
+ {
+  "pais": "Egipto",
+  "plato": "Koshari",
+  "ingredientes": [
+   "arroz",
+   "lentejas",
+   "pasta",
+   "tomate",
+   "cebolla frita"
+  ],
+  "pasos": [
+   [
+    "Cuece arroz,",
+    "lentejas y pasta"
+   ],
+   [
+    "Haz salsa",
+    "de tomate"
+   ],
+   [
+    "Mezcla",
+    "los tres cereales"
+   ],
+   [
+    "Sirve con salsa",
+    "y cebolla"
+   ]
+  ],
+  "q": "koshari",
+  "q2": "egyptian food"
  }
 ]
