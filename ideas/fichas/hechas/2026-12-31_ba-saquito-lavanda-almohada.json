@@ -24,6 +24,7 @@
    "rotulo": "Lavanda",
    "texto": "En muchas casas de Europa se guardaba lavanda seca entre la ropa y en la almohada.",
    "imagen": [
+    "pixabay:10123458",
     "lavender field provence",
     "lavender bunch"
    ]
@@ -32,6 +33,7 @@
    "rotulo": "Necesitas",
    "texto": "Un saquito de tela, dos o tres cucharadas de flores secas de lavanda y un cordel.",
    "imagen": [
+    "pixabay:9680870",
     "dried lavender flowers",
     "lavender sachet"
    ]
@@ -40,6 +42,7 @@
    "rotulo": "Paso 1",
    "texto": "Si no tienes saquito, vale un trozo de tela fina de algodón.",
    "imagen": [
+    "pixabay:546877",
     "cotton fabric linen",
     "linen fabric texture"
    ]
@@ -48,22 +51,23 @@
    "rotulo": "Paso 2",
    "texto": "Pon las flores secas en el centro de la tela.",
    "imagen": [
-    "dried lavender bowl",
-    "lavender buds wooden spoon"
+    "lavender sachet",
+    "dried lavender linen bag"
    ]
   },
   {
    "rotulo": "Paso 3",
    "texto": "Junta las puntas y átalo bien con el cordel.",
    "imagen": [
-    "twine string bow",
-    "lavender sachet ribbon"
+    "lavender sachet ribbon",
+    "lavender bag tied"
    ]
   },
   {
    "rotulo": "Cómo se usa",
    "texto": "Déjalo dentro de la funda de la almohada o junto a ella.",
    "imagen": [
+    "pixabay:2446534",
     "white pillow bed",
     "bedroom pillow linen"
    ]
@@ -72,6 +76,7 @@
    "rotulo": "Consejo",
    "texto": "Cuando pierda el olor, apriétalo un poco con los dedos o cambia las flores.",
    "imagen": [
+    "pixabay:10286598",
     "lavender close up purple",
     "lavender sprigs table"
    ]
@@ -80,6 +85,7 @@
    "rotulo": "Con cuidado",
    "texto": "Si el olor te molesta o tienes alergia, quítalo. Y lejos del alcance de los niños pequeños.",
    "imagen": [
+    "pixabay:1727",
     "lavender plant pot",
     "lavender basket"
    ]
@@ -87,17 +93,17 @@
  ],
  "resultado": {
   "video_id": null,
-  "segundos": 41.3,
+  "segundos": 40.9,
   "creditos": [
    "Pixabay 10123458 — Latif_photo88 (Licencia de Pixabay)",
    "Pixabay 9680870 — Van3ssa_ (Licencia de Pixabay)",
    "Pixabay 546877 — Humusak (Licencia de Pixabay)",
-   "Pixabay 4749812 — Dremati (Licencia de Pixabay)",
-   "Pixabay 5936416 — 王倩生 (Licencia de Pixabay)",
+   "Pixabay 2488242 — InstagramFOTOGRAFIN (Licencia de Pixabay)",
+   "Pixabay 9727224 — Van3ssa_ (Licencia de Pixabay)",
    "Pixabay 2446534 — Engin_Akyurt (Licencia de Pixabay)",
    "Pixabay 10286598 — Alexas_Fotos (Licencia de Pixabay)",
    "Pixabay 1727 — PublicDomainPictures (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-28 18:44"
+  "fecha": "2026-12-28 18:47"
  }
 }
