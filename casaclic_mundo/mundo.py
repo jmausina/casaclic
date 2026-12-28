@@ -36,7 +36,10 @@ def meta(dia):
     f, r, c, n = elegir(dia)
     t = f"{r['plato']} ({r['pais']}) 🌍 Receta fácil y casera"
     pasos = "\n".join(f"{k+1}. {' '.join(p)}" for k, p in enumerate(r["pasos"]))
-    d = (f"Hoy viajamos a {r['pais']} con una receta casera: {r['plato']}.\n\n"
+    # 28/12/2026 (sugerencia de Jose Miguel): palabras clave al principio de la descripción.
+    d = (f"{r['plato']}: receta fácil y casera de {r['pais']}, paso a paso y con ingredientes sencillos. "
+         f"Comida sana casera para hacer en casa.\n\n"
+         f"Hoy viajamos a {r['pais']} con una receta casera: {r['plato']}.\n\n"
          f"🛒 Ingredientes: {', '.join(r['ingredientes'])}.\n\n👩‍🍳 Paso a paso:\n{pasos}\n\n"
          "🎁 Recetario de 120 recetas + menú organizado de 21 días: https://hotm.io/n7G5jK\n\n"
          "🏠 CasaClic: recetas caseras de todo el mundo.\n🔔 Suscríbete: cada día un país nuevo.\n\n"
