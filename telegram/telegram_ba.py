@@ -77,5 +77,5 @@ tok = os.environ["TELEGRAM_BOT_TOKEN"]
 datos = urllib.parse.urlencode({"chat_id": CHAT, "text": texto}).encode()
 r = json.loads(urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data=datos, timeout=30).read())
 if not r.get("ok"): raise SystemExit(f"ERROR Telegram: {r}")
-resumen(f"{hoy}: publicada «{titulo}» (mensaje {r['result']['message_id']}). Quedan {len(fichas) - 1} recetas nuevas."
+resumen(f"{hoy}: publicada «{titulo}» (mensaje {r['result']['message_id']}). Quedan {max(len(fichas) - 1, 0)} recetas nuevas en fichas."
         + (f" Suscriptores: {subs.group(1).strip()}." if subs else ""))
