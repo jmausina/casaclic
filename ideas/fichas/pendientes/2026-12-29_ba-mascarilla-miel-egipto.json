@@ -24,6 +24,7 @@
    "rotulo": "Antiguo Egipto",
    "texto": "En el antiguo Egipto, la miel ya se usaba para cuidar la piel.",
    "imagen": [
+    "pixabay:6224903",
     "egypt pyramids desert",
     "egypt temple"
    ]
@@ -32,6 +33,7 @@
    "rotulo": "Necesitas",
    "texto": "Solo una cucharada de miel. Mejor si es miel natural.",
    "imagen": [
+    "pixabay:5461971",
     "honey spoon jar",
     "honey jar"
    ]
@@ -40,6 +42,7 @@
    "rotulo": "Paso 1",
    "texto": "Lávate la cara y déjala un poco húmeda.",
    "imagen": [
+    "pixabay:1138985",
     "washing face water sink",
     "water splash hands"
    ]
@@ -48,14 +51,15 @@
    "rotulo": "Truco",
    "texto": "Templa la cucharilla en agua caliente y la miel se extiende mejor.",
    "imagen": [
-    "spoon hot water cup",
-    "honey dipper"
+    "honey dipper",
+    "wooden honey dipper jar"
    ]
   },
   {
    "rotulo": "Paso 2",
    "texto": "Extiende una capa fina de miel por la cara, sin tocar los ojos.",
    "imagen": [
+    "pixabay:4897204",
     "honey dripping spoon",
     "honey texture golden"
    ]
@@ -64,6 +68,7 @@
    "rotulo": "Paso 3",
    "texto": "Déjala de diez a quince minutos mientras descansas.",
    "imagen": [
+    "pixabay:1584711",
     "relax towel spa",
     "hourglass sand timer"
    ]
@@ -72,6 +77,7 @@
    "rotulo": "Paso 4",
    "texto": "Aclara con agua tibia y seca con suavidad.",
    "imagen": [
+    "pixabay:3315996",
     "white towel folded",
     "water drops basin"
    ]
@@ -80,6 +86,7 @@
    "rotulo": "Con cuidado",
    "texto": "No la uses si tienes alergia a la miel o al polen.",
    "imagen": [
+    "pixabay:167789",
     "bee flower pollen",
     "honeycomb bee"
    ]
@@ -87,6 +94,7 @@
   {
    "texto": "Y haz siempre antes una prueba en una zona pequeña de la piel.",
    "imagen": [
+    "pixabay:2588187",
     "honey jar wooden table",
     "honey comb jar"
    ]
