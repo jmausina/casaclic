@@ -200,6 +200,14 @@ if __name__=="__main__":
     p=make_yt(dia); print("Vídeo generado:",p,os.path.getsize(p)//1024,"KB")
     if priv=="prueba":
         import shutil; os.makedirs("prueba",exist_ok=True); shutil.copy(p,"prueba/"); print("PRUEBA: no se sube nada."); sys.exit(0)
+    # 28/12/2026: copia del vídeo y del texto para el reel diario de Instagram @casaclic.es (lo publica una tarea de Claude).
+    try:
+        import shutil; hoy=dt.datetime.now(MADRID).date().isoformat(); os.makedirs("ig_casaclic",exist_ok=True)
+        shutil.copy(p,f"ig_casaclic/{hoy}.mp4")
+        tit=m["yt_title"].replace(" #Shorts","")
+        open(f"ig_casaclic/{hoy}.txt","w").write(tit+"\n\n"+m["yt_description"].split("\n\n")[0]+"\n\n🎁 Receta completa y recetario de 120 recetas + menú de 21 días: enlace en el perfil.\n\n#recetasdelmundo #recetasfaciles #comidasana #cocinacasera #recetascaseras")
+        for f in sorted(os.listdir("ig_casaclic"))[:-14]: os.remove(os.path.join("ig_casaclic",f))  # solo los últimos 7 días
+    except Exception as e: print("AVISO copia Instagram:",e)
     if priv!="solo_tiktok":
         subir(p,m,priv)
     # TikTok: el mismo vídeo va como borrador a la bandeja de casaclic_oficial.
