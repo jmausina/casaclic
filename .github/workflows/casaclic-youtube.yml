@@ -71,8 +71,9 @@ jobs:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
         run: |
           set -o pipefail
-          # 20/12/2026 (orden de Jose Miguel): YouTube de CasaClic en PAUSA. Lo automático solo manda el borrador a TikTok.
-          P="${{ github.event.inputs.privacidad }}"; [ -z "$P" ] && P=solo_tiktok
+          # 28/12/2026 (Jose Miguel): vuelven los Shorts de YouTube de CasaClic (programados a las 13:00), sin repetir ninguna toma.
+          P="${{ github.event.inputs.privacidad }}"; [ -z "$P" ] && P=programado
+          export CC_MODO="$P"
           python casaclic_subir.py "${{ github.event.inputs.dia }}" "$P" | tee salida.txt
 
       - name: Vídeo de prueba (no se sube)
@@ -89,6 +90,7 @@ jobs:
           git config user.name "casaclic-bot"
           git config user.email "casaclic-bot@users.noreply.github.com"
           git add registro.txt
+          git add casaclic_mundo/usados.json 2>/dev/null || true
           git add tiktok/token.enc 2>/dev/null || true
           git add tiktok/textos_casaclic.json 2>/dev/null || true
           git commit -m "Registro de subida $(date +%F)" || exit 0

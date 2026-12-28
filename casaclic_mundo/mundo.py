@@ -88,9 +88,21 @@ def _montar(src, lineas, out, tmp, cta=False, ini=1, foto=False):
                     f"[0:v]{vf}[b];[b][1:v]overlay=0:0,format=yuv420p", "-an", "-c:v", "libx264", "-preset", "ultrafast",
                     "-threads", "1", "-crf", "24", out], check=True)
 
-def _px(tipo, q, key):
+# 28/12/2026 (Jose Miguel: «sin repetir ninguna imagen, es prioritario»): cada foto o vídeo se usa UNA sola vez.
+# Registro: usados.json (ids de Pixabay y de Pexels). Solo se apunta cuando el vídeo es de verdad (CC_MODO != prueba).
+USADOS = os.path.join(AQUI, "usados.json")
+GENTE_Q = ["cooking kitchen family", "cooking hands kitchen", "home cooking pan", "chopping vegetables kitchen",
+           "family dinner table", "cooking pot stove", "kneading dough hands", "serving food plate", "kitchen cooking woman",
+           "kitchen cooking man", "grandmother cooking", "cooking together kitchen", "stirring pot kitchen", "salad preparing hands"]
+
+def _usados():
+    try: return json.load(open(USADOS, encoding="utf-8"))
+    except Exception: return {"pixabay": [], "pexels": []}
+
+def _px(tipo, q, key, filtrar=True, pagina=1):
     url = "https://pixabay.com/api/videos/" if tipo == "vid" else "https://pixabay.com/api/"
-    p = {"key": key, "q": q, "per_page": 50, "safesearch": "true", "category": "food"}
+    p = {"key": key, "q": q, "per_page": 50, "safesearch": "true", "page": pagina}
+    if filtrar: p["category"] = "food"
     if tipo == "img": p.update(image_type="photo")
     r = requests.get(url, params=p, timeout=30)
     if r.status_code != 200: print("Pixabay", r.status_code); return []
@@ -98,59 +110,85 @@ def _px(tipo, q, key):
     out = []
     for h in r.json().get("hits", []):
         tags = h["tags"].lower(); ts = {t.strip() for t in tags.split(",")}
-        if ts & MALAS or not any(w in tags for w in pal): continue
+        if ts & MALAS or (filtrar and not any(w in tags for w in pal)): continue
         if tipo == "vid":
             if h.get("duration", 0) < 6: continue
-            out.append(("vid", (h["videos"].get("medium") or h["videos"]["small"])["url"]))
+            out.append(("vid", (h["videos"].get("medium") or h["videos"]["small"])["url"], str(h["id"])))
         else:
-            out.append(("img", h["largeImageURL"]))
+            out.append(("img", h["largeImageURL"], str(h["id"])))
     return out
 
-def plato_media(r, semilla, n=4):
-    # Primero vídeos de comida que encajen con el plato; si no hay, fotos del plato (con zoom suave).
+def _sin_usar(lista, ya, semilla):
+    c = [x for x in lista if x[2] not in ya]
+    if not c: return []
+    k = int(hashlib.md5(semilla.encode()).hexdigest(), 16) % len(c)
+    return c[k:] + c[:k]
+
+def plato_media(r, semilla, ya, n=4):
+    # Fotos y vídeos del plato, nunca usados antes.
     key = os.environ.get("PIXABAY_KEY")
     if not key: return []
-    # Variedad: de cada búsqueda, 1 vídeo y 1 foto distintos (luego se rellena si falta).
     res, extra = [], []
     for q in (r["q"], r["q2"]):
         for tipo in ("img", "vid"):
-            c = [x for x in _px(tipo, q, key) if x not in res]
-            if c:
-                k = int(hashlib.md5((semilla + q + tipo).encode()).hexdigest(), 16) % len(c)
-                c = c[k:] + c[:k]; res.append(c[0]); extra += c[1:3]
+            c = _sin_usar(_px(tipo, q, key), ya | {x[2] for x in res + extra}, semilla + q + tipo)
+            if c: res.append(c[0]); extra += c[1:3]
     for x in extra:
         if len(res) >= n: break
-        if x not in res: res.append(x)
+        if x[2] not in {y[2] for y in res}: res.append(x)
     return res[:n]
+
+def gente_media(semilla, ya, n):
+    # Tomas de cocina con gente: primero clips de Pexels de los repartos aún sin usar; luego vídeos de Pixabay sin usar.
+    rec, rep = datos(); out = []
+    for c in rep:
+        for v in c["clips"]:
+            if len(out) >= n: return out
+            if str(v[0]) not in ya: out.append(("pe", v, str(v[0])))
+    key = os.environ.get("PIXABAY_KEY")
+    k0 = int(hashlib.md5(semilla.encode()).hexdigest(), 16) % len(GENTE_Q)
+    for j in range(len(GENTE_Q)):
+        if len(out) >= n: break
+        q = GENTE_Q[(k0 + j) % len(GENTE_Q)]
+        for x in _sin_usar(_px("vid", q, key, filtrar=False), ya | {y[2] for y in out}, semilla + q)[:2]:
+            if len(out) < n: out.append(x)
+    return out
 
 def make(dia, tmp="/tmp/ytm"):
     os.makedirs(tmp, exist_ok=True)
     f, r, c, n = elegir(dia)
-    print(f"Receta del mundo n.º {n}: {r['plato']} ({r['pais']}) · Reparto de la semana: {c['nombre']}")
-    clips = c["clips"]; k0 = (f.weekday() * 4) % len(clips)
-    gente = [clips[(k0 + i) % len(clips)] for i in range(5)]
-    plato = plato_media(r, str(f))
+    print(f"Receta del mundo n.º {n}: {r['plato']} ({r['pais']})")
+    reg = _usados(); ya = set(reg["pixabay"]) | set(reg["pexels"])
+    plato = plato_media(r, str(f), ya)
+    gente = gente_media(str(f), ya | {x[2] for x in plato}, 12)   # 5 para escenas + CTA + recambios
     ing = r["ingredientes"]
     textos = [["Hoy viajamos a", r["pais"]], [r["plato"]], ["Ingredientes", ing[0], ing[1]], ["Ingredientes", *ing[2:4]],
               ["Paso 1", *r["pasos"][0]], ["Paso 2", *r["pasos"][1]], ["Paso 3", *r["pasos"][2]], ["Paso 4", *r["pasos"][3]]]
-    # orden: gente, plato, gente, plato, gente, plato, gente, plato/gente
     fuentes = []
     for i in range(8):
         if i % 2 == 1 and plato: fuentes.append(plato.pop(0))
-        else: fuentes.append(("pe", gente.pop(0) if gente else clips[i % len(clips)]))
-    files = []
-    for i, (tipo, s) in enumerate(fuentes):
-        src = f"{tmp}/s{i}" + (".jpg" if tipo == "img" else ".mp4"); out = f"{tmp}/c{i}.mp4"
-        try:
-            url = s if tipo in ("vid", "img") else f"https://videos.pexels.com/video-files/{s[0]}/{s[0]}-{s[1]}.mp4"
-            _bajar(url, src); _montar(src, textos[i], out, tmp, foto=(tipo == "img")); files.append(out); os.remove(src)
-        except Exception as e:
-            print("clip fallo", tipo, s, e)
-            try:  # si falla una imagen del plato, se pone otra toma del reparto
-                u = clips[(k0 + 7 + i) % len(clips)]
-                _bajar(f"https://videos.pexels.com/video-files/{u[0]}/{u[0]}-{u[1]}.mp4", src); _montar(src, textos[i], out, tmp); files.append(out)
-            except Exception as e2: print("clip fallo 2", e2)
-    src = f"{tmp}/cta.mp4"; out = f"{tmp}/c9.mp4"
-    u = clips[(k0 + 6) % len(clips)]
-    _bajar(f"https://videos.pexels.com/video-files/{u[0]}/{u[0]}-{u[1]}.mp4", src); _montar(src, [], out, tmp, cta=True); files.append(out)
+        elif gente: fuentes.append(gente.pop(0))
+    usados_hoy, files = [], []
+    def url_de(x): return x[1] if x[0] in ("vid", "img") else f"https://videos.pexels.com/video-files/{x[1][0]}/{x[1][0]}-{x[1][1]}.mp4"
+    for i, x in enumerate(fuentes):
+        out = f"{tmp}/c{i}.mp4"
+        for intento in [x] + gente[:]:  # si falla, otra toma sin usar
+            src = f"{tmp}/s{i}" + (".jpg" if intento[0] == "img" else ".mp4")
+            try:
+                _bajar(url_de(intento), src); _montar(src, textos[i], out, tmp, foto=(intento[0] == "img"))
+                files.append(out); usados_hoy.append(intento); os.remove(src)
+                if intento is not x: gente.remove(intento)
+                break
+            except Exception as e:
+                print("clip fallo", intento[0], intento[2], e)
+                if intento is not x and intento in gente: gente.remove(intento)
+    if not gente: raise RuntimeError("No quedan tomas sin usar para el cierre")
+    cta = gente.pop(0); src = f"{tmp}/cta" + (".jpg" if cta[0] == "img" else ".mp4"); out = f"{tmp}/c9.mp4"
+    _bajar(url_de(cta), src); _montar(src, [], out, tmp, cta=True, foto=(cta[0] == "img")); files.append(out); usados_hoy.append(cta)
+    ids = [x[2] for x in usados_hoy]
+    if len(ids) != len(set(ids)): raise RuntimeError("Hay una toma repetida en el vídeo")
+    print("Tomas usadas (todas nuevas):", ", ".join(f"{x[0]}:{x[2]}" for x in usados_hoy))
+    if os.environ.get("CC_MODO", "") != "prueba":
+        for x in usados_hoy: reg["pexels" if x[0] == "pe" else "pixabay"].append(x[2])
+        json.dump(reg, open(USADOS, "w", encoding="utf-8"), indent=0)
     return files

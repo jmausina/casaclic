@@ -125,7 +125,8 @@ def make_yt(dia,tmp="/tmp/ytc"):
         try: files=mu.make(dia,tmp)
         except Exception as e: print("AVISO mundo make:",e);files=[]
         if len(files)>=7: return _unir(files,dia,tmp)
-        files=[]
+    # 28/12/2026: nunca el formato antiguo (repite siempre las mismas tomas). Mejor no subir nada que repetir.
+    sys.exit("ERROR: no se pudo montar el vídeo sin repetir tomas. No se sube nada.")
     for k in range(8):
         vid,spec=POOL[(start+k)%len(POOL)];out=f"{tmp}/c{k}.mp4"
         try: _clip(vid,spec,list(FRASES[(fr+k)%len(FRASES)]),out,tmp)
