@@ -1,6 +1,7 @@
 # Buscador de ideas virales (versión propia de Jose Miguel)
 
 ## Cómo funciona
+> **28/12/2026 (Jose Miguel, MANDA SOBRE LA LÍNEA SIGUIENTE):** vuelven los Shorts de Belleza Ancestral con voz de robot: 2 a la semana, martes y jueves a las 19:00 ("subir_desde" = ese día, "aprobado": true). Temas nuevos y distintos a los ya hechos (mira ideas/fichas/hechas/*_ba-*), sin promesas de salud y siempre con aviso de prueba en la piel. El vídeo largo de Belleza Ancestral con voz de robot SIGUE PARADO.
 > **23/12/2026 (Jose Miguel):** Belleza Ancestral ya NO lleva Shorts ni vídeo largo hechos por esta tarea. Sus vídeos se hacen con la voz de Jose Miguel desde el chat (fichas con "voz_propia": true). No escribas fichas de Belleza Ancestral aquí. CasaClic y EAB siguen en pausa en YouTube.
 
 1. **Domingo, 07:10 (Madrid):** el flujo `ideas-buscar.yml` busca en YouTube con los filtros de `ideas/config.json` y guarda `ideas/resultados/AAAA-MM-DD_ideas.{json,csv,md}`. Usa ~1.200 unidades del cupo de CasaClic (el que sobra antes de que se reinicie a las 9:00).

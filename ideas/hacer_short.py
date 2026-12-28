@@ -670,6 +670,8 @@ if __name__ == '__main__':
     if ficha.get('subir_desde', '') > hoy and os.environ.get('FORZAR') != '1':
         log(f"Ficha {ruta_ficha}: toca el {ficha['subir_desde']}. Hoy no."); sys.exit(0)
     libre = ficha.get('voz_propia') and (os.environ.get('DRY_RUN') == '1' or ficha.get('aprobado') is True)  # 23/12/2026
+    # 28/12/2026 (Jose Miguel): vuelven los Shorts de Belleza Ancestral con voz de robot; los largos de voz robot siguen parados.
+    if ficha.get('canal', '').strip().lower() == 'belleza ancestral' and ficha.get('formato', 'short') != 'largo': libre = True
     if ficha.get('canal', '').strip().lower() in PAUSADOS and not libre:
         log(f"CANAL EN PAUSA: «{ficha['canal']}» (20/12/2026). No se fabrica ni se sube la ficha {ruta_ficha}."); sys.exit(0)
     # Regla del 11/12/2026: si ya está en el canal, ni se fabrica ni se sube (ahorra tiempo y cupo).
