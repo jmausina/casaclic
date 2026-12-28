@@ -484,7 +484,7 @@ def fabricar(ficha):
             if img: ultima_img = img
             if img and not PRIMERA_IMG: PRIMERA_IMG.append(img)
             if doc:
-                titulo = (cred or 'SIN FOTO: ' + e['imagen'][0]).split(' — ')[0]
+                titulo = (cred or 'SIN FOTO: ' + e['imagen'][0]).rsplit(' — ', 1)[0]  # 28/12/2026: rsplit, hay títulos con « — » (Official Views…)
                 fijada = all(str(q).startswith(('File:', 'pixabay:')) for q in e['imagen'])
                 cara = bool(img) and hay_cara(img)
                 if img: CONTROL['elegidas'][i] = ('pixabay:' + titulo.split()[1]) if titulo.startswith('Pixabay ') else 'File:' + titulo
