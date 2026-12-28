@@ -1,0 +1,2738 @@
+{
+ "id": "2026-12-28_cp-tartaria-ciudades-blancas",
+ "canal": "Ciencia y Porqués",
+ "formato": "largo",
+ "estilo": "documental",
+ "subir_desde": "2026-12-29",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "inspirado_en": "Serie «Tartaria: verdad contra mito», tema 2 (ideas/serie_tartaria.md). Guion propio con datos comprobados en fuentes serias.",
+ "titulo": "¿Palacios de un imperio perdido? La historia real de las ciudades blancas que desaparecieron | Tartaria",
+ "miniatura_texto": "¿Quién derribó la Ciudad Blanca?",
+ "descripcion": "Tartaria: verdad contra mito. Capítulo 2.\n\nEn internet circula la idea de que los palacios de las grandes exposiciones universales eran restos de un imperio perdido, «Tartaria», y que se derribaron para ocultarlo. ¿Qué dicen los documentos? Repasamos la Exposición Colombina de Chicago (1893), la «Ciudad Blanca»: quién la diseñó, cómo se construyó con «staff» (yeso y fibra de yute) sobre armazones de madera y hierro, por qué casi todo era provisional y cómo acabó entre los incendios de 1894 y los derribos. También vemos qué sobrevivió (el actual Museo de Ciencia e Industria y el Instituto de Arte de Chicago), la primera noria de Ferris, y las ferias de Buffalo (1901), San Luis (1904) y San Francisco (1915).\n\nVeredicto: mito. Los palacios eran reales, pero se hicieron para durar unos meses, y todo está documentado.\n\n¿Conoces algún edificio de una exposición que siga en pie? Cuéntanoslo en los comentarios.\n\nFuentes:\n- Encyclopedia of Chicago, World's Columbian Exposition: https://encyclopedia.chicagohistory.org/pages/1386.html\n- J. K. Freitag, Engineering Magazine (1891), reproducido: https://worldsfairchicago1893.com/2024/01/22/making-the-best-show-for-the-least-money/\n- Scribner's Magazine (1892), «The Making of the White City»: https://worldsfairchicago1893.com/2023/02/13/the-making-of-the-white-city-part-2/\n- PBS American Experience, Court of Honor: https://www.pbs.org/wgbh/amex/chicago/peopleevents/e_court.html\n- Illinois Institute of Technology, fotos de los incendios: https://columbus.iit.edu/fire.html · https://columbus.iit.edu/vanfair/14004.html\n- Chicago Landmarks, Museum of Science and Industry: https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1376\n- Smithsonian Magazine, la noria de Ferris: https://www.smithsonianmag.com/history/history-ferris-wheel-180955300/\n- Buffalo History Museum, el derribo de la Pan-Am: https://buffalohistorymuseum.com/2021/06/26/demolishing-the-pan-am/\n- Missouri Historical Society, feria de 1904: https://mohistory.org/legacy-exhibits/fair/Overview/page3.html\n- SAH Archipedia, Palace of Fine Arts (San Francisco): https://sah-archipedia.org/buildings/CA-01-075-0036\n- Lead Stories, verificación sobre Tartaria: https://leadstories.com/hoax-alert/2023/05/fact-check-no-evidence-of-old-tartarian-empire-or-of-mud-flood-resetting-society.html\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués: documentales nuevos los lunes y jueves.",
+ "tags": [
+  "Tartaria",
+  "Ciudad Blanca",
+  "Exposición Colombina 1893",
+  "World's Columbian Exposition",
+  "exposiciones universales",
+  "staff yeso",
+  "noria de Ferris",
+  "Palace of Fine Arts",
+  "mitos de internet",
+  "documental de historia",
+  "documental en español"
+ ],
+ "gancho": [
+  {
+   "texto": "En 1893, a orillas de un lago, apareció una ciudad blanca llena de palacios.",
+   "imagen": [
+    "Court of Honor Columbian Exposition",
+    "Grand Basin Columbian Exposition",
+    "Columbian Exposition 1893"
+   ]
+  },
+  {
+   "texto": "Cerró a los seis meses. Un año después, casi todo había desaparecido.",
+   "imagen": [
+    "ruins Columbian Exposition",
+    "fire Columbian Exposition 1894",
+    "World Columbian Exposition"
+   ]
+  },
+  {
+   "texto": "En internet dicen que aquellos palacios eran restos de un imperio perdido.",
+   "imagen": [
+    "Administration Building Columbian Exposition",
+    "Administration Building 1893",
+    "Chicago 1893 exposition"
+   ]
+  },
+  {
+   "texto": "Pero en los archivos hay planos, revistas de obra y contratos de derribo.",
+   "imagen": [
+    "Columbian Exposition plan grounds",
+    "map Columbian Exposition",
+    "World Fair 1893 Chicago"
+   ]
+  },
+  {
+   "texto": "¿Qué eran de verdad las ciudades blancas que desaparecieron?",
+   "imagen": [
+    "White City Chicago 1893",
+    "White City Columbian",
+    "Columbian Exposition 1893"
+   ]
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "El mito",
+   "frases": [
+    {
+     "texto": "En internet circula una idea sobre las grandes exposiciones universales.",
+     "imagen": [
+      "Columbian Exposition bird's-eye view",
+      "bird eye view Columbian Exposition",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Dice que sus palacios eran demasiado grandiosos para ser obra de unos pocos meses.",
+     "imagen": [
+      "Manufactures Liberal Arts Building",
+      "Manufactures Building 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Según ese mito, ya estaban allí, restos de un imperio llamado Tartaria.",
+     "imagen": [
+      "Machinery Hall Columbian Exposition",
+      "Machinery Hall 1893",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y se habrían derribado después para borrar cualquier rastro.",
+     "imagen": [
+      "demolition Columbian Exposition",
+      "wreckers Columbian Exposition",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El mito",
+   "frases": [
+    {
+     "texto": "Esta idea circula sobre todo en vídeos y redes sociales.",
+     "imagen": [
+      "Agricultural Building Columbian Exposition",
+      "Agricultural Building 1893",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Uno de sus ejemplos favoritos es la feria de San Francisco de 1915.",
+     "imagen": [
+      "Panama-Pacific International Exposition",
+      "Panama Pacific Exposition 1915",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Pero el nombre de Tartaria no esconde nada misterioso.",
+     "imagen": [
+      "Tartaria map",
+      "Tartary map",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Era como los mapas europeos llamaban a grandes regiones de Asia.",
+     "imagen": [
+      "Tartary Asia map",
+      "Tartaria Asia",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "De dónde sale el mito",
+   "frases": [
+    {
+     "texto": "La idea de un pasado escondido no nació en las redes sociales.",
+     "imagen": [
+      "Tartaria map 1700",
+      "Tartary 1700 map",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Tiene raíces en una teoría rusa de los años setenta y ochenta, que quería reescribir la cronología de la historia.",
+     "imagen": [
+      "Russian Empire map 18th century",
+      "Russia map 1700s",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Hacia 2016 empezó a circular por internet con el nombre de Tartaria.",
+     "imagen": [
+      "Tartaria Ortelius",
+      "Tartaria Mercator",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Según el presentador del pódcast Skeptoid, los primeros vídeos sobre ella aparecieron en agosto de 2016.",
+     "imagen": [
+      "Tartary 1680 map",
+      "Tartaria Blaeu",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "De dónde sale el mito",
+   "frases": [
+    {
+     "texto": "Desde entonces, el mito se ha ido ampliando con nuevos ejemplos.",
+     "imagen": [
+      "Tartaria Hondius",
+      "Tartary Hondius",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Primero fueron las ventanas medio enterradas, que vimos en el capítulo anterior.",
+     "imagen": [
+      "basement window 19th century",
+      "basement window street",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Después llegaron las cúpulas, las columnas y los palacios de las ferias.",
+     "imagen": [
+      "Columbian Exposition domes",
+      "dome Columbian Exposition",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Hoy nos centramos en esa segunda parte: las ciudades blancas que desaparecieron.",
+     "imagen": [
+      "White City panorama",
+      "panorama Columbian Exposition",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que vamos a hacer",
+   "frases": [
+    {
+     "texto": "Hoy vamos a mirar los papeles de la época, uno por uno.",
+     "imagen": [
+      "Columbian Exposition official guide",
+      "guide Columbian Exposition",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Quién encargó estas ciudades, con qué se hicieron y quién las derribó.",
+     "imagen": [
+      "Electricity Building Columbian Exposition",
+      "Electricity Building 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Empezamos por la más famosa de todas: Chicago, 1893.",
+     "imagen": [
+      "Chicago 1893 panorama",
+      "Chicago World's Fair 1893",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "La llamaron la Ciudad Blanca.",
+     "imagen": [
+      "White City 1893",
+      "Court of Honor night",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Chicago, 1893",
+   "frases": [
+    {
+     "texto": "La Exposición Mundial Colombina abrió sus puertas el uno de mayo de 1893.",
+     "imagen": [
+      "opening day Columbian Exposition",
+      "dedication Columbian Exposition",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Recordaba los cuatrocientos años de la llegada de Colón a América.",
+     "imagen": [
+      "Columbus caravels Columbian Exposition",
+      "Santa Maria replica 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Cerró el treinta de octubre, después de seis meses.",
+     "imagen": [
+      "Columbian Exposition ticket",
+      "admission ticket 1893",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y en ese tiempo la visitaron millones de personas.",
+     "imagen": [
+      "Columbian Exposition souvenir ticket",
+      "exposition ticket 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Chicago, 1893",
+   "frases": [
+    {
+     "texto": "Solo habían pasado veintidós años desde el gran incendio de Chicago de 1871.",
+     "imagen": [
+      "Great Chicago Fire 1871",
+      "Chicago fire ruins 1871",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Y se inspiraba en París, que en 1889 había presentado la torre Eiffel.",
+     "imagen": [
+      "Exposition Universelle 1889",
+      "Eiffel Tower 1889",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Para Chicago, el reto era enorme.",
+     "imagen": [
+      "Columbian Exposition aerial view",
+      "Columbian Exposition general view",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "La solución fue una ciudad entera de palacios provisionales.",
+     "imagen": [
+      "Columbian Exposition palaces",
+      "Columbian Exposition lagoon",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Una fecha que se retrasó",
+   "frases": [
+    {
+     "texto": "Colón llegó a América en 1492, así que el aniversario redondo era 1892.",
+     "imagen": [
+      "Landing of Columbus",
+      "Columbus landing 1492",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Pero el Congreso de Estados Unidos retrasó la apertura hasta 1893.",
+     "imagen": [
+      "United States Capitol 1890s",
+      "Capitol Washington 1890",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Ese año de más fue clave para poder terminar los palacios.",
+     "imagen": [
+      "Columbian Exposition 1892",
+      "Jackson Park 1892 construction",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Aun así, la obra fue una carrera contra el reloj.",
+     "imagen": [
+      "Columbian Exposition progress 1892",
+      "Columbian Exposition work 1892",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Millones de visitantes",
+   "frases": [
+    {
+     "texto": "Las cifras de visitantes cambian un poco según la fuente.",
+     "imagen": [
+      "Columbian Exposition crowd",
+      "Columbian Exposition visitors",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "La Enciclopedia de Chicago habla de más de veinte millones de entradas de pago.",
+     "imagen": [
+      "Encyclopedia Chicago 1893",
+      "Chicago Day 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "La televisión pública PBS calcula unos veintisiete millones de visitas en seis meses.",
+     "imagen": [
+      "Columbian Exposition entrance",
+      "gate Columbian Exposition",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "En cualquier caso, millones de personas la vieron con sus propios ojos.",
+     "imagen": [
+      "Columbian Exposition promenade",
+      "Columbian Exposition avenue",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un pantano junto al lago",
+   "frases": [
+    {
+     "texto": "El lugar elegido fue Jackson Park, junto al lago Míchigan.",
+     "imagen": [
+      "Jackson Park Chicago",
+      "Jackson Park lagoon",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Estaba a unos once kilómetros al sur del centro de la ciudad.",
+     "imagen": [
+      "Jackson Park map Chicago",
+      "map Jackson Park",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Según la Enciclopedia de Chicago, entonces era un terreno pantanoso.",
+     "imagen": [
+      "Jackson Park marsh",
+      "Jackson Park 1891",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Había que drenarlo, excavar canales y levantar islas.",
+     "imagen": [
+      "Wooded Island Columbian Exposition",
+      "Wooded Island Chicago",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un pantano junto al lago",
+   "frases": [
+    {
+     "texto": "El paisaje lo diseñó el estudio de Frederick Law Olmsted.",
+     "imagen": [
+      "Olmsted plan Jackson Park",
+      "Jackson Park plan",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "La idea era que todo el recinto funcionara como un gran parque.",
+     "imagen": [
+      "Central Park 1860s",
+      "Central Park plan Olmsted",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "El agua sería la protagonista: lagunas, canales y una gran dársena.",
+     "imagen": [
+      "Columbian Exposition lagoon",
+      "lagoon 1893 Chicago",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Los palacios se colocarían a su alrededor, como en una postal.",
+     "imagen": [
+      "Columbian Exposition postcard",
+      "postcard Columbian Exposition",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los arquitectos",
+   "frases": [
+    {
+     "texto": "El jefe de obras fue el arquitecto Daniel Burnham.",
+     "imagen": [
+      "Columbian Exposition construction",
+      "construction 1892 Columbian",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Con él trabajaron algunos de los mejores estudios del país.",
+     "imagen": [
+      "Columbian Exposition architects drawing",
+      "Columbian Exposition elevation",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Richard Morris Hunt diseñó el Edificio de la Administración, con su gran cúpula.",
+     "imagen": [
+      "Administration Building dome 1893",
+      "Administration Building Chicago",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "George B. Post proyectó el enorme Edificio de Manufacturas y Artes Liberales.",
+     "imagen": [
+      "Manufactures Building Chicago",
+      "Manufactures Liberal Arts 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los arquitectos",
+   "frases": [
+    {
+     "texto": "McKim, Peabody, Van Brunt y Jenney firmaron otros palacios.",
+     "imagen": [
+      "Agricultural Building 1893 Chicago",
+      "Agriculture Building Columbian",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Louis Sullivan, con Dankmar Adler, hizo el Edificio del Transporte y su famosa Puerta Dorada.",
+     "imagen": [
+      "Transportation Building Golden Door",
+      "Transportation Building Columbian",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Todos tienen nombre, firma y planos conservados.",
+     "imagen": [
+      "Transportation Building 1893",
+      "Transportation Building Chicago",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "No hay ningún palacio «sin autor» en la Ciudad Blanca.",
+     "imagen": [
+      "Mines Mining Building Columbian",
+      "Mines Building 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La Corte de Honor",
+   "frases": [
+    {
+     "texto": "El corazón de la feria era la llamada Corte de Honor.",
+     "imagen": [
+      "Court of Honor 1893",
+      "Court of Honor Chicago",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Eran palacios de estilo clásico alrededor de un gran estanque.",
+     "imagen": [
+      "Grand Basin Chicago 1893",
+      "Grand Basin 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Puentes pequeños cruzaban los canales y las lagunas.",
+     "imagen": [
+      "bridge lagoon Columbian Exposition",
+      "bridge Columbian Exposition",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Todo estaba pintado de un blanco muy claro, como de tiza.",
+     "imagen": [
+      "white buildings Columbian Exposition",
+      "Columbian Exposition view 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La Corte de Honor",
+   "frases": [
+    {
+     "texto": "Por ese color la llamaron la Ciudad Blanca.",
+     "imagen": [
+      "White City Columbian Exposition",
+      "White City Chicago",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "De noche, miles de bombillas eléctricas encendían las fachadas.",
+     "imagen": [
+      "Columbian Exposition night illumination",
+      "night Columbian Exposition",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Se usaron ocho mil lámparas de arco y muchísimas bombillas pequeñas.",
+     "imagen": [
+      "electric lights Columbian Exposition",
+      "searchlight Columbian Exposition",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Las fotos de la época muestran un decorado de cuento.",
+     "imagen": [
+      "Columbian Exposition photograph",
+      "Columbian Exposition albumen print",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los palacios",
+   "frases": [
+    {
+     "texto": "En la Corte de Honor se alzaba la Estatua de la República.",
+     "imagen": [
+      "Statue of the Republic 1893",
+      "Statue Republic Columbian",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "La hizo el escultor Daniel Chester French y estaba cubierta de pan de oro.",
+     "imagen": [
+      "Columbian Fountain",
+      "MacMonnies Fountain",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "En el extremo junto al lago, un peristilo de trece columnas cerraba la Corte.",
+     "imagen": [
+      "Peristyle Columbian Exposition",
+      "Peristyle 1893",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Más allá, solo quedaba el agua del lago Míchigan.",
+     "imagen": [
+      "Columbus Arch Peristyle",
+      "Peristyle arch Chicago",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los palacios",
+   "frases": [
+    {
+     "texto": "El Edificio de Manufacturas se extendía más de medio kilómetro junto al agua.",
+     "imagen": [
+      "Manufactures Building interior",
+      "Manufactures Building exterior",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Por dentro era una enorme nave sostenida por hierro.",
+     "imagen": [
+      "Manufactures Liberal Arts interior",
+      "Manufactures Building exhibit",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Había palacios para la agricultura, la electricidad, la minería y las máquinas.",
+     "imagen": [
+      "Electricity Building 1893 Chicago",
+      "Electricity Building Chicago",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Otros para la pesca, la horticultura y el gobierno de Estados Unidos.",
+     "imagen": [
+      "Fisheries Building Columbian",
+      "Fisheries Building 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los palacios",
+   "frases": [
+    {
+     "texto": "Y también un Palacio de la Horticultura, para plantas y flores.",
+     "imagen": [
+      "Horticultural Building Columbian",
+      "Horticultural Building 1893",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "El Edificio de la Mujer lo diseñó una arquitecta de veintiún años, Sophia Hayden.",
+     "imagen": [
+      "Woman's Building Columbian Exposition",
+      "Woman's Building 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "El gobierno de Estados Unidos tuvo su propio edificio.",
+     "imagen": [
+      "Government Building Columbian Exposition",
+      "Government Building 1893",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Cada edificio tenía su arquitecto y su función.",
+     "imagen": [
+      "State Building Columbian Exposition",
+      "state buildings 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La luz de la feria",
+   "frases": [
+    {
+     "texto": "La electricidad fue otra de las grandes protagonistas de 1893.",
+     "imagen": [
+      "Electricity Building interior 1893",
+      "Electricity Building exhibit",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Había un palacio entero dedicado a ella, el Edificio de la Electricidad.",
+     "imagen": [
+      "Electrical Building Columbian Exposition",
+      "Electricity Palace 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "De noche, las lámparas encendían fachadas, puentes y estanques.",
+     "imagen": [
+      "Columbian Exposition illuminated",
+      "illumination 1893 Chicago",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Era una ciudad provisional, pero muy bien iluminada.",
+     "imagen": [
+      "Columbian Exposition night view",
+      "night view 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Más allá de la Corte",
+   "frases": [
+    {
+     "texto": "Fuera de la Corte de Honor había una larga avenida de atracciones.",
+     "imagen": [
+      "Midway Plaisance",
+      "Midway Plaisance 1893",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Se llamaba Midway Plaisance, y allí se pagaba aparte por cada atracción.",
+     "imagen": [
+      "Midway Plaisance Chicago",
+      "Midway 1893 Chicago",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Había pueblos de Argelia y Túnez, un teatro argelino y un palacio morisco.",
+     "imagen": [
+      "Midway Plaisance street",
+      "Cairo street Midway",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y allí se levantó la gran estrella de la feria.",
+     "imagen": [
+      "Ferris wheel 1893",
+      "Ferris wheel Midway",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La noria gigante",
+   "frases": [
+    {
+     "texto": "Era la primera noria de Ferris, inaugurada el veintiuno de junio de 1893.",
+     "imagen": [
+      "Ferris wheel Chicago 1893",
+      "original Ferris wheel",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Medía unos ochenta metros de altura.",
+     "imagen": [
+      "Ferris wheel Columbian Exposition",
+      "Ferris wheel 1893 Chicago",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Tenía treinta y seis cabinas, cada una con sitio para sesenta personas.",
+     "imagen": [
+      "Ferris wheel car",
+      "Ferris wheel cars 1893",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Una vuelta de veinte minutos costaba cincuenta centavos.",
+     "imagen": [
+      "Ferris wheel Midway Plaisance",
+      "Ferris wheel view",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La noria gigante",
+   "frases": [
+    {
+     "texto": "Fue la respuesta de Chicago a la torre Eiffel de París.",
+     "imagen": [
+      "Eiffel Tower 1889 construction",
+      "Eiffel Tower Exposition Universelle",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Y tampoco era para siempre.",
+     "imagen": [
+      "Ferris wheel Lincoln Park",
+      "Ferris wheel 1895",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Se desmontó y se volvió a montar en Chicago en 1895.",
+     "imagen": [
+      "Ferris wheel Chicago 1895",
+      "Ferris wheel Lincoln Park Chicago",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "En 1904 viajó a otra feria, la de San Luis.",
+     "imagen": [
+      "Ferris wheel St. Louis 1904",
+      "Ferris wheel Louisiana Purchase Exposition",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La elección de la noria",
+   "frases": [
+    {
+     "texto": "El proyecto de la noria se eligió el dieciséis de diciembre de 1892.",
+     "imagen": [
+      "Ferris wheel drawing",
+      "Ferris wheel plan",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Según la revista Smithsonian, se eligió precisamente para responder a la torre Eiffel.",
+     "imagen": [
+      "Eiffel Tower 1889 photograph",
+      "Tour Eiffel 1889",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Su rueda medía unos setenta y seis metros de diámetro.",
+     "imagen": [
+      "Ferris wheel 1893 Midway",
+      "Ferris wheel 1893 view",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Desde ese día faltaban unos seis meses para que empezara a girar.",
+     "imagen": [
+      "Ferris wheel under construction",
+      "Ferris wheel construction 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La noria gigante",
+   "frases": [
+    {
+     "texto": "En 1906, dos años después de San Luis, la volaron con dinamita y se vendió como chatarra.",
+     "imagen": [
+      "Ferris wheel 1904",
+      "Louisiana Purchase Exposition Ferris",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Nadie dice que la noria fuera un resto antiguo.",
+     "imagen": [
+      "Ferris wheel 1893 photograph",
+      "Ferris wheel Columbian",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Sabemos quién la diseñó, dónde estuvo y cómo acabó.",
+     "imagen": [
+      "Ferris wheel construction",
+      "Ferris wheel axle",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Con los palacios pasa exactamente lo mismo.",
+     "imagen": [
+      "Columbian Exposition buildings",
+      "Columbian Exposition Court",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El material de los palacios",
+   "frases": [
+    {
+     "texto": "Vamos a la gran pregunta: ¿de qué estaban hechos?",
+     "imagen": [
+      "staff plaster Columbian Exposition",
+      "staff plaster",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Por fuera parecían de mármol o de piedra tallada.",
+     "imagen": [
+      "Columbian Exposition facade",
+      "Columbian Exposition sculpture",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Pero eran, casi por completo, estructuras de madera y de hierro.",
+     "imagen": [
+      "Columbian Exposition framing",
+      "Columbian Exposition under construction",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Encima llevaban un revestimiento llamado «staff».",
+     "imagen": [
+      "staff building material",
+      "plaster cast ornament",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El staff",
+   "frases": [
+    {
+     "texto": "El staff es una mezcla de yeso y fibra de yute.",
+     "imagen": [
+      "plaster of Paris",
+      "gypsum plaster",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "El yeso da la forma y la fibra lo hace más resistente.",
+     "imagen": [
+      "jute fibre",
+      "jute fiber",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "La capa tenía poco más de un centímetro de grosor.",
+     "imagen": [
+      "plaster moulding",
+      "plaster mould",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Era ligero y barato.",
+     "imagen": [
+      "plaster casting workshop",
+      "plaster workshop",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El staff",
+   "frases": [
+    {
+     "texto": "Una revista de 1892 explicaba que se trabajaba casi como la madera.",
+     "imagen": [
+      "Scribner's Magazine 1892",
+      "Scribner's Magazine",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Se podía taladrar, serrar y clavar.",
+     "imagen": [
+      "plaster cast decoration",
+      "plaster ornament",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Servía para vestir y adornar los esqueletos de hierro.",
+     "imagen": [
+      "plaster capital",
+      "plaster cast column",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Después se pintaba, y de lejos parecía piedra.",
+     "imagen": [
+      "plaster statue",
+      "plaster casts",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El staff",
+   "frases": [
+    {
+     "texto": "No era un invento de Chicago.",
+     "imagen": [
+      "Exposition Universelle 1878",
+      "Paris 1878 exposition",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Según un ingeniero de la propia feria, se usó por primera vez en París, en 1878.",
+     "imagen": [
+      "Trocadero 1878",
+      "Palais du Trocadéro 1878",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Lo contó en una revista de ingeniería en noviembre de 1891.",
+     "imagen": [
+      "Engineering Magazine 1891",
+      "engineering magazine",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Antes incluso de que la feria abriera.",
+     "imagen": [
+      "Columbian Exposition construction 1891",
+      "Jackson Park 1892",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Construir para desmontar",
+   "frases": [
+    {
+     "texto": "Ese mismo ingeniero resumía el objetivo en una frase.",
+     "imagen": [
+      "Columbian Exposition engineering",
+      "Columbian Exposition truss",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Hacer el mejor espectáculo con el menor dinero posible.",
+     "imagen": [
+      "Columbian Exposition Grand Basin",
+      "Columbian Exposition basin",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Y añadía algo clave: los edificios se retirarían al acabar la feria.",
+     "imagen": [
+      "Columbian Exposition Machinery Hall",
+      "Machinery Hall Chicago",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Por eso los cimientos eran simples tablones y vigas de madera.",
+     "imagen": [
+      "timber foundation",
+      "wooden piles",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Construir para desmontar",
+   "frases": [
+    {
+     "texto": "Se diseñaron pensando en lo que se podría recuperar después.",
+     "imagen": [
+      "salvage lumber",
+      "lumber yard 1890s",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "La madera y el hierro se venderían al terminar.",
+     "imagen": [
+      "iron truss",
+      "steel truss",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "El plan de 1892 lo decía claro: casi todo sería provisional.",
+     "imagen": [
+      "Columbian Exposition plan 1892",
+      "plan Columbian 1892",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Temporal y desmontable, o convertible en otra cosa.",
+     "imagen": [
+      "Columbian Exposition model",
+      "Columbian Exposition design",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los papeles de la obra",
+   "frases": [
+    {
+     "texto": "El ingeniero que escribió aquel artículo se llamaba Joseph Kendall Freitag, y era ingeniero ayudante de la exposición.",
+     "imagen": [
+      "Columbian Exposition engineer",
+      "Columbian Exposition engineering department",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "En su texto explicaba con detalle cómo se iban a levantar los palacios.",
+     "imagen": [
+      "Columbian Exposition roof truss",
+      "roof truss 1892",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Es decir, el plan de derribo estaba escrito antes incluso de la inauguración.",
+     "imagen": [
+      "Columbian Exposition Administration construction",
+      "Administration Building construction",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "No hubo que inventar ninguna excusa después: era el plan desde el principio.",
+     "imagen": [
+      "Columbian Exposition Agricultural construction",
+      "Agricultural Building construction",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Los papeles de la obra",
+   "frases": [
+    {
+     "texto": "La revista Scribner's publicó en 1892 un largo reportaje sobre la obra.",
+     "imagen": [
+      "Scribner's 1892",
+      "Scribner's Monthly",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Describía el terreno en junio de ese año, lleno de obreros y de armazones de hierro.",
+     "imagen": [
+      "Columbian Exposition June 1892",
+      "Columbian Exposition 1892 grounds",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Nombraba al jefe de obras, Daniel Burnham, y a Henry Sargent Codman, socio de Olmsted.",
+     "imagen": [
+      "Columbian Exposition Wooded Island construction",
+      "Wooded Island 1892",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Hoy cualquiera puede leer ese reportaje, reproducido en internet.",
+     "imagen": [
+      "Columbian Exposition magazine",
+      "Columbian Exposition illustrated",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La obra",
+   "frases": [
+    {
+     "texto": "En junio de 1892 trabajaban en el parque más de siete mil hombres.",
+     "imagen": [
+      "Columbian Exposition workers",
+      "Columbian Exposition construction workers",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Faltaba casi un año para la inauguración.",
+     "imagen": [
+      "Columbian Exposition construction progress",
+      "construction Manufactures Building",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Las grandes armaduras de hierro se levantaban a la vista de todos.",
+     "imagen": [
+      "Manufactures Building construction",
+      "Manufactures Building truss",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Luego se cubrían de staff, pieza a pieza.",
+     "imagen": [
+      "Columbian Exposition scaffolding",
+      "scaffolding 1892",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La obra",
+   "frases": [
+    {
+     "texto": "Las revistas describían esos esqueletos antes de vestirlos de staff.",
+     "imagen": [
+      "Columbian Exposition building frame",
+      "Columbian Exposition frame",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Y hay fotos de los edificios ya terminados.",
+     "imagen": [
+      "Columbian Exposition finished",
+      "Columbian Exposition completed",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Una ciudad antigua no necesita andamios ni siete mil obreros.",
+     "imagen": [
+      "Columbian Exposition crane",
+      "derrick 1892",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Esta sí los tuvo, y las revistas de la época lo contaron.",
+     "imagen": [
+      "Chicago newspaper 1892",
+      "newspaper 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El final de la Ciudad Blanca",
+   "frases": [
+    {
+     "texto": "El treinta de octubre de 1893, la feria cerró.",
+     "imagen": [
+      "Columbian Exposition closing",
+      "closing day Columbian Exposition",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Los palacios se quedaron vacíos en pleno invierno.",
+     "imagen": [
+      "Columbian Exposition snow",
+      "Columbian Exposition winter",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Nadie los había pensado para durar más allá de la feria.",
+     "imagen": [
+      "Columbian Exposition after",
+      "Columbian Exposition abandoned",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y la madera seca de dentro ardía muy bien.",
+     "imagen": [
+      "Columbian Exposition fire",
+      "fire Chicago 1894",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El primer incendio",
+   "frases": [
+    {
+     "texto": "El ocho de enero de 1894 empezó un fuego en el edificio del Casino.",
+     "imagen": [
+      "Casino Columbian Exposition",
+      "Casino Peristyle",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Las llamas destruyeron el peristilo y la sala de música.",
+     "imagen": [
+      "Music Hall Columbian Exposition",
+      "Music Hall 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "También dañaron edificios de la Corte de Honor.",
+     "imagen": [
+      "ruins Peristyle",
+      "Peristyle ruins",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Las fotos de las ruinas se conservan en las colecciones del Instituto de Tecnología de Illinois.",
+     "imagen": [
+      "Columbian Exposition ruins 1894",
+      "ruins 1894 Chicago",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El gran incendio",
+   "frases": [
+    {
+     "texto": "En julio de 1894 llegó el golpe final.",
+     "imagen": [
+      "fire July 1894 Chicago",
+      "Columbian Exposition burning",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Chicago vivía entonces la gran huelga del ferrocarril, la huelga Pullman.",
+     "imagen": [
+      "Pullman strike 1894",
+      "Pullman Strike",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "En esos días, el fuego arrasó la mayoría de los edificios de la feria.",
+     "imagen": [
+      "Columbian Exposition burned",
+      "burned Columbian Exposition",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Ardieron la Administración, la Electricidad, la Minería y la Sala de Máquinas.",
+     "imagen": [
+      "ruins Machinery Hall",
+      "Administration Building ruins",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Después del fuego",
+   "frases": [
+    {
+     "texto": "La Estatua de la República quedó en pie, sola entre las ruinas.",
+     "imagen": [
+      "Statue Republic ruins",
+      "Republic statue ruins",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Lo que no ardió se fue desmontando poco a poco.",
+     "imagen": [
+      "Columbian Exposition demolition 1894",
+      "Columbian Exposition wreck",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "En pocos años, Jackson Park volvió a ser un parque.",
+     "imagen": [
+      "Jackson Park Chicago 1900s",
+      "Jackson Park 1905",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Así desapareció la Ciudad Blanca: por fuego, por desgaste y por contrato.",
+     "imagen": [
+      "Jackson Park lagoon Chicago",
+      "Jackson Park lake",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Las fotos de las ruinas",
+   "frases": [
+    {
+     "texto": "Las fotos del Instituto de Tecnología de Illinois muestran el desastre.",
+     "imagen": [
+      "Columbian Exposition fire ruins",
+      "ruins fire 1894",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Se ven las ruinas de la Sala de Máquinas, del obelisco y de la columnata.",
+     "imagen": [
+      "Obelisk Columbian Exposition",
+      "Colonnade Columbian Exposition",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Y también las del teatro argelino y el palacio morisco del Midway.",
+     "imagen": [
+      "Moorish Palace Midway",
+      "Algerian theatre Midway",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Mientras tanto, el Palacio de Bellas Artes aparece intacto.",
+     "imagen": [
+      "Art Palace Chicago 1894",
+      "Fine Arts Palace 1894",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un secreto imposible",
+   "frases": [
+    {
+     "texto": "Piensa por un momento en lo que exige el mito.",
+     "imagen": [
+      "Columbian Exposition Manufactures view",
+      "Manufactures Building view",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Siete mil obreros tendrían que haber guardado el secreto toda su vida.",
+     "imagen": [
+      "Columbian Exposition workmen",
+      "workmen 1892",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Millones de visitantes no habrían notado nada raro.",
+     "imagen": [
+      "Columbian Exposition sightseers",
+      "Columbian Exposition tourists",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y revistas de ingeniería habrían descrito obras que nunca existieron.",
+     "imagen": [
+      "Engineering News 1892",
+      "Engineering Record 1893",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que sobrevivió",
+   "frases": [
+    {
+     "texto": "Pero no todo era provisional.",
+     "imagen": [
+      "Palace of Fine Arts Chicago",
+      "Palace of Fine Arts 1893",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "El Palacio de Bellas Artes se trató de otra forma.",
+     "imagen": [
+      "Fine Arts Building Columbian Exposition",
+      "Art Palace Columbian",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Allí se expusieron las obras de arte de la feria.",
+     "imagen": [
+      "Fine Arts Building 1893",
+      "Palace of Fine Arts interior",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "En los incendios de 1894, este palacio quedó intacto.",
+     "imagen": [
+      "Palace Fine Arts Columbian Exposition",
+      "Fine Arts Palace Chicago",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que sobrevivió",
+   "frases": [
+    {
+     "texto": "En 1894 abrió allí el Museo Field de Historia Natural.",
+     "imagen": [
+      "Field Columbian Museum",
+      "Field Museum 1894",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Pero seguía siendo, en gran parte, un edificio de feria.",
+     "imagen": [
+      "Field Columbian Museum building",
+      "Field Museum Jackson Park",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Entre 1929 y 1933 se reconstruyó en piedra.",
+     "imagen": [
+      "Museum of Science and Industry construction",
+      "Rosenwald Museum",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Hoy es el Museo de Ciencia e Industria de Chicago.",
+     "imagen": [
+      "Museum of Science and Industry Chicago",
+      "Museum of Science and Industry",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que sobrevivió",
+   "frases": [
+    {
+     "texto": "Fíjate en el detalle: para que durara, hubo que rehacerlo con piedra de verdad.",
+     "imagen": [
+      "Museum of Science and Industry facade",
+      "Museum Science Industry Chicago",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "El staff original no habría aguantado.",
+     "imagen": [
+      "Museum of Science and Industry columns",
+      "Museum of Science and Industry caryatids",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Justo lo contrario de lo que haría un palacio milenario.",
+     "imagen": [
+      "Museum of Science and Industry dome",
+      "Museum of Science and Industry south",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Lo recoge la ficha de monumentos del Ayuntamiento de Chicago.",
+     "imagen": [
+      "Museum of Science and Industry 1930s",
+      "Museum of Science and Industry north",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que sobrevivió",
+   "frases": [
+    {
+     "texto": "Hubo otro edificio construido para durar desde el principio.",
+     "imagen": [
+      "Art Institute of Chicago building",
+      "Art Institute of Chicago",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Se levantó en el centro de Chicago para los congresos de la feria.",
+     "imagen": [
+      "Art Institute Chicago Michigan Avenue",
+      "Art Institute Michigan Avenue",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Al terminar, pasó a ser la sede del Instituto de Arte de Chicago.",
+     "imagen": [
+      "Art Institute of Chicago 1893",
+      "Art Institute Chicago lions",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Todavía hoy sigue abierto al público.",
+     "imagen": [
+      "Art Institute of Chicago entrance",
+      "Art Institute Chicago facade",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que sobrevivió",
+   "frases": [
+    {
+     "texto": "La Estatua de la República, en cambio, no sobrevivió.",
+     "imagen": [
+      "Statue of the Republic Jackson Park",
+      "Statue of the Republic Chicago",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "En 1896, el fuego acabó con ella en solo treinta y seis minutos.",
+     "imagen": [
+      "Golden Lady Jackson Park",
+      "Statue Republic Jackson Park",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Lo permanente se hizo permanente. Lo provisional, provisional.",
+     "imagen": [
+      "Jackson Park Chicago aerial",
+      "Jackson Park Chicago view",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y todo quedó escrito en documentos.",
+     "imagen": [
+      "Columbian Exposition report",
+      "Columbian Exposition official",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Buffalo, 1901",
+   "frases": [
+    {
+     "texto": "Chicago no fue la única ciudad blanca que desapareció.",
+     "imagen": [
+      "Pan-American Exposition",
+      "Pan-American Exposition 1901",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "En 1901, Buffalo celebró la Exposición Panamericana.",
+     "imagen": [
+      "Pan-American Exposition Buffalo",
+      "Buffalo 1901 exposition",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Si Chicago fue la Ciudad Blanca, Buffalo quiso ser la «Ciudad Arcoíris».",
+     "imagen": [
+      "Electric Tower Pan-American",
+      "Electric Tower Buffalo",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Su edificio estrella era la Torre Eléctrica.",
+     "imagen": [
+      "Pan-American Exposition night",
+      "Pan-American Exposition illumination",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Buffalo, 1901",
+   "frases": [
+    {
+     "texto": "Al acabar, la mayoría de sus edificios se derribó muy pronto.",
+     "imagen": [
+      "Pan-American Exposition buildings",
+      "Pan-American Exposition Temple of Music",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "El veintiocho de febrero de 1902 se vendieron a una empresa de derribos.",
+     "imagen": [
+      "Chicago House Wrecking",
+      "House Wrecking Company",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Era la Chicago House Wrecking Company, que pagó ochenta mil dólares.",
+     "imagen": [
+      "Pan-American Exposition demolition",
+      "Pan-American Exposition wrecking",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "El derribo empezó el cinco de marzo de ese año.",
+     "imagen": [
+      "Pan-American Exposition Machinery",
+      "Pan-American Exposition Electricity",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Buffalo, 1901",
+   "frases": [
+    {
+     "texto": "La empresa vendió los materiales por catálogo, como quien vende muebles.",
+     "imagen": [
+      "Pan-American Exposition Horticulture",
+      "Pan-American Exposition Agriculture",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Lo cuenta hoy el propio museo de historia de Buffalo.",
+     "imagen": [
+      "Buffalo History Museum",
+      "Buffalo Historical Society building",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Ese museo es el único edificio de la exposición que sigue en pie.",
+     "imagen": [
+      "New York State Building Buffalo",
+      "Buffalo and Erie County Historical Society",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Se hizo para durar, con un gran salón de mármol negro.",
+     "imagen": [
+      "Buffalo History Museum marble",
+      "Buffalo History Museum Elmwood",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Un derribo por partes",
+   "frases": [
+    {
+     "texto": "En diciembre de 1901, muchos edificios pequeños ya se habían vendido como madera.",
+     "imagen": [
+      "Pan-American Exposition 1901 building",
+      "Pan-American Exposition pavilion",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Con ese dinero se pagaba a los acreedores de la exposición.",
+     "imagen": [
+      "Pan-American Exposition Triumphal Bridge",
+      "Triumphal Bridge Buffalo",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "En mayo de 1902 ya circulaba el catálogo de materiales de la empresa de derribos.",
+     "imagen": [
+      "Pan-American Exposition Ethnology",
+      "Pan-American Exposition Manufactures",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y en agosto de 1903 otro contratista, George W. Jennings, se hizo cargo del trabajo.",
+     "imagen": [
+      "Pan-American Exposition Stadium",
+      "Pan-American Exposition Propylaea",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Derribar también era negocio",
+   "frases": [
+    {
+     "texto": "Derribar una feria era, sobre todo, un negocio.",
+     "imagen": [
+      "house wrecking 1900s",
+      "demolition 1900s",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Las empresas compraban los edificios y revendían la madera y el hierro.",
+     "imagen": [
+      "lumber pile",
+      "scrap iron",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Por eso en Buffalo se pagaron ochenta mil dólares por los palacios.",
+     "imagen": [
+      "Pan-American Exposition Electric Tower night",
+      "Pan-American Exposition Court of Fountains",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Nadie paga por derribar algo para esconderlo: paga porque espera ganar dinero.",
+     "imagen": [
+      "Pan-American Exposition Mall",
+      "Pan-American Exposition Grand Canal",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Luis, 1904",
+   "frases": [
+    {
+     "texto": "Tres años después llegó la gran feria de San Luis.",
+     "imagen": [
+      "Louisiana Purchase Exposition",
+      "Louisiana Purchase Exposition 1904",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Allí terminó sus días la noria de Ferris, como ya vimos.",
+     "imagen": [
+      "Louisiana Purchase Exposition grounds",
+      "Louisiana Purchase Exposition Grand Basin",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Según la Sociedad Histórica de Misuri, casi todo se hizo de madera y staff.",
+     "imagen": [
+      "Louisiana Purchase Exposition Festival Hall",
+      "Festival Hall 1904",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y, otra vez, casi todo se desmontó al terminar.",
+     "imagen": [
+      "Louisiana Purchase Exposition Palace",
+      "Louisiana Purchase Exposition Cascades",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Luis, 1904",
+   "frases": [
+    {
+     "texto": "El Palacio de Bellas Artes, en cambio, se levantó con acero y piedra.",
+     "imagen": [
+      "Palace of Fine Arts 1904",
+      "Louisiana Purchase Exposition Fine Arts",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Lo proyectó el arquitecto Cass Gilbert y costó algo más de un millón de dólares.",
+     "imagen": [
+      "Saint Louis Art Museum",
+      "St. Louis Art Museum",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Es el único edificio de aquella feria que sobrevive.",
+     "imagen": [
+      "Saint Louis Art Museum Forest Park",
+      "Art Museum Forest Park",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Hoy es el Museo de Arte de San Luis.",
+     "imagen": [
+      "Saint Louis Art Museum exterior",
+      "Saint Louis Art Museum facade",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Dos alas provisionales",
+   "frases": [
+    {
+     "texto": "Incluso el palacio de arte de San Luis tenía partes provisionales.",
+     "imagen": [
+      "Palace of Art 1904",
+      "Art Palace St. Louis 1904",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Sus dos alas laterales eran temporales y acogieron arte de veintiséis países.",
+     "imagen": [
+      "Louisiana Purchase Exposition art",
+      "Fine Arts Louisiana Purchase",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "El edificio central, de piedra, se quedó. Las alas temporales, no.",
+     "imagen": [
+      "Saint Louis Art Museum Gilbert",
+      "Saint Louis Art Museum 1904",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "La misma regla otra vez: lo que se pensó para durar, duró.",
+     "imagen": [
+      "Forest Park St. Louis",
+      "Forest Park Saint Louis",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Francisco, 1915",
+   "frases": [
+    {
+     "texto": "Y llegamos al ejemplo favorito del mito: San Francisco, 1915.",
+     "imagen": [
+      "Panama-Pacific Exposition 1915",
+      "Panama-Pacific Exposition San Francisco",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "La Exposición Panamá-Pacífico celebraba la terminación del canal de Panamá.",
+     "imagen": [
+      "Panama Canal 1914",
+      "Panama Canal construction",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Y mostraba al mundo una ciudad nueva tras el terremoto de 1906.",
+     "imagen": [
+      "San Francisco earthquake 1906",
+      "San Francisco 1906 ruins",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Sus palacios eran de staff sobre un armazón de madera.",
+     "imagen": [
+      "Panama-Pacific Exposition palace",
+      "Panama-Pacific Exposition buildings",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Francisco, 1915",
+   "frases": [
+    {
+     "texto": "Su Torre de las Joyas llevaba ciento dos mil piezas de cristal tallado de colores.",
+     "imagen": [
+      "Tower of Jewels",
+      "Tower of Jewels 1915",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Era una estructura temporal y se derribó poco después de la feria.",
+     "imagen": [
+      "Tower of Jewels Panama-Pacific",
+      "Tower of Jewels night",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Casi todos los demás palacios corrieron la misma suerte.",
+     "imagen": [
+      "Palace of Horticulture 1915",
+      "Palace of Machinery 1915",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Solo uno resistió aquellos primeros años: el Palacio de Bellas Artes.",
+     "imagen": [
+      "Palace of Fine Arts San Francisco",
+      "Palace of Fine Arts 1915",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Francisco, 1915",
+   "frases": [
+    {
+     "texto": "Lo había diseñado el arquitecto Bernard Maybeck.",
+     "imagen": [
+      "Palace of Fine Arts rotunda",
+      "Palace of Fine Arts Maybeck",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Se salvó, en buena parte, gracias a la familia Hearst.",
+     "imagen": [
+      "Palace of Fine Arts lagoon",
+      "Palace of Fine Arts colonnade",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Pero el staff se fue cayendo con el tiempo.",
+     "imagen": [
+      "Palace of Fine Arts 1950s",
+      "Palace of Fine Arts ruin",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Hacia 1952 estaba tan deteriorado que se cerró al público.",
+     "imagen": [
+      "Palace of Fine Arts deteriorated",
+      "Palace of Fine Arts old",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "San Francisco, 1915",
+   "frases": [
+    {
+     "texto": "Entre 1964 y 1967 se volvió a construir, esta vez en hormigón armado.",
+     "imagen": [
+      "Palace of Fine Arts reconstruction",
+      "Palace of Fine Arts concrete",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Lo que hoy ves allí es una copia moderna del original.",
+     "imagen": [
+      "Palace of Fine Arts San Francisco night",
+      "Palace of Fine Arts dome",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Si fuera un resto antiguo, no habría hecho falta rehacerlo entero.",
+     "imagen": [
+      "Palace of Fine Arts columns",
+      "Palace of Fine Arts weeping women",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Lo cuentan los archivos de la Sociedad de Historiadores de la Arquitectura.",
+     "imagen": [
+      "Palace of Fine Arts Marina",
+      "Palace of Fine Arts view",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Salvar el palacio",
+   "frases": [
+    {
+     "texto": "En los años cincuenta, el Instituto Americano de Arquitectos llegó a recomendar su derribo.",
+     "imagen": [
+      "Palace of Fine Arts 1958",
+      "Palace of Fine Arts exterior",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Lo salvó la donación de un vecino, Walter S. Johnson.",
+     "imagen": [
+      "Palace of Fine Arts sunset",
+      "Palace of Fine Arts pond",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Las obras empezaron en 1964 y siguieron, por partes, hasta 1974.",
+     "imagen": [
+      "Palace of Fine Arts 1960s",
+      "Palace of Fine Arts rebuilding",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Las columnas y la rotonda se hicieron con hormigón vertido en la obra.",
+     "imagen": [
+      "Palace of Fine Arts rotunda interior",
+      "Palace of Fine Arts ceiling",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "La misma receta",
+   "frases": [
+    {
+     "texto": "París, Chicago, Buffalo, San Luis y San Francisco tienen algo en común.",
+     "imagen": [
+      "Exposition Universelle 1900",
+      "Paris 1900 exposition",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Todas montaron grandes ferias para presumir ante el mundo.",
+     "imagen": [
+      "Exposition Universelle 1878 Paris",
+      "Paris 1878 Champ de Mars",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Y todas usaron la misma receta: palacios rápidos, bonitos y provisionales.",
+     "imagen": [
+      "Panama-Pacific Exposition Palace of Horticulture",
+      "Panama-Pacific Exposition night",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Por eso tantas ciudades blancas desaparecieron de la misma manera.",
+     "imagen": [
+      "Panama-Pacific Exposition demolition",
+      "Panama-Pacific Exposition aerial",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Por qué parecen tan antiguos?",
+   "frases": [
+    {
+     "texto": "Entonces, ¿por qué estos palacios engañan tanto en las fotos?",
+     "imagen": [
+      "Columbian Exposition stereograph",
+      "stereograph Columbian Exposition",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Primero, porque copiaban a propósito la arquitectura de Grecia y Roma.",
+     "imagen": [
+      "Pantheon Rome",
+      "Parthenon Athens",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Columnas, cúpulas y estatuas eran el lenguaje de lo importante.",
+     "imagen": [
+      "Columbian Exposition dome",
+      "Columbian Exposition columns",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Segundo, porque el staff imitaba muy bien la piedra en una foto.",
+     "imagen": [
+      "Columbian Exposition statue",
+      "Columbian Exposition sculptures",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Por qué parecen tan antiguos?",
+   "frases": [
+    {
+     "texto": "Y tercero, porque las fotos en blanco y negro esconden la textura.",
+     "imagen": [
+      "Columbian Exposition glass negative",
+      "Columbian Exposition lantern slide",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Pero de cerca era yeso pintado, de poco más de un centímetro.",
+     "imagen": [
+      "Columbian Exposition guidebook",
+      "Columbian Exposition book",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "En una postal, en cambio, un palacio de yeso y uno de mármol se parecen mucho.",
+     "imagen": [
+      "Columbian Exposition chromolithograph",
+      "Columbian Exposition lithograph",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Ese parecido es la base del mito.",
+     "imagen": [
+      "Columbian Exposition engraving",
+      "Columbian Exposition print",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "¿Por qué parecen tan antiguos?",
+   "frases": [
+    {
+     "texto": "Otra pregunta habitual: ¿cómo se hizo tanto en tan poco tiempo?",
+     "imagen": [
+      "Columbian Exposition construction site",
+      "construction Columbian 1892",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "La respuesta está en los números de la obra: miles de obreros a la vez.",
+     "imagen": [
+      "Columbian Exposition laborers",
+      "workers 1892 Chicago",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Revestimientos de staff, ligeros y rápidos de colocar.",
+     "imagen": [
+      "plaster moulds",
+      "plaster cast",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y estructuras sencillas de madera, pensadas para durar meses, no siglos.",
+     "imagen": [
+      "wooden truss",
+      "timber frame construction",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que dicen los historiadores",
+   "frases": [
+    {
+     "texto": "Los historiadores que han estudiado este mito coinciden.",
+     "imagen": [
+      "Chicago History Museum",
+      "Chicago Historical Society",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Una historiadora de la Universidad de Chicago lo resumió así: las fechas no cuadran.",
+     "imagen": [
+      "University of Chicago",
+      "University of Chicago campus",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Ningún historiador, arquitecto o ingeniero serio ha encontrado pruebas del imperio.",
+     "imagen": [
+      "Midway Plaisance University of Chicago",
+      "University of Chicago Midway",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Lo recoge una verificación de la agencia Lead Stories, de 2023.",
+     "imagen": [
+      "University of Chicago 1900s",
+      "University of Chicago Harper",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Lo que dicen los historiadores",
+   "frases": [
+    {
+     "texto": "Para cada palacio hay un arquitecto, unos planos, una obra y un final.",
+     "imagen": [
+      "Columbian Exposition Agriculture",
+      "Agricultural Building Chicago",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Para el supuesto imperio no hay ni un solo documento.",
+     "imagen": [
+      "Tartary 18th century map",
+      "Tartaria 1700",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Y la palabra Tartaria aparece en mapas antiguos de Asia, no de América.",
+     "imagen": [
+      "Tartaria map 17th century",
+      "map of Tartary",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Era un nombre impreciso para tierras lejanas y poco conocidas.",
+     "imagen": [
+      "Great Tartary map",
+      "Tartaria Asia map",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El nombre de Tartaria",
+   "frases": [
+    {
+     "texto": "Volvamos al nombre que da título a esta serie: Tartaria.",
+     "imagen": [
+      "Tartaria Magna",
+      "Great Tartary",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "En la historia de Asia, la Tartaria de los mapas está bien documentada.",
+     "imagen": [
+      "Tartary map 1754",
+      "Tartaria Asia 18th century",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Así llamaban los europeos a grandes territorios del interior de Asia.",
+     "imagen": [
+      "Asia map 1700",
+      "Asia map 18th century",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Nada que ver con los palacios de yeso de las ferias americanas.",
+     "imagen": [
+      "Columbian Exposition Grand Basin view",
+      "Grand Basin view",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Compruébalo tú mismo",
+   "frases": [
+    {
+     "texto": "Antes de terminar, te dejo un truco para revisar estas historias tú mismo.",
+     "imagen": [
+      "library reading room",
+      "archive reading room",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Cuando veas un edificio supuestamente misterioso, busca primero su fecha y su arquitecto.",
+     "imagen": [
+      "architectural drawing 1890",
+      "architectural elevation 19th century",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Casi siempre aparecen en archivos municipales, en museos o en enciclopedias locales.",
+     "imagen": [
+      "city archives",
+      "municipal archives",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Después, busca fotos de su construcción, con andamios y obreros.",
+     "imagen": [
+      "building construction 1890s",
+      "construction site 1890s",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Compruébalo tú mismo",
+   "frases": [
+    {
+     "texto": "Si la foto que te enseñan no tiene fecha, haz una búsqueda inversa de la imagen.",
+     "imagen": [
+      "old photographs collection",
+      "photograph album 19th century",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Una agencia australiana de verificación lo hizo con una foto que circulaba como de 1906.",
+     "imagen": [
+      "Melbourne 1906",
+      "Melbourne street 1900s",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Resultó ser de la Segunda Guerra Mundial.",
+     "imagen": [
+      "Melbourne 1940s",
+      "Melbourne Second World War",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Una fecha falsa basta para crear un misterio que no existe.",
+     "imagen": [
+      "Shrine of Remembrance Melbourne",
+      "Shrine of Remembrance",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Compruébalo tú mismo",
+   "frases": [
+    {
+     "texto": "En esa misma verificación aparece el Santuario del Recuerdo de Melbourne.",
+     "imagen": [
+      "Shrine of Remembrance Melbourne aerial",
+      "Shrine of Remembrance night",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "En internet lo presentaban como un edificio antiguo y misterioso.",
+     "imagen": [
+      "Shrine of Remembrance columns",
+      "Shrine of Remembrance portico",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Pero su primera piedra se puso en 1927, y se inauguró en 1934.",
+     "imagen": [
+      "Shrine of Remembrance construction",
+      "Shrine of Remembrance 1934",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Las fechas, otra vez, estaban en los documentos.",
+     "imagen": [
+      "Shrine of Remembrance 1930s",
+      "Shrine of Remembrance Kings Domain",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El veredicto",
+   "frases": [
+    {
+     "texto": "Vamos con el veredicto.",
+     "imagen": [
+      "Columbian Exposition Court of Honor view",
+      "Court of Honor view",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Las ciudades blancas existieron, y fueron maravillosas.",
+     "imagen": [
+      "Columbian Exposition gondola",
+      "gondola lagoon 1893",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Pero se construyeron en pocos años, con yeso, fibra, madera y hierro.",
+     "imagen": [
+      "Columbian Exposition iron",
+      "Columbian Exposition wood",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Y desaparecieron porque se hicieron, desde el principio, para desaparecer.",
+     "imagen": [
+      "Columbian Exposition lagoon view",
+      "Columbian Exposition water",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "El veredicto",
+   "frases": [
+    {
+     "texto": "Lo poco que sigue en pie se hizo con piedra o se rehízo después.",
+     "imagen": [
+      "Museum of Science and Industry Jackson Park",
+      "Museum of Science and Industry lagoon",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Veredicto: mito.",
+     "imagen": [
+      "Columbian Exposition 1893 view",
+      "Columbian Exposition scene",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "Los palacios eran reales. El imperio perdido, no.",
+     "imagen": [
+      "Columbian Exposition palace view",
+      "Columbian Exposition grand",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "La verdad, además, es una historia de ingenio igual de sorprendente.",
+     "imagen": [
+      "Columbian Exposition engineering view",
+      "Columbian Exposition marvel",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "Tu turno",
+   "frases": [
+    {
+     "texto": "Ahora te toca a ti.",
+     "imagen": [
+      "World's Columbian Exposition souvenir",
+      "Columbian Exposition souvenir",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "¿Conoces algún edificio que se hiciera para una exposición y siga en pie?",
+     "imagen": [
+      "Columbian Exposition State Building",
+      "Illinois Building Columbian",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "¿Hay alguno cerca de donde vives?",
+     "imagen": [
+      "Columbian Exposition Wooded Island",
+      "Wooded Island 1893",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Cuéntanoslo en los comentarios. Puede ser el tema de un próximo documental.",
+     "imagen": [
+      "Columbian Exposition lagoon boats",
+      "Columbian Exposition boats",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  },
+  {
+   "rotulo": "En el próximo capítulo",
+   "frases": [
+    {
+     "texto": "En el próximo capítulo de la serie viajamos a otro mito de Tartaria.",
+     "imagen": [
+      "star fort",
+      "star fort aerial",
+      "World Columbian Exposition"
+     ]
+    },
+    {
+     "texto": "Las fortalezas con forma de estrella.",
+     "imagen": [
+      "Bourtange",
+      "Bourtange fortress",
+      "Chicago 1893 exposition"
+     ]
+    },
+    {
+     "texto": "¿Las hizo una civilización perdida, o tienen que ver con los cañones?",
+     "imagen": [
+      "Palmanova",
+      "Palmanova aerial",
+      "World Fair 1893 Chicago"
+     ]
+    },
+    {
+     "texto": "Lo veremos con Pamplona, Bourtange y Palmanova.",
+     "imagen": [
+      "Ciudadela de Pamplona",
+      "Pamplona citadel",
+      "Columbian Exposition 1893"
+     ]
+    }
+   ]
+  }
+ ],
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Gracias por acompañarme. Suscríbete para un nuevo porqué cada semana.",
+ "evitar": []
+}
