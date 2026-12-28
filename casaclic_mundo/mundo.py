@@ -41,7 +41,7 @@ def meta(dia):
          f"Comida sana casera para hacer en casa.\n\n"
          f"Hoy viajamos a {r['pais']} con una receta casera: {r['plato']}.\n\n"
          f"🛒 Ingredientes: {', '.join(r['ingredientes'])}.\n\n👩‍🍳 Paso a paso:\n{pasos}\n\n"
-         "🎁 Recetario de 120 recetas + menú organizado de 21 días: https://hotm.io/n7G5jK\n\n"
+         "🎁 Recetario de 120 recetas + menú organizado de 21 días: https://hotm.io/n7G5jK\n👉 En los Shorts el enlace no se puede pulsar: lo tienes en el perfil del canal, debajo del nombre.\n\n"
          "🏠 CasaClic: recetas caseras de todo el mundo.\n🔔 Suscríbete: cada día un país nuevo.\n\n"
          "Vídeos de stock: Pexels y Pixabay. Música original de CasaClic.\n\n"
          "#Shorts #recetasdelmundo #recetasfaciles #comidasana #cocinacasera")
