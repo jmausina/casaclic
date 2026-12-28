@@ -1,0 +1,35 @@
+name: Instagram Belleza Ancestral - tarjeta del día
+# Aprobado por Jose Miguel el 28/12/2026. Fabrica 1 tarjeta al día (ig_ba/diario/AAAA-MM-DD.jpg y .txt)
+# con un vídeo del canal (RSS público, 0 cupo). No publica nada: lo publica la tarea programada de Claude.
+# Dos horas por si GitHub se retrasa: el programa no repite si ya hay tarjeta de hoy.
+on:
+  schedule:
+    - cron: "43 6 * * *"
+    - cron: "43 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-ba-tarjeta
+
+jobs:
+  tarjeta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow
+      - name: Fabricar la tarjeta
+        run: python3 ig_ba/tarjeta.py
+      - name: Guardar
+        run: |
+          git config user.name "robot-casaclic"
+          git config user.email "robot@users.noreply.github.com"
+          git add ig_ba/diario
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram BA: tarjeta del $(TZ=Europe/Madrid date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
