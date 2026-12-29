@@ -51,8 +51,8 @@
    "rotulo": "Truco",
    "texto": "Templa la cucharilla en agua caliente y la miel se extiende mejor.",
    "imagen": [
-    "honey dipper",
-    "wooden honey dipper jar"
+    "pixabay:1958464",
+    "honey dipper"
    ]
   },
   {
@@ -101,8 +101,8 @@
   }
  ],
  "resultado": {
-  "video_id": null,
-  "segundos": 39.5,
+  "video_id": "YYrLi8yIFzc",
+  "segundos": 39.4,
   "creditos": [
    "Pixabay 6224903 — flutie8211 (Licencia de Pixabay)",
    "Pixabay 5461971 — iira116 (Licencia de Pixabay)",
@@ -114,6 +114,6 @@
    "Pixabay 167789 — Hans (Licencia de Pixabay)",
    "Pixabay 2588187 — StockSnap (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-28 18:45"
+  "fecha": "2026-12-29 16:35"
  }
 }
