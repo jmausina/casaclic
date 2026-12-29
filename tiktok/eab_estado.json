@@ -1,7 +1,6 @@
 {
- "siguiente": 62,
+ "siguiente": 63,
  "hechos": {
-  "2026-11-22-t": "anillas",
   "2026-11-23-m": "pendientes5",
   "2026-11-23-t": "medir_muneca",
   "2026-11-24-m": "cuantas_cuentas",
@@ -60,7 +59,8 @@
   "2026-12-26-t": "colores_invierno",
   "2026-12-27-t": "apilar_pulseras",
   "2026-12-28-m": "reyes_pendientes",
-  "2026-12-28-t": "tarjeta_regalo"
+  "2026-12-28-t": "tarjeta_regalo",
+  "2026-12-29-m": "bolsita_regalo"
  },
  "usados": [
   "alambre_grosor",
@@ -70,6 +70,7 @@
   "anillo_elastico",
   "apilar_pulseras",
   "argolla_perfecta",
+  "bolsita_regalo",
   "chafas",
   "cierre_5_segundos",
   "cierres_collar",
