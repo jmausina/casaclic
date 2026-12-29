@@ -136,7 +136,10 @@ def cartel(clave, titulo, sub):
     d.rectangle([0, 0, W, 300], fill=MARRON)
     t = "Free-369 Mascotas"
     d.text(((W - d.textlength(t, font=f(56))) / 2, 185), t, font=f(56), fill=NARANJA)
-    texto_centrado(d, 350, titulo, f(84), MARRON)
+    tam = 84
+    while tam > 60 and texto_centrado(ImageDraw.Draw(Image.new("RGB", (W, 10))), 0, titulo, f(tam), MARRON) > 2 * (tam + 18):
+        tam -= 6  # el título cabe en 2 líneas y no pisa el dibujo
+    texto_centrado(d, 350, titulo, f(tam), MARRON)
     icono(d, clave)
     texto_centrado(d, 1340, sub, f(60, False), MARRON, maxw=900)
     t = "@369jma"
