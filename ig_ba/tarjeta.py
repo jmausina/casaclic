@@ -60,7 +60,7 @@ for v,tit,idea,aviso in sorted(cand,key=lambda c:(c[0] in est["usados"], est["us
     except ValueError as x: print(x)
 if im is None: raise SystemExit("No se pudo hacer ninguna tarjeta")
 im.save(os.path.join(OUT,hoy+".jpg"),quality=90)
-texto=f"{tit} 🌿\n\n{idea}\n\n"+(f"{av}\n\n" if av else "")+"🎥 Vídeo completo en YouTube y 📖 recetario de 40 recetas: enlace en el perfil."
+texto=f"{tit} 🌿\n\n{idea}\n\n"+(f"{av}\n\n" if av else "")+"🎥 Vídeo completo en YouTube y 📖 recetario de 40 recetas: enlace en el perfil.\n\n📩 ¿Quieres la muestra gratis? Escríbeme RECETA por mensaje privado y te la mando. Y sígueme para una receta nueva cada día."
 open(os.path.join(OUT,hoy+".txt"),"w").write(texto[:2100])
 est["usados"][v]=hoy; json.dump(est,open(EST,"w"),indent=1,ensure_ascii=False)
 print("Tarjeta",hoy,v,tit)
