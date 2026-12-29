@@ -1,0 +1,68 @@
+name: Free-369 Mascotas - consejos con afiliado (TikTok @369jma)
+
+# 1 vídeo al día como BORRADOR en TikTok (@369jma), alternando recetas (MEGA PACK) y peluquería canina.
+# Jose Miguel abre el aviso de TikTok, pega el texto (sale en el resumen y en textos.html) y pulsa «Publicar».
+# Regla 31: cuenta que vuelve tras un mes parada -> 1 al día las 2 primeras semanas.
+on:
+  schedule:
+    - cron: '23 10 * * *'   # 11:23 en España (invierno)
+    - cron: '47 14 * * *'   # repetición de seguridad; si hoy ya se hizo, no hace nada
+  workflow_dispatch:
+    inputs:
+      video:
+        description: 'Vídeo concreto (id de mascotas_guiones.json). Vacío = el siguiente'
+        required: false
+        default: ''
+      dry_run:
+        description: '1 = fabricar sin enviar (para revisar)'
+        required: false
+        default: '0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mascotas-tiktok
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q piper-tts pillow numpy requests cryptography
+      - name: Fabricar y enviar a TikTok
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          VIDEO: ${{ github.event.inputs.video || '' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          OUT_DIR: /tmp/mascotas
+        run: python3 tiktok/mascotas_video.py
+      - name: Guardar el vídeo para revisarlo
+        uses: actions/upload-artifact@v4
+        with:
+          name: mascotas
+          path: |
+            /tmp/mascotas/mascotas_*.mp4
+            /tmp/mascotas/*.png
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Guardar turno y permiso
+        if: ${{ github.event.inputs.dry_run != '1' }}
+        run: |
+          git config user.name "mascotas-bot"
+          git config user.email "mascotas-bot@users.noreply.github.com"
+          for f in tiktok/mascotas_estado.json tiktok/token_369jma.enc tiktok/textos_369jma.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Mascotas TikTok: vídeo $(TZ=Europe/Madrid date +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
