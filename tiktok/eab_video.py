@@ -329,6 +329,9 @@ def cartel(clave, titulo, sub):
 def musica(seg, ruta):
     sr = 22050; t = np.arange(int(seg * sr)) / sr
     acordes = [(261.6, 329.6, 392.0), (220.0, 261.6, 329.6), (174.6, 220.0, 261.6), (196.0, 246.9, 293.7)]
+    # 30/12/2026 (Jose Miguel): toda la música a 432 Hz y el orden de los acordes cambia cada día
+    import datetime as _dt; k = _dt.date.today().toordinal() % 4; acordes = acordes[k:] + acordes[:k]
+    acordes = [tuple(f * 432 / 440 for f in a) for a in acordes]
     y = np.zeros_like(t)
     for i, ac in enumerate(acordes * int(seg // 8 + 1)):
         a, b = i * 2.0, i * 2.0 + 2.2

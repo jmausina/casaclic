@@ -488,7 +488,7 @@ def musica(segundos):
     bpm = 100
     beat = 60 / bpm
     prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]  # Am F C G
-    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    hz = lambda m: 432 * 2 ** ((m - 69) / 12)
 
     def nota(t0, dur, f, amp, dec, armon=0.25):
         s0 = int(t0 * SR)

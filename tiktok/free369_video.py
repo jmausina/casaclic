@@ -75,7 +75,7 @@ def musica(ruta, secs, sr=44100):
     import numpy as np
     n = int(secs * sr); buf = np.zeros(n + sr * 4); beat = 60 / 112
     prog = [[60, 64, 67], [55, 59, 62], [57, 60, 64], [53, 57, 60]]
-    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    hz = lambda m: 432 * 2 ** ((m - 69) / 12)
     def add(t0, dur, fr, amp, dec):
         t = np.arange(int(dur * sr)) / sr; s0 = int(t0 * sr)
         buf[s0:s0 + len(t)] += amp * np.exp(-t * dec) * np.minimum(1, t * 150) * np.sin(2 * np.pi * fr * t)

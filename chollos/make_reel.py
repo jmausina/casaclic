@@ -33,9 +33,9 @@ def music(path,secs,sr=44100):
     """Música alegre y suave (pop, 112 BPM): acordes C-G-Am-F, bajo, arpegio y percusión ligera."""
     random.seed(7)
     n=int(secs*sr); buf=[0.0]*n
-    bpm=112; beat=60/bpm
+    import datetime as _dt; bpm=[100,106,112,118][_dt.date.today().toordinal()%4]; beat=60/bpm   # 30/12/2026: ritmo que cambia un poco cada día
     prog=[[60,64,67],[55,59,62],[57,60,64],[53,57,60]]  # C G Am F
-    hz=lambda m:440*2**((m-69)/12)
+    hz=lambda m:432*2**((m-69)/12)
     def add(t0,dur,freq,amp,decay,kind='sine'):
         s0=int(t0*sr); ln=int(dur*sr)
         for i in range(ln):

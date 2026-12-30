@@ -116,6 +116,8 @@ for k, s0 in enumerate(starts):
 tt = np.arange(len(voice)) / SR
 mus = np.zeros_like(tt)
 chords = [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 207.65, 246.94]]
+import datetime as _dt; _k = _dt.date.today().toordinal() % 4; chords = chords[_k:] + chords[:_k]   # el orden cambia cada día
+chords = [[f * 432 / 440 for f in c] for c in chords]   # 30/12/2026: música a 432 Hz
 for ci in range(int(TOTAL / 4) + 2):
     seg = (tt >= ci * 4) & (tt < ci * 4 + 4.5)
     env = np.clip(np.minimum((tt - ci * 4) / 0.8, (ci * 4 + 4.5 - tt) / 0.8), 0, 1)

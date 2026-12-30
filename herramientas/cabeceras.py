@@ -14,12 +14,12 @@ SERIF, SANS = 'DejaVu Serif', 'DejaVu Sans'
 
 # clave: (título, subtítulo, fondo, acento, emblema, afinación del «la» en Hz)
 SERIES = {
-    'ciencia':  ('Ciencia y Porqués', 'Historia y ciencia explicadas', (20, 52, 94), (255, 214, 102), 'pregunta', 440),
-    'bulo':     ('Bulo a bulo', 'Ciencia y Porqués', (28, 40, 64), (120, 220, 160), 'lupa', 440),
-    'tartaria': ('Tartaria', 'Lo que dice la historia', (46, 36, 28), (214, 170, 100), 'cupula', 440),
-    'archivo':  ('Archivo Desclasificado', 'Documentos oficiales, verificados', (24, 24, 26), (214, 56, 48), 'carpeta', 440),
+    'ciencia':  ('Ciencia y Porqués', 'Historia y ciencia explicadas', (20, 52, 94), (255, 214, 102), 'pregunta', 432),
+    'bulo':     ('Bulo a bulo', 'Ciencia y Porqués', (28, 40, 64), (120, 220, 160), 'lupa', 432),
+    'tartaria': ('Tartaria', 'Lo que dice la historia', (46, 36, 28), (214, 170, 100), 'cupula', 432),
+    'archivo':  ('Archivo Desclasificado', 'Documentos oficiales, verificados', (24, 24, 26), (214, 56, 48), 'carpeta', 432),
     'belleza':  ('Belleza Ancestral', 'La vuelta al mundo de la belleza natural', (92, 58, 33), (232, 196, 120), 'loto', 432),
-    'casaclic': ('CasaClic', 'Comida sana casera', (15, 107, 92), (255, 122, 89), 'casa', 440),
+    'casaclic': ('CasaClic', 'Comida sana casera', (15, 107, 92), (255, 122, 89), 'casa', 432),
 }
 
 

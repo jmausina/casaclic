@@ -343,9 +343,10 @@ def hoja_fotos(fotos, ruta_base):
 
 
 # ---------- Música propia (sintetizada, sin derechos) ----------
-def musica(ruta, secs, sr=44100, semilla=3, la=440):
+def musica(ruta, secs, sr=44100, semilla=3, la=432):
     import numpy as np
-    n = int(secs * sr); buf = np.zeros(n + sr * 4); beat = 60 / 96
+    n = int(secs * sr); buf = np.zeros(n + sr * 4)
+    import datetime as _dt; beat = 60 / [88, 92, 96, 100, 104][(semilla + _dt.date.today().toordinal()) % 5]   # ritmo que cambia un poco cada día
     prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]
     hz = lambda m: la * 2 ** ((m - 69) / 12)
     def add(t0, dur, fr, amp, dec):
@@ -364,7 +365,7 @@ def musica(ruta, secs, sr=44100, semilla=3, la=440):
         w.writeframes((buf * env * 0.6 * 32767).astype('<i2').tobytes())
 
 
-def musica_misterio(ruta, secs, sr=22050, semilla=7, la=440):
+def musica_misterio(ruta, secs, sr=22050, semilla=7, la=432):
     """26/12/2026: música de misterio e intriga (sintetizada, sin derechos): re menor lento, colchón oscuro,
     nota grave de fondo, campanitas sueltas con eco, latido suave y viento. Para "musica": "misterio"."""
     import numpy as np
@@ -504,7 +505,7 @@ def fabricar(ficha):
                         '-c:a', 'aac', '-b:a', '128k', '-ac', '1', mp4], check=True)
         partes.append((mp4, dur))
     lst = f'{TMP}/lista.txt'; open(lst, 'w').write(''.join(f"file '{p}'\n" for p, _ in partes))
-    total = sum(d for _, d in partes); mus = f'{TMP}/m.wav'; (musica_misterio if ficha.get('musica') == 'misterio' else musica)(mus, total + 1, la=ficha.get('afinacion', 440))
+    total = sum(d for _, d in partes); mus = f'{TMP}/m.wav'; (musica_misterio if ficha.get('musica') == 'misterio' else musica)(mus, total + 1, la=432)
     os.makedirs(f'{TMP}/final', exist_ok=True); final = f"{TMP}/final/{ficha.get('id', 'short')}.mp4"
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-i', mus, '-filter_complex',
                     f'[1:a]volume={ficha.get("volumen_musica", 0.08 if largo else 0.13)}[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0' + (',loudnorm=I=-16:TP=-1.5:LRA=11' if ficha.get('voz_propia') else '') + '[a]',

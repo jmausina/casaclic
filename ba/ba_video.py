@@ -371,6 +371,9 @@ def _music(out, secs=90, sr=44100):
     import numpy as np
     t = np.arange(int(secs * sr)) / sr
     chords = [[220.0, 277.18, 329.63], [196.0, 246.94, 293.66], [174.61, 220.0, 261.63], [196.0, 246.94, 329.63]]
+    # 30/12/2026 (Jose Miguel): música a 432 Hz y orden de acordes que cambia cada día
+    import datetime as _dt; k = _dt.date.today().toordinal() % 4; chords = chords[k:] + chords[:k]
+    chords = [[f * 432 / 440 for f in c] for c in chords]
     sig = np.zeros_like(t)
     seg = secs / len(chords)
     for k, ch in enumerate(chords):
