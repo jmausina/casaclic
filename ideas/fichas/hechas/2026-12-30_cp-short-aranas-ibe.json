@@ -1,0 +1,131 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "canal": "Ciencia y Porqués",
+ "subir_desde": "2027-03-01",
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Suscríbete para no perderte la siguiente pista.",
+ "id": "2026-12-30_cp-short-aranas-ibe",
+ "titulo": "Arañas con genes partidos en pedazos: la pista que viene de España #Shorts",
+ "descripcion": "Un equipo del Instituto de Biología Evolutiva (IBE, CSIC-UPF) propone que arañas y cangrejos herradura unen trozos de ARN de cromosomas distintos para formar un solo mensaje. Es una hipótesis del catálogo Claude Conjectures: está en pruebas y NO está confirmada.\n\nFuente: https://conjectures.claude.com/genome-gazing/297\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "tags": [
+  "arañas",
+  "cangrejo herradura",
+  "genes",
+  "cromosomas",
+  "ARN",
+  "biología",
+  "ciencia",
+  "IBE",
+  "Claude Conjectures"
+ ],
+ "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/297 (datos comprobados en la ficha oficial). Guion propio.",
+ "escenas": [
+  {
+   "rotulo": "¿Un gen partido?",
+   "texto": "Un gen suele estar entero en un cromosoma. ¿Y si algunos estuvieran partidos?",
+   "imagen": [
+    "wiki:chromosomes",
+    "wiki:karyotype",
+    "chromosome"
+   ]
+  },
+  {
+   "rotulo": "Idea desde España",
+   "texto": "Un equipo español, del Instituto de Biología Evolutiva, lo propone en unas arañas.",
+   "imagen": [
+    "wiki:Nephila",
+    "wiki:Trichonephila",
+    "orb weaver spider"
+   ]
+  },
+  {
+   "rotulo": "Cangrejo herradura",
+   "texto": "Los datos son de un cangrejo herradura y de tres arañas tejedoras de orbes doradas.",
+   "imagen": [
+    "wiki:Limulus polyphemus",
+    "wiki:Atlantic horseshoe crab",
+    "horseshoe crab"
+   ]
+  },
+  {
+   "rotulo": "83 de 206",
+   "texto": "En el cangrejo, ochenta y tres de doscientas seis lecturas unen trozos de cromosomas distintos.",
+   "imagen": [
+    "wiki:Limulus",
+    "wiki:horseshoe crab",
+    "RNA structure"
+   ]
+  },
+  {
+   "rotulo": "53 de 78",
+   "texto": "En las arañas, cincuenta y tres de setenta y ocho. Lo llaman empalme trans.",
+   "imagen": [
+    "wiki:Trichonephila clavipes",
+    "wiki:Nephila",
+    "spider web"
+   ]
+  },
+  {
+   "rotulo": "Palabras sueltas",
+   "texto": "Es como montar una frase con palabras escritas en páginas distintas.",
+   "imagen": [
+    "wiki:Scrabble tiles",
+    "wiki:jigsaw puzzle",
+    "puzzle pieces"
+   ]
+  },
+  {
+   "rotulo": "Hasta 120 piezas",
+   "texto": "Una pieza, BTB, se une en el cangrejo a ciento veinte versiones de dedos de zinc.",
+   "imagen": [
+    "wiki:zinc finger",
+    "wiki:zinc finger protein",
+    "protein structure"
+   ]
+  },
+  {
+   "rotulo": "La araña doméstica",
+   "texto": "Y en una araña doméstica, diez moléculas coinciden con el paso intermedio del empalme.",
+   "imagen": [
+    "wiki:Parasteatoda tepidariorum",
+    "wiki:Parasteatoda",
+    "house spider"
+   ]
+  },
+  {
+   "rotulo": "Si es cierto",
+   "texto": "Si es cierto, reordenar el genoma podría partir un gen sin destruirlo.",
+   "imagen": [
+    "wiki:chromosome",
+    "wiki:chromosomes",
+    "DNA helix"
+   ]
+  },
+  {
+   "rotulo": "Seguimos",
+   "texto": "Un laboratorio ya lo prueba. Por ahora, solo una hipótesis. Lo iremos contando aquí.",
+   "imagen": [
+    "wiki:Nephila",
+    "wiki:Argiope",
+    "orb weaver spider"
+   ]
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 58.6,
+  "creditos": [
+   "Human chromosomes under the microscope 04.jpg — Korinna (CC BY 4.0)",
+   "Nephila inaurata dsc07682.jpg — Copyright © 2005 David Monniaux (CC BY-SA 3.0)",
+   "Black wood spider (Nephila kuhlii).jpg — Charles J. Sharp (CC BY-SA 4.0)",
+   "Pixabay 7613339 — Omoris (Licencia de Pixabay)",
+   "Corrected Sequence Divergence vs. Median Date of Divergence for Zinc Finger Protein 730.png — NCBI Structure iCN3D (CC0)",
+   "Parasteatoda decorata.jpg — Steve Kerr (CC BY 4.0)",
+   "Human chromosomes under the microscope 03.jpg — Korinna (CC BY 4.0)",
+   "Black wood spider (Nephila kuhlii) ventral.jpg — Charles J. Sharp (CC BY-SA 4.0)"
+  ],
+  "fecha": "2026-12-30 19:16"
+ }
+}
