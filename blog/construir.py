@@ -4,7 +4,7 @@ Cabecera de cada artículo (líneas «clave: valor» y una línea con ---):
   titulo, fecha (AAAA-MM-DD), resumen, fuente (url), video (id de YouTube), borrador (si/no)
 Los artículos con borrador: si salen solo en /borrador/ (con noindex), no en la portada.
 Mientras PUBLICO = False, todo el sitio lleva noindex."""
-import html, re, pathlib, datetime, sys
+import html, re, pathlib, datetime, sys, json, time, urllib.parse, urllib.request
 
 AQUI = pathlib.Path(__file__).parent
 DIST = AQUI / "dist"
@@ -24,10 +24,58 @@ a{color:var(--a)}nav a{margin-right:16px;font-size:.95rem}
 .tarjeta{background:#fff;border:1px solid #dfe4dc;border-radius:10px;padding:14px 18px;margin:16px 0}
 .tarjeta h2{margin:.1em 0}.aviso{background:#fff7e0;border-left:5px solid #d9a400;padding:10px 14px;margin:18px 0;font-size:.95rem}
 .video{position:relative;padding-bottom:56.25%;height:0;margin:20px 0}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+figure{margin:22px 0}figure img{width:100%;height:auto;border-radius:8px;display:block}figcaption{font-size:.85rem;color:var(--s);margin-top:6px}.cred{display:block;font-size:.78rem}.gancho{font-size:1.25rem;font-style:italic;border-left:4px solid var(--a);padding-left:14px}
 footer{color:var(--s);font-size:.85rem;border-top:1px solid #dfe4dc;margin-top:30px}
 """
 
 def esc(t): return html.escape(t, quote=True)
+
+UA = {"User-Agent": "CienciaYPorquesBlog/1.0 (https://github.com/jmausina/casaclic)"}
+FOTOS = {}  # título de Wikimedia -> (archivo en dist/img, crédito, página de la foto)
+
+def _get(url, binario=False):
+    for k in range(5):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                b = r.read(); return b if binario else b.decode("utf-8")
+        except Exception as e:
+            time.sleep(4 * (k + 1))
+    return None
+
+def traer_foto(titulo):
+    """Baja una foto concreta de Wikimedia Commons (título «File:...») y guarda su crédito. Devuelve None si falla."""
+    if titulo in FOTOS: return FOTOS[titulo]
+    q = urllib.parse.urlencode(dict(action="query", format="json", titles=titulo, prop="imageinfo",
+                                    iiprop="url|extmetadata|mime", iiurlwidth=1100))
+    j = _get("https://commons.wikimedia.org/w/api.php?" + q); time.sleep(1.5)
+    if not j: print("AVISO: sin respuesta de Wikimedia para", titulo); return None
+    for pg in json.loads(j).get("query", {}).get("pages", {}).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        if not ii.get("thumburl"): continue
+        em = ii.get("extmetadata", {})
+        lic = em.get("LicenseShortName", {}).get("value", "")
+        autor = re.sub(r"<[^>]+>", "", em.get("Artist", {}).get("value", "Autor desconocido")).strip()[:70]
+        datos = _get(ii["thumburl"], True); time.sleep(1.5)
+        if not datos: print("AVISO: no se pudo bajar", titulo); return None
+        ext = ".png" if ii.get("mime") == "image/png" else ".jpg"
+        nombre = "img/" + re.sub(r"[^a-z0-9]+", "-", titulo.lower().replace("file:", ""))[:60].strip("-") + ext
+        escribir_bin(nombre, datos)
+        pagina_foto = "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(pg["title"].replace(" ", "_"))
+        FOTOS[titulo] = (nombre, f"{autor} · {lic} · Wikimedia Commons", pagina_foto)
+        return FOTOS[titulo]
+    print("AVISO: Wikimedia no tiene", titulo); return None
+
+def escribir_bin(ruta, datos):
+    p = DIST / ruta; p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(datos)
+
+def figura(linea):
+    """Línea «@foto: File:Nombre.jpg | texto de la foto»."""
+    resto = linea.split(":", 1)[1].strip()
+    titulo, _, pie = [x.strip() for x in resto.partition("|")]
+    f = traer_foto(titulo)
+    if not f: return ""
+    return (f'<figure><img src="/{f[0]}" alt="{esc(pie)}" loading="lazy"><figcaption>{esc(pie)} '
+            f'<span class="cred">Foto: <a href="{esc(f[2])}" rel="noopener">{esc(f[1])}</a></span></figcaption></figure>')
 
 def inline(t):
     t = esc(t)
@@ -40,7 +88,11 @@ def cuerpo(md):
     for bloque in re.split(r"\n\s*\n", md.strip()):
         lineas = [l for l in bloque.split("\n") if l.strip()]
         if not lineas: continue
-        if all(l.startswith("- ") for l in lineas):
+        if lineas[0].startswith("@foto:"):
+            out.append(figura(lineas[0]))
+        elif lineas[0].startswith("> "):
+            out.append('<p class="gancho">' + inline(" ".join(l[2:] for l in lineas)) + "</p>")
+        elif all(l.startswith("- ") for l in lineas):
             out.append("<ul>" + "".join(f"<li>{inline(l[2:])}</li>" for l in lineas) + "</ul>")
         elif lineas[0].startswith("## "):
             out.append(f"<h2>{inline(lineas[0][3:])}</h2>")
