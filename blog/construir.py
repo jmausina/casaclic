@@ -112,6 +112,7 @@ def pagina(titulo, contenido, ruta="", noindex=False, desc=""):
 <nav><a href="/">Noticias</a><a href="/sobre/">Sobre el blog</a><a href="/privacidad/">Privacidad</a><a href="/aviso-legal/">Aviso legal</a></nav></header>
 <main>{contenido}</main>
 <footer>© {NOMBRE}. Los artículos se escriben con ayuda de una IA y se revisan antes de publicarse. Contenido divulgativo, no es consejo médico.</footer>
+<script data-goatcounter="https://cienciayporques.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>"""
 
 def escribir(ruta, texto):
@@ -155,9 +156,9 @@ def main():
              "<p>Los textos se escriben con ayuda de una inteligencia artificial y una persona los revisa antes de publicarlos. "
              "Si ves un error, avísanos y lo corregimos.</p>")
     escribir("sobre/index.html", pagina("Sobre el blog · " + NOMBRE, sobre))
-    priv = ("<h1>Política de privacidad</h1><p>Este blog <strong>no usa cookies</strong>, no tiene formularios, no pide datos personales y no guarda tu visita. "
+    priv = ("<h1>Política de privacidad</h1><p>Este blog <strong>no usa cookies</strong>, no tiene formularios y no pide datos personales. Para saber cuántas personas leen cada artículo usa GoatCounter, un contador sin cookies que no guarda tu dirección IP ni te sigue por otras webs: solo cuenta visitas, páginas, país y tipo de dispositivo. "
             "Los vídeos de YouTube se cargan en modo de privacidad mejorada (youtube-nocookie.com): YouTube solo trata datos si pulsas «reproducir».</p>"
-            "<p>Si algún día se añaden anuncios o estadísticas, esta página se actualizará antes y se pedirá tu permiso.</p>")
+            "<p>Si algún día se añaden anuncios, esta página se actualizará antes.</p>")
     escribir("privacidad/index.html", pagina("Privacidad · " + NOMBRE, priv))
     legal = ("<h1>Aviso legal</h1><p>Blog divulgativo de ciencia. Los contenidos son informativos y no sustituyen el consejo de un profesional.</p>"
              "<p><strong>Titular y contacto:</strong> Jose Miguel Ausina. Contacto: infojosemiguel77@gmail.com</p>")
