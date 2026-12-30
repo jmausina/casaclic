@@ -2,7 +2,7 @@ titulo: Las tijeras que los corales no deberían tener
 fecha: 2026-12-30
 resumen: Una enzima típica de bacterias aparece en medio centenar de corales. Un primer ensayo sugiere que corta ADN. Falta lo más importante: saber para qué.
 fuente: https://conjectures.claude.com/genome-gazing/33
-borrador: si
+borrador: no
 ---
 > Abres el cajón de un panadero y encuentras unas tijeras de cirujano. No es imposible. Pero te preguntas qué hacen ahí.
 

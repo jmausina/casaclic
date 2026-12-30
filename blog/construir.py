@@ -10,7 +10,7 @@ AQUI = pathlib.Path(__file__).parent
 DIST = AQUI / "dist"
 NOMBRE = "Ciencia y Porqués"
 LEMA = "La ciencia que pasa hoy, explicada sin complicaciones"
-PUBLICO = False  # se pone True cuando Jose Miguel dé el «apruebo» para abrir el blog
+PUBLICO = True
 URL_YT = "https://www.youtube.com/@CienciayPorques"  # (se confirma antes de abrir)
 
 CSS = """
@@ -160,7 +160,7 @@ def main():
             "<p>Si algún día se añaden anuncios o estadísticas, esta página se actualizará antes y se pedirá tu permiso.</p>")
     escribir("privacidad/index.html", pagina("Privacidad · " + NOMBRE, priv))
     legal = ("<h1>Aviso legal</h1><p>Blog divulgativo de ciencia. Los contenidos son informativos y no sustituyen el consejo de un profesional.</p>"
-             "<p><strong>Titular y contacto:</strong> PENDIENTE DE COMPLETAR por el titular antes de abrir el blog al público.</p>")
+             "<p><strong>Titular y contacto:</strong> Jose Miguel Ausina. Contacto: infojosemiguel77@gmail.com</p>")
     escribir("aviso-legal/index.html", pagina("Aviso legal · " + NOMBRE, legal))
     escribir("404.html", pagina("No encontrada · " + NOMBRE, "<h1>Página no encontrada</h1><p><a href='/'>Volver a las noticias</a></p>"))
     escribir("robots.txt", "User-agent: *\n" + ("Allow: /\n" if PUBLICO else "Disallow: /\n"))

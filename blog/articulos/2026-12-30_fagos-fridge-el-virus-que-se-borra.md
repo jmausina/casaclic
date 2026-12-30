@@ -2,7 +2,7 @@ titulo: El virus que se borró su propia dirección
 fecha: 2026-12-30
 resumen: Unos virus de bacterias podrían tener tijeras de ADN que se reprograman con solo cinco letras de ARN. La pista: sus genomas casi no tienen los sitios que señalan.
 fuente: https://conjectures.claude.com/genome-gazing/31
-borrador: si
+borrador: no
 ---
 > Hay un número que no cuadra: 13. Y otro que debería estar ahí: 359.
 

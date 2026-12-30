@@ -2,7 +2,7 @@ titulo: Arañas con el genoma en pedazos: la pista que llega desde España
 fecha: 2026-12-30
 resumen: Un equipo del IBE (CSIC-UPF) propone que arañas y cangrejos herradura pegan mensajes con trozos de cromosomas distintos. Un laboratorio ya lo está probando.
 fuente: https://conjectures.claude.com/genome-gazing/297
-borrador: si
+borrador: no
 ---
 > Un gen es como un libro: normalmente está entero, en un solo estante. ¿Y si algunos estuvieran repartidos por varias estanterías?
 

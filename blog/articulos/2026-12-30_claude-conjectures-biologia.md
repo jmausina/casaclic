@@ -2,7 +2,7 @@ titulo: Anthropic presenta «Claude Conjectures»: ideas de biología que nadie 
 fecha: 2026-12-30
 resumen: Agentes de IA han buscado pistas en datos públicos de genes y proteínas. Son hipótesis revisadas por científicos, pero aún sin confirmar en el laboratorio.
 fuente: https://www.anthropic.com/conjectures
-borrador: si
+borrador: no
 ---
 ## Qué se ha anunciado
 
