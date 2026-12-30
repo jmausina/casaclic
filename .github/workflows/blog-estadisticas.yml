@@ -1,0 +1,17 @@
+name: Blog - probar estadísticas de Cloudflare
+on:
+  workflow_dispatch:
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probar Web Analytics
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          ID=$(curl -s -H "Authorization: Bearer $CF_TOKEN" https://api.cloudflare.com/client/v4/accounts | python3 -c "import sys,json;print(json.load(sys.stdin)['result'][0]['id'])")
+          echo "::add-mask::$ID"
+          echo "--- sitios existentes"
+          curl -s -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$ID/rum/site_info/list" | python3 -c "import sys,json;r=json.load(sys.stdin);print(r.get('success'),r.get('errors'),[(x.get('host'),x.get('site_tag')) for x in (r.get('result') or [])])"
+          echo "--- crear sitio"
+          curl -s -X POST -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" -d '{"host":"ciencia-y-porques.jmausina.workers.dev","auto_install":false}' "https://api.cloudflare.com/client/v4/accounts/$ID/rum/site_info" | python3 -c "import sys,json;r=json.load(sys.stdin);print(r.get('success'),r.get('errors'),(r.get('result') or {}).get('site_tag'),(r.get('result') or {}).get('site_token'))"
