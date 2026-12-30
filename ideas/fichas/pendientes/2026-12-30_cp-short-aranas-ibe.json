@@ -1,0 +1,134 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "canal": "Ciencia y Porqués",
+ "subir_desde": "2027-03-01",
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Suscríbete para no perderte la siguiente pista.",
+ "id": "2026-12-30_cp-short-aranas-ibe",
+ "titulo": "Arañas con genes partidos en pedazos: la pista que viene de España #Shorts",
+ "descripcion": "Un equipo del Instituto de Biología Evolutiva (IBE, CSIC-UPF) propone que arañas y cangrejos herradura unen trozos de ARN de cromosomas distintos para formar un solo mensaje. Es una hipótesis del catálogo Claude Conjectures: está en pruebas y NO está confirmada.\n\nFuente: https://conjectures.claude.com/genome-gazing/297\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "tags": [
+  "arañas",
+  "cangrejo herradura",
+  "genes",
+  "cromosomas",
+  "ARN",
+  "biología",
+  "ciencia",
+  "IBE",
+  "Claude Conjectures"
+ ],
+ "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/297 (datos comprobados en la ficha oficial). Guion propio.",
+ "escenas": [
+  {
+   "rotulo": "¿Un gen partido?",
+   "texto": "Un gen suele estar entero, en un cromosoma, como un libro en un estante. ¿Y si no siempre?",
+   "imagen": [
+    "chromosomes",
+    "chromosome karyotype",
+    "human chromosomes"
+   ]
+  },
+  {
+   "rotulo": "Idea desde España",
+   "texto": "Un equipo español, del Instituto de Biología Evolutiva, propone que unas arañas hacen lo contrario.",
+   "imagen": [
+    "golden orb-weaver spider",
+    "Nephila spider",
+    "orb weaver spider"
+   ]
+  },
+  {
+   "rotulo": "Cangrejo herradura",
+   "texto": "Los datos son de un cangrejo herradura y de tres arañas tejedoras de orbes doradas.",
+   "imagen": [
+    "Atlantic horseshoe crab",
+    "Limulus polyphemus",
+    "horseshoe crab"
+   ]
+  },
+  {
+   "rotulo": "83 de 206",
+   "texto": "En su ARN hay mensajes con trozos de cromosomas distintos: ochenta y tres de doscientas seis lecturas del cangrejo.",
+   "imagen": [
+    "horseshoe crab",
+    "Limulus horseshoe crab",
+    "RNA structure"
+   ]
+  },
+  {
+   "rotulo": "53 de 78",
+   "texto": "En las arañas, cincuenta y tres de setenta y ocho. Se unen mediante empalme trans.",
+   "imagen": [
+    "Nephila spider",
+    "spider web",
+    "orb weaver spider"
+   ]
+  },
+  {
+   "rotulo": "Frase con palabras sueltas",
+   "texto": "Es como montar una frase con palabras escritas en páginas distintas.",
+   "imagen": [
+    "scrabble tiles",
+    "book pages",
+    "puzzle pieces"
+   ]
+  },
+  {
+   "rotulo": "Hasta 120 piezas",
+   "texto": "Una pieza, llamada BTB, se une en el cangrejo a ciento veinte versiones de dedos de zinc.",
+   "imagen": [
+    "zinc finger protein",
+    "protein structure",
+    "zinc finger"
+   ]
+  },
+  {
+   "rotulo": "La pista de la araña",
+   "texto": "Otra pista: en una araña doméstica, diez moléculas de ARN coinciden con el paso intermedio.",
+   "imagen": [
+    "Parasteatoda tepidariorum",
+    "house spider",
+    "spider"
+   ]
+  },
+  {
+   "rotulo": "Trozos que se conservan",
+   "texto": "Y esos trozos dispersos se conservan en el genoma como código de proteínas.",
+   "imagen": [
+    "DNA sequence",
+    "genome",
+    "chromosome"
+   ]
+  },
+  {
+   "rotulo": "Si es cierto",
+   "texto": "Si es cierto, reordenar el genoma podría partir un gen sin destruirlo.",
+   "imagen": [
+    "chromosome",
+    "chromosomes",
+    "DNA"
+   ]
+  },
+  {
+   "rotulo": "Ya se está probando",
+   "texto": "Un laboratorio ya lo está probando. Por ahora es solo una hipótesis.",
+   "imagen": [
+    "laboratory microscope",
+    "laboratory",
+    "microscope"
+   ]
+  },
+  {
+   "rotulo": "Seguimos",
+   "texto": "¿Será real? Lo iremos contando aquí.",
+   "imagen": [
+    "orb weaver spider",
+    "Nephila spider",
+    "spider web"
+   ]
+  }
+ ]
+}
