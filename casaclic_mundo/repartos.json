@@ -42,7 +42,8 @@
     6248242,
     "hd_1280_720_25fps"
    ]
-  ]
+  ],
+  "region": "europa"
  },
  {
   "nombre": "Mamá, papá y dos niñas",
@@ -95,7 +96,8 @@
     6304746,
     "hd_1280_720_25fps"
    ]
-  ]
+  ],
+  "region": "latam"
  },
  {
   "nombre": "Mamá e hijo",
@@ -152,7 +154,8 @@
     7084985,
     "hd_1280_720_25fps"
    ]
-  ]
+  ],
+  "region": "latam"
  },
  {
   "nombre": "Chico de camisa a rayas",
@@ -189,7 +192,8 @@
     7125990,
     "hd_720_1280_24fps"
    ]
-  ]
+  ],
+  "region": "latam"
  },
  {
   "nombre": "Pareja mayor",
@@ -238,7 +242,8 @@
     8806250,
     "hd_720_1280_24fps"
    ]
-  ]
+  ],
+  "region": "europa"
  },
  {
   "nombre": "Familia grande",
@@ -267,7 +272,8 @@
     8480934,
     "hd_1280_720_25fps"
    ]
-  ]
+  ],
+  "region": "europa"
  },
  {
   "nombre": "Abuela de morado y nietos",
@@ -304,7 +310,8 @@
     8308808,
     "hd_1280_720_25fps"
    ]
-  ]
+  ],
+  "region": "europa"
  },
  {
   "nombre": "Niños reposteros",
@@ -333,7 +340,8 @@
     8064837,
     "hd_1280_720_24fps"
    ]
-  ]
+  ],
+  "region": "europa"
  },
  {
   "nombre": "Pareja de la camisa rosa",
@@ -353,6 +361,87 @@
    [
     8488225,
     "hd_720_1280_25fps"
+   ]
+  ],
+  "region": "ninguna"
+ },
+ {
+  "nombre": "Familia africana (cocina blanca)",
+  "region": "africa",
+  "clips": [
+   [
+    4298167,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    4298394,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    4298168,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    4298169,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    4298171,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    4298261,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    4298263,
+    "hd_1920_1080_25fps"
+   ]
+  ]
+ },
+ {
+  "nombre": "Pareja y familia de Asia oriental",
+  "region": "asia_oriental",
+  "clips": [
+   [
+    7424475,
+    "hd_1280_720_30fps"
+   ],
+   [
+    7424476,
+    "hd_1280_720_30fps"
+   ],
+   [
+    7424485,
+    "hd_1280_720_30fps"
+   ],
+   [
+    7424478,
+    "hd_1280_720_30fps"
+   ],
+   [
+    7652497,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    7652368,
+    "hd_1280_720_25fps"
+   ],
+   [
+    7652370,
+    "hd_1280_720_25fps"
+   ],
+   [
+    7652537,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    5906025,
+    "hd_1920_1080_25fps"
+   ],
+   [
+    5906036,
+    "hd_1920_1080_25fps"
    ]
   ]
  }

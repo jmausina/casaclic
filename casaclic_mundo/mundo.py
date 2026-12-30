@@ -25,6 +25,22 @@ def datos():
 def fecha_de_dia(dia):
     return dt.date(2026, 10, 31) + dt.timedelta(days=dia - 9)
 
+# Región de cada receta (pedido de Jose Miguel el 30/12/2026): el reparto sale de la región de la receta.
+# "sin_caras" = no hay un reparto fiable: solo platos, manos y cocina (sin caras). Las regiones son una guía aproximada.
+REGION = {}
+for _p in ("Etiopía", "Senegal"): REGION[_p] = "africa"
+for _p in ("China", "Corea", "Japón"): REGION[_p] = "asia_oriental"
+for _p in ("Argentina", "Brasil", "Chile", "Colombia", "México", "Perú"): REGION[_p] = "latam"
+for _p in ("Alemania", "Austria", "Escocia", "España", "Francia", "Grecia", "Hungría", "Irlanda", "Italia",
+           "Polonia", "Portugal", "Suecia", "Suiza", "Ucrania"): REGION[_p] = "europa"
+# Todo lo demás (India, Oriente Medio, norte de África, sudeste asiático, Turquía...) = "sin_caras"
+GENTE_SIN_CARAS = ["cooking hands kitchen", "kneading dough hands", "chopping vegetables kitchen", "stirring pot kitchen",
+                   "salad preparing hands", "cooking pot stove", "home cooking pan", "serving food plate"]
+PERSONAS = {"woman", "man", "girl", "boy", "family", "people", "person", "child", "children", "kid", "kids", "couple",
+            "chef", "grandmother", "mother", "father", "baby", "senior", "portrait", "smiling", "happy", "face", "female", "male"}
+
+def region_de(pais): return REGION.get(pais, "sin_caras")
+
 def elegir(dia):
     rec, rep = datos(); f = fecha_de_dia(dia)
     r = rec[(f - DIA_0).days % len(rec)]
@@ -116,9 +132,9 @@ def _px(tipo, q, key, filtrar=True, pagina=1):
         if ts & MALAS or (filtrar and not any(w in tags for w in pal)): continue
         if tipo == "vid":
             if h.get("duration", 0) < 6: continue
-            out.append(("vid", (h["videos"].get("medium") or h["videos"]["small"])["url"], str(h["id"])))
+            out.append(("vid", (h["videos"].get("medium") or h["videos"]["small"])["url"], str(h["id"]), ts))
         else:
-            out.append(("img", h["largeImageURL"], str(h["id"])))
+            out.append(("img", h["largeImageURL"], str(h["id"]), ts))
     return out
 
 def _sin_usar(lista, ya, semilla):
@@ -141,19 +157,23 @@ def plato_media(r, semilla, ya, n=4):
         if x[2] not in {y[2] for y in res}: res.append(x)
     return res[:n]
 
-def gente_media(semilla, ya, n):
-    # Tomas de cocina con gente: primero clips de Pexels de los repartos aún sin usar; luego vídeos de Pixabay sin usar.
+def gente_media(semilla, ya, n, region="sin_caras"):
+    # Tomas de cocina con gente: solo clips de Pexels del reparto de la REGION de la receta (sin repetir ninguno).
+    # Si la región es "sin_caras" o se acaban los clips, vídeos de Pixabay de platos y manos, sin etiquetas de personas.
     rec, rep = datos(); out = []
-    for c in rep:
-        for v in c["clips"]:
-            if len(out) >= n: return out
-            if str(v[0]) not in ya: out.append(("pe", v, str(v[0])))
+    if region != "sin_caras":
+        for c in rep:
+            if c.get("region") != region: continue
+            for v in c["clips"]:
+                if len(out) >= n: return out
+                if str(v[0]) not in ya: out.append(("pe", v, str(v[0])))
     key = os.environ.get("PIXABAY_KEY")
-    k0 = int(hashlib.md5(semilla.encode()).hexdigest(), 16) % len(GENTE_Q)
-    for j in range(len(GENTE_Q)):
+    k0 = int(hashlib.md5(semilla.encode()).hexdigest(), 16) % len(GENTE_SIN_CARAS)
+    for j in range(len(GENTE_SIN_CARAS)):
         if len(out) >= n: break
-        q = GENTE_Q[(k0 + j) % len(GENTE_Q)]
-        for x in _sin_usar(_px("vid", q, key, filtrar=False), ya | {y[2] for y in out}, semilla + q)[:2]:
+        q = GENTE_SIN_CARAS[(k0 + j) % len(GENTE_SIN_CARAS)]
+        lista = [x for x in _px("vid", q, key, filtrar=False) if not (x[3] & PERSONAS)]
+        for x in _sin_usar(lista, ya | {y[2] for y in out}, semilla + q)[:3]:
             if len(out) < n: out.append(x)
     return out
 
@@ -163,7 +183,8 @@ def make(dia, tmp="/tmp/ytm"):
     print(f"Receta del mundo n.º {n}: {r['plato']} ({r['pais']})")
     reg = _usados(); ya = set(reg["pixabay"]) | set(reg["pexels"])
     plato = plato_media(r, str(f), ya)
-    gente = gente_media(str(f), ya | {x[2] for x in plato}, 12)   # 5 para escenas + CTA + recambios
+    print("Región del reparto:", region_de(r["pais"]))
+    gente = gente_media(str(f), ya | {x[2] for x in plato}, 12, region_de(r["pais"]))   # 5 para escenas + CTA + recambios
     ing = r["ingredientes"]
     textos = [["Hoy viajamos a", r["pais"]], [r["plato"]], ["Ingredientes", ing[0], ing[1]], ["Ingredientes", *ing[2:4]],
               ["Paso 1", *r["pasos"][0]], ["Paso 2", *r["pasos"][1]], ["Paso 3", *r["pasos"][2]], ["Paso 4", *r["pasos"][3]]]
