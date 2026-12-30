@@ -1,7 +1,6 @@
 {
- "siguiente": 65,
+ "siguiente": 66,
  "hechos": {
-  "2026-11-24-m": "cuantas_cuentas",
   "2026-11-24-t": "tipos_hilo",
   "2026-11-25-m": "chafas",
   "2026-11-25-t": "largos_collar",
@@ -60,7 +59,8 @@
   "2026-12-28-t": "tarjeta_regalo",
   "2026-12-29-m": "bolsita_regalo",
   "2026-12-29-t": "reyes_ninas",
-  "2026-12-30-m": "reyes_ultima_hora"
+  "2026-12-30-m": "reyes_ultima_hora",
+  "2026-12-30-t": "reyes_collar_perlas"
  },
  "usados": [
   "alambre_grosor",
@@ -116,6 +116,7 @@
   "pulsera_cordon",
   "pulsera_doce_deseos",
   "reparar_pulsera",
+  "reyes_collar_perlas",
   "reyes_ninas",
   "reyes_pendientes",
   "reyes_ultima_hora",
