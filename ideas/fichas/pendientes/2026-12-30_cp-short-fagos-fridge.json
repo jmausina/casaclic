@@ -1,14 +1,14 @@
 {
  "privacidad": "public",
- "hora_publicacion": "19:00",
+ "hora_publicacion": "18:00",
  "categoria": "27",
  "canal": "Ciencia y Porqués",
- "subir_desde": "2027-03-01",
+ "subir_desde": "2026-12-30",
  "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
  "cierre": "Suscríbete para no perderte la siguiente pista.",
  "id": "2026-12-30_cp-short-fagos-fridge",
  "titulo": "Una tijera de ADN que se reprograma con 5 letras: ¿existe en los virus? #Shorts",
- "descripcion": "Anthropic propone que unos virus de bacterias (fagos) tendrían una familia de enzimas, llamada FRIDGE, que corta ADN guiada por dos ARN muy cortos. Es una hipótesis revisada por científicos, con un primer ensayo de laboratorio, pero NO está confirmada. Hay una solicitud de patente relacionada, según la ficha oficial.\n\nFuente: https://conjectures.claude.com/genome-gazing/31\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "descripcion": "Anthropic propone que unos virus de bacterias (fagos) tendrían una familia de enzimas, llamada FRIDGE, que corta ADN guiada por dos ARN muy cortos. Es una hipótesis revisada por científicos, con un primer ensayo de laboratorio, pero NO está confirmada. Hay una solicitud de patente relacionada, según la ficha oficial.\n\nFuente: https://conjectures.claude.com/genome-gazing/31\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n📰 Más noticias en el blog: https://ciencia-y-porques.jmausina.workers.dev\n\n🔔 Suscríbete a Ciencia y Porqués.",
  "tags": [
   "fagos",
   "bacteriófagos",
@@ -91,5 +91,6 @@
     "File:Argiope sp.jpg"
    ]
   }
- ]
+ ],
+ "fecha_publicacion": "2027-01-01"
 }
