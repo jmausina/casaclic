@@ -1,0 +1,130 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "canal": "Ciencia y Porqués",
+ "subir_desde": "2027-03-01",
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Suscríbete para no perderte la siguiente pista.",
+ "id": "2026-12-30_cp-short-fagos-fridge",
+ "titulo": "Una tijera de ADN que se reprograma con 5 letras: ¿existe en los virus? #Shorts",
+ "descripcion": "Anthropic propone que unos virus de bacterias (fagos) tendrían una familia de enzimas, llamada FRIDGE, que corta ADN guiada por dos ARN muy cortos. Es una hipótesis revisada por científicos, con un primer ensayo de laboratorio, pero NO está confirmada. Hay una solicitud de patente relacionada, según la ficha oficial.\n\nFuente: https://conjectures.claude.com/genome-gazing/31\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "tags": [
+  "fagos",
+  "bacteriófagos",
+  "ADN",
+  "CRISPR",
+  "biología",
+  "genética",
+  "ciencia",
+  "Claude Conjectures"
+ ],
+ "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/31 (datos comprobados en la ficha oficial). Guion propio.",
+ "escenas": [
+  {
+   "rotulo": "¿Tijera reprogramable?",
+   "texto": "Una tijera de ADN que se reprograma con solo cinco letras de ARN. ¿Existe en unos virus?",
+   "imagen": [
+    "wiki:bacteriophage",
+    "wiki:bacteriophage T4",
+    "virus"
+   ]
+  },
+  {
+   "rotulo": "Los fagos",
+   "texto": "Los fagos, virus que atacan bacterias, guardarían una familia casi desconocida de enzimas: FRIDGE.",
+   "imagen": [
+    "wiki:bacteriophage electron micrograph",
+    "wiki:phage attacking bacterium",
+    "wiki:bacteriophage"
+   ]
+  },
+  {
+   "rotulo": "Dos guías diminutas",
+   "texto": "Junto a sus genes hay dos guías diminutas, de cinco letras cada una.",
+   "imagen": [
+    "wiki:RNA structure",
+    "wiki:DNA sequence",
+    "DNA helix"
+   ]
+  },
+  {
+   "rotulo": "Ocho letras",
+   "texto": "Se pegarían a las dos hebras del ADN y señalarían un sitio de ocho letras.",
+   "imagen": [
+    "wiki:DNA double helix",
+    "wiki:DNA structure",
+    "DNA strands"
+   ]
+  },
+  {
+   "rotulo": "La pista rara",
+   "texto": "Y aquí viene lo raro: esos virus casi no tienen esos sitios en su propio ADN.",
+   "imagen": [
+    "wiki:phage genome",
+    "wiki:genome map",
+    "wiki:DNA sequence"
+   ]
+  },
+  {
+   "rotulo": "13 contra 359",
+   "texto": "En cuarenta y tres genomas aparecen trece veces. Por azar, serían trescientas cincuenta y nueve.",
+   "imagen": [
+    "wiki:genome map",
+    "wiki:phage lambda",
+    "DNA sequence"
+   ]
+  },
+  {
+   "rotulo": "Sin su diana",
+   "texto": "Como si el virus hubiera borrado el lugar donde cortarían sus tijeras.",
+   "imagen": [
+    "wiki:bacteriophage T4",
+    "wiki:bacteriophage",
+    "DNA helix"
+   ]
+  },
+  {
+   "rotulo": "En el laboratorio",
+   "texto": "En el laboratorio, cuatro de veinticuatro versiones cortaron justo donde se esperaba.",
+   "imagen": [
+    "wiki:gel electrophoresis",
+    "wiki:agarose gel",
+    "laboratory pipette"
+   ]
+  },
+  {
+   "rotulo": "Control",
+   "texto": "Con la tijera mutada, el corte bajó a cerca del cuatro por ciento o menos.",
+   "imagen": [
+    "wiki:agarose gel",
+    "wiki:gel electrophoresis",
+    "test tubes"
+   ]
+  },
+  {
+   "rotulo": "Siguiente pista",
+   "texto": "Es una hipótesis, y hay una patente solicitada. Próxima pista: arañas con genes partidos.",
+   "imagen": [
+    "wiki:Nephila",
+    "wiki:Argiope",
+    "spider web"
+   ]
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 58.7,
+  "creditos": [
+   "Pixabay 5069623 — 11082974 (Licencia de Pixabay)",
+   "Pixabay 6527964 — AlexAntropov86 (Licencia de Pixabay)",
+   "DNA Structure+Key+Labelled.pn NoBB.png — Zephyris (CC BY-SA 3.0)",
+   "RG397924287-Fig7-Ushikuvirus-genome-map.png — Jiwan Bae, Narumi Hatori, Raymond N. Burton-Smith, Kazuyoshi (CC BY 4.0)",
+   "Pixabay 2716263 — yesimmessenger (Licencia de Pixabay)",
+   "Pixabay 220005 — PublicDomainPictures (Licencia de Pixabay)",
+   "Agarose gel electrophoresis of DNA.png — Ultrabem (CC0)",
+   "Argiope sp.jpg — Muhammad Mahdi Karim (GFDL 1.2)"
+  ],
+  "fecha": "2026-12-30 19:11"
+ }
+}
