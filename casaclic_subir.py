@@ -88,9 +88,12 @@ def _clip(vid,spec,lines,out,tmp,cta=False):
     subprocess.run(["ffmpeg","-y","-loglevel","error","-ss","1","-t","5","-i",src,"-i",ov,"-filter_complex",f"[0:v]{vf}[b];[b][1:v]overlay=0:0,format=yuv420p","-an","-c:v","libx264","-preset","ultrafast","-threads","1","-crf","24",out],check=True)
     os.remove(src)
 
-def _lofi(path,secs=45,bpm=92,seed=5):
+def _lofi(path,secs=45,bpm=92,seed=5,la=432):
+    # 30/12/2026 (Jose Miguel): la música va afinada a 432 Hz (la = 432) y cada día cambia un poco el estilo
+    # (velocidad, brillo y crepitar del vinilo) para que haya variedad sin cambiar de género.
+    bpm=[84,88,92,96,100][seed%5]; corte=[3200,4200,5200][(seed//5)%3]; vinilo=[8,15,24][(seed//2)%3]
     SR=44100;rng=np.random.default_rng(seed);beat=60/bpm;bar=4*beat;n=int(SR*(secs+2));out=np.zeros(n)
-    mid=lambda m:440*2**((m-69)/12)
+    mid=lambda m:la*2**((m-69)/12)
     progs=[[[38,53,57,60,64],[43,59,62,65,69],[36,52,55,59,62],[33,48,52,55,59]],[[33,48,52,55,59],[38,53,57,60,64],[43,55,59,62,65],[36,52,55,59,64]],[[41,57,60,64,67],[40,55,59,62,67],[38,53,57,60,64],[43,59,62,65,69]]]
     prog=progs[seed%3]
     def ep(f,dur,amp,dec=2.2):
@@ -114,8 +117,8 @@ def _lofi(path,secs=45,bpm=92,seed=5):
             for h in (0,0.25,0.5,0.75):
                 hl=int(SR*.03);add((.035 if h in (0.25,0.75) else .022)*rng.standard_normal(hl)*np.exp(-np.arange(hl)/SR*140),t0+(k+h+0.03)*beat)
         b+=1
-    bl,al=sg.butter(2,4200/(SR/2));out=sg.lfilter(bl,al,out)
-    crack=np.zeros(n);idx=rng.integers(0,n,int(secs*15));crack[idx]=rng.uniform(-.12,.12,len(idx));out+=crack
+    bl,al=sg.butter(2,corte/(SR/2));out=sg.lfilter(bl,al,out)
+    crack=np.zeros(n);idx=rng.integers(0,n,int(secs*vinilo));crack[idx]=rng.uniform(-.12,.12,len(idx));out+=crack
     out=out[:int(SR*secs)];out/=np.max(np.abs(out))*1.1;wv.write(path,SR,(out*32767).astype(np.int16))
 
 def make_yt(dia,tmp="/tmp/ytc"):
