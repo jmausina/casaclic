@@ -22,110 +22,92 @@
  "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/31 (datos comprobados en la ficha oficial). Guion propio.",
  "escenas": [
   {
-   "rotulo": "¿Una tijera reprogramable?",
-   "texto": "Una tijera de ADN que se reprograma cambiando cinco letras de ARN. Podría estar en unos virus.",
+   "rotulo": "¿Tijera reprogramable?",
+   "texto": "Una tijera de ADN que se reprograma con solo cinco letras de ARN. ¿Existe en unos virus?",
    "imagen": [
-    "bacteriophage",
-    "phage T4",
-    "virus electron micrograph"
+    "wiki:bacteriophage",
+    "wiki:bacteriophage T4",
+    "virus"
    ]
   },
   {
    "rotulo": "Los fagos",
-   "texto": "Son los fagos, virus de bacterias. Y guardarían una familia de enzimas casi desconocida: FRIDGE.",
+   "texto": "Los fagos, virus que atacan bacterias, guardarían una familia casi desconocida de enzimas: FRIDGE.",
    "imagen": [
-    "bacteriophage T4",
-    "phage virus",
-    "bacteriophage"
+    "wiki:bacteriophage electron micrograph",
+    "wiki:phage attacking bacterium",
+    "wiki:bacteriophage"
    ]
   },
   {
    "rotulo": "Dos guías diminutas",
-   "texto": "Junto a sus genes hay repeticiones con dos guías diminutas, de cinco letras cada una.",
+   "texto": "Junto a sus genes hay dos guías diminutas, de cinco letras cada una.",
    "imagen": [
-    "DNA sequence",
-    "DNA repeat",
+    "wiki:RNA structure",
+    "wiki:DNA sequence",
     "DNA helix"
    ]
   },
   {
    "rotulo": "Ocho letras",
-   "texto": "Según la propuesta, se pegan a las dos hebras del ADN y señalan un sitio de ocho letras.",
+   "texto": "Se pegarían a las dos hebras del ADN y señalarían un sitio de ocho letras.",
    "imagen": [
-    "DNA double helix",
-    "DNA structure",
+    "wiki:DNA double helix",
+    "wiki:DNA structure",
     "DNA strands"
    ]
   },
   {
-   "rotulo": "Parecido a CRISPR",
-   "texto": "CRISPR usa guías largas. Estas usarían guías cortas, para cortar sitios muy pequeños.",
+   "rotulo": "La pista rara",
+   "texto": "Y aquí viene lo raro: esos virus casi no tienen esos sitios en su propio ADN.",
    "imagen": [
-    "CRISPR Cas9",
-    "Cas9 structure",
-    "CRISPR"
-   ]
-  },
-  {
-   "rotulo": "La pista clave",
-   "texto": "Y aquí viene lo raro: esos virus casi no tienen en su ADN los sitios que señalan.",
-   "imagen": [
-    "bacteriophage genome",
-    "phage particles",
-    "DNA sequence"
+    "wiki:phage genome",
+    "wiki:genome map",
+    "wiki:DNA sequence"
    ]
   },
   {
    "rotulo": "13 contra 359",
-   "texto": "En cuarenta y tres genomas aparecen trece veces. Por azar, deberían aparecer trescientas cincuenta y nueve.",
+   "texto": "En cuarenta y tres genomas aparecen trece veces. Por azar, serían trescientas cincuenta y nueve.",
    "imagen": [
-    "genome map",
-    "DNA sequence",
-    "phage genome"
+    "wiki:genome map",
+    "wiki:phage lambda",
+    "DNA sequence"
    ]
   },
   {
-   "rotulo": "Sin su propia diana",
-   "texto": "Como si el virus hubiera borrado de su ADN los puntos donde cortarían sus tijeras.",
+   "rotulo": "Sin su diana",
+   "texto": "Como si el virus hubiera borrado el lugar donde cortarían sus tijeras.",
    "imagen": [
-    "bacteriophage",
-    "phage T4",
+    "wiki:bacteriophage T4",
+    "wiki:bacteriophage",
     "DNA helix"
    ]
   },
   {
-   "rotulo": "Prueba de laboratorio",
+   "rotulo": "En el laboratorio",
    "texto": "En el laboratorio, cuatro de veinticuatro versiones cortaron justo donde se esperaba.",
    "imagen": [
-    "laboratory pipette",
-    "gel electrophoresis",
-    "laboratory test tubes"
+    "wiki:gel electrophoresis",
+    "wiki:agarose gel",
+    "laboratory pipette"
    ]
   },
   {
    "rotulo": "Control",
-   "texto": "Con la tijera mutada, o sin el sitio, el corte bajó a cerca del cuatro por ciento.",
+   "texto": "Con la tijera mutada, el corte bajó a cerca del cuatro por ciento o menos.",
    "imagen": [
-    "gel electrophoresis",
-    "test tubes laboratory",
-    "laboratory"
+    "wiki:agarose gel",
+    "wiki:gel electrophoresis",
+    "test tubes"
    ]
   },
   {
-   "rotulo": "Hipótesis, no hecho",
-   "texto": "Es una hipótesis. Falta ver si funciona dentro de un virus. Hay una patente solicitada.",
+   "rotulo": "Siguiente pista",
+   "texto": "Es una hipótesis, y hay una patente solicitada. Próxima pista: arañas con genes partidos.",
    "imagen": [
-    "bacteriophage",
-    "laboratory pipette",
-    "DNA helix"
-   ]
-  },
-  {
-   "rotulo": "La siguiente pista",
-   "texto": "La próxima pista viene de España: arañas con genes partidos en trozos.",
-   "imagen": [
-    "orb weaver spider",
-    "Nephila spider",
+    "wiki:Nephila",
+    "wiki:Argiope",
     "spider web"
    ]
   }

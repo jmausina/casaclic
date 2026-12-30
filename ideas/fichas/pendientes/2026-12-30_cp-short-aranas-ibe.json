@@ -24,19 +24,19 @@
  "escenas": [
   {
    "rotulo": "¿Un gen partido?",
-   "texto": "Un gen suele estar entero, en un cromosoma, como un libro en un estante. ¿Y si no siempre?",
+   "texto": "Un gen suele estar entero en un cromosoma. ¿Y si algunos estuvieran partidos?",
    "imagen": [
-    "chromosomes",
-    "chromosome karyotype",
-    "human chromosomes"
+    "wiki:chromosomes",
+    "wiki:karyotype",
+    "chromosome"
    ]
   },
   {
    "rotulo": "Idea desde España",
-   "texto": "Un equipo español, del Instituto de Biología Evolutiva, propone que unas arañas hacen lo contrario.",
+   "texto": "Un equipo español, del Instituto de Biología Evolutiva, lo propone en unas arañas.",
    "imagen": [
-    "golden orb-weaver spider",
-    "Nephila spider",
+    "wiki:Nephila",
+    "wiki:Trichonephila",
     "orb weaver spider"
    ]
   },
@@ -44,90 +44,72 @@
    "rotulo": "Cangrejo herradura",
    "texto": "Los datos son de un cangrejo herradura y de tres arañas tejedoras de orbes doradas.",
    "imagen": [
-    "Atlantic horseshoe crab",
-    "Limulus polyphemus",
+    "wiki:Limulus polyphemus",
+    "wiki:Atlantic horseshoe crab",
     "horseshoe crab"
    ]
   },
   {
    "rotulo": "83 de 206",
-   "texto": "En su ARN hay mensajes con trozos de cromosomas distintos: ochenta y tres de doscientas seis lecturas del cangrejo.",
+   "texto": "En el cangrejo, ochenta y tres de doscientas seis lecturas unen trozos de cromosomas distintos.",
    "imagen": [
-    "horseshoe crab",
-    "Limulus horseshoe crab",
+    "wiki:Limulus",
+    "wiki:horseshoe crab",
     "RNA structure"
    ]
   },
   {
    "rotulo": "53 de 78",
-   "texto": "En las arañas, cincuenta y tres de setenta y ocho. Se unen mediante empalme trans.",
+   "texto": "En las arañas, cincuenta y tres de setenta y ocho. Lo llaman empalme trans.",
    "imagen": [
-    "Nephila spider",
-    "spider web",
-    "orb weaver spider"
+    "wiki:Trichonephila clavipes",
+    "wiki:Nephila",
+    "spider web"
    ]
   },
   {
-   "rotulo": "Frase con palabras sueltas",
+   "rotulo": "Palabras sueltas",
    "texto": "Es como montar una frase con palabras escritas en páginas distintas.",
    "imagen": [
-    "scrabble tiles",
-    "book pages",
+    "wiki:Scrabble tiles",
+    "wiki:jigsaw puzzle",
     "puzzle pieces"
    ]
   },
   {
    "rotulo": "Hasta 120 piezas",
-   "texto": "Una pieza, llamada BTB, se une en el cangrejo a ciento veinte versiones de dedos de zinc.",
+   "texto": "Una pieza, BTB, se une en el cangrejo a ciento veinte versiones de dedos de zinc.",
    "imagen": [
-    "zinc finger protein",
-    "protein structure",
-    "zinc finger"
+    "wiki:zinc finger",
+    "wiki:zinc finger protein",
+    "protein structure"
    ]
   },
   {
-   "rotulo": "La pista de la araña",
-   "texto": "Otra pista: en una araña doméstica, diez moléculas de ARN coinciden con el paso intermedio.",
+   "rotulo": "La araña doméstica",
+   "texto": "Y en una araña doméstica, diez moléculas coinciden con el paso intermedio del empalme.",
    "imagen": [
-    "Parasteatoda tepidariorum",
-    "house spider",
-    "spider"
-   ]
-  },
-  {
-   "rotulo": "Trozos que se conservan",
-   "texto": "Y esos trozos dispersos se conservan en el genoma como código de proteínas.",
-   "imagen": [
-    "DNA sequence",
-    "genome",
-    "chromosome"
+    "wiki:Parasteatoda tepidariorum",
+    "wiki:Parasteatoda",
+    "house spider"
    ]
   },
   {
    "rotulo": "Si es cierto",
    "texto": "Si es cierto, reordenar el genoma podría partir un gen sin destruirlo.",
    "imagen": [
-    "chromosome",
-    "chromosomes",
-    "DNA"
-   ]
-  },
-  {
-   "rotulo": "Ya se está probando",
-   "texto": "Un laboratorio ya lo está probando. Por ahora es solo una hipótesis.",
-   "imagen": [
-    "laboratory microscope",
-    "laboratory",
-    "microscope"
+    "wiki:chromosome",
+    "wiki:chromosomes",
+    "DNA helix"
    ]
   },
   {
    "rotulo": "Seguimos",
-   "texto": "¿Será real? Lo iremos contando aquí.",
+   "texto": "Un laboratorio ya lo prueba. Por ahora, solo una hipótesis. Lo iremos contando aquí.",
    "imagen": [
-    "orb weaver spider",
-    "Nephila spider",
-    "spider web"
+    "wiki:Nephila",
+    "wiki:Argiope",
+    "orb weaver spider"
    ]
   }
  ]
