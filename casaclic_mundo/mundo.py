@@ -28,11 +28,12 @@ def fecha_de_dia(dia):
 # Región de cada receta (pedido de Jose Miguel el 30/12/2026): el reparto sale de la región de la receta.
 # "sin_caras" = no hay un reparto fiable: solo platos, manos y cocina (sin caras). Las regiones son una guía aproximada.
 REGION = {}
-for _p in ("Etiopía", "Senegal"): REGION[_p] = "africa"
+for _p in ("Etiopía", "Senegal", "Nigeria"): REGION[_p] = "africa"
 for _p in ("China", "Corea", "Japón"): REGION[_p] = "asia_oriental"
 for _p in ("Argentina", "Brasil", "Chile", "Colombia", "México", "Perú"): REGION[_p] = "latam"
 for _p in ("Alemania", "Austria", "Escocia", "España", "Francia", "Grecia", "Hungría", "Irlanda", "Italia",
-           "Polonia", "Portugal", "Suecia", "Suiza", "Ucrania"): REGION[_p] = "europa"
+           "Polonia", "Portugal", "Suecia", "Suiza", "Ucrania", "Islandia", "Finlandia", "Noruega", "Dinamarca",
+           "Letonia", "Rusia"): REGION[_p] = "europa"
 # Todo lo demás (India, Oriente Medio, norte de África, sudeste asiático, Turquía...) = "sin_caras"
 GENTE_SIN_CARAS = ["cooking hands kitchen", "kneading dough hands", "chopping vegetables kitchen", "stirring pot kitchen",
                    "salad preparing hands", "cooking pot stove", "home cooking pan", "serving food plate"]

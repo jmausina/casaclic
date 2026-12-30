@@ -1707,5 +1707,365 @@
   ],
   "q": "lentils rice",
   "q2": "pasta tomato"
+ },
+ {
+  "pais": "Islandia",
+  "plato": "Sopa de cordero",
+  "ingredientes": [
+   "cordero",
+   "nabo y zanahoria",
+   "patata",
+   "col"
+  ],
+  "pasos": [
+   [
+    "Cuece el cordero",
+    "40 min con sal"
+   ],
+   [
+    "Añade nabo,",
+    "zanahoria y patata"
+   ],
+   [
+    "Cuece 20 min",
+    "y echa la col"
+   ],
+   [
+    "Sirve bien",
+    "caliente"
+   ]
+  ],
+  "q": "lamb soup",
+  "q2": "root vegetables"
+ },
+ {
+  "pais": "Finlandia",
+  "plato": "Sopa de salmón",
+  "ingredientes": [
+   "salmón",
+   "patata",
+   "puerro",
+   "nata y eneldo"
+  ],
+  "pasos": [
+   [
+    "Cuece patata",
+    "y puerro 15 min"
+   ],
+   [
+    "Añade el salmón",
+    "en dados"
+   ],
+   [
+    "Cuece 5 min",
+    "y echa la nata"
+   ],
+   [
+    "Termina con",
+    "eneldo fresco"
+   ]
+  ],
+  "q": "salmon soup",
+  "q2": "dill potatoes"
+ },
+ {
+  "pais": "Noruega",
+  "plato": "Albóndigas noruegas",
+  "ingredientes": [
+   "carne picada",
+   "cebolla",
+   "nata",
+   "patata"
+  ],
+  "pasos": [
+   [
+    "Mezcla la carne",
+    "con cebolla y sal"
+   ],
+   [
+    "Forma bolas",
+    "y dóralas"
+   ],
+   [
+    "Cuece patatas",
+    "y haz salsa de nata"
+   ],
+   [
+    "Sirve todo",
+    "junto"
+   ]
+  ],
+  "q": "meatballs",
+  "q2": "boiled potatoes"
+ },
+ {
+  "pais": "Siberia",
+  "plato": "Pelmeni",
+  "ingredientes": [
+   "harina y huevo",
+   "carne picada",
+   "cebolla",
+   "mantequilla"
+  ],
+  "pasos": [
+   [
+    "Haz masa con",
+    "harina, huevo y agua"
+   ],
+   [
+    "Rellena con carne",
+    "y cebolla"
+   ],
+   [
+    "Cierra y cuece",
+    "5 min en agua"
+   ],
+   [
+    "Sirve con",
+    "mantequilla"
+   ]
+  ],
+  "q": "dumplings",
+  "q2": "dough flour"
+ },
+ {
+  "pais": "Rusia",
+  "plato": "Blinis",
+  "ingredientes": [
+   "harina",
+   "leche",
+   "huevos",
+   "mantequilla"
+  ],
+  "pasos": [
+   [
+    "Bate harina,",
+    "leche y huevos"
+   ],
+   [
+    "Deja reposar",
+    "15 minutos"
+   ],
+   [
+    "Haz crepes",
+    "finas en sartén"
+   ],
+   [
+    "Sirve con",
+    "mantequilla"
+   ]
+  ],
+  "q": "crepes",
+  "q2": "pancakes"
+ },
+ {
+  "pais": "Dinamarca",
+  "plato": "Pan abierto danés",
+  "ingredientes": [
+   "pan de centeno",
+   "huevo duro",
+   "tomate",
+   "eneldo"
+  ],
+  "pasos": [
+   [
+    "Cuece los huevos",
+    "10 minutos"
+   ],
+   [
+    "Corta el pan",
+    "de centeno"
+   ],
+   [
+    "Pon huevo",
+    "y tomate encima"
+   ],
+   [
+    "Termina con",
+    "eneldo"
+   ]
+  ],
+  "q": "rye bread",
+  "q2": "open sandwich"
+ },
+ {
+  "pais": "Letonia",
+  "plato": "Sopa fría de remolacha",
+  "ingredientes": [
+   "remolacha cocida",
+   "kéfir",
+   "pepino",
+   "huevo duro"
+  ],
+  "pasos": [
+   [
+    "Pica la remolacha",
+    "y el pepino"
+   ],
+   [
+    "Mezcla con",
+    "kéfir frío"
+   ],
+   [
+    "Sala y añade",
+    "eneldo"
+   ],
+   [
+    "Sirve con huevo",
+    "duro y enfría"
+   ]
+  ],
+  "q": "beetroot soup",
+  "q2": "cucumber salad"
+ },
+ {
+  "pais": "Mongolia",
+  "plato": "Sopa mongola de fideos",
+  "ingredientes": [
+   "carne de ternera",
+   "fideos",
+   "cebolla",
+   "zanahoria"
+  ],
+  "pasos": [
+   [
+    "Dora la carne",
+    "con cebolla"
+   ],
+   [
+    "Añade zanahoria",
+    "y agua"
+   ],
+   [
+    "Cuece 20 min",
+    "a fuego suave"
+   ],
+   [
+    "Echa los fideos",
+    "y cuece 8 min"
+   ]
+  ],
+  "q": "noodle soup",
+  "q2": "beef onion"
+ },
+ {
+  "pais": "Canadá",
+  "plato": "Poutine",
+  "ingredientes": [
+   "patatas fritas",
+   "queso en grano",
+   "salsa de carne",
+   "pimienta"
+  ],
+  "pasos": [
+   [
+    "Fríe o asa",
+    "las patatas"
+   ],
+   [
+    "Calienta la salsa",
+    "de carne"
+   ],
+   [
+    "Pon queso sobre",
+    "las patatas"
+   ],
+   [
+    "Cubre con salsa",
+    "y sirve ya"
+   ]
+  ],
+  "q": "french fries",
+  "q2": "gravy cheese"
+ },
+ {
+  "pais": "Nepal",
+  "plato": "Dal bhat",
+  "ingredientes": [
+   "lentejas",
+   "arroz",
+   "cebolla",
+   "comino"
+  ],
+  "pasos": [
+   [
+    "Cuece las lentejas",
+    "25 minutos"
+   ],
+   [
+    "Sofríe cebolla",
+    "y comino"
+   ],
+   [
+    "Mezcla con",
+    "las lentejas"
+   ],
+   [
+    "Sirve con",
+    "arroz blanco"
+   ]
+  ],
+  "q": "lentil soup",
+  "q2": "basmati rice"
+ },
+ {
+  "pais": "Georgia",
+  "plato": "Khachapuri",
+  "ingredientes": [
+   "harina",
+   "queso",
+   "huevo",
+   "yogur"
+  ],
+  "pasos": [
+   [
+    "Amasa harina",
+    "con yogur"
+   ],
+   [
+    "Rellena con",
+    "queso"
+   ],
+   [
+    "Hornea 20 min",
+    "a 200 grados"
+   ],
+   [
+    "Añade un huevo",
+    "encima y sirve"
+   ]
+  ],
+  "q": "cheese bread",
+  "q2": "baked egg"
+ },
+ {
+  "pais": "Nigeria",
+  "plato": "Arroz jollof",
+  "ingredientes": [
+   "arroz",
+   "tomate",
+   "pimiento",
+   "cebolla"
+  ],
+  "pasos": [
+   [
+    "Tritura tomate,",
+    "pimiento y cebolla"
+   ],
+   [
+    "Cuece la salsa",
+    "15 minutos"
+   ],
+   [
+    "Añade el arroz",
+    "y caldo"
+   ],
+   [
+    "Tapa y cuece",
+    "20 min a fuego bajo"
+   ]
+  ],
+  "q": "tomato rice",
+  "q2": "red pepper"
  }
 ]
