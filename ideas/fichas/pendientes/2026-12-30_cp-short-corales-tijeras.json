@@ -25,90 +25,74 @@
    "rotulo": "¿Tijeras en un coral?",
    "texto": "Las bacterias usan tijeras moleculares contra los virus. ¿Y si unos corales las tuvieran?",
    "imagen": [
-    "wiki:Pocillopora",
-    "wiki:stony coral",
-    "coral reef"
+    "pixabay:5310424"
    ]
   },
   {
    "rotulo": "Enzimas de restricción",
    "texto": "Se llaman enzimas de restricción. En animales, casi no existen.",
    "imagen": [
-    "wiki:restriction enzyme",
-    "wiki:EcoRV",
-    "DNA helix"
+    "pixabay:6527964"
    ]
   },
   {
    "rotulo": "40 de 83",
    "texto": "Pero una de ellas, Eco29kI, aparece en al menos cuarenta de ochenta y tres corales.",
    "imagen": [
-    "wiki:Acropora",
-    "wiki:Montipora",
-    "coral colony"
+    "File:Montipora macro photo.jpg"
    ]
   },
   {
    "rotulo": "Solo 4 de 48",
    "texto": "En anémonas, sus parientes, solo en cuatro de cuarenta y ocho.",
    "imagen": [
-    "wiki:Actinia equina",
-    "wiki:sea anemone",
-    "sea anemone"
+    "File:Actinia equina (Boulogne-sur-Mer).jpg"
    ]
   },
   {
    "rotulo": "Tijeras intactas",
    "texto": "Conservan las piezas para cortar, pero casi nada de lo que elige dónde.",
    "imagen": [
-    "wiki:coral polyps",
-    "wiki:Porites",
-    "coral polyps"
+    "wiki:Pocillopora damicornis",
+    "wiki:Seriatopora hystrix",
+    "coral close up"
    ]
   },
   {
    "rotulo": "Prueba en tubo",
    "texto": "Anthropic propone que cortan igualmente, y probó doce versiones en un tubo de ensayo.",
    "imagen": [
-    "wiki:gel electrophoresis",
-    "wiki:agarose gel",
-    "test tubes"
+    "File:Agarose gel electrophoresis of DNA.png"
    ]
   },
   {
    "rotulo": "Destrozo total",
    "texto": "Tres cortaron el ADN de un virus. Dos, de Echinopora y Astreopora, lo destrozaron.",
    "imagen": [
-    "wiki:Echinopora",
-    "wiki:Astreopora",
-    "coral colony"
+    "File:Faviidae - Echinopora fruticolosa.JPG"
    ]
   },
   {
    "rotulo": "Pero ojo",
    "texto": "Pero ojo: eran extractos en un tubo. No sabemos qué hacen en un coral vivo.",
    "imagen": [
-    "wiki:coral reef",
-    "wiki:Great Barrier Reef",
-    "coral reef"
+    "wiki:Eppendorf tube",
+    "test tube rack",
+    "laboratory pipette"
    ]
   },
   {
    "rotulo": "La gran duda",
    "texto": "La duda: ¿atacan a virus gigantes, o cortan el ADN de las algas del coral?",
    "imagen": [
-    "wiki:Mimivirus",
-    "wiki:zooxanthellae",
-    "wiki:coral bleaching"
+    "File:Mimivirus 02 FR.jpg"
    ]
   },
   {
    "rotulo": "Siguiente pista",
    "texto": "Es solo una hipótesis. Mañana, otra pista: un virus que corta ADN con cinco letras.",
    "imagen": [
-    "wiki:bacteriophage",
-    "wiki:bacteriophage T4",
-    "phage"
+    "File:Bacteriophage T4 Infection.jpg"
    ]
   }
  ]
