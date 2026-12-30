@@ -162,9 +162,9 @@ def gente_media(semilla, ya, n, region="sin_caras"):
     # Tomas de cocina con gente: solo clips de Pexels del reparto de la REGION de la receta (sin repetir ninguno).
     # Si la región es "sin_caras" o se acaban los clips, vídeos de Pixabay de platos y manos, sin etiquetas de personas.
     rec, rep = datos(); out = []
-    if region != "sin_caras":
+    for reg in ([region, "manos"] if region != "sin_caras" else ["manos"]):
         for c in rep:
-            if c.get("region") != region: continue
+            if c.get("region") != reg: continue
             for v in c["clips"]:
                 if len(out) >= n: return out
                 if str(v[0]) not in ya: out.append(("pe", v, str(v[0])))
