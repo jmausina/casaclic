@@ -1,0 +1,149 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "27",
+ "canal": "Ciencia y Porqués",
+ "subir_desde": "2027-03-01",
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Suscríbete para no perderte la siguiente pista.",
+ "id": "2026-12-30_cp-short-corales-tijeras",
+ "titulo": "Corales con tijeras de bacteria: la pista que nadie esperaba #Shorts",
+ "descripcion": "Anthropic propone que algunos corales pétreos podrían tener enzimas parecidas a las tijeras con las que las bacterias cortan el ADN de los virus. Es una hipótesis revisada por científicos y apoyada en un primer ensayo de laboratorio, pero NO está confirmada.\n\nFuente: https://conjectures.claude.com/genome-gazing/33\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "tags": [
+  "corales",
+  "biología",
+  "ADN",
+  "enzimas de restricción",
+  "ciencia",
+  "genética",
+  "Anthropic",
+  "Claude Conjectures"
+ ],
+ "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/33 (datos comprobados en la ficha oficial). Guion propio.",
+ "escenas": [
+  {
+   "rotulo": "¿Tijeras en un coral?",
+   "texto": "Las bacterias usan tijeras moleculares contra los virus. ¿Y si unos corales también las tuvieran?",
+   "imagen": [
+    "coral reef",
+    "stony coral",
+    "Acropora coral"
+   ]
+  },
+  {
+   "rotulo": "Enzimas de restricción",
+   "texto": "Son enzimas de restricción: cortan el ADN en un punto exacto. En animales, casi no existen.",
+   "imagen": [
+    "restriction enzyme",
+    "DNA structure",
+    "DNA helix"
+   ]
+  },
+  {
+   "rotulo": "40 de 83",
+   "texto": "Una de ellas, Eco29kI, tiene versiones en al menos cuarenta de ochenta y tres corales.",
+   "imagen": [
+    "Pocillopora coral",
+    "stony coral",
+    "Acropora coral"
+   ]
+  },
+  {
+   "rotulo": "Solo 4 de 48",
+   "texto": "En anémonas, sus parientes, solo en cuatro de cuarenta y ocho. ¿Por qué tantos corales?",
+   "imagen": [
+    "sea anemone",
+    "Anemonia viridis",
+    "Actinia anemone"
+   ]
+  },
+  {
+   "rotulo": "Las tijeras, intactas",
+   "texto": "Conservan seis piezas clave para cortar, pero casi nada de lo que elige dónde.",
+   "imagen": [
+    "coral polyps",
+    "coral colony",
+    "Echinopora coral"
+   ]
+  },
+  {
+   "rotulo": "¿Cortan de verdad?",
+   "texto": "¿Tijeras que cortan sin apuntar? Anthropic propone que sí, y las probó en un tubo.",
+   "imagen": [
+    "test tubes laboratory",
+    "laboratory pipette",
+    "gel electrophoresis"
+   ]
+  },
+  {
+   "rotulo": "12 versiones, 3 cortan",
+   "texto": "Probó doce versiones de coral. Tres cortaron el ADN de un virus.",
+   "imagen": [
+    "gel electrophoresis",
+    "laboratory test tubes",
+    "bacteriophage virus"
+   ]
+  },
+  {
+   "rotulo": "Destrozo total",
+   "texto": "Dos, de los corales Echinopora horrida y Astreopora myriophthalma, lo destrozaron por completo.",
+   "imagen": [
+    "Echinopora horrida",
+    "Astreopora myriophthalma",
+    "coral colony"
+   ]
+  },
+  {
+   "rotulo": "Pero ojo",
+   "texto": "Pero ojo: eran extractos en un tubo. No sabemos qué hacen en un coral vivo.",
+   "imagen": [
+    "test tube",
+    "laboratory pipette",
+    "coral reef"
+   ]
+  },
+  {
+   "rotulo": "La gran duda",
+   "texto": "La gran duda: ¿atacan a virus gigantes, o cortan el ADN de las algas del coral?",
+   "imagen": [
+    "zooxanthellae coral",
+    "coral bleaching",
+    "Mimivirus"
+   ]
+  },
+  {
+   "rotulo": "Hipótesis, no hecho",
+   "texto": "Es una hipótesis, aún sin confirmar. Si fuera cierta, usarían herramientas de bacterias para algo nuevo.",
+   "imagen": [
+    "coral reef",
+    "coral garden",
+    "reef fish coral"
+   ]
+  },
+  {
+   "rotulo": "La siguiente pista",
+   "texto": "Mañana, otra pista: un virus que corta ADN con solo cinco letras de ARN.",
+   "imagen": [
+    "bacteriophage",
+    "phage T4",
+    "virus electron micrograph"
+   ]
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 75.7,
+  "creditos": [
+   "Pixabay 5310424 — DesignScape (Licencia de Pixabay)",
+   "Pixabay 6527964 — AlexAntropov86 (Licencia de Pixabay)",
+   "Pixabay 1321323 — PollyDot (Licencia de Pixabay)",
+   "Pixabay 8265114 — VirgoStudio (Licencia de Pixabay)",
+   "Pixabay 635164 — Tomasz_Mikolajczyk (Licencia de Pixabay)",
+   "Pixabay 220005 — PublicDomainPictures (Licencia de Pixabay)",
+   "Pixabay 607290 — EDUIN (Licencia de Pixabay)",
+   "Pixabay 316571 — PublicDomainPictures (Licencia de Pixabay)",
+   "Pixabay 7549260 — jbooba (Licencia de Pixabay)"
+  ],
+  "fecha": "2026-12-30 18:56"
+ }
+}
