@@ -53,9 +53,7 @@
    "rotulo": "Tijeras intactas",
    "texto": "Conservan las piezas para cortar, pero casi nada de lo que elige dónde.",
    "imagen": [
-    "wiki:Pocillopora damicornis",
-    "wiki:Seriatopora hystrix",
-    "coral close up"
+    "pixabay:5310424"
    ]
   },
   {
@@ -76,9 +74,7 @@
    "rotulo": "Pero ojo",
    "texto": "Pero ojo: eran extractos en un tubo. No sabemos qué hacen en un coral vivo.",
    "imagen": [
-    "wiki:Eppendorf tube",
-    "test tube rack",
-    "laboratory pipette"
+    "pixabay:2356166"
    ]
   },
   {
@@ -98,19 +94,19 @@
  ],
  "resultado": {
   "video_id": null,
-  "segundos": 60.4,
+  "segundos": 60.6,
   "creditos": [
    "Pixabay 5310424 — DesignScape (Licencia de Pixabay)",
    "Pixabay 6527964 — AlexAntropov86 (Licencia de Pixabay)",
    "Montipora macro photo.jpg — Inktomi (CC BY-SA 4.0)",
    "Actinia equina (Boulogne-sur-Mer).jpg — Hans Hillewaert (CC BY-SA 4.0)",
-   "Pixabay 10382891 — sergei_spas (Licencia de Pixabay)",
+   "Pixabay 5310424 — DesignScape (Licencia de Pixabay)",
    "Agarose gel electrophoresis of DNA.png — Ultrabem (CC0)",
    "Faviidae - Echinopora fruticolosa.JPG — Hectonichus (CC BY-SA 3.0)",
    "Pixabay 2356166 — greg_chi (Licencia de Pixabay)",
    "Mimivirus 02 FR.jpg — Original http://en.wikipedia.org/wiki/User:Xanthine (CC BY-SA 3.0)",
    "Bacteriophage T4 Infection.jpg — DavidGoodsell (CC BY 4.0)"
   ],
-  "fecha": "2026-12-30 19:08"
+  "fecha": "2026-12-30 19:22"
  }
 }
