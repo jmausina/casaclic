@@ -1,14 +1,14 @@
 {
  "privacidad": "public",
- "hora_publicacion": "19:00",
+ "hora_publicacion": "18:00",
  "categoria": "27",
  "canal": "Ciencia y Porqués",
- "subir_desde": "2027-03-01",
+ "subir_desde": "2026-12-30",
  "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
  "cierre": "Suscríbete para no perderte la siguiente pista.",
  "id": "2026-12-30_cp-short-aranas-ibe",
  "titulo": "Arañas con genes partidos en pedazos: la pista que viene de España #Shorts",
- "descripcion": "Un equipo del Instituto de Biología Evolutiva (IBE, CSIC-UPF) propone que arañas y cangrejos herradura unen trozos de ARN de cromosomas distintos para formar un solo mensaje. Es una hipótesis del catálogo Claude Conjectures: está en pruebas y NO está confirmada.\n\nFuente: https://conjectures.claude.com/genome-gazing/297\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "descripcion": "Un equipo del Instituto de Biología Evolutiva (IBE, CSIC-UPF) propone que arañas y cangrejos herradura unen trozos de ARN de cromosomas distintos para formar un solo mensaje. Es una hipótesis del catálogo Claude Conjectures: está en pruebas y NO está confirmada.\n\nFuente: https://conjectures.claude.com/genome-gazing/297\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n📰 Más noticias en el blog: https://ciencia-y-porques.jmausina.workers.dev\n\n🔔 Suscríbete a Ciencia y Porqués.",
  "tags": [
   "arañas",
   "cangrejo herradura",
@@ -93,9 +93,10 @@
    ]
   }
  ],
+ "fecha_publicacion": "2027-01-01",
  "resultado": {
-  "video_id": null,
-  "segundos": 58.6,
+  "video_id": "upOaHIwwIwg",
+  "segundos": 58.7,
   "creditos": [
    "Human chromosomes under the microscope 04.jpg — Korinna (CC BY 4.0)",
    "Nephila inaurata dsc07682.jpg — Copyright © 2005 David Monniaux (CC BY-SA 3.0)",
@@ -108,6 +109,6 @@
    "Human chromosomes under the microscope 03.jpg — Korinna (CC BY 4.0)",
    "Black wood spider (Nephila kuhlii) ventral.jpg — Charles J. Sharp (CC BY-SA 4.0)"
   ],
-  "fecha": "2026-12-30 19:19"
+  "fecha": "2026-12-30 20:15"
  }
 }
