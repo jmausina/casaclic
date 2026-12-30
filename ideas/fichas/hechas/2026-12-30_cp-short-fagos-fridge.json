@@ -25,106 +25,88 @@
    "rotulo": "¿Tijera reprogramable?",
    "texto": "Una tijera de ADN que se reprograma con solo cinco letras de ARN. ¿Existe en unos virus?",
    "imagen": [
-    "wiki:bacteriophage",
-    "wiki:bacteriophage T4",
-    "virus"
+    "File:Bacteriophage T5 Structure at Atomic Resolution.jpg"
    ]
   },
   {
    "rotulo": "Los fagos",
    "texto": "Los fagos, virus que atacan bacterias, guardarían una familia casi desconocida de enzimas: FRIDGE.",
    "imagen": [
-    "wiki:bacteriophage electron micrograph",
-    "wiki:phage attacking bacterium",
-    "wiki:bacteriophage"
+    "File:A bacteriophage infecting a bacterium.png"
    ]
   },
   {
    "rotulo": "Dos guías diminutas",
    "texto": "Junto a sus genes hay dos guías diminutas, de cinco letras cada una.",
    "imagen": [
-    "wiki:RNA structure",
-    "wiki:DNA sequence",
-    "DNA helix"
+    "pixabay:6527964"
    ]
   },
   {
    "rotulo": "Ocho letras",
    "texto": "Se pegarían a las dos hebras del ADN y señalarían un sitio de ocho letras.",
    "imagen": [
-    "wiki:DNA double helix",
-    "wiki:DNA structure",
-    "DNA strands"
+    "File:DNA Structure+Key+Labelled.pn NoBB.png"
    ]
   },
   {
    "rotulo": "La pista rara",
    "texto": "Y aquí viene lo raro: esos virus casi no tienen esos sitios en su propio ADN.",
    "imagen": [
-    "wiki:phage genome",
-    "wiki:genome map",
-    "wiki:DNA sequence"
+    "File:Bacteriophage Bxb1 Structure.jpg"
    ]
   },
   {
    "rotulo": "13 contra 359",
    "texto": "En cuarenta y tres genomas aparecen trece veces. Por azar, serían trescientas cincuenta y nueve.",
    "imagen": [
-    "wiki:genome map",
-    "wiki:phage lambda",
-    "DNA sequence"
+    "File:Bacteriophages at work.jpg"
    ]
   },
   {
    "rotulo": "Sin su diana",
    "texto": "Como si el virus hubiera borrado el lugar donde cortarían sus tijeras.",
    "imagen": [
-    "wiki:bacteriophage T4",
-    "wiki:bacteriophage",
-    "DNA helix"
+    "File:Bacteriophage T4 Infection.jpg"
    ]
   },
   {
    "rotulo": "En el laboratorio",
    "texto": "En el laboratorio, cuatro de veinticuatro versiones cortaron justo donde se esperaba.",
    "imagen": [
-    "wiki:gel electrophoresis",
-    "wiki:agarose gel",
-    "laboratory pipette"
+    "pixabay:220005"
    ]
   },
   {
    "rotulo": "Control",
    "texto": "Con la tijera mutada, el corte bajó a cerca del cuatro por ciento o menos.",
    "imagen": [
-    "wiki:agarose gel",
-    "wiki:gel electrophoresis",
-    "test tubes"
+    "File:Agarose gel electrophoresis of DNA.png"
    ]
   },
   {
    "rotulo": "Siguiente pista",
    "texto": "Es una hipótesis, y hay una patente solicitada. Próxima pista: arañas con genes partidos.",
    "imagen": [
-    "wiki:Nephila",
-    "wiki:Argiope",
-    "spider web"
+    "File:Argiope sp.jpg"
    ]
   }
  ],
  "resultado": {
   "video_id": null,
-  "segundos": 58.7,
+  "segundos": 59.1,
   "creditos": [
-   "Pixabay 5069623 — 11082974 (Licencia de Pixabay)",
+   "Bacteriophage T5 Structure at Atomic Resolution.jpg — Dr. Victor Padilla-Sanchez, PhD (CC BY-SA 4.0)",
+   "A bacteriophage infecting a bacterium.png — Cisolino (CC BY-SA 4.0)",
    "Pixabay 6527964 — AlexAntropov86 (Licencia de Pixabay)",
    "DNA Structure+Key+Labelled.pn NoBB.png — Zephyris (CC BY-SA 3.0)",
-   "RG397924287-Fig7-Ushikuvirus-genome-map.png — Jiwan Bae, Narumi Hatori, Raymond N. Burton-Smith, Kazuyoshi (CC BY 4.0)",
-   "Pixabay 2716263 — yesimmessenger (Licencia de Pixabay)",
+   "Bacteriophage Bxb1 Structure.jpg — Dr. Victor Padilla-Sanchez, PhD (CC BY-SA 4.0)",
+   "Bacteriophages at work.jpg — Emily Brown (CC BY-SA 3.0)",
+   "Bacteriophage T4 Infection.jpg — DavidGoodsell (CC BY 4.0)",
    "Pixabay 220005 — PublicDomainPictures (Licencia de Pixabay)",
    "Agarose gel electrophoresis of DNA.png — Ultrabem (CC0)",
    "Argiope sp.jpg — Muhammad Mahdi Karim (GFDL 1.2)"
   ],
-  "fecha": "2026-12-30 19:11"
+  "fecha": "2026-12-30 19:14"
  }
 }
