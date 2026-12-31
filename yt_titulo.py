@@ -25,7 +25,11 @@ if sn["title"] == titulo:
 nuevo = {k: sn[k] for k in ("description", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k in sn}
 nuevo["title"] = titulo
 yt.videos().update(part="snippet", body={"id": os.environ["VIDEO"], "snippet": nuevo}).execute()
-comp = yt.videos().list(part="snippet", id=os.environ["VIDEO"]).execute()["items"][0]["snippet"]
+import time
+for i in range(6):  # YouTube tarda unos segundos en mostrar el cambio (31/12/2026: falsa alarma sin esta espera)
+    time.sleep(15)
+    comp = yt.videos().list(part="snippet", id=os.environ["VIDEO"]).execute()["items"][0]["snippet"]
+    if comp["title"] == titulo: break
 print("Título en YouTube ahora:", comp["title"])
 print("Descripción conservada:", comp.get("description", "") == sn.get("description", ""))
 if comp["title"] != titulo:

@@ -1,6 +1,6 @@
 name: YouTube - cambiar título
 
-# Cambia solo el título de un vídeo ya subido. Gasta unas 53 unidades del cupo diario.
+# Cambia solo el título de un vídeo ya subido. Gasta unas 60 unidades del cupo diario.
 on:
   workflow_dispatch:
     inputs:
