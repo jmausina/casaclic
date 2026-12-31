@@ -1,0 +1,87 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-06_ba-agua-arroz-pelo",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Receta de China y Japón del Recetario de Belleza Ancestral (agua de arroz fermentada). Idea propia. Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Agua de arroz para el pelo, el ritual de China y Japón 🍚 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nCómo preparar agua de arroz para aclarar el pelo, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "agua de arroz",
+  "agua de arroz pelo",
+  "brillo del pelo",
+  "belleza ancestral",
+  "cuidado natural del pelo",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "China y Japón",
+   "texto": "En China y en Japón se aclaraba el pelo con el agua de remojar el arroz.",
+   "imagen": [
+    "pixabay:9947733"
+   ],
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Media taza de arroz y dos tazas de agua.",
+   "imagen": [
+    "pixabay:2234646"
+   ],
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Lava el arroz una vez y tira esa primera agua.",
+   "imagen": [
+    "pixabay:4275870"
+   ],
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Ponlo en remojo con el agua limpia media hora y cuela el agua.",
+   "imagen": [
+    "pixabay:2001912"
+   ],
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Después de lavar el pelo, échala por encima, espera unos minutos y aclara con agua.",
+   "imagen": [
+    "pixabay:4967843"
+   ],
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Úsala en el día. No la guardes más de un día en la nevera.",
+   "imagen": [
+    "pixabay:8004280"
+   ],
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "Si te pica o te deja el pelo áspero, deja de usarla.",
+   "imagen": [
+    "pixabay:5582141"
+   ],
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-06_ba-agua-arroz-pelo/p008.m4a",
+   "imagen": [
+    "pixabay:4689952"
+   ]
+  }
+ ],
+ "voz_propia": true
+}

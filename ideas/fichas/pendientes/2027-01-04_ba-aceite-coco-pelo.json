@@ -1,0 +1,87 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-04_ba-aceite-coco-pelo",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Receta de la India del Recetario de Belleza Ancestral (aceite de coco antes del lavado). Idea propia. Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Aceite de coco antes de lavar el pelo, como en la India 🥥 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUn ritual sencillo de aceite de coco en las puntas antes del lavado, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "aceite de coco",
+  "pelo seco",
+  "puntas abiertas",
+  "belleza ancestral",
+  "cuidado natural del pelo",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "India",
+   "texto": "En el sur de la India es costumbre poner aceite de coco en el pelo antes de lavarlo.",
+   "imagen": [
+    "pixabay:1123738"
+   ],
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Una o dos cucharadas de aceite de coco.",
+   "imagen": [
+    "pixabay:2471423"
+   ],
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Si está duro, caliéntalo un poco entre las manos hasta que se derrita.",
+   "imagen": [
+    "pixabay:1975089"
+   ],
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Repártelo por las puntas y la mitad del pelo, no en la raíz.",
+   "imagen": [
+    "pixabay:592406"
+   ],
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Déjalo media hora y lava el pelo como siempre. Si queda graso, lava dos veces.",
+   "imagen": [
+    "pixabay:7259124"
+   ],
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Con poco basta. Mejor quedarse corto que pasarse.",
+   "imagen": [
+    "pixabay:2535968"
+   ],
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "Si tienes el cuero cabelludo graso o irritado, no lo pongas en la raíz.",
+   "imagen": [
+    "pixabay:2592257"
+   ],
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-04_ba-aceite-coco-pelo/p008.m4a",
+   "imagen": [
+    "pixabay:2178747"
+   ]
+  }
+ ],
+ "voz_propia": true
+}

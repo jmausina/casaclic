@@ -1,0 +1,87 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-08_ba-mascarilla-aguacate",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Receta de América del Recetario de Belleza Ancestral (mascarilla de aguacate). Idea propia. Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Mascarilla de aguacate para el pelo, un regalo de América 🥑 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUna mascarilla sencilla de aguacate y aceite de oliva para las puntas, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "mascarilla de aguacate",
+  "aguacate pelo",
+  "pelo seco",
+  "belleza ancestral",
+  "mascarilla casera",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "América",
+   "texto": "El aguacate viene de México. Los aztecas ya lo comían.",
+   "imagen": [
+    "pixabay:1518880"
+   ],
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Medio aguacate maduro y una cucharadita de aceite de oliva.",
+   "imagen": [
+    "pixabay:6999388"
+   ],
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Aplasta el aguacate con un tenedor hasta que no queden grumos.",
+   "imagen": [
+    "pixabay:7669964"
+   ],
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Mézclalo con el aceite y ponlo en las puntas del pelo, ya húmedo.",
+   "imagen": [
+    "pixabay:4713310"
+   ],
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Déjalo un cuarto de hora y lava bien, hasta que no quede nada.",
+   "imagen": [
+    "pixabay:5153260"
+   ],
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Sin grumos es más fácil de aclarar.",
+   "imagen": [
+    "pixabay:1844704"
+   ],
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "Haz antes una prueba en un trocito de piel. Y úsala al momento.",
+   "imagen": [
+    "pixabay:2454367"
+   ],
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-08_ba-mascarilla-aguacate/p008.m4a",
+   "imagen": [
+    "pixabay:4124406"
+   ]
+  }
+ ],
+ "voz_propia": true
+}
