@@ -51,16 +51,16 @@
    "rotulo": "Paso 2",
    "texto": "Pon las flores secas en el centro de la tela.",
    "imagen": [
-    "lavender sachet",
-    "dried lavender linen bag"
+    "pixabay:2488242",
+    "lavender sachet"
    ]
   },
   {
    "rotulo": "Paso 3",
    "texto": "Junta las puntas y átalo bien con el cordel.",
    "imagen": [
-    "lavender sachet ribbon",
-    "lavender bag tied"
+    "pixabay:9727224",
+    "lavender sachet ribbon"
    ]
   },
   {
@@ -92,7 +92,7 @@
   }
  ],
  "resultado": {
-  "video_id": null,
+  "video_id": "iHov2rxlD84",
   "segundos": 40.9,
   "creditos": [
    "Pixabay 10123458 — Latif_photo88 (Licencia de Pixabay)",
@@ -104,6 +104,6 @@
    "Pixabay 10286598 — Alexas_Fotos (Licencia de Pixabay)",
    "Pixabay 1727 — PublicDomainPictures (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-28 18:47"
+  "fecha": "2026-12-31 16:35"
  }
 }
