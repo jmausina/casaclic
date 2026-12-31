@@ -1,0 +1,90 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-02_ba-exfoliante-azucar-aceite",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Receta de Grecia y Roma del Recetario de Belleza Ancestral (exfoliante de azúcar y aceite de oliva). Idea propia. PRUEBA de la voz clonada de Jose Miguel (Chatterbox es-es, generada por Claude fuera del robot) (31/12/2026): no se sube hasta que Jose Miguel la apruebe.",
+ "titulo": "Exfoliante casero de azúcar y aceite de oliva, inspirado en Grecia y Roma 🫒 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUn exfoliante suave de azúcar y aceite de oliva para las manos, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "exfoliante casero",
+  "azúcar y aceite de oliva",
+  "manos suaves",
+  "belleza ancestral",
+  "cosmética natural",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "Grecia y Roma",
+   "texto": "En Grecia y en Roma, la piel se cuidaba con aceite de oliva en los baños.",
+   "imagen": [
+    "olive oil bottle olives",
+    "olive oil glass bottle"
+   ],
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Dos cucharadas de azúcar y una cucharada de aceite de oliva.",
+   "imagen": [
+    "sugar spoon bowl",
+    "white sugar bowl"
+   ],
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Mezcla el azúcar y el aceite en un cuenco pequeño, hasta que quede como arena mojada.",
+   "imagen": [
+    "small bowl mixing kitchen",
+    "wooden bowl spoon"
+   ],
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Con las manos húmedas, frota un poco de mezcla con suavidad, en círculos, durante un minuto.",
+   "imagen": [
+    "washing hands water sink",
+    "hands water splash"
+   ],
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Aclara con agua tibia y seca dando toquecitos con una toalla.",
+   "imagen": [
+    "towel bathroom white",
+    "folded towels spa"
+   ],
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Hazla al momento y en poca cantidad. Así siempre está fresca.",
+   "imagen": [
+    "olive branch leaves",
+    "olive tree branch"
+   ],
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "No la uses en la cara ni sobre heridas. Haz antes una prueba en un trocito de piel.",
+   "imagen": [
+    "olives wooden table",
+    "green olives bowl"
+   ],
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-02_exfoliante/p008.m4a"
+  }
+ ]
+}
