@@ -4985,8 +4985,8 @@
   }
  ],
  "resultado": {
-  "video_id": null,
-  "segundos": 1405.7,
+  "video_id": "3ciS3QY8c4Y",
+  "segundos": 1405.5,
   "creditos": [
    "Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg — International Gemini Observatory/NOIRLab/NSF/AURA/J. da Silv (CC BY 4.0)",
    "Artist’s impression of the deep blue planet HD 189733b.jpg — NASA, ESA, M. Kornmesser (CC BY 4.0)",
@@ -5314,6 +5314,6 @@
    "Griffith Observatory night 2010.jpg — FairbanksMike (CC BY 2.0)",
    "US-ELTP Giant Magellan Telescope and Thirty Meter Telescope Laser Guide Stars (US-ELTP-Two-Telescopes-lasers-CC).jpg — US-ELTP/NOIRLab/NSF/AURA (CC BY 4.0)"
   ],
-  "fecha": "2026-12-27 17:04"
+  "fecha": "2026-12-31 11:19"
  }
 }
