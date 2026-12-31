@@ -1,0 +1,39 @@
+name: YouTube - cambiar miniatura
+
+# Cambia solo la miniatura de un vídeo ya subido. Gasta unas 52 unidades del cupo diario.
+on:
+  workflow_dispatch:
+    inputs:
+      canal:
+        description: 'ciencia o ba'
+        required: true
+        default: 'ba'
+      video:
+        description: 'Id del vídeo'
+        required: true
+      imagen:
+        description: 'Ruta de la imagen .jpg en el repo (p. ej. miniaturas/...)'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  miniatura:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q google-api-python-client google-auth
+      - name: Cambiar miniatura
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CIENCIA_REFRESH_TOKEN: ${{ secrets.YT_CIENCIA_REFRESH_TOKEN }}
+          YT_BELLEZA_REFRESH_TOKEN: ${{ secrets.YT_BELLEZA_REFRESH_TOKEN }}
+          CANAL: ${{ github.event.inputs.canal }}
+          VIDEO: ${{ github.event.inputs.video }}
+          IMAGEN: ${{ github.event.inputs.imagen }}
+        run: python3 yt_miniatura.py
