@@ -1,0 +1,39 @@
+name: YouTube - cambiar título
+
+# Cambia solo el título de un vídeo ya subido. Gasta unas 53 unidades del cupo diario.
+on:
+  workflow_dispatch:
+    inputs:
+      canal:
+        description: 'ciencia o ba'
+        required: true
+        default: 'ba'
+      video:
+        description: 'Id del vídeo'
+        required: true
+      titulo:
+        description: 'Título nuevo (máx. 100 caracteres)'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  titulo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q google-api-python-client google-auth
+      - name: Cambiar título
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CIENCIA_REFRESH_TOKEN: ${{ secrets.YT_CIENCIA_REFRESH_TOKEN }}
+          YT_BELLEZA_REFRESH_TOKEN: ${{ secrets.YT_BELLEZA_REFRESH_TOKEN }}
+          CANAL: ${{ github.event.inputs.canal }}
+          VIDEO: ${{ github.event.inputs.video }}
+          TITULO: ${{ github.event.inputs.titulo }}
+        run: python3 yt_titulo.py
