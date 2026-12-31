@@ -348,8 +348,15 @@ partes = []
 for i, (clave, tit, sub, voz) in enumerate(ESCENAS):
     png, wav, mp4 = f"{OUT}/{i}.png", f"{OUT}/{i}.wav", f"{OUT}/{i}.mp4"
     cartel(clave, tit, sub).save(png)
-    subprocess.run(["python3", "-m", "piper", "-m", VOZ, "-f", wav, "--length-scale", "1.28", "--speaker", "1"],
-                   input=voz.encode(), check=True, capture_output=True)
+    # 31/12/2026: si ya está la voz clonada de Jose Miguel (generada por Claude), se usa; si no, Piper.
+    propia = os.path.join(AQUI, "eab_voz", VIDEO, f"{i+1:02d}.m4a")
+    if os.path.exists(propia):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", propia, "-ac", "1", "-ar", "44100",
+                        "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", wav], check=True)
+        print("Voz clonada:", propia)
+    else:
+        subprocess.run(["python3", "-m", "piper", "-m", VOZ, "-f", wav, "--length-scale", "1.28", "--speaker", "1"],
+                       input=voz.encode(), check=True, capture_output=True)
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", wav])) + 0.5
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", png, "-i", wav,
