@@ -1,0 +1,102 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-10_ba-tonico-te-verde",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Idea propia inspirada en el té de China (el té aparece entre los ingredientes del Recetario de Belleza Ancestral). Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Tónico casero de té verde para la cara 🍵 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUn tónico sencillo de té verde, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "tónico de té verde",
+  "té verde piel",
+  "tónico casero",
+  "belleza ancestral",
+  "cosmética natural",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "China",
+   "texto": "En China se bebe té verde desde hace miles de años.",
+   "imagen": [
+    "pixabay:6578123"
+   ],
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Una bolsita de té verde y una taza de agua.",
+   "imagen": [
+    "pixabay:2391081"
+   ],
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Prepara una taza de té y deja que se enfríe del todo.",
+   "imagen": [
+    "pixabay:6847806"
+   ],
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Moja un algodón y pásalo por la cara limpia, sin tocar los ojos.",
+   "imagen": [
+    "pixabay:4774220"
+   ],
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Deja que se seque solo. No hace falta aclarar.",
+   "imagen": [
+    "pixabay:727459"
+   ],
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Guárdalo en la nevera en un bote limpio y úsalo en dos días.",
+   "imagen": [
+    "pixabay:3528472"
+   ],
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "Haz antes una prueba en un trocito de piel. Si te molesta, lávate con agua.",
+   "imagen": [
+    "pixabay:3292829"
+   ],
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-10_ba-tonico-te-verde/p008.m4a",
+   "imagen": [
+    "pixabay:2289462"
+   ]
+  }
+ ],
+ "voz_propia": true,
+ "resultado": {
+  "video_id": null,
+  "segundos": 36.3,
+  "creditos": [
+   "Pixabay 6578123 — xuanduongvan87 (Licencia de Pixabay)",
+   "Pixabay 2391081 — 753tomas753 (Licencia de Pixabay)",
+   "Pixabay 6847806 — 间歇神隐 (Licencia de Pixabay)",
+   "Pixabay 4774220 — mariya_m (Licencia de Pixabay)",
+   "Pixabay 727459 — YoshikoOkamoto (Licencia de Pixabay)",
+   "Pixabay 3528472 — appledeng (Licencia de Pixabay)",
+   "Pixabay 3292829 — martabystron (Licencia de Pixabay)",
+   "Pixabay 2289462 — Engin_Akyurt (Licencia de Pixabay)"
+  ],
+  "fecha": "2026-12-31 20:14"
+ }
+}
