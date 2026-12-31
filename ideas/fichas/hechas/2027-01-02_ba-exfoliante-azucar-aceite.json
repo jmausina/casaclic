@@ -83,6 +83,7 @@
    ]
   }
  ],
+ "voz_propia": true,
  "resultado": {
   "video_id": null,
   "segundos": 46.7,
@@ -96,6 +97,6 @@
    "Pixabay 3326706 — Mareefe (Licencia de Pixabay)",
    "Pixabay 4637108 — 6518988 (Licencia de Pixabay)"
   ],
-  "fecha": "2026-12-31 17:24"
+  "fecha": "2026-12-31 17:26"
  }
 }
