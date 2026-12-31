@@ -1,7 +1,6 @@
 {
- "siguiente": 66,
+ "siguiente": 67,
  "hechos": {
-  "2026-11-24-t": "tipos_hilo",
   "2026-11-25-m": "chafas",
   "2026-11-25-t": "largos_collar",
   "2026-11-26-m": "organizar",
@@ -60,11 +59,13 @@
   "2026-12-29-m": "bolsita_regalo",
   "2026-12-29-t": "reyes_ninas",
   "2026-12-30-m": "reyes_ultima_hora",
-  "2026-12-30-t": "reyes_collar_perlas"
+  "2026-12-30-t": "reyes_collar_perlas",
+  "2026-12-31-m": "amigo_invisible"
  },
  "usados": [
   "alambre_grosor",
   "alargador",
+  "amigo_invisible",
   "anillas",
   "anillas_tamano",
   "anillo_elastico",
