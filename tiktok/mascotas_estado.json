@@ -1,10 +1,12 @@
 {
  "hechos": {
   "2026-12-29": "r-prohibidos-perro",
-  "2026-12-30": "p-cepillar-antes"
+  "2026-12-30": "p-cepillar-antes",
+  "2026-12-31": "r-prohibidos-gato"
  },
  "usados": [
   "p-cepillar-antes",
+  "r-prohibidos-gato",
   "r-prohibidos-perro"
  ]
 }
