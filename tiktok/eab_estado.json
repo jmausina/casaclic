@@ -1,7 +1,6 @@
 {
- "siguiente": 67,
+ "siguiente": 68,
  "hechos": {
-  "2026-11-25-m": "chafas",
   "2026-11-25-t": "largos_collar",
   "2026-11-26-m": "organizar",
   "2026-11-26-t": "cuidar",
@@ -60,7 +59,8 @@
   "2026-12-29-t": "reyes_ninas",
   "2026-12-30-m": "reyes_ultima_hora",
   "2026-12-30-t": "reyes_collar_perlas",
-  "2026-12-31-m": "amigo_invisible"
+  "2026-12-31-m": "amigo_invisible",
+  "2026-12-31-t": "empezar_seis_mm"
  },
  "usados": [
   "alambre_grosor",
@@ -85,6 +85,7 @@
   "cuentas_collar",
   "cuidar",
   "elastico_grosor",
+  "empezar_seis_mm",
   "enhebrar",
   "envolver_regalo",
   "errores",
