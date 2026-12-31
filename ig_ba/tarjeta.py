@@ -20,6 +20,21 @@ hoy=dt.datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
 OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"diario"); os.makedirs(OUT,exist_ok=True)
 EST=os.path.join(OUT,"estado.json"); est=json.load(open(EST)) if os.path.exists(EST) else {"usados":{}}
 if os.path.exists(os.path.join(OUT,hoy+".jpg")): print("Ya hay tarjeta de hoy"); raise SystemExit(0)
+# Títulos corregidos a mano (id del vídeo -> título bueno). Manda sobre el de YouTube.
+TIT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"titulos.json")
+FIX=json.load(open(TIT)) if os.path.exists(TIT) else {}
+def cuenta(idea):
+    # Cuenta lo que enumera la primera frase tras «:» (a, b, c y d).
+    m=re.search(r":\s*([^.]+)\.",idea)
+    if not m: return 0
+    return len([x for x in re.split(r",\s*|\s+y\s+",re.sub(r"\([^)]*\)","",m.group(1))) if x.strip()])
+def cuadra(tit,idea):
+    # Si el título dice «N culturas» y el texto enumera otra cantidad, se corrige el número.
+    m=re.search(r"\b(\d+) culturas\b",tit); n=cuenta(idea)
+    if m and n>=2 and n!=int(m.group(1)):
+        print(f"AVISO título: dice {m.group(1)} culturas y el texto nombra {n}")
+        tit=tit.replace(m.group(0),f"{n} culturas")
+    return tit
 cand=[]
 for e in rss.findall("a:entry",ns):
     v=e.find("yt:videoId",ns).text; tit=re.sub(r"\s*#\w+","",e.find("a:title",ns).text).strip()
@@ -28,6 +43,7 @@ for e in rss.findall("a:entry",ns):
     idea=next((x for x in parr if "http" not in x and not x.startswith(tit[:30]) and len(x)>60 and not x.lower().startswith("fuentes")),"")
     aviso=next((x for x in parr if "http" not in x and x!=idea and re.search(r"prueba|alergi|médico|farmac",x,re.I)),"")
     if not idea or "#Shorts" in e.find("a:title",ns).text: continue
+    tit=FIX.get(v) or cuadra(tit,idea)
     cand.append((v,tit,idea,aviso))
 def tarjeta(v,tit,idea,aviso):
     W,H=1080,1350; im=Image.new("RGB",(W,H),LINO); d=ImageDraw.Draw(im)
