@@ -3,8 +3,8 @@
  "hora_publicacion": "18:00",
  "categoria": "27",
  "canal": "Ciencia y Porqués",
- "aprobado": false,
- "subir_desde": "2099-01-01",
+ "aprobado": true,
+ "subir_desde": "2027-01-01",
  "id": "2027-01-01_cp-tesla-papeles-voz",
  "titulo": "Los papeles de Tesla: ¿qué pasó con ellos? #Shorts",
  "descripcion": "Tesla murió el 7 de enero de 1943. Poco después, la Oficina del Custodio de Propiedad Extranjera recogió sus papeles. Un ingeniero los revisó y los describió como especulativos. Los rumores de inventos secretos o de un crimen NO están demostrados. Y muchos archivos aún no están digitalizados.\n\nFuentes: PBS, History.com y el expediente del FBI publicado en Tesla Universe.\n\nImágenes: Wikimedia Commons (créditos abajo). Voz generada por ordenador.\n\n📰 Más en el blog: https://ciencia-y-porques.jmausina.workers.dev\n\n🔔 Suscríbete a Ciencia y Porqués.",
@@ -85,7 +85,7 @@
  ],
  "voz_propia": true,
  "resultado": {
-  "video_id": null,
+  "video_id": "8VGDrzynD0E",
   "segundos": 46.3,
   "creditos": [
    "New Yorker Hotel Manhattan-20090520-RM-155537.jpg — Ermell (CC BY-SA 4.0)",
@@ -97,6 +97,6 @@
    "Archival boxes in museum storage.jpg — Digital Game Museum on Flickr (CC BY 2.5)",
    "Jack Delano, Lower Manhattan seen from the S.S. Coamo leaving New York, 1941.jpg — Jack Delano (Public domain)"
   ],
-  "fecha": "2027-01-01 16:42"
+  "fecha": "2027-01-01 16:49"
  }
 }
