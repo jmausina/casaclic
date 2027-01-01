@@ -1,0 +1,102 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-14_ba-balsamo-labios-cera",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Idea propia inspirada en la crema de Galeno (cera de abeja y aceite de oliva). Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Bálsamo de labios casero de cera y aceite, inspirado en Galeno 🐝 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUn bálsamo de labios de cera de abeja y aceite de oliva, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "bálsamo de labios casero",
+  "cera de abeja",
+  "labios secos",
+  "belleza ancestral",
+  "cosmética natural",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "Roma",
+   "texto": "Galeno, un médico griego que trabajó en Roma, ya mezclaba cera de abeja y aceite de oliva.",
+   "imagen": [
+    "pixabay:7305578"
+   ],
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Una cucharada de cera de abeja y tres cucharadas de aceite de oliva.",
+   "imagen": [
+    "pixabay:2806817"
+   ],
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Derrítelo todo al baño maría, a fuego suave, removiendo.",
+   "imagen": [
+    "pixabay:2940698"
+   ],
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Cuando esté líquido, échalo en una latita o un tarro pequeño y limpio.",
+   "imagen": [
+    "pixabay:1951036"
+   ],
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Deja que se enfríe del todo, y ya lo tienes listo para los labios.",
+   "imagen": [
+    "pixabay:1117571"
+   ],
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Si queda muy duro, derrítelo otra vez con un poco más de aceite.",
+   "imagen": [
+    "pixabay:7486984"
+   ],
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "La cera caliente quema. Hazlo con calma y lejos de los niños.",
+   "imagen": [
+    "pixabay:1037111"
+   ],
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-14_ba-balsamo-labios-cera/p008.m4a",
+   "imagen": [
+    "pixabay:507139"
+   ]
+  }
+ ],
+ "voz_propia": true,
+ "resultado": {
+  "video_id": null,
+  "segundos": 43.0,
+  "creditos": [
+   "Pixabay 7305578 — marokin (Licencia de Pixabay)",
+   "Pixabay 2806817 — Zichrini (Licencia de Pixabay)",
+   "Pixabay 2940698 — Bart_v_ (Licencia de Pixabay)",
+   "Pixabay 1951036 — ljalbert (Licencia de Pixabay)",
+   "Pixabay 1117571 — em_sawyers (Licencia de Pixabay)",
+   "Pixabay 7486984 — Van3ssa_ (Licencia de Pixabay)",
+   "Pixabay 1037111 — flachlandhiker (Licencia de Pixabay)",
+   "Pixabay 507139 — neufal54 (Licencia de Pixabay)"
+  ],
+  "fecha": "2027-01-01 20:50"
+ }
+}
