@@ -297,19 +297,19 @@ def capa_doc(rotulo, subtitulo, canal, ruta, color):
     capa.save(ruta)
 
 
-MOVIMIENTOS = [  # (zoom, x, y) para zoompan; "P" = avance del plano de 0 a 1
-    ("1+0.10*P", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # acercar
-    ("1.10-0.10*P", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),       # alejar
-    ("1.12", "(iw-iw/zoom)*P", "ih/2-(ih/zoom/2)"),                # deslizar a la derecha
-    ("1.12", "(iw-iw/zoom)*(1-P)", "ih/2-(ih/zoom/2)"),            # deslizar a la izquierda
-    ("1.12", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*(1-P)"),            # subir
+MOVIMIENTOS = [  # (zoom, x, y) para zoompan; "P" = avance suavizado del plano de 0 a 1 (arranca y frena despacio)
+    ("1+0.25*P", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),          # acercar
+    ("1.25-0.25*P", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),       # alejar
+    ("1.20", "(iw-iw/zoom)*P", "ih/2-(ih/zoom/2)"),                # deslizar a la derecha
+    ("1.20", "(iw-iw/zoom)*(1-P)", "ih/2-(ih/zoom/2)"),            # deslizar a la izquierda
+    ("1.20", "iw/2-(iw/zoom/2)", "(ih-ih/zoom)*(1-P)"),            # subir
 ]
 
 
 def plano_doc(i, fondo, capa, wav, dur, mp4, previo):
     """Un plano de documental: foto con movimiento suave, textos fijos encima y fundido con el plano anterior."""
     fr = max(2, int(dur * 30)); z, x, y = MOVIMIENTOS[i % len(MOVIMIENTOS)]
-    P = f"(on/{fr})"
+    t = f"(on/{fr})"; P = f"({t}*{t}*(3-2*{t}))"  # suavizado: más lento al empezar y al acabar
     mov = f"zoompan=z='{z.replace('P', P)}':x='{x.replace('P', P)}':y='{y.replace('P', P)}':d={fr}:s={W}x{H}:fps=30"
     ent = ['-loop', '1', '-i', fondo, '-loop', '1', '-i', capa, '-i', wav]
     fil = f"[0:v]{mov},setsar=1[m];[1:v]format=rgba[c];[m][c]overlay=0:0:shortest=1,format=yuv420p,trim=duration={dur:.2f},setpts=PTS-STARTPTS[v0]"
