@@ -1,0 +1,112 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "18:00",
+ "categoria": "27",
+ "canal": "Ciencia y Porqués",
+ "subir_desde": "2099-01-01",
+ "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
+ "cierre": "Suscríbete para no perderte la siguiente pista.",
+ "id": "2027-01-01_cp-short-inteinas",
+ "titulo": "Proteínas que se recortan solas: ¿las primeras en un animal? #Shorts",
+ "descripcion": "Anthropic propone que unos transposones de animales (Polinton) llevan inteínas, proteínas capaces de cortarse solas y pegar los trozos. Según un medio que cubre la noticia (TechTimes), un primer ensayo en tubo lo apoya. Es una hipótesis, NO está confirmada ni revisada por pares.\n\nFuente: https://conjectures.claude.com/genome-gazing/34\n\nImágenes: Wikimedia Commons y Pixabay (créditos abajo). Voz generada por ordenador.\n\n📰 Más noticias en el blog: https://ciencia-y-porques.jmausina.workers.dev\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "tags": [
+  "inteínas",
+  "biología",
+  "proteínas",
+  "ciencia",
+  "genética",
+  "transposones",
+  "Anthropic",
+  "Claude Conjectures"
+ ],
+ "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/34 (descripción en https://www.anthropic.com/conjectures; cifras de segunda mano en TechTimes). Guion propio.",
+ "escenas": [
+  {
+   "rotulo": "¿Una frase que se corrige sola?",
+   "texto": "Imagina una frase con una palabra de más. Y que ella sola se la borra.",
+   "imagen": [
+    "pixabay:7613339"
+   ]
+  },
+  {
+   "rotulo": "Inteínas",
+   "texto": "Hay proteínas que hacen eso. Se llaman inteínas.",
+   "imagen": [
+    "File:Zinc finger DNA complex.png"
+   ]
+  },
+  {
+   "rotulo": "Auto-empalme",
+   "texto": "Se cortan un tramo de dentro y pegan los dos trozos. Sin ayuda.",
+   "imagen": [
+    "File:DNA Structure+Key+Labelled.pn NoBB.png"
+   ]
+  },
+  {
+   "rotulo": "Hasta ahora, células sueltas",
+   "texto": "Los manuales las sitúan sobre todo en organismos de una sola célula.",
+   "imagen": [
+    "File:Human chromosomes under the microscope 03.jpg"
+   ]
+  },
+  {
+   "rotulo": "¿Y en animales?",
+   "texto": "Anthropic propone que podrían existir en animales, dentro de unos transposones, los Polinton.",
+   "imagen": [
+    "File:Human chromosomes under the microscope 04.jpg"
+   ]
+  },
+  {
+   "rotulo": "Cinco de cinco",
+   "texto": "Según TechTimes, cinco inteínas probadas en un tubo dieron productos empalmados.",
+   "imagen": [
+    "pixabay:2356166"
+   ]
+  },
+  {
+   "rotulo": "Sin la pieza, nada",
+   "texto": "Y si cambiaban la pieza clave, no salía ningún producto.",
+   "imagen": [
+    "File:Agarose gel electrophoresis of DNA.png"
+   ]
+  },
+  {
+   "rotulo": "Pero ojo",
+   "texto": "Pero ojo: fue en un sistema sin células, no dentro de un animal vivo.",
+   "imagen": [
+    "pixabay:220005"
+   ]
+  },
+  {
+   "rotulo": "Lo que no sabemos",
+   "texto": "No sabemos en qué animales, ni para qué las usarían. Nadie lo ha repetido.",
+   "imagen": [
+    "pixabay:6527964"
+   ]
+  },
+  {
+   "rotulo": "Siguiente pista",
+   "texto": "Es solo una hipótesis. En la próxima: una enzima que lleva cincuenta años sin explicación.",
+   "imagen": [
+    "File:A bacteriophage infecting a bacterium.png"
+   ]
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 54.8,
+  "creditos": [
+   "Pixabay 7613339 — Omoris (Licencia de Pixabay)",
+   "Zinc finger DNA complex.png — Thomas Splettstoesser (www.scistyle.com) (CC BY-SA 3.0)",
+   "DNA Structure+Key+Labelled.pn NoBB.png — Zephyris (CC BY-SA 3.0)",
+   "Human chromosomes under the microscope 03.jpg — Korinna (CC BY 4.0)",
+   "Human chromosomes under the microscope 04.jpg — Korinna (CC BY 4.0)",
+   "Pixabay 2356166 — greg_chi (Licencia de Pixabay)",
+   "Agarose gel electrophoresis of DNA.png — Ultrabem (CC0)",
+   "Pixabay 220005 — PublicDomainPictures (Licencia de Pixabay)",
+   "Pixabay 6527964 — AlexAntropov86 (Licencia de Pixabay)",
+   "A bacteriophage infecting a bacterium.png — Cisolino (CC BY-SA 4.0)"
+  ],
+  "fecha": "2027-01-01 09:21"
+ }
+}
