@@ -1,0 +1,102 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-12_ba-pepino-ojos",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Idea propia: truco tradicional de las rodajas de pepino (no comprobado que esté en el Recetario). Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Rodajas de pepino para los ojos cansados: el truco de siempre 🥒 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nEl truco de las rodajas de pepino frías sobre los ojos, paso a paso. Es un cuidado tradicional, no un tratamiento. Si tienes los ojos irritados o alguna molestia, consulta con tu médico.",
+ "tags": [
+  "pepino ojos",
+  "ojeras",
+  "ojos cansados",
+  "belleza ancestral",
+  "truco de belleza",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "Un truco de siempre",
+   "texto": "Las rodajas de pepino en los ojos son uno de los trucos de belleza más antiguos de casa.",
+   "imagen": [
+    "pixabay:10417140"
+   ],
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Un pepino bien frío, de la nevera.",
+   "imagen": [
+    "pixabay:8349988"
+   ],
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Lávalo y corta dos rodajas finas.",
+   "imagen": [
+    "pixabay:164113"
+   ],
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Túmbate y pon una rodaja sobre cada ojo cerrado.",
+   "imagen": [
+    "pixabay:4249780"
+   ],
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Quédate así diez minutos, tranquila, y respira despacio.",
+   "imagen": [
+    "pixabay:7487780"
+   ],
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "El frío es lo que más se nota. Por eso, mejor recién sacado de la nevera.",
+   "imagen": [
+    "pixabay:1309564"
+   ],
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "Si te pica o te molesta, quítalo y lávate con agua.",
+   "imagen": [
+    "pixabay:7937832"
+   ],
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-12_ba-pepino-ojos/p008.m4a",
+   "imagen": [
+    "pixabay:4797565"
+   ]
+  }
+ ],
+ "voz_propia": true,
+ "resultado": {
+  "video_id": null,
+  "segundos": 39.3,
+  "creditos": [
+   "Pixabay 10417140 — ArtistrybyAfsah (Licencia de Pixabay)",
+   "Pixabay 8349988 — oljamu (Licencia de Pixabay)",
+   "Pixabay 164113 — No-longer-here (Licencia de Pixabay)",
+   "Pixabay 4249780 — Bellahu123 (Licencia de Pixabay)",
+   "Pixabay 7487780 — stefaniejockschat (Licencia de Pixabay)",
+   "Pixabay 1309564 — monicore (Licencia de Pixabay)",
+   "Pixabay 7937832 — goosebumps98 (Licencia de Pixabay)",
+   "Pixabay 4797565 — Chow999 (Licencia de Pixabay)"
+  ],
+  "fecha": "2027-01-01 23:21"
+ }
+}
