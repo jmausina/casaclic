@@ -3,8 +3,8 @@
  "hora_publicacion": "18:00",
  "categoria": "27",
  "canal": "Ciencia y Porqués",
- "aprobado": false,
- "subir_desde": "2099-01-01",
+ "aprobado": true,
+ "subir_desde": "2027-01-01",
  "rotulo_cierre": "Suscríbete a Ciencia y Porqués",
  "cierre": "Suscríbete y sigue la serie sobre Tesla.",
  "id": "2027-01-01_cp-tesla-papeles",
@@ -78,8 +78,8 @@
   }
  ],
  "resultado": {
-  "video_id": null,
-  "segundos": 40.1,
+  "video_id": "b5ZqLEFu1lQ",
+  "segundos": 40.0,
   "creditos": [
    "New Yorker Hotel Manhattan-20090520-RM-155537.jpg — Ermell (CC BY-SA 4.0)",
    "Jack Delano, Lower Manhattan seen from the S.S. Coamo leaving New York, 1941.jpg — Jack Delano (Public domain)",
@@ -90,6 +90,6 @@
    "Archival boxes in museum storage.jpg — Digital Game Museum on Flickr (CC BY 2.5)",
    "Jack Delano, Lower Manhattan seen from the S.S. Coamo leaving New York, 1941.jpg — Jack Delano (Public domain)"
   ],
-  "fecha": "2027-01-01 15:56"
+  "fecha": "2027-01-01 16:05"
  }
 }
