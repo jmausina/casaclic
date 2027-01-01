@@ -1,0 +1,1046 @@
+{
+ "id": "2027-01-02_ba-grecia-roma-aceite-cera-miel",
+ "canal": "Belleza Ancestral",
+ "formato": "largo",
+ "estilo": "documental",
+ "voz_propia": true,
+ "afinacion": 432,
+ "cabecera": "belleza",
+ "subir_desde": "2099-01-01",
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "duracion_seg": [
+  420,
+  900
+ ],
+ "titulo": "Belleza en Grecia y Roma: el aceite de oliva, el estrígilo y la crema de Galeno",
+ "miniatura_texto": "La crema de Galeno",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nViajamos a Grecia y a Roma para descubrir cómo se cuidaban de verdad: el aceite de oliva, el estrígilo de los atletas, las termas romanas, las recetas del poeta Ovidio, el peligroso blanco de plomo y la crema fría de Galeno, que seguimos usando hoy. Y al final, un exfoliante de manos de azúcar y aceite de oliva, paso a paso.\n\nEsto es tradición y cultura, no un tratamiento. Si tienes la piel sensible, alguna alergia o algún problema en la piel, consulta antes con tu médico o tu farmacéutico.\n\nFuentes:\n- The Metropolitan Museum of Art, «Bronze strigil (scraper)» y «Terracotta Panathenaic prize amphora»\n- J. Paul Getty Museum, «Strigil»\n- Plinio el Viejo, Historia natural (XV.5.19 y 34.54) · Inscripción de Berea (SEG 27.261)\n- Ovidio, Medicamina faciei femineae\n- Teofrasto, Sobre las piedras, 56 · Jenofonte, Económico 10.2\n- Galeno y el «ceratum refrigerans»: Global Cosmetic Industry; «Cold cream», Wikipedia",
+ "tags": [
+  "belleza ancestral",
+  "antigua Grecia",
+  "antigua Roma",
+  "aceite de oliva",
+  "termas romanas",
+  "Galeno",
+  "cosmética natural",
+  "exfoliante casero"
+ ],
+ "gancho": [
+  {
+   "texto": "Imagina un gimnasio de la antigua Grecia, hace dos mil quinientos años.",
+   "imagen": [
+    "pixabay:2812992"
+   ],
+   "audio": "ba/voz/grecia/planos/p001.m4a"
+  },
+  {
+   "texto": "Un atleta termina de entrenar. Está cubierto de aceite, de sudor y de polvo.",
+   "imagen": [
+    "pixabay:4085935"
+   ],
+   "audio": "ba/voz/grecia/planos/p002.m4a"
+  },
+  {
+   "texto": "No tiene jabón. Tiene una herramienta curva de bronce… y con ella se rasca la piel hasta dejarla limpia.",
+   "imagen": [
+    "pixabay:1797416"
+   ],
+   "audio": "ba/voz/grecia/planos/p003.m4a"
+  },
+  {
+   "texto": "Hoy vamos a viajar a Grecia y a Roma. Vas a descubrir cómo se cuidaban de verdad, qué receta de hace casi dos mil años seguimos usando hoy… y qué costumbre era un auténtico peligro.",
+   "imagen": [
+    "pixabay:9505450"
+   ],
+   "audio": "ba/voz/grecia/planos/p004.m4a"
+  },
+  {
+   "texto": "Y al final te enseñaré una receta inspirada en ellos, muy fácil, con dos ingredientes de tu cocina.",
+   "imagen": [
+    "pixabay:1773835"
+   ],
+   "audio": "ba/voz/grecia/planos/p005.m4a"
+  },
+  {
+   "texto": "Antes de empezar, el aviso de siempre: esto es tradición y cultura, no un tratamiento.",
+   "imagen": [
+    "pixabay:1659717"
+   ],
+   "audio": "ba/voz/grecia/planos/p006.m4a"
+  },
+  {
+   "texto": "Si tienes la piel sensible, consulta a un profesional. ¿Me acompañas? Bienvenida otra vez a Belleza Ancestral.",
+   "imagen": [
+    "pixabay:4452538"
+   ],
+   "audio": "ba/voz/grecia/planos/p007.m4a"
+  }
+ ],
+ "secciones": [
+  {
+   "rotulo": "El aceite de oliva, el oro del Mediterráneo",
+   "frases": [
+    {
+     "texto": "Si en Egipto mandaban la miel y el aceite de ricino, en Grecia y en Roma mandaba uno solo: el aceite de oliva.",
+     "imagen": [
+      "pixabay:1596417"
+     ],
+     "audio": "ba/voz/grecia/planos/p008.m4a"
+    },
+    {
+     "texto": "Lo usaban para cocinar, para dar luz a las lámparas… y para cuidar la piel.",
+     "imagen": [
+      "pixabay:946010"
+     ],
+     "audio": "ba/voz/grecia/planos/p009.m4a"
+    },
+    {
+     "texto": "Era tan importante que a los campeones de los juegos de Atenas se les premiaba con ánforas llenas de aceite.",
+     "imagen": [
+      "pixabay:2729393"
+     ],
+     "audio": "ba/voz/grecia/planos/p010.m4a"
+    },
+    {
+     "texto": "Se lo ponían en todo el cuerpo antes de hacer ejercicio y antes del baño. Protegía la piel del sol y del polvo, y la dejaba suave y brillante.",
+     "imagen": [
+      "pixabay:5785694"
+     ],
+     "audio": "ba/voz/grecia/planos/p011.m4a"
+    },
+    {
+     "texto": "Y fíjate en una palabra que usamos todos los días: «cosmética». Viene del griego.",
+     "imagen": [
+      "pixabay:5818033"
+     ],
+     "audio": "ba/voz/grecia/planos/p012.m4a"
+    },
+    {
+     "texto": "Para ellos significaba poner orden, arreglar… cuidar el cuerpo como quien cuida algo valioso.",
+     "imagen": [
+      "pixabay:10582025"
+     ],
+     "audio": "ba/voz/grecia/planos/p013.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "El estrígilo",
+   "frases": [
+    {
+     "texto": "Volvamos a aquel atleta del principio. La herramienta curva que usaba se llama estrígilo.",
+     "imagen": [
+      "pixabay:2721265"
+     ],
+     "audio": "ba/voz/grecia/planos/p014.m4a"
+    },
+    {
+     "texto": "Era una especie de cuchara alargada, de bronce o de hierro. Primero se untaban el cuerpo con aceite.",
+     "imagen": [
+      "pixabay:6069409"
+     ],
+     "audio": "ba/voz/grecia/planos/p015.m4a"
+    },
+    {
+     "texto": "Después hacían ejercicio, o entraban en los baños de vapor. Y al final, con el estrígilo, se rascaban la piel para arrastrar el aceite, el sudor y la suciedad.",
+     "imagen": [
+      "pixabay:6761321"
+     ],
+     "audio": "ba/voz/grecia/planos/p016.m4a"
+    },
+    {
+     "texto": "Lo hacían atletas, soldados y gente rica. Y quien podía pagarlo tenía un esclavo que se lo hacía.",
+     "imagen": [
+      "pixabay:1931077"
+     ],
+     "audio": "ba/voz/grecia/planos/p017.m4a"
+    },
+    {
+     "texto": "Hay un detalle curioso: lo que se rascaba del cuerpo de los atletas famosos se recogía y se vendía.",
+     "imagen": [
+      "pixabay:2694936"
+     ],
+     "audio": "ba/voz/grecia/planos/p018.m4a"
+    },
+    {
+     "texto": "Se creía que tenía poderes curativos. Hoy nos parece asqueroso… pero nos dice mucho de cómo admiraban a sus campeones.",
+     "imagen": [
+      "pixabay:2614952"
+     ],
+     "audio": "ba/voz/grecia/planos/p019.m4a"
+    },
+    {
+     "texto": "En los museos se conservan muchos estrígilos, y aparecen en vasijas pintadas y en estatuas.",
+     "imagen": [
+      "pixabay:2852046"
+     ],
+     "audio": "ba/voz/grecia/planos/p020.m4a"
+    },
+    {
+     "texto": "Algunos incluso se enterraban con su dueño.",
+     "imagen": [
+      "pixabay:4439648"
+     ],
+     "audio": "ba/voz/grecia/planos/p021.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Las termas",
+   "frases": [
+    {
+     "texto": "Los romanos llevaron todo esto mucho más lejos. Construyeron las termas: baños públicos enormes, en casi todas las ciudades del imperio.",
+     "imagen": [
+      "pixabay:5363177"
+     ],
+     "audio": "ba/voz/grecia/planos/p022.m4a"
+    },
+    {
+     "texto": "Allí no solo se lavaban. Iban a charlar, a hacer negocios, a hacer ejercicio y a descansar.",
+     "imagen": [
+      "pixabay:537939"
+     ],
+     "audio": "ba/voz/grecia/planos/p023.m4a"
+    },
+    {
+     "texto": "Era el centro de la vida diaria. El recorrido tenía un orden. Una sala templada para ir entrando en calor.",
+     "imagen": [
+      "pixabay:4583598"
+     ],
+     "audio": "ba/voz/grecia/planos/p024.m4a"
+    },
+    {
+     "texto": "Una sala caliente, con vapor, para sudar. Allí se rascaban con el estrígilo. Y al final, una piscina de agua fría para cerrar el baño.",
+     "imagen": [
+      "pixabay:170402"
+     ],
+     "audio": "ba/voz/grecia/planos/p025.m4a"
+    },
+    {
+     "texto": "Después, un buen masaje con aceite, a veces perfumado con rosas o con otras flores.",
+     "imagen": [
+      "pixabay:2536443"
+     ],
+     "audio": "ba/voz/grecia/planos/p026.m4a"
+    },
+    {
+     "texto": "En España todavía podemos ver restos de termas romanas, por ejemplo en Mérida, en Baelo Claudia o en Caldes de Montbui.",
+     "imagen": [
+      "pixabay:5051508"
+     ],
+     "audio": "ba/voz/grecia/planos/p027.m4a"
+    },
+    {
+     "texto": "Si tienes alguna cerca, merece la pena la visita.",
+     "imagen": [
+      "pixabay:331552"
+     ],
+     "audio": "ba/voz/grecia/planos/p028.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Ovidio, un poeta que escribía recetas de belleza",
+   "frases": [
+    {
+     "texto": "Ahora, una sorpresa. Uno de los poetas más famosos de Roma, Ovidio, escribió un poema entero sobre cosméticos para la cara de la mujer.",
+     "imagen": [
+      "pixabay:6931504"
+     ],
+     "audio": "ba/voz/grecia/planos/p029.m4a"
+    },
+    {
+     "texto": "Lo escribió hace unos dos mil años. Por desgracia, solo se conservan unos cien versos.",
+     "imagen": [
+      "pixabay:1362879"
+     ],
+     "audio": "ba/voz/grecia/planos/p030.m4a"
+    },
+    {
+     "texto": "Antes de dar sus recetas, Ovidio dice algo precioso: que lo primero es el buen carácter, porque la cara gusta más cuando el carácter acompaña.",
+     "imagen": [
+      "pixabay:1366362"
+     ],
+     "audio": "ba/voz/grecia/planos/p031.m4a"
+    },
+    {
+     "texto": "Y luego viene una mascarilla para que la cara brille por la mañana.",
+     "imagen": [
+      "pixabay:3013209"
+     ],
+     "audio": "ba/voz/grecia/planos/p032.m4a"
+    },
+    {
+     "texto": "Lleva cebada, veza, que es una legumbre, huevos, miel… y cosas que hoy nos resultan muy raras, como bulbos de narciso o polvo de cuerno de ciervo.",
+     "imagen": [
+      "pixabay:10257961"
+     ],
+     "audio": "ba/voz/grecia/planos/p033.m4a"
+    },
+    {
+     "texto": "No la vamos a copiar, claro. Pero fíjate en la miel y en la cebada, muy parecidas a la avena que usamos hoy.",
+     "imagen": [
+      "pixabay:7951848"
+     ],
+     "audio": "ba/voz/grecia/planos/p034.m4a"
+    },
+    {
+     "texto": "Algunas ideas no han cambiado tanto.",
+     "imagen": [
+      "pixabay:5043708"
+     ],
+     "audio": "ba/voz/grecia/planos/p035.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "El lado oscuro",
+   "frases": [
+    {
+     "texto": "Pero no todo era tan inocente. Y esto es muy importante. En Grecia y en Roma se llevaba la piel muy blanca.",
+     "imagen": [
+      "pixabay:4255695"
+     ],
+     "audio": "ba/voz/grecia/planos/p036.m4a"
+    },
+    {
+     "texto": "Era señal de que no tenías que trabajar al sol. Para conseguirlo, muchas mujeres se ponían en la cara un polvo blanco hecho con plomo.",
+     "imagen": [
+      "pixabay:3279532"
+     ],
+     "audio": "ba/voz/grecia/planos/p037.m4a"
+    },
+    {
+     "texto": "Un sabio griego, Teofrasto, explicó cómo se fabricaba, y se han encontrado cajitas con restos de ese polvo en tumbas griegas.",
+     "imagen": [
+      "pixabay:3005312"
+     ],
+     "audio": "ba/voz/grecia/planos/p038.m4a"
+    },
+    {
+     "texto": "El problema es que el plomo es tóxico. El propio Plinio, un escritor romano, ya lo llamaba veneno.",
+     "imagen": [
+      "pixabay:7139685"
+     ],
+     "audio": "ba/voz/grecia/planos/p039.m4a"
+    },
+    {
+     "texto": "Y aun así se siguió usando en Europa durante muchos siglos. Así que ya lo sabes: no todo lo antiguo es bueno solo por ser antiguo.",
+     "imagen": [
+      "pixabay:1313630"
+     ],
+     "audio": "ba/voz/grecia/planos/p040.m4a"
+    },
+    {
+     "texto": "Lo natural y lo sano no siempre son lo mismo.",
+     "imagen": [
+      "pixabay:2662890"
+     ],
+     "audio": "ba/voz/grecia/planos/p041.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Galeno y la crema que seguimos usando",
+   "frases": [
+    {
+     "texto": "Y ahora, lo contrario: un invento de aquella época que seguimos usando casi dos mil años después.",
+     "imagen": [
+      "pixabay:1327847"
+     ],
+     "audio": "ba/voz/grecia/planos/p042.m4a"
+    },
+    {
+     "texto": "En el siglo segundo, un médico griego que trabajó en Roma, Galeno, preparó una crema con tres cosas: cera de abeja, aceite de oliva y agua de rosas.",
+     "imagen": [
+      "pixabay:2201210"
+     ],
+     "audio": "ba/voz/grecia/planos/p043.m4a"
+    },
+    {
+     "texto": "Al ponerla en la piel, el agua se evapora y deja una sensación fresquita. Por eso se la llamó crema fría.",
+     "imagen": [
+      "pixabay:194116"
+     ],
+     "audio": "ba/voz/grecia/planos/p044.m4a"
+    },
+    {
+     "texto": "En inglés todavía se llama así: «cold cream». Era difícil de hacer, porque había que batir mucho para que el agua y el aceite no se separaran.",
+     "imagen": [
+      "pixabay:5618514"
+     ],
+     "audio": "ba/voz/grecia/planos/p045.m4a"
+    },
+    {
+     "texto": "Pero funcionó tan bien que se siguió preparando durante más de mil años. Hoy, muchas cremas desmaquillantes son sus descendientes.",
+     "imagen": [
+      "pixabay:2471540"
+     ],
+     "audio": "ba/voz/grecia/planos/p046.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Qué dice la ciencia y la receta paso a paso",
+   "frases": [
+    {
+     "texto": "Bien. Separemos la tradición de lo que confirma la ciencia. El aceite de oliva suaviza la piel y ayuda a que no se reseque.",
+     "imagen": [
+      "pixabay:968657"
+     ],
+     "audio": "ba/voz/grecia/planos/p047.m4a"
+    },
+    {
+     "texto": "Frotar con suavidad arrastra la piel muerta de la superficie. Eso es lo que hoy llamamos exfoliar.",
+     "imagen": [
+      "pixabay:5475877"
+     ],
+     "audio": "ba/voz/grecia/planos/p048.m4a"
+    },
+    {
+     "texto": "Y la cera ayuda a proteger la piel del aire seco. Lo que no está demostrado es que estas mezclas quiten arrugas o curen nada.",
+     "imagen": [
+      "pixabay:5476249"
+     ],
+     "audio": "ba/voz/grecia/planos/p049.m4a"
+    },
+    {
+     "texto": "Eso no. Y ahora, lo prometido: un exfoliante de manos inspirado en Grecia y Roma.",
+     "imagen": [
+      "pixabay:4941746"
+     ],
+     "audio": "ba/voz/grecia/planos/p050.m4a"
+    },
+    {
+     "texto": "Ellos no tenían azúcar, pero nosotros sí, y arrastra con suavidad, como el estrígilo.",
+     "imagen": [
+      "pixabay:5040276"
+     ],
+     "audio": "ba/voz/grecia/planos/p051.m4a"
+    },
+    {
+     "texto": "Necesitas dos cucharadas de azúcar y una cucharada de aceite de oliva. Primero, mézclalo en un cuenco pequeño hasta que quede como arena mojada.",
+     "imagen": [
+      "pixabay:3057660"
+     ],
+     "audio": "ba/voz/grecia/planos/p052.m4a"
+    },
+    {
+     "texto": "Segundo, con las manos húmedas, frota un poco de mezcla con suavidad, en círculos, durante un minuto.",
+     "imagen": [
+      "pixabay:4903050"
+     ],
+     "audio": "ba/voz/grecia/planos/p053.m4a"
+    },
+    {
+     "texto": "Tercero, aclara con agua tibia y sécate dando toquecitos con una toalla.",
+     "imagen": [
+      "pixabay:5925434"
+     ],
+     "audio": "ba/voz/grecia/planos/p054.m4a"
+    },
+    {
+     "texto": "Prepáralo en el momento y en poca cantidad. No lo uses en la cara ni sobre heridas.",
+     "imagen": [
+      "pixabay:5325629"
+     ],
+     "audio": "ba/voz/grecia/planos/p055.m4a"
+    },
+    {
+     "texto": "Y haz antes una prueba en un trocito de piel.",
+     "imagen": [
+      "pixabay:2738555"
+     ],
+     "audio": "ba/voz/grecia/planos/p056.m4a"
+    }
+   ]
+  },
+  {
+   "rotulo": "Cierre",
+   "frases": [
+    {
+     "texto": "Ya ves: los griegos y los romanos nos dejaron una palabra, la cosmética, una crema que seguimos usando… y también una lección: que no todo lo antiguo es bueno.",
+     "imagen": [
+      "pixabay:2782047"
+     ],
+     "audio": "ba/voz/grecia/planos/p057.m4a"
+    },
+    {
+     "texto": "Ahora me gustaría saber de ti. ¿Has visitado alguna vez unas termas romanas? ¿Y en tu casa se usaba el aceite de oliva para algo más que para cocinar?",
+     "imagen": [
+      "pixabay:876322"
+     ],
+     "audio": "ba/voz/grecia/planos/p058.m4a"
+    },
+    {
+     "texto": "Cuéntamelo en los comentarios. Si te ha gustado este viaje, suscríbete. En el próximo vídeo viajaremos a otro rincón del mundo, con otra receta y su historia.",
+     "imagen": [
+      "pixabay:8331285"
+     ],
+     "audio": "ba/voz/grecia/planos/p059.m4a"
+    },
+    {
+     "texto": "Gracias por quedarte hasta el final. Nos vemos muy pronto en Belleza Ancestral.",
+     "imagen": [
+      "pixabay:1077725"
+     ],
+     "audio": "ba/voz/grecia/planos/p060.m4a"
+    }
+   ]
+  }
+ ],
+ "cierre": "",
+ "fotos": "mixto",
+ "aprobado": false,
+ "escenas": [
+  {
+   "texto": "Imagina un gimnasio de la antigua Grecia, hace dos mil quinientos años.",
+   "imagen": [
+    "pixabay:2812992"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p001.m4a"
+  },
+  {
+   "texto": "Un atleta termina de entrenar. Está cubierto de aceite, de sudor y de polvo.",
+   "imagen": [
+    "pixabay:4085935"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p002.m4a"
+  },
+  {
+   "texto": "No tiene jabón. Tiene una herramienta curva de bronce… y con ella se rasca la piel hasta dejarla limpia.",
+   "imagen": [
+    "pixabay:1797416"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p003.m4a"
+  },
+  {
+   "texto": "Hoy vamos a viajar a Grecia y a Roma. Vas a descubrir cómo se cuidaban de verdad, qué receta de hace casi dos mil años seguimos usando hoy… y qué costumbre era un auténtico peligro.",
+   "imagen": [
+    "pixabay:9505450"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p004.m4a"
+  },
+  {
+   "texto": "Y al final te enseñaré una receta inspirada en ellos, muy fácil, con dos ingredientes de tu cocina.",
+   "imagen": [
+    "pixabay:1773835"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p005.m4a"
+  },
+  {
+   "texto": "Antes de empezar, el aviso de siempre: esto es tradición y cultura, no un tratamiento.",
+   "imagen": [
+    "pixabay:1659717"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p006.m4a"
+  },
+  {
+   "texto": "Si tienes la piel sensible, consulta a un profesional. ¿Me acompañas? Bienvenida otra vez a Belleza Ancestral.",
+   "imagen": [
+    "pixabay:4452538"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p007.m4a"
+  },
+  {
+   "texto": "Si en Egipto mandaban la miel y el aceite de ricino, en Grecia y en Roma mandaba uno solo: el aceite de oliva.",
+   "imagen": [
+    "pixabay:1596417"
+   ],
+   "rotulo": "El aceite de oliva, el oro del Mediterráneo",
+   "audio": "ba/voz/grecia/planos/p008.m4a"
+  },
+  {
+   "texto": "Lo usaban para cocinar, para dar luz a las lámparas… y para cuidar la piel.",
+   "imagen": [
+    "pixabay:946010"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p009.m4a"
+  },
+  {
+   "texto": "Era tan importante que a los campeones de los juegos de Atenas se les premiaba con ánforas llenas de aceite.",
+   "imagen": [
+    "pixabay:2729393"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p010.m4a"
+  },
+  {
+   "texto": "Se lo ponían en todo el cuerpo antes de hacer ejercicio y antes del baño. Protegía la piel del sol y del polvo, y la dejaba suave y brillante.",
+   "imagen": [
+    "pixabay:5785694"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p011.m4a"
+  },
+  {
+   "texto": "Y fíjate en una palabra que usamos todos los días: «cosmética». Viene del griego.",
+   "imagen": [
+    "pixabay:5818033"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p012.m4a"
+  },
+  {
+   "texto": "Para ellos significaba poner orden, arreglar… cuidar el cuerpo como quien cuida algo valioso.",
+   "imagen": [
+    "pixabay:10582025"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p013.m4a"
+  },
+  {
+   "texto": "Volvamos a aquel atleta del principio. La herramienta curva que usaba se llama estrígilo.",
+   "imagen": [
+    "pixabay:2721265"
+   ],
+   "rotulo": "El estrígilo",
+   "audio": "ba/voz/grecia/planos/p014.m4a"
+  },
+  {
+   "texto": "Era una especie de cuchara alargada, de bronce o de hierro. Primero se untaban el cuerpo con aceite.",
+   "imagen": [
+    "pixabay:6069409"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p015.m4a"
+  },
+  {
+   "texto": "Después hacían ejercicio, o entraban en los baños de vapor. Y al final, con el estrígilo, se rascaban la piel para arrastrar el aceite, el sudor y la suciedad.",
+   "imagen": [
+    "pixabay:6761321"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p016.m4a"
+  },
+  {
+   "texto": "Lo hacían atletas, soldados y gente rica. Y quien podía pagarlo tenía un esclavo que se lo hacía.",
+   "imagen": [
+    "pixabay:1931077"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p017.m4a"
+  },
+  {
+   "texto": "Hay un detalle curioso: lo que se rascaba del cuerpo de los atletas famosos se recogía y se vendía.",
+   "imagen": [
+    "pixabay:2694936"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p018.m4a"
+  },
+  {
+   "texto": "Se creía que tenía poderes curativos. Hoy nos parece asqueroso… pero nos dice mucho de cómo admiraban a sus campeones.",
+   "imagen": [
+    "pixabay:2614952"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p019.m4a"
+  },
+  {
+   "texto": "En los museos se conservan muchos estrígilos, y aparecen en vasijas pintadas y en estatuas.",
+   "imagen": [
+    "pixabay:2852046"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p020.m4a"
+  },
+  {
+   "texto": "Algunos incluso se enterraban con su dueño.",
+   "imagen": [
+    "pixabay:4439648"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p021.m4a"
+  },
+  {
+   "texto": "Los romanos llevaron todo esto mucho más lejos. Construyeron las termas: baños públicos enormes, en casi todas las ciudades del imperio.",
+   "imagen": [
+    "pixabay:5363177"
+   ],
+   "rotulo": "Las termas",
+   "audio": "ba/voz/grecia/planos/p022.m4a"
+  },
+  {
+   "texto": "Allí no solo se lavaban. Iban a charlar, a hacer negocios, a hacer ejercicio y a descansar.",
+   "imagen": [
+    "pixabay:537939"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p023.m4a"
+  },
+  {
+   "texto": "Era el centro de la vida diaria. El recorrido tenía un orden. Una sala templada para ir entrando en calor.",
+   "imagen": [
+    "pixabay:4583598"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p024.m4a"
+  },
+  {
+   "texto": "Una sala caliente, con vapor, para sudar. Allí se rascaban con el estrígilo. Y al final, una piscina de agua fría para cerrar el baño.",
+   "imagen": [
+    "pixabay:170402"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p025.m4a"
+  },
+  {
+   "texto": "Después, un buen masaje con aceite, a veces perfumado con rosas o con otras flores.",
+   "imagen": [
+    "pixabay:2536443"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p026.m4a"
+  },
+  {
+   "texto": "En España todavía podemos ver restos de termas romanas, por ejemplo en Mérida, en Baelo Claudia o en Caldes de Montbui.",
+   "imagen": [
+    "pixabay:5051508"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p027.m4a"
+  },
+  {
+   "texto": "Si tienes alguna cerca, merece la pena la visita.",
+   "imagen": [
+    "pixabay:331552"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p028.m4a"
+  },
+  {
+   "texto": "Ahora, una sorpresa. Uno de los poetas más famosos de Roma, Ovidio, escribió un poema entero sobre cosméticos para la cara de la mujer.",
+   "imagen": [
+    "pixabay:6931504"
+   ],
+   "rotulo": "Ovidio, un poeta que escribía recetas de belleza",
+   "audio": "ba/voz/grecia/planos/p029.m4a"
+  },
+  {
+   "texto": "Lo escribió hace unos dos mil años. Por desgracia, solo se conservan unos cien versos.",
+   "imagen": [
+    "pixabay:1362879"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p030.m4a"
+  },
+  {
+   "texto": "Antes de dar sus recetas, Ovidio dice algo precioso: que lo primero es el buen carácter, porque la cara gusta más cuando el carácter acompaña.",
+   "imagen": [
+    "pixabay:1366362"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p031.m4a"
+  },
+  {
+   "texto": "Y luego viene una mascarilla para que la cara brille por la mañana.",
+   "imagen": [
+    "pixabay:3013209"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p032.m4a"
+  },
+  {
+   "texto": "Lleva cebada, veza, que es una legumbre, huevos, miel… y cosas que hoy nos resultan muy raras, como bulbos de narciso o polvo de cuerno de ciervo.",
+   "imagen": [
+    "pixabay:10257961"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p033.m4a"
+  },
+  {
+   "texto": "No la vamos a copiar, claro. Pero fíjate en la miel y en la cebada, muy parecidas a la avena que usamos hoy.",
+   "imagen": [
+    "pixabay:7951848"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p034.m4a"
+  },
+  {
+   "texto": "Algunas ideas no han cambiado tanto.",
+   "imagen": [
+    "pixabay:5043708"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p035.m4a"
+  },
+  {
+   "texto": "Pero no todo era tan inocente. Y esto es muy importante. En Grecia y en Roma se llevaba la piel muy blanca.",
+   "imagen": [
+    "pixabay:4255695"
+   ],
+   "rotulo": "El lado oscuro",
+   "audio": "ba/voz/grecia/planos/p036.m4a"
+  },
+  {
+   "texto": "Era señal de que no tenías que trabajar al sol. Para conseguirlo, muchas mujeres se ponían en la cara un polvo blanco hecho con plomo.",
+   "imagen": [
+    "pixabay:3279532"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p037.m4a"
+  },
+  {
+   "texto": "Un sabio griego, Teofrasto, explicó cómo se fabricaba, y se han encontrado cajitas con restos de ese polvo en tumbas griegas.",
+   "imagen": [
+    "pixabay:3005312"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p038.m4a"
+  },
+  {
+   "texto": "El problema es que el plomo es tóxico. El propio Plinio, un escritor romano, ya lo llamaba veneno.",
+   "imagen": [
+    "pixabay:7139685"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p039.m4a"
+  },
+  {
+   "texto": "Y aun así se siguió usando en Europa durante muchos siglos. Así que ya lo sabes: no todo lo antiguo es bueno solo por ser antiguo.",
+   "imagen": [
+    "pixabay:1313630"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p040.m4a"
+  },
+  {
+   "texto": "Lo natural y lo sano no siempre son lo mismo.",
+   "imagen": [
+    "pixabay:2662890"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p041.m4a"
+  },
+  {
+   "texto": "Y ahora, lo contrario: un invento de aquella época que seguimos usando casi dos mil años después.",
+   "imagen": [
+    "pixabay:1327847"
+   ],
+   "rotulo": "Galeno y la crema que seguimos usando",
+   "audio": "ba/voz/grecia/planos/p042.m4a"
+  },
+  {
+   "texto": "En el siglo segundo, un médico griego que trabajó en Roma, Galeno, preparó una crema con tres cosas: cera de abeja, aceite de oliva y agua de rosas.",
+   "imagen": [
+    "pixabay:2201210"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p043.m4a"
+  },
+  {
+   "texto": "Al ponerla en la piel, el agua se evapora y deja una sensación fresquita. Por eso se la llamó crema fría.",
+   "imagen": [
+    "pixabay:194116"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p044.m4a"
+  },
+  {
+   "texto": "En inglés todavía se llama así: «cold cream». Era difícil de hacer, porque había que batir mucho para que el agua y el aceite no se separaran.",
+   "imagen": [
+    "pixabay:5618514"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p045.m4a"
+  },
+  {
+   "texto": "Pero funcionó tan bien que se siguió preparando durante más de mil años. Hoy, muchas cremas desmaquillantes son sus descendientes.",
+   "imagen": [
+    "pixabay:2471540"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p046.m4a"
+  },
+  {
+   "texto": "Bien. Separemos la tradición de lo que confirma la ciencia. El aceite de oliva suaviza la piel y ayuda a que no se reseque.",
+   "imagen": [
+    "pixabay:968657"
+   ],
+   "rotulo": "Qué dice la ciencia y la receta paso a paso",
+   "audio": "ba/voz/grecia/planos/p047.m4a"
+  },
+  {
+   "texto": "Frotar con suavidad arrastra la piel muerta de la superficie. Eso es lo que hoy llamamos exfoliar.",
+   "imagen": [
+    "pixabay:5475877"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p048.m4a"
+  },
+  {
+   "texto": "Y la cera ayuda a proteger la piel del aire seco. Lo que no está demostrado es que estas mezclas quiten arrugas o curen nada.",
+   "imagen": [
+    "pixabay:5476249"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p049.m4a"
+  },
+  {
+   "texto": "Eso no. Y ahora, lo prometido: un exfoliante de manos inspirado en Grecia y Roma.",
+   "imagen": [
+    "pixabay:4941746"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p050.m4a"
+  },
+  {
+   "texto": "Ellos no tenían azúcar, pero nosotros sí, y arrastra con suavidad, como el estrígilo.",
+   "imagen": [
+    "pixabay:5040276"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p051.m4a"
+  },
+  {
+   "texto": "Necesitas dos cucharadas de azúcar y una cucharada de aceite de oliva. Primero, mézclalo en un cuenco pequeño hasta que quede como arena mojada.",
+   "imagen": [
+    "pixabay:3057660"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p052.m4a"
+  },
+  {
+   "texto": "Segundo, con las manos húmedas, frota un poco de mezcla con suavidad, en círculos, durante un minuto.",
+   "imagen": [
+    "pixabay:4903050"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p053.m4a"
+  },
+  {
+   "texto": "Tercero, aclara con agua tibia y sécate dando toquecitos con una toalla.",
+   "imagen": [
+    "pixabay:5925434"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p054.m4a"
+  },
+  {
+   "texto": "Prepáralo en el momento y en poca cantidad. No lo uses en la cara ni sobre heridas.",
+   "imagen": [
+    "pixabay:5325629"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p055.m4a"
+  },
+  {
+   "texto": "Y haz antes una prueba en un trocito de piel.",
+   "imagen": [
+    "pixabay:2738555"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p056.m4a"
+  },
+  {
+   "texto": "Ya ves: los griegos y los romanos nos dejaron una palabra, la cosmética, una crema que seguimos usando… y también una lección: que no todo lo antiguo es bueno.",
+   "imagen": [
+    "pixabay:2782047"
+   ],
+   "rotulo": "Cierre",
+   "audio": "ba/voz/grecia/planos/p057.m4a"
+  },
+  {
+   "texto": "Ahora me gustaría saber de ti. ¿Has visitado alguna vez unas termas romanas? ¿Y en tu casa se usaba el aceite de oliva para algo más que para cocinar?",
+   "imagen": [
+    "pixabay:876322"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p058.m4a"
+  },
+  {
+   "texto": "Cuéntamelo en los comentarios. Si te ha gustado este viaje, suscríbete. En el próximo vídeo viajaremos a otro rincón del mundo, con otra receta y su historia.",
+   "imagen": [
+    "pixabay:8331285"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p059.m4a"
+  },
+  {
+   "texto": "Gracias por quedarte hasta el final. Nos vemos muy pronto en Belleza Ancestral.",
+   "imagen": [
+    "pixabay:1077725"
+   ],
+   "rotulo": null,
+   "audio": "ba/voz/grecia/planos/p060.m4a"
+  }
+ ],
+ "resultado": {
+  "video_id": null,
+  "segundos": 502.7,
+  "creditos": [
+   "Pixabay 2812992 — Tiluria (Licencia de Pixabay)",
+   "Pixabay 4085935 — emkanicepic (Licencia de Pixabay)",
+   "Pixabay 1797416 — Fxq19910504 (Licencia de Pixabay)",
+   "Pixabay 9505450 — MARTINOPHUC (Licencia de Pixabay)",
+   "Pixabay 1773835 — ronhvass (Licencia de Pixabay)",
+   "Pixabay 1659717 — garten-gg (Licencia de Pixabay)",
+   "Pixabay 4452538 — Chikilino (Licencia de Pixabay)",
+   "Pixabay 1596417 — Couleur (Licencia de Pixabay)",
+   "Pixabay 946010 — 27707 (Licencia de Pixabay)",
+   "Pixabay 2729393 — Ralphs_Fotos (Licencia de Pixabay)",
+   "Pixabay 5785694 — fietzfotos (Licencia de Pixabay)",
+   "Pixabay 5818033 — GregMontani (Licencia de Pixabay)",
+   "Pixabay 10582025 — u_1vi1uevcha (Licencia de Pixabay)",
+   "Pixabay 2721265 — Parasit (Licencia de Pixabay)",
+   "Pixabay 6069409 — mirkostoedter (Licencia de Pixabay)",
+   "Pixabay 6761321 — Mariakray (Licencia de Pixabay)",
+   "Pixabay 1931077 — ArsAdAstra (Licencia de Pixabay)",
+   "Pixabay 2694936 — IvanPais (Licencia de Pixabay)",
+   "Pixabay 2614952 — Engin_Akyurt (Licencia de Pixabay)",
+   "Pixabay 2852046 — Atlantios (Licencia de Pixabay)",
+   "Pixabay 4439648 — dimitrisvetsikas1969 (Licencia de Pixabay)",
+   "Pixabay 5363177 — eduardovieiraphoto (Licencia de Pixabay)",
+   "Pixabay 537939 — xlizziexx (Licencia de Pixabay)",
+   "Pixabay 4583598 — adamtepl (Licencia de Pixabay)",
+   "Pixabay 170402 — loseitlady (Licencia de Pixabay)",
+   "Pixabay 2536443 — monicore (Licencia de Pixabay)",
+   "Pixabay 5051508 — raulfc (Licencia de Pixabay)",
+   "Pixabay 331552 — Irene_P (Licencia de Pixabay)",
+   "Pixabay 6931504 — Danor (Licencia de Pixabay)",
+   "Pixabay 1362879 — cocoparisienne (Licencia de Pixabay)",
+   "Pixabay 1366362 — nightowl (Licencia de Pixabay)",
+   "Pixabay 3013209 — ClickerHappy (Licencia de Pixabay)",
+   "Pixabay 10257961 — GoranH (Licencia de Pixabay)",
+   "Pixabay 7951848 — congerdesign (Licencia de Pixabay)",
+   "Pixabay 5043708 — Lolame (Licencia de Pixabay)",
+   "Pixabay 4255695 — canforaalessio (Licencia de Pixabay)",
+   "Pixabay 3279532 — dimitrisvetsikas1969 (Licencia de Pixabay)",
+   "Pixabay 3005312 — HOerwin56 (Licencia de Pixabay)",
+   "Pixabay 7139685 — Good_Ideas (Licencia de Pixabay)",
+   "Pixabay 1313630 — Darkmoon_Art (Licencia de Pixabay)",
+   "Pixabay 2662890 — HansLinde (Licencia de Pixabay)",
+   "Pixabay 1327847 — andreas160578 (Licencia de Pixabay)",
+   "Pixabay 2201210 — sapphir1 (Licencia de Pixabay)",
+   "Pixabay 194116 — stux (Licencia de Pixabay)",
+   "Pixabay 5618514 — MariaGutebring (Licencia de Pixabay)",
+   "Pixabay 2471540 — monicore (Licencia de Pixabay)",
+   "Pixabay 968657 — stevepb (Licencia de Pixabay)",
+   "Pixabay 5475877 — Monfocus (Licencia de Pixabay)",
+   "Pixabay 5476249 — xiSerge (Licencia de Pixabay)",
+   "Pixabay 4941746 — Filmbetrachter (Licencia de Pixabay)",
+   "Pixabay 5040276 — pasja1000 (Licencia de Pixabay)",
+   "Pixabay 3057660 — ulleo (Licencia de Pixabay)",
+   "Pixabay 4903050 — drfuenteshernandez (Licencia de Pixabay)",
+   "Pixabay 5925434 — CapeCom (Licencia de Pixabay)",
+   "Pixabay 5325629 — outsideclick (Licencia de Pixabay)",
+   "Pixabay 2738555 — Mareefe (Licencia de Pixabay)",
+   "Pixabay 2782047 — dimitrisvetsikas1969 (Licencia de Pixabay)",
+   "Pixabay 876322 — WikimediaImages (Licencia de Pixabay)",
+   "Pixabay 8331285 — gonzavespa150 (Licencia de Pixabay)",
+   "Pixabay 1077725 — chezbeate (Licencia de Pixabay)"
+  ],
+  "fecha": "2027-01-01 19:21"
+ }
+}
