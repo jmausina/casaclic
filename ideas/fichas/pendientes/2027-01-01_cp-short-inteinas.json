@@ -8,7 +8,7 @@
  "cierre": "Suscríbete para no perderte la siguiente pista.",
  "id": "2027-01-01_cp-short-inteinas",
  "titulo": "Proteínas que se recortan solas: ¿las primeras en un animal? #Shorts",
- "descripcion": "Anthropic propone que unos transposones de animales (Polinton) llevan inteínas, proteínas capaces de cortarse solas y pegar los trozos. Según un medio que cubre la noticia (TechTimes), un primer ensayo en tubo lo apoya. Es una hipótesis, NO está confirmada ni revisada por pares.\n\nFuente: https://conjectures.claude.com/genome-gazing/34\n\nImágenes: Wikimedia Commons y Pixabay (créditos abajo). Voz generada por ordenador.\n\n📰 Más noticias en el blog: https://ciencia-y-porques.jmausina.workers.dev\n\n🔔 Suscríbete a Ciencia y Porqués.",
+ "descripcion": "Anthropic propone que unos transposones de animales (Polinton) llevan inteínas, proteínas capaces de cortarse solas y pegar los trozos. Un primer ensayo en tubo (sin células) lo apoya. Es una hipótesis, NO está confirmada ni revisada por pares.\n\nFuentes: https://conjectures.claude.com/genome-gazing/34 y https://www.biorxiv.org/content/10.64898/2026.12.17.774882v1\n\nImágenes: Wikimedia Commons y Pixabay (créditos abajo). Voz generada por ordenador.\n\n📰 Más noticias en el blog: https://ciencia-y-porques.jmausina.workers.dev\n\n🔔 Suscríbete a Ciencia y Porqués.",
  "tags": [
   "inteínas",
   "biología",
@@ -19,7 +19,7 @@
   "Anthropic",
   "Claude Conjectures"
  ],
- "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/34 (descripción en https://www.anthropic.com/conjectures; cifras de segunda mano en TechTimes). Guion propio.",
+ "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/34 y del preprint de bioRxiv 10.64898/2026.12.17.774882. Guion propio.",
  "escenas": [
   {
    "rotulo": "¿Un puzle que se arregla solo?",
@@ -32,54 +32,54 @@
    "rotulo": "Inteínas",
    "texto": "Hay proteínas que hacen eso. Se llaman inteínas.",
    "imagen": [
-    "File:Zinc finger DNA complex.png"
+    "File:Intein splicing dogma.png"
    ]
   },
   {
    "rotulo": "Auto-empalme",
    "texto": "Se cortan un tramo de dentro y pegan los dos trozos. Sin ayuda.",
    "imagen": [
-    "File:DNA Structure+Key+Labelled.pn NoBB.png"
+    "File:Intein structure.png"
    ]
   },
   {
-   "rotulo": "Hasta ahora, células sueltas",
-   "texto": "Los manuales las sitúan sobre todo en organismos de una sola célula.",
+   "rotulo": "Hasta ahora, microbios",
+   "texto": "Los manuales las sitúan en microbios y virus.",
    "imagen": [
     "File:Human chromosomes under the microscope 03.jpg"
    ]
   },
   {
    "rotulo": "¿Y en animales?",
-   "texto": "Anthropic propone que podrían existir en animales, dentro de unos transposones, los Polinton.",
+   "texto": "Anthropic propone que también existen en animales, como las babosas de mar, dentro de unos transposones, los Polinton.",
    "imagen": [
     "File:Human chromosomes under the microscope 04.jpg"
    ]
   },
   {
    "rotulo": "Cinco de cinco",
-   "texto": "Según TechTimes, cinco inteínas probadas en un tubo dieron productos empalmados.",
+   "texto": "Probaron cinco de animales en un tubo. Las cinco se cortaron solas.",
    "imagen": [
     "pixabay:2356166"
    ]
   },
   {
    "rotulo": "Sin la pieza, nada",
-   "texto": "Y si cambiaban la pieza clave, no salía ningún producto.",
+   "texto": "Y si cambiaban la pieza clave, una asparagina, no salía nada.",
    "imagen": [
     "File:Agarose gel electrophoresis of DNA.png"
    ]
   },
   {
    "rotulo": "Pero ojo",
-   "texto": "Pero ojo: fue en un sistema sin células, no dentro de un animal vivo.",
+   "texto": "Pero ojo: fue en un sistema sin células, con las inteínas puestas entre dos proteínas de laboratorio.",
    "imagen": [
     "pixabay:220005"
    ]
   },
   {
    "rotulo": "Lo que no sabemos",
-   "texto": "No sabemos en qué animales, ni para qué las usarían. Nadie lo ha repetido.",
+   "texto": "Y su movimiento solo se vio en una minoría de especies. Nadie lo ha repetido.",
    "imagen": [
     "pixabay:6527964"
    ]
