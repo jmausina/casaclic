@@ -45,6 +45,11 @@ for vid in ids:
             print("  Puesto en PRIVADO:", r.get("status", {}).get("privacyStatus"))
         else:
             print("  Ya estaba en privado")
+    cuando = os.environ.get("PUBLICAR_A", "").strip()  # 01/01/2027: programar la publicación (UTC, AAAA-MM-DDTHH:MM:SSZ)
+    if cuando:
+        st = it[0]["status"]; st["privacyStatus"] = "private"; st["publishAt"] = cuando
+        r = yt.videos().update(part="status", body={"id": vid, "status": st}).execute()
+        print("  Publicación programada:", r.get("status", {}).get("publishAt"), "· estado:", r.get("status", {}).get("privacyStatus"))
     cambio = os.environ.get("CAMBIAR_TEXTO", "")
     if "=>" in cambio:
         viejo, nuevo = cambio.split("=>", 1)

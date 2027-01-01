@@ -23,6 +23,10 @@ on:
         description: '1 = poner los vídeos en privado (no borra nada)'
         required: false
         default: '0'
+      publicar_a:
+        description: 'Programar publicación (UTC): AAAA-MM-DDTHH:MM:SSZ (vacío = no)'
+        required: false
+        default: ''
       cambiar_texto:
         description: 'Cambiar un texto de la descripción: viejo=>nuevo (vacío = no)'
         required: false
@@ -50,5 +54,6 @@ jobs:
           LISTA: ${{ github.event.inputs.lista }}
           SINTETICO: ${{ github.event.inputs.sintetico }}
           PRIVADO: ${{ github.event.inputs.privado }}
+          PUBLICAR_A: ${{ github.event.inputs.publicar_a }}
           CAMBIAR_TEXTO: ${{ github.event.inputs.cambiar_texto }}
         run: python3 yt_extras_lote.py
