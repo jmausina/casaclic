@@ -1,0 +1,102 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-16_ba-enjuague-manzanilla",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Idea propia inspirada en la tradición europea del enjuague de manzanilla (no comprobado que esté en el Recetario). Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Enjuague de manzanilla para el pelo, el truco de las abuelas 🌼 #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUn enjuague de manzanilla para después del lavado, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "enjuague de manzanilla",
+  "manzanilla pelo",
+  "pelo rubio",
+  "belleza ancestral",
+  "cuidado natural del pelo",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "Europa",
+   "texto": "En muchas casas de Europa, las abuelas aclaraban el pelo con manzanilla.",
+   "imagen": [
+    "pixabay:4751118"
+   ],
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Dos bolsitas de manzanilla y una taza grande de agua.",
+   "imagen": [
+    "pixabay:549799"
+   ],
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Prepara la infusión y deja que se enfríe del todo.",
+   "imagen": [
+    "pixabay:6366920"
+   ],
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Lava el pelo como siempre y escúrrelo un poco.",
+   "imagen": [
+    "pixabay:5311726"
+   ],
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Echa la manzanilla por encima, masajea y deja que se seque.",
+   "imagen": [
+    "pixabay:1839140"
+   ],
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "En el pelo claro se nota más. Úsala el mismo día.",
+   "imagen": [
+    "pixabay:10353965"
+   ],
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "Si tienes alergia a la manzanilla, no la uses. Y que no te entre en los ojos.",
+   "imagen": [
+    "pixabay:220445"
+   ],
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-16_ba-enjuague-manzanilla/p008.m4a",
+   "imagen": [
+    "pixabay:9922901"
+   ]
+  }
+ ],
+ "voz_propia": true,
+ "resultado": {
+  "video_id": null,
+  "segundos": 38.0,
+  "creditos": [
+   "Pixabay 4751118 — Mberg38 (Licencia de Pixabay)",
+   "Pixabay 549799 — Humusak (Licencia de Pixabay)",
+   "Pixabay 6366920 — artoxana (Licencia de Pixabay)",
+   "Pixabay 5311726 — jgini (Licencia de Pixabay)",
+   "Pixabay 1839140 — Pexels (Licencia de Pixabay)",
+   "Pixabay 10353965 — Couleur (Licencia de Pixabay)",
+   "Pixabay 220445 — No-longer-here (Licencia de Pixabay)",
+   "Pixabay 9922901 — RuslanSikunov (Licencia de Pixabay)"
+  ],
+  "fecha": "2027-01-01 21:35"
+ }
+}
