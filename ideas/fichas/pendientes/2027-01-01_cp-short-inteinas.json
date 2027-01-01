@@ -22,8 +22,8 @@
  "inspirado_en": "Idea propia a partir de https://conjectures.claude.com/genome-gazing/34 (descripción en https://www.anthropic.com/conjectures; cifras de segunda mano en TechTimes). Guion propio.",
  "escenas": [
   {
-   "rotulo": "¿Una frase que se corrige sola?",
-   "texto": "Imagina una frase con una palabra de más. Y que ella sola se la borra.",
+   "rotulo": "¿Un puzle que se arregla solo?",
+   "texto": "Imagina un puzle con una pieza de más. Y que él solo se la quita.",
    "imagen": [
     "pixabay:7613339"
    ]
