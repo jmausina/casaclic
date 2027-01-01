@@ -4,7 +4,7 @@ resumen: Anthropic propone que unos transposones de animales llevan «inteínas�
 fuente: https://conjectures.claude.com/genome-gazing/34
 borrador: si
 ---
-> Imagina una frase con una palabra de más. Y que la frase, sola, se borra esa palabra y vuelve a unirse. Sin tijeras. Sin corrector.
+> Imagina un puzle con una pieza de más. Y que el puzle, solo, se quita esa pieza y vuelve a encajar. Sin tijeras. Sin nadie que lo toque.
 
 Eso hacen unas proteínas muy raras llamadas **inteínas**. Hasta ahora, los manuales las situaban sobre todo en organismos de una sola célula. Ahora alguien propone que también existen en animales. Una advertencia antes de seguir: **es una hipótesis, no está confirmada**.
 
