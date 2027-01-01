@@ -1,65 +1,612 @@
 [
- {"id":"r-prohibidos-perro","tipo":"recetas","texto":"5 alimentos de tu cocina que tu perro NO debe comer 🐶 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #perros #mascotas #perrosdetiktok #alimentacioncanina #publi",
-  "escenas":[["cruz","5 cosas que tu perro NO debe comer","Guárdalo, que se olvida.","Cinco cosas de tu cocina que tu perro no debe comer nunca. Guárdalo."],
-   ["num:1","Chocolate","Cuanto más puro, peor.","Uno: el chocolate. Cuanto más puro, más peligroso."],
-   ["num:2","Uvas y pasas","Aunque sean pocas.","Dos: las uvas y las pasas, aunque sean pocas."],
-   ["num:3","Cebolla y ajo","Crudos, cocinados o en polvo.","Tres: la cebolla y el ajo, crudos, cocinados o en polvo."],
-   ["num:4","Xilitol","Chicles y dulces «sin azúcar».","Cuatro: el xilitol, que llevan muchos chicles y dulces sin azúcar."],
-   ["num:5","Huesos cocinados","Se astillan.","Cinco: los huesos cocinados, porque se astillan."],
-   ["cuenco","Si come algo de esto","Llama a tu veterinario.","Si tu perro come algo de esto, llama a tu veterinario. Y si quieres recetas caseras seguras, tienes el enlace en mi perfil."]]},
- {"id":"p-cepillar-antes","tipo":"peluqueria","texto":"El error que hace que tu perro salga del baño lleno de nudos 🛁 ¿Lo sabías? Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #mascotas #perrosdetiktok #publi",
-  "escenas":[["ducha","¿Sale del baño lleno de nudos?","Es por este error.","¿Tu perro sale del baño lleno de nudos? Seguramente es por este error."],
-   ["cepillo","Cepilla ANTES de bañar","Con el pelo seco.","Cepíllalo antes de bañarlo, con el pelo todavía seco."],
-   ["cruz","El agua aprieta los nudos","Y luego no hay quien los quite.","El agua aprieta los nudos, y después cuesta mucho más quitarlos."],
-   ["check","Después, sécalo bien","Sobre todo en las zonas de roce.","Y después del baño, sécalo bien, sobre todo detrás de las orejas y en las axilas."],
-   ["tijeras","¿Quieres aprender más?","Curso de peluquería: enlace en el perfil.","Si quieres aprender peluquería canina desde casa, tienes el curso en el enlace de mi perfil."]]},
- {"id":"r-prohibidos-gato","tipo":"recetas","texto":"4 cosas de casa que tu gato NO debe comer 🐱 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #gatos #mascotas #gatosdetiktok #alimentacionfelina #publi",
-  "escenas":[["cruz","4 cosas que tu gato NO debe comer","Guárdalo.","Cuatro cosas de casa que tu gato no debe comer. Guárdalo."],
-   ["num:1","Cebolla y ajo","También en salsas y caldos.","Uno: la cebolla y el ajo, también en salsas y caldos."],
-   ["num:2","Chocolate","Ni un poquito.","Dos: el chocolate. Ni un poquito."],
-   ["num:3","Uvas y pasas","Mejor que no las alcance.","Tres: las uvas y las pasas."],
-   ["num:4","Lirios","Planta muy peligrosa para gatos.","Y cuatro, aunque no es comida: los lirios. Son muy peligrosos para los gatos."],
-   ["cuenco","Ante la duda, al veterinario","Recetas caseras: enlace en el perfil.","Ante la duda, llama a tu veterinario. Recetas caseras para tu gato, en el enlace de mi perfil."]]},
- {"id":"p-unas","tipo":"peluqueria","texto":"Cómo cortar las uñas a tu perro sin hacerle daño ✂️ Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #cuidadodemascotas #perrosdetiktok #publi",
-  "escenas":[["tijeras","Cortar las uñas sin hacerle daño","3 claves.","Cómo cortar las uñas a tu perro sin hacerle daño. Tres claves."],
-   ["num:1","Corta poco a poco","Solo la punta.","Una: corta poco a poco, solo la punta."],
-   ["num:2","Cuidado con la vena","En uñas claras se ve rosa.","Dos: dentro de la uña hay una vena. En las uñas claras se ve rosa: no llegues a ella."],
-   ["num:3","Premio al terminar","Así no le cogerá miedo.","Tres: dale un premio al terminar, para que no le coja miedo."],
-   ["check","Si son negras, ve más despacio","O que te enseñe tu veterinario.","Si sus uñas son negras, ve aún más despacio, o pide a tu veterinario que te enseñe. Curso completo de peluquería en el enlace de mi perfil."]]},
- {"id":"r-cambio-comida","tipo":"recetas","texto":"¿Vas a cambiarle la comida a tu perro o gato? Hazlo así 🐾 Recetas caseras para perros y gatos: enlace en el perfil. #perros #gatos #mascotas #alimentacionnatural #publi",
-  "escenas":[["cuenco","¿Vas a cambiarle la comida?","Nunca de golpe.","¿Vas a cambiarle la comida a tu perro o a tu gato? Nunca de golpe."],
-   ["reloj","Hazlo en unos 7 días","Poco a poco.","Hazlo poco a poco, en unos siete días."],
-   ["num:1","Primeros días","Un poco de la nueva con la de siempre.","Los primeros días, mezcla un poco de la nueva con la de siempre."],
-   ["num:2","Ve subiendo","Cada día un poco más de la nueva.","Y cada día, un poco más de la nueva."],
-   ["check","Así cuidas su tripa","Si hay problemas, al veterinario.","Así cuidas su tripa. Si notas algo raro, consulta a tu veterinario. Recetas caseras en el enlace de mi perfil."]]},
- {"id":"p-champu","tipo":"peluqueria","texto":"¿Bañas a tu perro con tu champú? Mira esto 🛁 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #bañoperro #perrosdetiktok #publi",
-  "escenas":[["ducha","¿Le pones tu champú?","Mejor no.","¿Bañas a tu perro con tu champú? Mejor no."],
-   ["cruz","Su piel no es como la tuya","Puede irritarse.","Su piel no es como la tuya, y tu champú puede irritarla."],
-   ["check","Usa champú para perros","Según su tipo de pelo.","Usa un champú para perros, según su tipo de pelo."],
-   ["agua","Aclara muy bien","Que no quede jabón.","Y aclara muy bien, que no quede nada de jabón."],
-   ["tijeras","Aprende peluquería en casa","Enlace en el perfil.","Si quieres aprender a bañarlo y cortarle el pelo como un profesional, tienes el curso en el enlace de mi perfil."]]},
- {"id":"r-agua","tipo":"recetas","texto":"El truco para que tu gato beba más agua 💧 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #gatos #mascotas #gatosdetiktok #cuidadodegatos #publi",
-  "escenas":[["agua","¿Tu gato bebe poco agua?","Prueba esto.","¿Tu gato bebe poco agua? Prueba esto."],
-   ["num:1","Agua fresca cada día","Y el cuenco limpio.","Uno: agua fresca todos los días y el cuenco limpio."],
-   ["num:2","Lejos de su comida","Y lejos del arenero.","Dos: pon el agua lejos de su comida y lejos del arenero."],
-   ["num:3","Varios cuencos","En distintos sitios de casa.","Tres: pon varios cuencos en distintos sitios de la casa."],
-   ["check","Si bebe muchísimo o nada","Consulta a tu veterinario.","Y si de repente bebe muchísimo o casi nada, consulta a tu veterinario. Recetas caseras en el enlace de mi perfil."]]},
- {"id":"p-orejas","tipo":"peluqueria","texto":"Revisa las orejas de tu perro así 👂 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #cuidadodemascotas #perrosdetiktok #publi",
-  "escenas":[["huella","Revisa sus orejas","Una vez a la semana.","Revisa las orejas de tu perro una vez a la semana."],
-   ["check","Deben estar limpias","Y sin mal olor.","Deben estar limpias, de color rosado y sin mal olor."],
-   ["cruz","Nada de bastoncillos dentro","Puedes hacerle daño.","No metas bastoncillos dentro: puedes hacerle daño."],
-   ["cruz","Si huele mal o se rasca mucho","Al veterinario.","Si huele mal, está rojo o se rasca mucho, llévalo al veterinario."],
-   ["tijeras","Cuidados de peluquería","Curso en el enlace del perfil.","Aprende todos los cuidados de peluquería canina con el curso del enlace de mi perfil."]]},
- {"id":"r-premios","tipo":"recetas","texto":"¿Cuántos premios le das a tu perro al día? 🦴 Recetas caseras para perros y gatos: enlace en el perfil. #perros #mascotas #perrosdetiktok #alimentacioncanina #publi",
-  "escenas":[["cuenco","¿Cuántos premios le das?","Ojo con esto.","¿Cuántos premios le das a tu perro al día? Ojo con esto."],
-   ["check","Los premios también cuentan","Son parte de lo que come.","Los premios también cuentan: son parte de lo que come cada día."],
-   ["cruz","Nada de sobras de tu plato","Llevan sal y condimentos.","Nada de sobras de tu plato: suelen llevar sal, cebolla o ajo."],
-   ["check","Mejor premios pequeños","Y como recompensa.","Mejor premios pequeños, y como recompensa."],
-   ["huella","Recetas y snacks caseros","Enlace en el perfil.","Si quieres recetas caseras y snacks para tu perro, tienes el enlace en mi perfil. Y consulta siempre con tu veterinario."]]},
- {"id":"p-cepillado-tipo","tipo":"peluqueria","texto":"¿Cada cuánto hay que cepillar a tu perro? 🐶 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #cepillado #perrosdetiktok #publi",
-  "escenas":[["cepillo","¿Cada cuánto se cepilla?","Depende de su pelo.","¿Cada cuánto hay que cepillar a tu perro? Depende de su pelo."],
-   ["num:1","Pelo corto","Una vez a la semana suele bastar.","Pelo corto: una vez a la semana suele bastar."],
-   ["num:2","Pelo largo o rizado","Mejor a diario o casi.","Pelo largo o rizado: mejor a diario, o casi, para que no se hagan nudos."],
-   ["num:3","En la muda","Más a menudo.","Y cuando muda el pelo, más a menudo."],
-   ["tijeras","Herramientas y técnicas","Curso en el enlace del perfil.","Qué cepillo usar y cómo, lo tienes en el curso de peluquería del enlace de mi perfil."]]}
+ {
+  "id": "r-prohibidos-perro",
+  "tipo": "recetas",
+  "texto": "5 alimentos de tu cocina que tu perro NO debe comer 🐶 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #perros #mascotas #perrosdetiktok #alimentacioncanina #publi",
+  "escenas": [
+   [
+    "cruz",
+    "5 cosas que tu perro NO debe comer",
+    "Guárdalo, que se olvida.",
+    "Cinco cosas de tu cocina que tu perro no debe comer nunca. Guárdalo."
+   ],
+   [
+    "num:1",
+    "Chocolate",
+    "Cuanto más puro, peor.",
+    "Uno: el chocolate. Cuanto más puro, más peligroso."
+   ],
+   [
+    "num:2",
+    "Uvas y pasas",
+    "Aunque sean pocas.",
+    "Dos: las uvas y las pasas, aunque sean pocas."
+   ],
+   [
+    "num:3",
+    "Cebolla y ajo",
+    "Crudos, cocinados o en polvo.",
+    "Tres: la cebolla y el ajo, crudos, cocinados o en polvo."
+   ],
+   [
+    "num:4",
+    "Xilitol",
+    "Chicles y dulces «sin azúcar».",
+    "Cuatro: el xilitol, que llevan muchos chicles y dulces sin azúcar."
+   ],
+   [
+    "num:5",
+    "Huesos cocinados",
+    "Se astillan.",
+    "Cinco: los huesos cocinados, porque se astillan."
+   ],
+   [
+    "cuenco",
+    "Si come algo de esto",
+    "Llama a tu veterinario.",
+    "Si tu perro come algo de esto, llama a tu veterinario. Y si quieres recetas caseras seguras, tienes el enlace en mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "p-cepillar-antes",
+  "tipo": "peluqueria",
+  "texto": "El error que hace que tu perro salga del baño lleno de nudos 🛁 ¿Lo sabías? Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #mascotas #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "ducha",
+    "¿Sale del baño lleno de nudos?",
+    "Es por este error.",
+    "¿Tu perro sale del baño lleno de nudos? Seguramente es por este error."
+   ],
+   [
+    "cepillo",
+    "Cepilla ANTES de bañar",
+    "Con el pelo seco.",
+    "Cepíllalo antes de bañarlo, con el pelo todavía seco."
+   ],
+   [
+    "cruz",
+    "El agua aprieta los nudos",
+    "Y luego no hay quien los quite.",
+    "El agua aprieta los nudos, y después cuesta mucho más quitarlos."
+   ],
+   [
+    "check",
+    "Después, sécalo bien",
+    "Sobre todo en las zonas de roce.",
+    "Y después del baño, sécalo bien, sobre todo detrás de las orejas y en las axilas."
+   ],
+   [
+    "tijeras",
+    "¿Quieres aprender más?",
+    "Curso de peluquería: enlace en el perfil.",
+    "Si quieres aprender peluquería canina desde casa, tienes el curso en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "r-prohibidos-gato",
+  "tipo": "recetas",
+  "texto": "4 cosas de casa que tu gato NO debe comer 🐱 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #gatos #mascotas #gatosdetiktok #alimentacionfelina #publi",
+  "escenas": [
+   [
+    "cruz",
+    "4 cosas que tu gato NO debe comer",
+    "Guárdalo.",
+    "Cuatro cosas de casa que tu gato no debe comer. Guárdalo."
+   ],
+   [
+    "num:1",
+    "Cebolla y ajo",
+    "También en salsas y caldos.",
+    "Uno: la cebolla y el ajo, también en salsas y caldos."
+   ],
+   [
+    "num:2",
+    "Chocolate",
+    "Ni un poquito.",
+    "Dos: el chocolate. Ni un poquito."
+   ],
+   [
+    "num:3",
+    "Uvas y pasas",
+    "Mejor que no las alcance.",
+    "Tres: las uvas y las pasas."
+   ],
+   [
+    "num:4",
+    "Lirios",
+    "Planta muy peligrosa para gatos.",
+    "Y cuatro, aunque no es comida: los lirios. Son muy peligrosos para los gatos."
+   ],
+   [
+    "cuenco",
+    "Ante la duda, al veterinario",
+    "Recetas caseras: enlace en el perfil.",
+    "Ante la duda, llama a tu veterinario. Recetas caseras para tu gato, en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "p-unas",
+  "tipo": "peluqueria",
+  "texto": "Cómo cortar las uñas a tu perro sin hacerle daño ✂️ Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #cuidadodemascotas #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "tijeras",
+    "Cortar las uñas sin hacerle daño",
+    "3 claves.",
+    "Cómo cortar las uñas a tu perro sin hacerle daño. Tres claves."
+   ],
+   [
+    "num:1",
+    "Corta poco a poco",
+    "Solo la punta.",
+    "Una: corta poco a poco, solo la punta."
+   ],
+   [
+    "num:2",
+    "Cuidado con la vena",
+    "En uñas claras se ve rosa.",
+    "Dos: dentro de la uña hay una vena. En las uñas claras se ve rosa: no llegues a ella."
+   ],
+   [
+    "num:3",
+    "Premio al terminar",
+    "Así no le cogerá miedo.",
+    "Tres: dale un premio al terminar, para que no le coja miedo."
+   ],
+   [
+    "check",
+    "Si son negras, ve más despacio",
+    "O que te enseñe tu veterinario.",
+    "Si sus uñas son negras, ve aún más despacio, o pide a tu veterinario que te enseñe. Curso completo de peluquería en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "r-cambio-comida",
+  "tipo": "recetas",
+  "texto": "¿Vas a cambiarle la comida a tu perro o gato? Hazlo así 🐾 Recetas caseras para perros y gatos: enlace en el perfil. #perros #gatos #mascotas #alimentacionnatural #publi",
+  "escenas": [
+   [
+    "cuenco",
+    "¿Vas a cambiarle la comida?",
+    "Nunca de golpe.",
+    "¿Vas a cambiarle la comida a tu perro o a tu gato? Nunca de golpe."
+   ],
+   [
+    "reloj",
+    "Hazlo en unos 7 días",
+    "Poco a poco.",
+    "Hazlo poco a poco, en unos siete días."
+   ],
+   [
+    "num:1",
+    "Primeros días",
+    "Un poco de la nueva con la de siempre.",
+    "Los primeros días, mezcla un poco de la nueva con la de siempre."
+   ],
+   [
+    "num:2",
+    "Ve subiendo",
+    "Cada día un poco más de la nueva.",
+    "Y cada día, un poco más de la nueva."
+   ],
+   [
+    "check",
+    "Así cuidas su tripa",
+    "Si hay problemas, al veterinario.",
+    "Así cuidas su tripa. Si notas algo raro, consulta a tu veterinario. Recetas caseras en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "p-champu",
+  "tipo": "peluqueria",
+  "texto": "¿Bañas a tu perro con tu champú? Mira esto 🛁 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #bañoperro #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "ducha",
+    "¿Le pones tu champú?",
+    "Mejor no.",
+    "¿Bañas a tu perro con tu champú? Mejor no."
+   ],
+   [
+    "cruz",
+    "Su piel no es como la tuya",
+    "Puede irritarse.",
+    "Su piel no es como la tuya, y tu champú puede irritarla."
+   ],
+   [
+    "check",
+    "Usa champú para perros",
+    "Según su tipo de pelo.",
+    "Usa un champú para perros, según su tipo de pelo."
+   ],
+   [
+    "agua",
+    "Aclara muy bien",
+    "Que no quede jabón.",
+    "Y aclara muy bien, que no quede nada de jabón."
+   ],
+   [
+    "tijeras",
+    "Aprende peluquería en casa",
+    "Enlace en el perfil.",
+    "Si quieres aprender a bañarlo y cortarle el pelo como un profesional, tienes el curso en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "r-agua",
+  "tipo": "recetas",
+  "texto": "El truco para que tu gato beba más agua 💧 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #gatos #mascotas #gatosdetiktok #cuidadodegatos #publi",
+  "escenas": [
+   [
+    "agua",
+    "¿Tu gato bebe poco agua?",
+    "Prueba esto.",
+    "¿Tu gato bebe poco agua? Prueba esto."
+   ],
+   [
+    "num:1",
+    "Agua fresca cada día",
+    "Y el cuenco limpio.",
+    "Uno: agua fresca todos los días y el cuenco limpio."
+   ],
+   [
+    "num:2",
+    "Lejos de su comida",
+    "Y lejos del arenero.",
+    "Dos: pon el agua lejos de su comida y lejos del arenero."
+   ],
+   [
+    "num:3",
+    "Varios cuencos",
+    "En distintos sitios de casa.",
+    "Tres: pon varios cuencos en distintos sitios de la casa."
+   ],
+   [
+    "check",
+    "Si bebe muchísimo o nada",
+    "Consulta a tu veterinario.",
+    "Y si de repente bebe muchísimo o casi nada, consulta a tu veterinario. Recetas caseras en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "p-orejas",
+  "tipo": "peluqueria",
+  "texto": "Revisa las orejas de tu perro así 👂 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #cuidadodemascotas #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "huella",
+    "Revisa sus orejas",
+    "Una vez a la semana.",
+    "Revisa las orejas de tu perro una vez a la semana."
+   ],
+   [
+    "check",
+    "Deben estar limpias",
+    "Y sin mal olor.",
+    "Deben estar limpias, de color rosado y sin mal olor."
+   ],
+   [
+    "cruz",
+    "Nada de bastoncillos dentro",
+    "Puedes hacerle daño.",
+    "No metas bastoncillos dentro: puedes hacerle daño."
+   ],
+   [
+    "cruz",
+    "Si huele mal o se rasca mucho",
+    "Al veterinario.",
+    "Si huele mal, está rojo o se rasca mucho, llévalo al veterinario."
+   ],
+   [
+    "tijeras",
+    "Cuidados de peluquería",
+    "Curso en el enlace del perfil.",
+    "Aprende todos los cuidados de peluquería canina con el curso del enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "r-premios",
+  "tipo": "recetas",
+  "texto": "¿Cuántos premios le das a tu perro al día? 🦴 Recetas caseras para perros y gatos: enlace en el perfil. #perros #mascotas #perrosdetiktok #alimentacioncanina #publi",
+  "escenas": [
+   [
+    "cuenco",
+    "¿Cuántos premios le das?",
+    "Ojo con esto.",
+    "¿Cuántos premios le das a tu perro al día? Ojo con esto."
+   ],
+   [
+    "check",
+    "Los premios también cuentan",
+    "Son parte de lo que come.",
+    "Los premios también cuentan: son parte de lo que come cada día."
+   ],
+   [
+    "cruz",
+    "Nada de sobras de tu plato",
+    "Llevan sal y condimentos.",
+    "Nada de sobras de tu plato: suelen llevar sal, cebolla o ajo."
+   ],
+   [
+    "check",
+    "Mejor premios pequeños",
+    "Y como recompensa.",
+    "Mejor premios pequeños, y como recompensa."
+   ],
+   [
+    "huella",
+    "Recetas y snacks caseros",
+    "Enlace en el perfil.",
+    "Si quieres recetas caseras y snacks para tu perro, tienes el enlace en mi perfil. Y consulta siempre con tu veterinario."
+   ]
+  ]
+ },
+ {
+  "id": "p-cepillado-tipo",
+  "tipo": "peluqueria",
+  "texto": "¿Cada cuánto hay que cepillar a tu perro? 🐶 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #cepillado #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "cepillo",
+    "¿Cada cuánto se cepilla?",
+    "Depende de su pelo.",
+    "¿Cada cuánto hay que cepillar a tu perro? Depende de su pelo."
+   ],
+   [
+    "num:1",
+    "Pelo corto",
+    "Una vez a la semana suele bastar.",
+    "Pelo corto: una vez a la semana suele bastar."
+   ],
+   [
+    "num:2",
+    "Pelo largo o rizado",
+    "Mejor a diario o casi.",
+    "Pelo largo o rizado: mejor a diario, o casi, para que no se hagan nudos."
+   ],
+   [
+    "num:3",
+    "En la muda",
+    "Más a menudo.",
+    "Y cuando muda el pelo, más a menudo."
+   ],
+   [
+    "tijeras",
+    "Herramientas y técnicas",
+    "Curso en el enlace del perfil.",
+    "Qué cepillo usar y cómo, lo tienes en el curso de peluquería del enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "p-unas-suelo",
+  "tipo": "peluqueria",
+  "texto": "¿Oyes las uñas de tu perro al andar? Mira esto 🐾 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #unasperro #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "huella",
+    "¿Oyes sus uñas en el suelo?",
+    "Clic, clic, clic…",
+    "¿Oyes las uñas de tu perro cuando anda por casa? Fíjate en esto."
+   ],
+   [
+    "cruz",
+    "Están demasiado largas",
+    "Le molestan al andar.",
+    "Si suenan en el suelo, seguramente están demasiado largas, y le molestan al andar."
+   ],
+   [
+    "reloj",
+    "Revísalas cada pocas semanas",
+    "Sobre todo si pasea poco por asfalto.",
+    "Revísalas cada pocas semanas, sobre todo si pasea poco por el asfalto."
+   ],
+   [
+    "tijeras",
+    "Córtalas poco a poco",
+    "Solo la punta.",
+    "Córtalas poco a poco, solo la punta, y dale un premio al terminar."
+   ],
+   [
+    "check",
+    "Aprende a hacerlo bien",
+    "Curso en el enlace del perfil.",
+    "Cómo cortarlas sin miedo lo tienes en el curso de peluquería del enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "r-verduras",
+  "tipo": "recetas",
+  "texto": "3 verduras que tu perro SÍ puede comer 🥕 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #perros #mascotas #perrosdetiktok #alimentacioncanina #publi",
+  "escenas": [
+   [
+    "cuenco",
+    "Verduras que sí puede comer",
+    "Con moderación.",
+    "Tres verduras que tu perro sí puede comer, con moderación. Guárdalo."
+   ],
+   [
+    "num:1",
+    "La zanahoria",
+    "Cruda o cocida, en trocitos.",
+    "Una: la zanahoria, cruda o cocida, en trocitos."
+   ],
+   [
+    "num:2",
+    "Las judías verdes",
+    "Cocidas y sin sal.",
+    "Dos: las judías verdes, cocidas y sin sal."
+   ],
+   [
+    "num:3",
+    "La calabaza",
+    "Cocida, sin piel ni pepitas.",
+    "Tres: la calabaza, cocida, sin piel y sin pepitas."
+   ],
+   [
+    "check",
+    "Siempre sin sal ni aceite",
+    "Y poco a poco.",
+    "Siempre sin sal, sin aceite y poco a poco. Recetas caseras seguras en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "p-almohadillas",
+  "tipo": "peluqueria",
+  "texto": "Revisa las patas de tu perro después del paseo 🐾 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #cuidadodemascotas #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "huella",
+    "Mira sus patas al volver",
+    "Un minuto basta.",
+    "Después del paseo, mira las patas de tu perro. Un minuto basta."
+   ],
+   [
+    "check",
+    "Revisa las almohadillas",
+    "Sin cortes ni piedrecitas.",
+    "Revisa las almohadillas: que no tengan cortes, espigas ni piedrecitas."
+   ],
+   [
+    "tijeras",
+    "El pelo entre los dedos",
+    "Si es largo, recórtalo con cuidado.",
+    "Si tiene mucho pelo entre los dedos, recórtalo con cuidado para que no resbale."
+   ],
+   [
+    "agua",
+    "Lávalas si hace falta",
+    "Y sécalas bien.",
+    "Si vienen sucias, lávalas con agua y sécalas bien, también entre los dedos."
+   ],
+   [
+    "tijeras",
+    "Cuidados de peluquería",
+    "Curso en el enlace del perfil.",
+    "Aprende todos estos cuidados con el curso de peluquería canina del enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "r-frutas",
+  "tipo": "recetas",
+  "texto": "Frutas que tu perro SÍ y NO puede comer 🍎 Guárdalo 📌 Recetas caseras para perros y gatos: enlace en el perfil. #perros #mascotas #perrosdetiktok #alimentacioncanina #publi",
+  "escenas": [
+   [
+    "cuenco",
+    "¿Fruta para tu perro?",
+    "Algunas sí, otras nunca.",
+    "¿Fruta para tu perro? Algunas sí, y otras nunca. Guárdalo."
+   ],
+   [
+    "check",
+    "La manzana, sí",
+    "Sin pepitas ni corazón.",
+    "La manzana, sí, pero sin pepitas y sin el corazón."
+   ],
+   [
+    "check",
+    "La sandía, sí",
+    "Sin pepitas ni cáscara.",
+    "La sandía, también, sin pepitas y sin la cáscara."
+   ],
+   [
+    "cruz",
+    "Las uvas y las pasas, nunca",
+    "Aunque sean pocas.",
+    "Las uvas y las pasas, nunca, aunque sean pocas."
+   ],
+   [
+    "huella",
+    "Siempre en trocitos",
+    "Y como premio, no como comida.",
+    "Siempre en trocitos y como premio. Ante la duda, tu veterinario. Recetas caseras en el enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "p-banio-cada-cuanto",
+  "tipo": "peluqueria",
+  "texto": "¿Cada cuánto hay que bañar a tu perro? 🛁 Curso de peluquería para perros: enlace en el perfil. #perros #peluqueriacanina #bañoperro #perrosdetiktok #publi",
+  "escenas": [
+   [
+    "ducha",
+    "¿Cada cuánto lo bañas?",
+    "Ojo con pasarte.",
+    "¿Cada cuánto bañas a tu perro? Ojo con pasarte."
+   ],
+   [
+    "cruz",
+    "Bañarlo mucho no es mejor",
+    "Puede resecarle la piel.",
+    "Bañarlo muy a menudo no es mejor: puede resecarle la piel."
+   ],
+   [
+    "reloj",
+    "Depende de su pelo y su vida",
+    "Y de lo que se ensucie.",
+    "Depende de su tipo de pelo, de su vida y de lo que se ensucie."
+   ],
+   [
+    "check",
+    "Entre baño y baño, cepillo",
+    "Así está limpio más tiempo.",
+    "Entre baño y baño, cepíllalo: así estará limpio más tiempo."
+   ],
+   [
+    "tijeras",
+    "Aprende a bañarlo bien",
+    "Curso en el enlace del perfil.",
+    "Cómo bañarlo y secarlo como un profesional, en el curso de peluquería del enlace de mi perfil."
+   ]
+  ]
+ },
+ {
+  "id": "r-leche-gato",
+  "tipo": "recetas",
+  "texto": "¿Le das leche a tu gato? Mira esto 🥛 Recetas caseras para perros y gatos: enlace en el perfil. #gatos #mascotas #gatosdetiktok #alimentacionfelina #publi",
+  "escenas": [
+   [
+    "cuenco",
+    "¿Leche para tu gato?",
+    "Mejor no.",
+    "¿Le das leche a tu gato? Mejor no."
+   ],
+   [
+    "cruz",
+    "Muchos gatos adultos no la toleran",
+    "Les sienta mal a la tripa.",
+    "Muchos gatos adultos no toleran bien la leche, y les sienta mal a la tripa."
+   ],
+   [
+    "agua",
+    "Lo que necesita es agua",
+    "Fresca y limpia.",
+    "Lo que de verdad necesita es agua fresca y limpia, todos los días."
+   ],
+   [
+    "check",
+    "Si quieres darle un capricho",
+    "Que sea para gatos.",
+    "Si quieres darle un capricho, que sea uno pensado para gatos."
+   ],
+   [
+    "huella",
+    "Recetas caseras para gatos",
+    "Enlace en el perfil.",
+    "Ante la duda, tu veterinario. Recetas caseras para tu gato, en el enlace de mi perfil."
+   ]
+  ]
+ }
 ]

@@ -1,0 +1,60 @@
+{
+ "fecha": "2027-01-23",
+ "titulo": "Cómo guardar tus cosméticos caseros",
+ "laminas": [
+  {
+   "titulo": "Cómo guardar tus cosméticos caseros",
+   "grande": true,
+   "texto": [
+    "No llevan conservantes. Por eso duran poco."
+   ],
+   "remate": "Guárdalo: te evitará sustos."
+  },
+  {
+   "etiqueta": "1",
+   "titulo": "Tarros muy limpios",
+   "texto": [
+    "Lávalos con agua caliente y sécalos bien.",
+    "Mejor de cristal y con tapa."
+   ]
+  },
+  {
+   "etiqueta": "2",
+   "titulo": "Poca cantidad",
+   "texto": [
+    "Prepara solo lo que vayas a usar.",
+    "Las mascarillas, en el momento."
+   ]
+  },
+  {
+   "etiqueta": "3",
+   "titulo": "En la nevera",
+   "texto": [
+    "Lo que lleve agua, yogur o infusiones.",
+    "Y úsalo en pocos días."
+   ]
+  },
+  {
+   "etiqueta": "4",
+   "titulo": "Con la fecha",
+   "texto": [
+    "Ponle una etiqueta con el día en que lo hiciste."
+   ]
+  },
+  {
+   "etiqueta": "IMPORTANTE",
+   "titulo": "Si cambia, a la basura",
+   "texto": [
+    "Si huele raro, cambia de color o sale moho, tíralo."
+   ]
+  },
+  {
+   "titulo": "Más recetas de 8 culturas del mundo",
+   "texto": [
+    "Están en el Recetario de Belleza Ancestral: 40 cuidados caseros para el pelo y la piel."
+   ],
+   "remate": "Sígueme y comenta RECETA: te mando la muestra gratis por privado."
+  }
+ ],
+ "texto_red": "Cómo guardar tus cosméticos caseros 🌿\n\n1. Tarros muy limpios, mejor de cristal.\n2. Prepara poca cantidad; las mascarillas, en el momento.\n3. Lo que lleve agua, yogur o infusiones, en la nevera y pocos días.\n4. Ponles la fecha.\nSi huele raro, cambia de color o sale moho, tíralo."
+}

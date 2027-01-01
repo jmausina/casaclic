@@ -1,0 +1,65 @@
+{
+ "fecha": "2027-01-27",
+ "titulo": "El pelo en 6 culturas del mundo",
+ "laminas": [
+  {
+   "titulo": "El pelo en 6 culturas del mundo",
+   "grande": true,
+   "texto": [
+    "Cada pueblo lo cuidaba con lo que tenía más cerca."
+   ],
+   "remate": "¿Cuál probarías tú?"
+  },
+  {
+   "etiqueta": "EGIPTO",
+   "titulo": "Aceite de ricino",
+   "texto": [
+    "La planta crecía por todas partes.",
+    "Sobre todo para el pelo y las pestañas."
+   ]
+  },
+  {
+   "etiqueta": "INDIA",
+   "titulo": "Aceite de coco",
+   "texto": [
+    "En las puntas, antes de lavar el pelo."
+   ]
+  },
+  {
+   "etiqueta": "CHINA Y JAPÓN",
+   "titulo": "Agua de arroz",
+   "texto": [
+    "El agua de remojarlo, como aclarado."
+   ]
+  },
+  {
+   "etiqueta": "MARRUECOS",
+   "titulo": "Aceite de argán",
+   "texto": [
+    "Unas gotas en las puntas."
+   ]
+  },
+  {
+   "etiqueta": "ESPAÑA",
+   "titulo": "Romero",
+   "texto": [
+    "En infusión, para aclarar el pelo."
+   ]
+  },
+  {
+   "etiqueta": "EUROPA",
+   "titulo": "Manzanilla",
+   "texto": [
+    "El aclarado de las abuelas para el pelo claro."
+   ]
+  },
+  {
+   "titulo": "Más recetas de 8 culturas del mundo",
+   "texto": [
+    "Están en el Recetario de Belleza Ancestral: 40 cuidados caseros para el pelo y la piel."
+   ],
+   "remate": "Sígueme y comenta RECETA: te mando la muestra gratis por privado."
+  }
+ ],
+ "texto_red": "El pelo en 6 culturas del mundo 🌿\n\nEgipto: aceite de ricino.\nIndia: aceite de coco antes del lavado.\nChina y Japón: agua de arroz.\nMarruecos: aceite de argán en las puntas.\nEspaña: infusión de romero.\nEuropa: manzanilla.\nHaz siempre antes una prueba en la piel. ¿Cuál probarías tú?"
+}
