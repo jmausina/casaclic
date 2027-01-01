@@ -46,7 +46,7 @@
    "rotulo": "Hasta ahora, microbios",
    "texto": "Los manuales las sitúan en microbios y virus.",
    "imagen": [
-    "File:Human chromosomes under the microscope 03.jpg"
+    "File:A bacteriophage infecting a bacterium.png"
    ]
   },
   {
@@ -88,25 +88,25 @@
    "rotulo": "Siguiente pista",
    "texto": "Es solo una hipótesis. En la próxima: una enzima que lleva cincuenta años sin explicación.",
    "imagen": [
-    "File:A bacteriophage infecting a bacterium.png"
+    "pixabay:7613339"
    ]
   }
  ],
  "resultado": {
   "video_id": null,
-  "segundos": 57.0,
+  "segundos": 56.6,
   "creditos": [
    "Pixabay 7613339 — Omoris (Licencia de Pixabay)",
    "Intein splicing dogma.png — Julia Silberman (CC BY-SA 4.0)",
    "Intein structure.png — Mills, Kenneth V.; Johnson, Margaret A.; Perler, Francine B. (CC BY 4.0)",
-   "Human chromosomes under the microscope 03.jpg — Korinna (CC BY 4.0)",
+   "A bacteriophage infecting a bacterium.png — Cisolino (CC BY-SA 4.0)",
    "Human chromosomes under the microscope 04.jpg — Korinna (CC BY 4.0)",
    "Pixabay 2356166 — greg_chi (Licencia de Pixabay)",
    "Agarose gel electrophoresis of DNA.png — Ultrabem (CC0)",
    "Pixabay 220005 — PublicDomainPictures (Licencia de Pixabay)",
    "Pixabay 6527964 — AlexAntropov86 (Licencia de Pixabay)",
-   "A bacteriophage infecting a bacterium.png — Cisolino (CC BY-SA 4.0)"
+   "Pixabay 7613339 — Omoris (Licencia de Pixabay)"
   ],
-  "fecha": "2027-01-01 10:01"
+  "fecha": "2027-01-01 10:03"
  }
 }
