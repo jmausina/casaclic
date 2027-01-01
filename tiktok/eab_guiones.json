@@ -3112,5 +3112,365 @@
     "Un regalo útil. Sígueme para más ideas."
    ]
   ]
+ },
+ {
+  "id": "limpiar",
+  "texto": "Cómo limpiar tu bisutería sin estropearla ✨ #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "joyas",
+    "¿Tu bisutería ha perdido brillo?",
+    "Límpiala así.",
+    "¿Tu bisutería ha perdido brillo? Límpiala así, sin estropearla."
+   ],
+   [
+    "check",
+    "1. Un paño suave y seco",
+    "Frota con cuidado.",
+    "Uno: usa un paño suave y seco, y frota con cuidado."
+   ],
+   [
+    "agua_no",
+    "2. Nada de agua ni productos fuertes",
+    "Pueden quitar el color.",
+    "Dos: nada de agua ni productos fuertes. Pueden quitarle el color al metal."
+   ],
+   [
+    "caja",
+    "3. Guárdala bien seca",
+    "En una cajita cerrada.",
+    "Tres: guárdala bien seca, en una cajita cerrada."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo para cuando la limpies, y sígueme para más trucos."
+   ]
+  ]
+ },
+ {
+  "id": "collares_capas",
+  "texto": "Cómo llevar collares en capas sin que se enreden 📿 #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "collar",
+    "Collares en capas",
+    "Así quedan bonitos.",
+    "¿Te gustan los collares en capas? Así quedan bonitos y no se enredan."
+   ],
+   [
+    "num:+5 cm",
+    "1. Largos distintos",
+    "Unos cinco centímetros entre uno y otro.",
+    "Uno: usa largos distintos, con unos cinco centímetros de diferencia entre uno y otro."
+   ],
+   [
+    "cuentas",
+    "2. Uno protagonista",
+    "Los demás, más sencillos.",
+    "Dos: elige uno protagonista y deja los demás más sencillos."
+   ],
+   [
+    "mosqueton_ok",
+    "3. El mismo metal",
+    "Dorado con dorado, plateado con plateado.",
+    "Tres: que todos sean del mismo metal, dorado con dorado o plateado con plateado."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más ideas."
+   ]
+  ]
+ },
+ {
+  "id": "tipos_cuentas",
+  "texto": "Cristal, acrílico, madera o piedra: ¿qué cuenta elijo? 💎 #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "cuentas",
+    "¿Qué tipo de cuenta elijo?",
+    "Cada una tiene lo suyo.",
+    "¿Qué tipo de cuenta elijo? Cada una tiene lo suyo."
+   ],
+   [
+    "num:1",
+    "Cristal",
+    "Brilla mucho, pero pesa más.",
+    "Las de cristal brillan mucho, pero pesan más."
+   ],
+   [
+    "num:2",
+    "Acrílico",
+    "Ligeras y baratas.",
+    "Las de acrílico son ligeras y baratas, ideales para empezar."
+   ],
+   [
+    "num:2 o 3",
+    "Madera y piedra",
+    "Naturales. Cada una es distinta.",
+    "Las de madera y las de piedra son naturales, y cada una es distinta."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo para tu próxima compra, y sígueme para más trucos."
+   ]
+  ]
+ },
+ {
+  "id": "espiral_alambre",
+  "texto": "Cómo hacer una espiral con alambre 🌀 #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "alicate_redondo",
+    "Una espiral de alambre",
+    "Queda preciosa en pendientes.",
+    "Vamos a hacer una espiral de alambre. Queda preciosa en unos pendientes."
+   ],
+   [
+    "alicate_redondo",
+    "1. Un aro pequeñito",
+    "Con la punta del alicate redondo.",
+    "Uno: con la punta del alicate redondo, haz un aro muy pequeño en el extremo del alambre."
+   ],
+   [
+    "alicate_plano",
+    "2. Sujétalo plano",
+    "Con el alicate plano.",
+    "Dos: sujeta ese aro con el alicate plano, bien de plano."
+   ],
+   [
+    "check",
+    "3. Gira poco a poco",
+    "Y la espiral irá creciendo.",
+    "Tres: gira poco a poco y ve empujando el alambre. La espiral irá creciendo."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más trucos."
+   ]
+  ]
+ },
+ {
+  "id": "alambre_memoria",
+  "texto": "Pulsera con alambre de memoria: sin cierre y sin nudos 🔄 #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "pulsera",
+    "Alambre de memoria",
+    "Vuelve solo a su forma redonda.",
+    "¿Conoces el alambre de memoria? Vuelve solo a su forma redonda. Perfecto para pulseras sin cierre."
+   ],
+   [
+    "alicate_corte",
+    "1. Córtalo con un alicate fuerte",
+    "El fino se estropea.",
+    "Uno: córtalo con un alicate fuerte. El alicate de corte fino se estropea con este alambre."
+   ],
+   [
+    "alicate_redondo",
+    "2. Un aro en un extremo",
+    "Para que no se salgan las cuentas.",
+    "Dos: haz un aro pequeño en un extremo, para que no se salgan las cuentas."
+   ],
+   [
+    "cuentas",
+    "3. Cuentas y otro aro",
+    "Y ya la tienes.",
+    "Tres: mete las cuentas, cierra con otro aro al final, y ya la tienes."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más trucos."
+   ]
+  ]
+ },
+ {
+  "id": "poner_precio",
+  "texto": "¿Cuánto cobrar por tu bisutería? Así calculas el precio 💶 #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "regalo",
+    "¿Quieres vender lo que haces?",
+    "Así calculas el precio.",
+    "¿Quieres vender tu bisutería? Así calculas el precio."
+   ],
+   [
+    "num:1",
+    "1. Suma el material",
+    "Cuentas, hilo, cierres, cajita.",
+    "Uno: suma lo que te ha costado el material: cuentas, hilo, cierres y la cajita."
+   ],
+   [
+    "num:2",
+    "2. Suma tu tiempo",
+    "Tu trabajo también vale.",
+    "Dos: suma tu tiempo. Tu trabajo también vale."
+   ],
+   [
+    "cruz",
+    "3. Nunca por debajo del coste",
+    "Aunque sea para amigas.",
+    "Tres: no vendas nunca por debajo de lo que te ha costado, aunque sea para amigas."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más ideas."
+   ]
+  ]
+ },
+ {
+  "id": "descansar_vista",
+  "texto": "¿Haces bisutería muchas horas? Cuida tu vista así 👀 #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "gancho",
+    "¿Muchas horas con cuentas pequeñas?",
+    "Cuida tu vista.",
+    "¿Pasas muchas horas con cuentas pequeñas? Cuida tu vista."
+   ],
+   [
+    "num:☀",
+    "1. Buena luz",
+    "Mejor luz natural.",
+    "Uno: trabaja con buena luz, mejor luz natural."
+   ],
+   [
+    "check",
+    "2. Mira lejos de vez en cuando",
+    "Cada veinte o treinta minutos.",
+    "Dos: cada veinte o treinta minutos, levanta la vista y mira lejos un momento."
+   ],
+   [
+    "paleta",
+    "3. Un fondo claro y liso",
+    "Las cuentas se ven mejor.",
+    "Tres: trabaja sobre un fondo claro y liso. Las cuentas se ven mucho mejor."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más trucos."
+   ]
+  ]
+ },
+ {
+  "id": "pendientes_boton",
+  "texto": "Pendientes de botón en cinco minutos ⚪ #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "pendiente",
+    "Pendientes de botón",
+    "Muy fáciles.",
+    "Vamos a hacer unos pendientes de botón. Muy fáciles."
+   ],
+   [
+    "cuentas",
+    "1. Dos cuentas de base plana",
+    "O medias perlas.",
+    "Uno: elige dos cuentas con la base plana, o dos medias perlas."
+   ],
+   [
+    "pegamento",
+    "2. Pégalas en la base",
+    "Con pegamento para joyería.",
+    "Dos: pégalas en la base del pendiente con pegamento para joyería."
+   ],
+   [
+    "num:Espera",
+    "3. Deja que se seque",
+    "El tiempo que diga el envase.",
+    "Tres: deja que se sequen bien, el tiempo que diga el envase."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más ideas."
+   ]
+  ]
+ },
+ {
+  "id": "cadena_igual",
+  "texto": "El truco para cortar dos trozos de cadena iguales ⛓️ #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "collar",
+    "¿Te salen distintos?",
+    "Usa este truco.",
+    "¿Te salen distintos los trozos de cadena? Usa este truco."
+   ],
+   [
+    "alicate_corte",
+    "1. Corta el primero",
+    "Con el alicate de corte.",
+    "Uno: corta el primer trozo con el alicate de corte."
+   ],
+   [
+    "check",
+    "2. Cuenta los eslabones",
+    "No te fíes de la regla.",
+    "Dos: cuenta sus eslabones. Es más exacto que la regla."
+   ],
+   [
+    "tijeras",
+    "3. Corta el segundo igual",
+    "Con los mismos eslabones.",
+    "Tres: corta el segundo trozo con los mismos eslabones. Quedarán iguales."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más trucos."
+   ]
+  ]
+ },
+ {
+  "id": "anillo_alambre",
+  "texto": "Un anillo de alambre con una cuenta 💍 #bisuteria #hechoamano #diy #trucosdebisuteria",
+  "escenas": [
+   [
+    "cuentas",
+    "Un anillo de alambre",
+    "Con una sola cuenta.",
+    "Vamos a hacer un anillo de alambre con una sola cuenta."
+   ],
+   [
+    "num:1 mm",
+    "1. Alambre medio",
+    "Y un rotulador de tu talla.",
+    "Uno: usa alambre medio y un rotulador más o menos del grosor de tu dedo."
+   ],
+   [
+    "estirar",
+    "2. Da dos vueltas",
+    "Alrededor del rotulador.",
+    "Dos: da dos vueltas de alambre alrededor del rotulador."
+   ],
+   [
+    "alicate_plano",
+    "3. Mete la cuenta y enrolla",
+    "Los extremos, bien apretados.",
+    "Tres: mete la cuenta arriba y enrolla los extremos con el alicate plano, bien apretados."
+   ],
+   [
+    "final",
+    "Guárdalo y sígueme",
+    "Más trucos cada día.",
+    "Guárdalo y sígueme para más ideas."
+   ]
+  ]
  }
 ]
