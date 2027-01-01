@@ -1,0 +1,102 @@
+{
+ "privacidad": "public",
+ "hora_publicacion": "19:00",
+ "categoria": "26",
+ "canal": "Belleza Ancestral",
+ "aprobado": false,
+ "id": "2027-01-18_ba-aceite-argan-puntas",
+ "subir_desde": "2099-01-01",
+ "inspirado_en": "Idea propia inspirada en la tradición del aceite de argán de Marruecos (no comprobado que esté en el Recetario). Pendiente de aprobación de Jose Miguel.",
+ "titulo": "Aceite de argán en las puntas, el secreto de Marruecos ✨ #Shorts",
+ "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nCómo usar unas gotas de aceite de argán en las puntas del pelo, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
+ "tags": [
+  "aceite de argán",
+  "puntas secas",
+  "pelo seco",
+  "belleza ancestral",
+  "cuidado natural del pelo",
+  "remedio tradicional"
+ ],
+ "escenas": [
+  {
+   "rotulo": "Marruecos",
+   "texto": "En Marruecos, las mujeres amazigh sacan a mano el aceite de argán desde hace siglos.",
+   "imagen": [
+    "pixabay:4030736"
+   ],
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p001.m4a"
+  },
+  {
+   "rotulo": "Necesitas",
+   "texto": "Solo unas gotas de aceite de argán puro.",
+   "imagen": [
+    "pixabay:4287983"
+   ],
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p002.m4a"
+  },
+  {
+   "rotulo": "Paso 1",
+   "texto": "Pon dos o tres gotas en la palma de la mano.",
+   "imagen": [
+    "pixabay:2385072"
+   ],
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p003.m4a"
+  },
+  {
+   "rotulo": "Paso 2",
+   "texto": "Frota las manos y pásalas por las puntas del pelo, no por la raíz.",
+   "imagen": [
+    "pixabay:5358407"
+   ],
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p004.m4a"
+  },
+  {
+   "rotulo": "Paso 3",
+   "texto": "Peina como siempre. No hace falta aclarar.",
+   "imagen": [
+    "pixabay:8260373"
+   ],
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p005.m4a"
+  },
+  {
+   "rotulo": "Consejo",
+   "texto": "Con poco basta. Si te pasas, el pelo queda graso.",
+   "imagen": [
+    "pixabay:422561"
+   ],
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p006.m4a"
+  },
+  {
+   "rotulo": "Con cuidado",
+   "texto": "Si tienes alergia a los frutos secos, consulta antes con tu farmacéutico.",
+   "imagen": [
+    "pixabay:9937009"
+   ],
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p007.m4a"
+  },
+  {
+   "rotulo": "Sígueme en Belleza Ancestral",
+   "texto": "Más recetas en el enlace de la descripción. Sígueme para más.",
+   "audio": "ba/voz/shorts/2027-01-18_ba-aceite-argan-puntas/p008.m4a",
+   "imagen": [
+    "pixabay:2435391"
+   ]
+  }
+ ],
+ "voz_propia": true,
+ "resultado": {
+  "video_id": null,
+  "segundos": 36.2,
+  "creditos": [
+   "Pixabay 4030736 — sosinda (Licencia de Pixabay)",
+   "Pixabay 4287983 — Annillart (Licencia de Pixabay)",
+   "Pixabay 2385072 — monicore (Licencia de Pixabay)",
+   "Pixabay 5358407 — Erin_Hinterland (Licencia de Pixabay)",
+   "Pixabay 8260373 — 23555986 (Licencia de Pixabay)",
+   "Pixabay 422561 — Survivor (Licencia de Pixabay)",
+   "Pixabay 9937009 — BiancaVanDijk (Licencia de Pixabay)",
+   "Pixabay 2435391 — GregMontani (Licencia de Pixabay)"
+  ],
+  "fecha": "2027-01-01 20:51"
+ }
+}
