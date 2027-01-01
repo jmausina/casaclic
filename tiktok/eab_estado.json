@@ -1,7 +1,6 @@
 {
- "siguiente": 69,
+ "siguiente": 70,
  "hechos": {
-  "2026-11-26-m": "organizar",
   "2026-11-26-t": "cuidar",
   "2026-11-27-m": "colores",
   "2026-11-27-t": "hilo_extra",
@@ -60,7 +59,8 @@
   "2026-12-30-t": "reyes_collar_perlas",
   "2026-12-31-m": "amigo_invisible",
   "2026-12-31-t": "empezar_seis_mm",
-  "2027-01-01-m": "hueveras"
+  "2027-01-01-m": "hueveras",
+  "2027-01-01-t": "pano_mesa"
  },
  "usados": [
   "alambre_grosor",
@@ -106,6 +106,7 @@
   "navidad_ideas",
   "nudos_perlas",
   "organizar",
+  "pano_mesa",
   "pegamento_bien",
   "pendientes5",
   "pendientes_aro",
