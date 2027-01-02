@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       canal:
-        description: 'ciencia o ba'
+        description: 'ciencia, ba o archivo'
         required: true
         default: 'ba'
       video:
@@ -14,6 +14,10 @@ on:
       imagen:
         description: 'Ruta de la imagen .jpg en el repo (p. ej. miniaturas/...)'
         required: true
+      probar:
+        description: '1 = solo hacer la imagen, sin subirla'
+        required: false
+        default: '0'
 
 permissions:
   contents: read
@@ -26,14 +30,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q google-api-python-client google-auth
+      - run: pip install -q google-api-python-client google-auth requests pillow numpy
       - name: Cambiar miniatura
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_CIENCIA_REFRESH_TOKEN: ${{ secrets.YT_CIENCIA_REFRESH_TOKEN }}
           YT_BELLEZA_REFRESH_TOKEN: ${{ secrets.YT_BELLEZA_REFRESH_TOKEN }}
+          YT_ARCHIVO_REFRESH_TOKEN: ${{ secrets.YT_ARCHIVO_REFRESH_TOKEN }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          PROBAR: ${{ github.event.inputs.probar }}
           CANAL: ${{ github.event.inputs.canal }}
           VIDEO: ${{ github.event.inputs.video }}
           IMAGEN: ${{ github.event.inputs.imagen }}
         run: python3 yt_miniatura.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: miniatura
+          path: miniatura.jpg
+          if-no-files-found: ignore
