@@ -6,7 +6,7 @@
  "voz_propia": true,
  "afinacion": 432,
  "cabecera": "belleza",
- "subir_desde": "2099-01-01",
+ "subir_desde": "2027-01-02",
  "privacidad": "public",
  "hora_publicacion": "19:00",
  "categoria": "26",
@@ -493,7 +493,7 @@
  ],
  "cierre": "",
  "fotos": "mixto",
- "aprobado": false,
+ "aprobado": true,
  "escenas": [
   {
    "texto": "Imagina un gimnasio de la antigua Grecia, hace dos mil quinientos años.",
@@ -977,7 +977,7 @@
   }
  ],
  "resultado": {
-  "video_id": null,
+  "video_id": "IOEgm4lrZso",
   "segundos": 502.7,
   "creditos": [
    "Pixabay 2812992 — Tiluria (Licencia de Pixabay)",
@@ -1041,6 +1041,6 @@
    "Pixabay 8331285 — gonzavespa150 (Licencia de Pixabay)",
    "Pixabay 1077725 — chezbeate (Licencia de Pixabay)"
   ],
-  "fecha": "2027-01-01 19:27"
+  "fecha": "2027-01-02 10:48"
  }
 }
