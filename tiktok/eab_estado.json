@@ -1,7 +1,6 @@
 {
- "siguiente": 70,
+ "siguiente": 71,
  "hechos": {
-  "2026-11-26-t": "cuidar",
   "2026-11-27-m": "colores",
   "2026-11-27-t": "hilo_extra",
   "2026-11-28-m": "cierres_pendiente",
@@ -60,7 +59,8 @@
   "2026-12-31-m": "amigo_invisible",
   "2026-12-31-t": "empezar_seis_mm",
   "2027-01-01-m": "hueveras",
-  "2027-01-01-t": "pano_mesa"
+  "2027-01-01-t": "pano_mesa",
+  "2027-01-02-m": "luz_natural"
  },
  "usados": [
   "alambre_grosor",
@@ -100,6 +100,7 @@
   "kit_basico",
   "largos_collar",
   "llavero",
+  "luz_natural",
   "marcapaginas",
   "medir_cuentas",
   "medir_muneca",
