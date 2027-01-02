@@ -1,7 +1,6 @@
 {
- "siguiente": 71,
+ "siguiente": 72,
  "hechos": {
-  "2026-11-27-m": "colores",
   "2026-11-27-t": "hilo_extra",
   "2026-11-28-m": "cierres_pendiente",
   "2026-11-28-t": "inicial",
@@ -60,9 +59,11 @@
   "2026-12-31-t": "empezar_seis_mm",
   "2027-01-01-m": "hueveras",
   "2027-01-01-t": "pano_mesa",
-  "2027-01-02-m": "luz_natural"
+  "2027-01-02-m": "luz_natural",
+  "2027-01-02-t": "agujero_probar"
  },
  "usados": [
+  "agujero_probar",
   "alambre_grosor",
   "alargador",
   "amigo_invisible",
