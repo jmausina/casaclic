@@ -3,11 +3,13 @@
   "2026-12-29": "r-prohibidos-perro",
   "2026-12-30": "p-cepillar-antes",
   "2026-12-31": "r-prohibidos-gato",
-  "2027-01-01": "p-unas"
+  "2027-01-01": "p-unas",
+  "2027-01-02": "r-cambio-comida"
  },
  "usados": [
   "p-cepillar-antes",
   "p-unas",
+  "r-cambio-comida",
   "r-prohibidos-gato",
   "r-prohibidos-perro"
  ]
