@@ -3,10 +3,10 @@
  "hora_publicacion": "19:00",
  "categoria": "26",
  "canal": "Belleza Ancestral",
- "aprobado": false,
+ "aprobado": true,
  "id": "2027-01-12_ba-ubtan-garbanzo",
- "subir_desde": "2099-01-01",
- "inspirado_en": "Idea propia inspirada en el ubtan de la India (no comprobado que esté en el Recetario). Pendiente de aprobación de Jose Miguel.",
+ "subir_desde": "2027-01-02",
+ "inspirado_en": "Idea propia inspirada en el ubtan de la India (no comprobado que esté en el Recetario). Sustituye al Short del exfoliante del 02/01 (Jose Miguel de acuerdo, 01/01 21:23).",
  "titulo": "Mascarilla de harina de garbanzo, el ritual de la India 🌼 #Shorts",
  "descripcion": "📖 Recetario de Belleza Ancestral (40 recetas): https://go.hotmart.com/M108343227O\n\nUna mascarilla sencilla de harina de garbanzo y yogur, paso a paso. Es un cuidado tradicional, no un tratamiento. Haz siempre antes una prueba en la piel.",
  "tags": [
@@ -85,7 +85,7 @@
  ],
  "voz_propia": true,
  "resultado": {
-  "video_id": null,
+  "video_id": "i4NzcyJxLHo",
   "segundos": 41.8,
   "creditos": [
    "Pixabay 366345 — saumya (Licencia de Pixabay)",
@@ -97,6 +97,6 @@
    "Pixabay 8899192 — neelam279 (Licencia de Pixabay)",
    "Pixabay 4862441 — rottonara (Licencia de Pixabay)"
   ],
-  "fecha": "2027-01-01 20:25"
+  "fecha": "2027-01-02 10:49"
  }
 }
