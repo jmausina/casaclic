@@ -113,7 +113,7 @@ previos = sorted(glob.glob('vigilante/2*.txt'))[-2:]
 if dias_sin == 1 and len(previos) == 2 and all('NO salió solo' in open(p).read() for p in previos):
     lineas.append('Lleva 3 días sin salir solo. Seguimos con el vigilante como hasta ahora.')
 if any('borrador enviado' in l for l in lineas) or hoy_reg:
-    lineas.append('TikTok: cambia a la cuenta casaclic_oficial («JoseM») para ver el borrador. Textos: https://jmausina.github.io/casaclic/textos.html')
+    lineas.append('TikTok: borrador listo en casaclic_oficial. Textos: https://jmausina.github.io/casaclic/textos.html')
 if texto_tt:
     lineas.append(f'Texto para pegar: {texto_tt}')
 
